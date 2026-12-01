@@ -451,7 +451,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="even">
 <td>fills</td>
 <td>dict of str to array</td>
-<td>One row per fill: <code>time</code>, <code>symbol</code>, <code>side</code> (“buy” or “sell”), <code>quantity</code>, <code>price</code> (slippage included), <code>commission</code>, <code>tax</code> (sale tax, KRW) and <code>slippage</code> (the price per share given up to slippage, already in <code>price</code>).</td>
+<td>One row per fill: <code>time</code>, <code>symbol</code>, <code>side</code> (“buy” or “sell”), <code>order_id</code> (the id the replay gave the order that filled; each replay numbers its own), <code>tag</code> (the order’s tag: “pyatl” for an order from <code>Context.target</code>), <code>quantity</code>, <code>price</code> (slippage included), <code>commission</code>, <code>tax</code> (sale tax, KRW) and <code>slippage</code> (the price per share given up to slippage, already in <code>price</code>).</td>
 </tr>
 <tr class="odd">
 <td>equity</td>
