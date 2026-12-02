@@ -1,5 +1,7 @@
 var NAVTREEINDEX16 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html#a030d09f38d94a85c9b8748e86d7c9fc6":[2,0,0,31,28],
+"structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html#a08122543fe9bbe6918a80772aae81e47":[1,0,0,33,15],
 "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html#a08122543fe9bbe6918a80772aae81e47":[2,0,0,31,15],
 "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html#a0d4155dc8c471c74ff64466ecdf4b769":[1,0,0,33,25],
 "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html#a0d4155dc8c471c74ff64466ecdf4b769":[2,0,0,31,25],
@@ -247,7 +249,5 @@ var NAVTREEINDEX16 =
 "structalgotradelib_1_1HoldingsTotals.html":[2,0,0,44],
 "structalgotradelib_1_1HoldingsTotals.html#a02cad3d55dd73904341429443cf99eda":[1,0,0,46,3],
 "structalgotradelib_1_1HoldingsTotals.html#a02cad3d55dd73904341429443cf99eda":[2,0,0,44,3],
-"structalgotradelib_1_1HoldingsTotals.html#a46692be7afc8a68fb669008e69005237":[1,0,0,46,1],
-"structalgotradelib_1_1HoldingsTotals.html#a46692be7afc8a68fb669008e69005237":[2,0,0,44,1],
-"structalgotradelib_1_1HoldingsTotals.html#a94bb754fc7df87e444c21cc34548fc9f":[1,0,0,46,2]
+"structalgotradelib_1_1HoldingsTotals.html#a46692be7afc8a68fb669008e69005237":[1,0,0,46,1]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX12 =
 {
+"namespacealgotradelib_1_1runner.html#a864492da271257636679b6027a6c0c4e":[1,0,0,12,171],
+"namespacealgotradelib_1_1runner.html#a8719e841dd2ee26060f6728956da8a99":[1,0,0,12,178],
 "namespacealgotradelib_1_1runner.html#a9223085a614d17b1e54a9f29660c2301":[1,0,0,12,99],
 "namespacealgotradelib_1_1runner.html#a9567fb795a6007cb144a1a6665352dc4":[1,0,0,12,154],
 "namespacealgotradelib_1_1runner.html#a9b76f38046e4e61177795cfd68649f41":[1,0,0,12,133],
@@ -247,7 +249,5 @@ var NAVTREEINDEX12 =
 "oauth_8hpp_source.html":[3,0,0,0,6,4],
 "order__updates_8hpp_source.html":[3,0,0,0,7,7],
 "pages.html":[],
-"panel_8hpp_source.html":[3,0,0,0,0,4],
-"portfolio_8hpp_source.html":[3,0,0,0,8,3],
-"rate__limit_8hpp_source.html":[3,0,0,0,6,5]
+"panel_8hpp_source.html":[3,0,0,0,0,4]
 };

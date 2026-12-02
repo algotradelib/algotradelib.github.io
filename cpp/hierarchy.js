@@ -89,6 +89,7 @@ var hierarchy =
     [ "algotradelib::backtest::CommissionPolicy", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html", null ],
     [ "algotradelib::CommissionRate", "structalgotradelib_1_1CommissionRate.html", null ],
     [ "algotradelib::CommissionSchedule", "structalgotradelib_1_1CommissionSchedule.html", null ],
+    [ "algotradelib::network::WebSocketSessionBase&lt; Derived, Stream &gt;::Connection", "structalgotradelib_1_1network_1_1WebSocketSessionBase_1_1Connection.html", null ],
     [ "algotradelib::backtest::QueueingExecutor&lt; BrokerTag &gt;::Queue::const_iterator", "classalgotradelib_1_1backtest_1_1QueueingExecutor_1_1Queue_1_1const__iterator.html", null ],
     [ "algotradelib::runner::Context&lt; BrokerTag, CapsType &gt;", "classalgotradelib_1_1runner_1_1Context.html", null ],
     [ "algotradelib::Currency", "classalgotradelib_1_1Currency.html", null ],

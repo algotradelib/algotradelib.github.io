@@ -1,5 +1,7 @@
 var NAVTREEINDEX21 =
 {
+"structalgotradelib_1_1kiwoom_1_1KiwoomAmendment.html#a343f8253c3b819bc39c67627023160e7":[2,0,0,6,3,4],
+"structalgotradelib_1_1kiwoom_1_1KiwoomAmendment.html#a4ace9101288ac627d58537d86e9d0f5f":[1,0,0,6,3,1],
 "structalgotradelib_1_1kiwoom_1_1KiwoomAmendment.html#a4ace9101288ac627d58537d86e9d0f5f":[2,0,0,6,3,1],
 "structalgotradelib_1_1kiwoom_1_1KiwoomAmendment.html#a672d83c8a712ff6c2d5a296bc5600e29":[1,0,0,6,3,3],
 "structalgotradelib_1_1kiwoom_1_1KiwoomAmendment.html#a672d83c8a712ff6c2d5a296bc5600e29":[2,0,0,6,3,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX21 =
 "structalgotradelib_1_1network_1_1RateLimitBudget.html#a9b119ccb608736fa795ea884a16d32b2":[2,0,0,10,11,1],
 "structalgotradelib_1_1network_1_1RateLimitBudget.html#a9bb5796e85d6a662cffccde28c370248":[1,0,0,11,11,0],
 "structalgotradelib_1_1network_1_1RateLimitBudget.html#a9bb5796e85d6a662cffccde28c370248":[2,0,0,10,11,0],
-"structalgotradelib_1_1network_1_1RateLimitGroupStats.html":[1,0,0,11,13],
-"structalgotradelib_1_1network_1_1RateLimitGroupStats.html":[2,0,0,10,13],
-"structalgotradelib_1_1network_1_1RateLimitGroupStats.html#a086c7277c892575d65014fb42d7b7da9":[1,0,0,11,13,1]
+"structalgotradelib_1_1network_1_1RateLimitGroupStats.html":[1,0,0,11,13]
 };

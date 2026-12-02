@@ -141,6 +141,16 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:afbe2916d626bafc2f45c234b6ee8f03e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The first reconnect delay; it doubles on each attempt, plus up to 20% random jitter.  <br /></td></tr>
 <tr class="memitem:ac29f224af385dcbabf12181aa7460b9e" id="r_ac29f224af385dcbabf12181aa7460b9e"><td class="memItemLeft">std::chrono::seconds&#160;</td><td class="memItemRight"><a class="el" href="#ac29f224af385dcbabf12181aa7460b9e">reconnect_max_</a> {30}</td></tr>
 <tr class="memdesc:ac29f224af385dcbabf12181aa7460b9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The longest reconnect delay (before jitter).  <br /></td></tr>
+<tr class="memitem:ad506d5ddfcf19bff7f9b4fcf7a926396" id="r_ad506d5ddfcf19bff7f9b4fcf7a926396"><td class="memItemLeft">unsigned int&#160;</td><td class="memItemRight"><a class="el" href="#ad506d5ddfcf19bff7f9b4fcf7a926396">max_reconnect_attempts_</a> {0}</td></tr>
+<tr class="memdesc:ad506d5ddfcf19bff7f9b4fcf7a926396"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reconnects in a row after which the session calls <span class="tt">on_gave_up</span> instead; 0 for no limit. With a limit, the count resets once a confirmed connection has held 30 s; without one, as soon as it is confirmed.  <br /></td></tr>
+<tr class="memitem:ab408a789a2adce22cc67a2e50db0428f" id="r_ab408a789a2adce22cc67a2e50db0428f"><td class="memItemLeft">std::chrono::milliseconds&#160;</td><td class="memItemRight"><a class="el" href="#ab408a789a2adce22cc67a2e50db0428f">subscribe_deadline_</a> {0}</td></tr>
+<tr class="memdesc:ab408a789a2adce22cc67a2e50db0428f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How long after the upgrade the derived class has to call <span class="tt">confirm_open()</span> before the connection fails at stage <span class="tt">"subscribe"</span>; 0 for no deadline, and then the upgrade confirms the connection.  <br /></td></tr>
+<tr class="memitem:a7bbd68ab6664bc60a5d4923bc22f0e7a" id="r_a7bbd68ab6664bc60a5d4923bc22f0e7a"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a7bbd68ab6664bc60a5d4923bc22f0e7a">max_message_size_</a> {0}</td></tr>
+<tr class="memdesc:a7bbd68ab6664bc60a5d4923bc22f0e7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The largest message accepted, in bytes; a larger one fails the read. 0 keeps Beast's limit.  <br /></td></tr>
+<tr class="memitem:a0cd7d63545f0a844140add010aacf5de" id="r_a0cd7d63545f0a844140add010aacf5de"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a0cd7d63545f0a844140add010aacf5de">max_queued_writes_</a> {0}</td></tr>
+<tr class="memdesc:a0cd7d63545f0a844140add010aacf5de"><td class="mdescLeft">&#160;</td><td class="mdescRight">The most messages waiting on the strand to be sent; 0 for no limit (see <span class="tt">send</span>). A message being resent after a failed write can exceed it by one, and sends still being posted to the strand are not counted.  <br /></td></tr>
+<tr class="memitem:ae64f03a2c9aa384e0821083a1a1f16d9" id="r_ae64f03a2c9aa384e0821083a1a1f16d9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae64f03a2c9aa384e0821083a1a1f16d9">clear_writes_on_disconnect_</a> {false}</td></tr>
+<tr class="memdesc:ae64f03a2c9aa384e0821083a1a1f16d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether each connection starts with an empty queue instead of resending what the previous one left.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Options for a WebSocket session (<span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1WsSession.html" title="A WebSocket client over plain TCP (no TLS); derive from it and override on_message.">WsSession</a></span>, <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1WssSession.html" title="A WebSocket client over TLS; derive from it and override on_message.">WssSession</a></span>). </p>
@@ -165,6 +175,24 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ae64f03a2c9aa384e0821083a1a1f16d9" name="ae64f03a2c9aa384e0821083a1a1f16d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae64f03a2c9aa384e0821083a1a1f16d9">&#9670;&#160;</a></span>clear_writes_on_disconnect_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::network::WebSocketSessionOptions::clear_writes_on_disconnect_ {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Whether each connection starts with an empty queue instead of resending what the previous one left. </p>
+
+<p class="definition">Definition at line <a class="el" href="ws__session__base_8hpp_source.html#l00076">76</a> of file <a class="el" href="ws__session__base_8hpp_source.html">ws_session_base.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a28e30991897c15279876ffbeefeb69af" name="a28e30991897c15279876ffbeefeb69af"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a28e30991897c15279876ffbeefeb69af">&#9670;&#160;</a></span>headers_</h2>
 
@@ -181,7 +209,65 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="ws__session__base_8hpp_source.html#l00044">44</a> of file <a class="el" href="ws__session__base_8hpp_source.html">ws_session_base.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ws__session__base_8hpp_source.html#l00228">algotradelib::network::WebSocketSessionBase&lt; Derived, Stream &gt;::start_ws_handshake()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ws__session__base_8hpp_source.html#l00278">algotradelib::network::WebSocketSessionBase&lt; Derived, Stream &gt;::start_ws_handshake()</a>.</p>
+
+</div>
+</div>
+<a id="a7bbd68ab6664bc60a5d4923bc22f0e7a" name="a7bbd68ab6664bc60a5d4923bc22f0e7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7bbd68ab6664bc60a5d4923bc22f0e7a">&#9670;&#160;</a></span>max_message_size_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t algotradelib::network::WebSocketSessionOptions::max_message_size_ {0}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The largest message accepted, in bytes; a larger one fails the read. 0 keeps Beast's limit. </p>
+
+<p class="definition">Definition at line <a class="el" href="ws__session__base_8hpp_source.html#l00069">69</a> of file <a class="el" href="ws__session__base_8hpp_source.html">ws_session_base.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="ws__session__base_8hpp_source.html#l00264">algotradelib::network::WebSocketSessionBase&lt; Derived, Stream &gt;::start_resolve()</a>.</p>
+
+</div>
+</div>
+<a id="a0cd7d63545f0a844140add010aacf5de" name="a0cd7d63545f0a844140add010aacf5de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cd7d63545f0a844140add010aacf5de">&#9670;&#160;</a></span>max_queued_writes_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t algotradelib::network::WebSocketSessionOptions::max_queued_writes_ {0}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The most messages waiting on the strand to be sent; 0 for no limit (see <span class="tt">send</span>). A message being resent after a failed write can exceed it by one, and sends still being posted to the strand are not counted. </p>
+
+<p class="definition">Definition at line <a class="el" href="ws__session__base_8hpp_source.html#l00074">74</a> of file <a class="el" href="ws__session__base_8hpp_source.html">ws_session_base.hpp</a>.</p>
+
+</div>
+</div>
+<a id="ad506d5ddfcf19bff7f9b4fcf7a926396" name="ad506d5ddfcf19bff7f9b4fcf7a926396"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad506d5ddfcf19bff7f9b4fcf7a926396">&#9670;&#160;</a></span>max_reconnect_attempts_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned int algotradelib::network::WebSocketSessionOptions::max_reconnect_attempts_ {0}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reconnects in a row after which the session calls <span class="tt">on_gave_up</span> instead; 0 for no limit. With a limit, the count resets once a confirmed connection has held 30 s; without one, as soon as it is confirmed. </p>
+
+<p class="definition">Definition at line <a class="el" href="ws__session__base_8hpp_source.html#l00062">62</a> of file <a class="el" href="ws__session__base_8hpp_source.html">ws_session_base.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="ws__session__base_8hpp_source.html#l00298">algotradelib::network::WebSocketSessionBase&lt; Derived, Stream &gt;::confirm_open()</a>.</p>
 
 </div>
 </div>
@@ -239,6 +325,24 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ab408a789a2adce22cc67a2e50db0428f" name="ab408a789a2adce22cc67a2e50db0428f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab408a789a2adce22cc67a2e50db0428f">&#9670;&#160;</a></span>subscribe_deadline_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::chrono::milliseconds algotradelib::network::WebSocketSessionOptions::subscribe_deadline_ {0}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>How long after the upgrade the derived class has to call <span class="tt">confirm_open()</span> before the connection fails at stage <span class="tt">"subscribe"</span>; 0 for no deadline, and then the upgrade confirms the connection. </p>
+
+<p class="definition">Definition at line <a class="el" href="ws__session__base_8hpp_source.html#l00067">67</a> of file <a class="el" href="ws__session__base_8hpp_source.html">ws_session_base.hpp</a>.</p>
+
+</div>
+</div>
 <a id="af2e02b8adbbe8c7cd9befb9e866f81ad" name="af2e02b8adbbe8c7cd9befb9e866f81ad"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af2e02b8adbbe8c7cd9befb9e866f81ad">&#9670;&#160;</a></span>target_</h2>
 
@@ -255,7 +359,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="ws__session__base_8hpp_source.html#l00042">42</a> of file <a class="el" href="ws__session__base_8hpp_source.html">ws_session_base.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ws__session__base_8hpp_source.html#l00228">algotradelib::network::WebSocketSessionBase&lt; Derived, Stream &gt;::start_ws_handshake()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ws__session__base_8hpp_source.html#l00278">algotradelib::network::WebSocketSessionBase&lt; Derived, Stream &gt;::start_ws_handshake()</a>.</p>
 
 </div>
 </div>

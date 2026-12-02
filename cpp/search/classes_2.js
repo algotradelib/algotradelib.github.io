@@ -19,9 +19,10 @@ var searchData=
   ['commissionpolicy_16',['CommissionPolicy',['../classalgotradelib_1_1backtest_1_1CommissionPolicy.html',1,'algotradelib::backtest']]],
   ['commissionrate_17',['CommissionRate',['../structalgotradelib_1_1CommissionRate.html',1,'algotradelib']]],
   ['commissionschedule_18',['CommissionSchedule',['../structalgotradelib_1_1CommissionSchedule.html',1,'algotradelib']]],
-  ['const_5fiterator_19',['const_iterator',['../classalgotradelib_1_1backtest_1_1QueueingExecutor_1_1Queue_1_1const__iterator.html',1,'algotradelib::backtest::QueueingExecutor::Queue']]],
-  ['context_20',['Context',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
-  ['context_3c_20drytag_2c_20strategy_3a_3anocaps_20_3e_21',['Context&lt; DryTag, strategy::NoCaps &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
-  ['context_3c_20tag_2c_20strategy_3a_3anocaps_20_3e_22',['Context&lt; Tag, strategy::NoCaps &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
-  ['currency_23',['Currency',['../classalgotradelib_1_1Currency.html',1,'algotradelib']]]
+  ['connection_19',['Connection',['../structalgotradelib_1_1network_1_1WebSocketSessionBase_1_1Connection.html',1,'algotradelib::network::WebSocketSessionBase']]],
+  ['const_5fiterator_20',['const_iterator',['../classalgotradelib_1_1backtest_1_1QueueingExecutor_1_1Queue_1_1const__iterator.html',1,'algotradelib::backtest::QueueingExecutor::Queue']]],
+  ['context_21',['Context',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
+  ['context_3c_20drytag_2c_20strategy_3a_3anocaps_20_3e_22',['Context&lt; DryTag, strategy::NoCaps &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
+  ['context_3c_20tag_2c_20strategy_3a_3anocaps_20_3e_23',['Context&lt; Tag, strategy::NoCaps &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
+  ['currency_24',['Currency',['../classalgotradelib_1_1Currency.html',1,'algotradelib']]]
 ];

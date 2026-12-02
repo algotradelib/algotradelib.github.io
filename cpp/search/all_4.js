@@ -123,7 +123,7 @@ var searchData=
   ['brokertraits_3c_20tossinvest_3a_3atossclient_20_3e_120',['BrokerTraits&lt; tossinvest::TossClient &gt;',['../structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html',1,'algotradelib']]],
   ['budget_121',['budget',['../classalgotradelib_1_1network_1_1RateLimitController.html#a12b00848b5dcd98334bbf95afae86bc8',1,'algotradelib::network::RateLimitController::budget()'],['../running-a-strategy-live.html#autotoc_md105',1,'The run budget']]],
   ['budget_5fused_5f_122',['budget_used_',['../structalgotradelib_1_1runner_1_1RunRecoverySummary.html#aee792df573c9e5a1df0b1912aa08d48f',1,'algotradelib::runner::RunRecoverySummary']]],
-  ['buffer_5f_123',['buffer_',['../classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a91a8b9b597d04de935177843bde3acee',1,'algotradelib::network::WebSocketSessionBase']]],
+  ['buffer_5f_123',['buffer_',['../structalgotradelib_1_1network_1_1WebSocketSessionBase_1_1Connection.html#a871f9ff8cfcb60dd3e219518f4829139',1,'algotradelib::network::WebSocketSessionBase::Connection']]],
   ['build_20options_124',['Build options',['../index.html#autotoc_md7',1,'']]],
   ['building_20any_20blocking_20client_20with_20the_20run_20s_20stores_125',['Building any blocking client with the run&apos;s stores',['../broker-clients.html#autotoc_md47',1,'']]],
   ['builtin_5fbrokers_126',['builtin_brokers',['../namespacealgotradelib.html#aed383668aabfd0ef30517b9b0a34f79c',1,'algotradelib']]],
