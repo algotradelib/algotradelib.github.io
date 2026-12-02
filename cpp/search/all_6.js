@@ -13,7 +13,7 @@ var searchData=
   ['datarecord_10',['DataRecord',['../classalgotradelib_1_1runner_1_1Runner.html#af4e2d523eaf6c4c1f97f54d1252dca3c',1,'algotradelib::runner::Runner']]],
   ['date_11',['Date',['../structalgotradelib_1_1Date.html',1,'algotradelib']]],
   ['date_12',['date',['../classalgotradelib_1_1StatedDate.html#a6f82be7c7100bac200399aff354861f8',1,'algotradelib::StatedDate']]],
-  ['date_5f_13',['date_',['../structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a721cb44a286be6292b8b9fe49c5924dc',1,'algotradelib::kiwoom::KiwoomHistoryQuery::date_'],['../structalgotradelib_1_1TradingDay.html#a81736247abd721fd6cbe32d0e46bd593',1,'algotradelib::TradingDay::date_']]],
+  ['date_5f_13',['date_',['../structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a721cb44a286be6292b8b9fe49c5924dc',1,'algotradelib::kiwoom::KiwoomHistoryQuery::date_'],['../structalgotradelib_1_1TradingDay.html#a81736247abd721fd6cbe32d0e46bd593',1,'algotradelib::TradingDay::date_'],['../structalgotradelib_1_1strategy_1_1MarketSession.html#a35a5f7a5eb0987e6dfc2b18a2df576d1',1,'algotradelib::strategy::MarketSession::date_']]],
   ['date_5ffrom_5fepoch_5fdays_14',['date_from_epoch_days',['../namespacealgotradelib.html#ad27b43ffac682cb365ffe71892ad95e0',1,'algotradelib']]],
   ['date_5fof_15',['date_of',['../namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6',1,'algotradelib::runner']]],
   ['dateexclusion_16',['DateExclusion',['../namespacealgotradelib.html#a94ea833d7ee9eee95608c06f08fa7dfa',1,'algotradelib']]],

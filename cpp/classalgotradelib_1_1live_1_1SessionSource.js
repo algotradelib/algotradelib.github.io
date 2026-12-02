@@ -9,6 +9,7 @@ var classalgotradelib_1_1live_1_1SessionSource =
     [ "bars_fed_as_warmup", "classalgotradelib_1_1live_1_1SessionSource.html#a4b61730375446d0ef773f9ac14e6896b", null ],
     [ "bars_not_delivered", "classalgotradelib_1_1live_1_1SessionSource.html#a04ada8941c9bf9ec30d3b3076f14046c", null ],
     [ "bars_not_yet_closed", "classalgotradelib_1_1live_1_1SessionSource.html#ad14cd46cb2ff2addb1367b4e23474683", null ],
+    [ "bars_without_session_feed", "classalgotradelib_1_1live_1_1SessionSource.html#a688e84872c3ae9c564ad09a38c0d9c4b", null ],
     [ "buying_power_currencies", "classalgotradelib_1_1live_1_1SessionSource.html#ac06b51a7dd1bbe05b359a35844e9592d", null ],
     [ "calendar_country", "classalgotradelib_1_1live_1_1SessionSource.html#afa5f26bda14386cbe1a65e5e8f54244f", null ],
     [ "charged_costs", "classalgotradelib_1_1live_1_1SessionSource.html#a4b1088d89b6312b1010fec93c14bff73", null ],

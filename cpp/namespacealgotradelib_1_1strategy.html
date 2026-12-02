@@ -152,6 +152,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One order a guard refused, with the limit and the value that exceeded it.  <a href="structalgotradelib_1_1strategy_1_1GuardRejection.html#details">More...</a><br /></td></tr>
 <tr class="memitem:InstrumentBasis" id="r_InstrumentBasis"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1InstrumentBasis.html">InstrumentBasis</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An instrument's currency and the price to value it at, for the exposure ceiling.  <a href="structalgotradelib_1_1strategy_1_1InstrumentBasis.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MarketSession" id="r_MarketSession"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which market session an instant belongs to: its phase, its market date and, under stated session hours, whether it lies in the gap after a day's span. Two instants of one session compare equal.  <a href="structalgotradelib_1_1strategy_1_1MarketSession.html#details">More...</a><br /></td></tr>
 <tr class="memitem:NoCaps" id="r_NoCaps"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1NoCaps.html">NoCaps</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A capability set in which the broker implements nothing optional.  <a href="structalgotradelib_1_1strategy_1_1NoCaps.html#details">More...</a><br /></td></tr>
 <tr class="memitem:OrderIntent" id="r_OrderIntent"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html">OrderIntent</a></td></tr>
@@ -305,6 +307,14 @@ Functions</h2></td></tr>
 <tr class="memdesc:aab148d4132b0eb543fba8d22e27042a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether a phase means the day's session is over (or never opened), so a day order no longer works.  <br /></td></tr>
 <tr class="memitem:aef96e6043f3632b1bcacbdaad6c0fcd3" id="r_aef96e6043f3632b1bcacbdaad6c0fcd3"><td class="memItemLeft"><a class="el" href="#a268f818d283919cc59717ac4ea8fe18f">MarketPhase</a>&#160;</td><td class="memItemRight"><a class="el" href="#aef96e6043f3632b1bcacbdaad6c0fcd3">stated_session_phase</a> (const <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &amp;calendar, std::chrono::system_clock::time_point now)</td></tr>
 <tr class="memdesc:aef96e6043f3632b1bcacbdaad6c0fcd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the market phase at an instant from the session hours filled in a calendar.  <br /></td></tr>
+<tr class="memitem:afa08e2fa181fb60b2c325827acc7a2d0" id="r_afa08e2fa181fb60b2c325827acc7a2d0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afa08e2fa181fb60b2c325827acc7a2d0">operator==</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> &amp;a, const <a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> &amp;b)</td></tr>
+<tr class="memdesc:afa08e2fa181fb60b2c325827acc7a2d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares two sessions.  <br /></td></tr>
+<tr class="memitem:adb977b741123488d38dadb8abec86447" id="r_adb977b741123488d38dadb8abec86447"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adb977b741123488d38dadb8abec86447">operator!=</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> &amp;a, const <a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> &amp;b)</td></tr>
+<tr class="memdesc:adb977b741123488d38dadb8abec86447"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares two sessions.  <br /></td></tr>
+<tr class="memitem:aad4773a1426ae7cc79cda2881cc6e9eb" id="r_aad4773a1426ae7cc79cda2881cc6e9eb"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a>&#160;</td><td class="memItemRight"><a class="el" href="#aad4773a1426ae7cc79cda2881cc6e9eb">stated_market_session</a> (const <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &amp;calendar, std::chrono::system_clock::time_point now)</td></tr>
+<tr class="memdesc:aad4773a1426ae7cc79cda2881cc6e9eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the session an instant belongs to, from the session hours filled in a calendar.  <br /></td></tr>
+<tr class="memitem:a335cd32ad059a2a7f8805e4e45940995" id="r_a335cd32ad059a2a7f8805e4e45940995"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a>&#160;</td><td class="memItemRight"><a class="el" href="#a335cd32ad059a2a7f8805e4e45940995">window_market_session</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a> &amp;window, const <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &amp;calendar, std::chrono::system_clock::time_point now)</td></tr>
+<tr class="memdesc:a335cd32ad059a2a7f8805e4e45940995"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the session an instant belongs to, from a session window and the calendar's trading days.  <br /></td></tr>
 <tr class="memitem:a6038c598825a5d7af21cae316410b12a" id="r_a6038c598825a5d7af21cae316410b12a"><td class="memItemLeft">std::chrono::system_clock::time_point&#160;</td><td class="memItemRight"><a class="el" href="#a6038c598825a5d7af21cae316410b12a">bar_period_end</a> (const <a class="el" href="structalgotradelib_1_1Bar.html">Bar</a> &amp;bar, <a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, <a class="el" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp)</td></tr>
 <tr class="memdesc:a6038c598825a5d7af21cae316410b12a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the instant a bar's period ended.  <br /></td></tr>
 <tr class="memitem:a260ce20a00a13c5a743bd4c749e54d19" id="r_a260ce20a00a13c5a743bd4c749e54d19"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>&#160;</td><td class="memItemRight"><a class="el" href="#a260ce20a00a13c5a743bd4c749e54d19">make_bar_event</a> (<a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> instrument, <a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, <a class="el" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp, <a class="el" href="structalgotradelib_1_1Bar.html">Bar</a> bar)</td></tr>
@@ -786,9 +796,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">bar.timestamp_</span> for a <span class="tt">CLOSE</span>-stamped bar; for an <span class="tt">OPEN</span>-stamped bar, the timestamp plus one interval. A month counts as 31 days and a year as 366, so for those intervals the result is an upper bound, not the exact end. So is an intraday bar cut short by the session's close (KRX's 15:00 hourly bar ends at 15:30, not 16:00): late, never early. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00343">343</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00427">427</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00343">bar_period_end()</a>, and <a class="el" href="event_8hpp_source.html#l00380">make_bar_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00427">bar_period_end()</a>, and <a class="el" href="event_8hpp_source.html#l00464">make_bar_event()</a>.</p>
 
 </div>
 </div>
@@ -830,9 +840,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The start, or <span class="tt">std::nullopt</span> when the bar does not say. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00401">401</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00485">485</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00401">bar_period_start()</a>, and <a class="el" href="event_8hpp_source.html#l00458">algotradelib::strategy::SessionEdges::next()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00485">bar_period_start()</a>, and <a class="el" href="event_8hpp_source.html#l00542">algotradelib::strategy::SessionEdges::next()</a>.</p>
 
 </div>
 </div>
@@ -1090,9 +1100,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The event. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00380">380</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00464">464</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00380">make_bar_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00464">make_bar_event()</a>.</p>
 
 </div>
 </div>
@@ -1168,7 +1178,93 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00090">90</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l02055">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::feed()</a>, and <a class="el" href="event_8hpp_source.html#l00090">market_phase_session_ended()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00090">market_phase_session_ended()</a>.</p>
+
+</div>
+</div>
+<a id="adb977b741123488d38dadb8abec86447" name="adb977b741123488d38dadb8abec86447"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb977b741123488d38dadb8abec86447">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::strategy::operator!= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Compares two sessions. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>One. </td></tr>
+    <tr><td class="paramname">b</td><td>The other. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether they differ. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00345">345</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00345">operator!=()</a>.</p>
+
+</div>
+</div>
+<a id="afa08e2fa181fb60b2c325827acc7a2d0" name="afa08e2fa181fb60b2c325827acc7a2d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa08e2fa181fb60b2c325827acc7a2d0">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::strategy::operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Compares two sessions. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>One. </td></tr>
+    <tr><td class="paramname">b</td><td>The other. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether phase, date and gap agree. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00335">335</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00335">operator==()</a>.</p>
 
 </div>
 </div>
@@ -1206,7 +1302,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="portfolio_8hpp_source.html#l00022">22</a> of file <a class="el" href="portfolio_8hpp_source.html">portfolio.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00796">closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01401">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="portfolio_8hpp_source.html#l00022">order_is_open()</a>, <a class="el" href="risk_8hpp_source.html#l00619">projected_gross_exposure()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00796">closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01490">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="portfolio_8hpp_source.html#l00022">order_is_open()</a>, <a class="el" href="risk_8hpp_source.html#l00619">projected_gross_exposure()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">reconcile()</a>.</p>
 
 </div>
 </div>
@@ -1498,7 +1594,50 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00122">122</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l01480">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, and <a class="el" href="intent_8hpp_source.html#l00122">size_kind_is_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l01570">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, and <a class="el" href="intent_8hpp_source.html#l00122">size_kind_is_target()</a>.</p>
+
+</div>
+</div>
+<a id="aad4773a1426ae7cc79cda2881cc6e9eb" name="aad4773a1426ae7cc79cda2881cc6e9eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad4773a1426ae7cc79cda2881cc6e9eb">&#9670;&#160;</a></span>stated_market_session()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> algotradelib::strategy::stated_market_session </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>calendar</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::chrono::system_clock::time_point</td>          <td class="paramname"><span class="paramname"><em>now</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the session an instant belongs to, from the session hours filled in a calendar. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">calendar</td><td>The calendar. </td></tr>
+    <tr><td class="paramname">now</td><td>The instant. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The session; no date before the first span the calendar states. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00355">355</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00355">stated_market_session()</a>.</p>
 
 </div>
 </div>
@@ -1551,9 +1690,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The phase by the rules above. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00238">238</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00258">258</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00238">stated_session_phase()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00355">stated_market_session()</a>, and <a class="el" href="event_8hpp_source.html#l00258">stated_session_phase()</a>.</p>
 
 </div>
 </div>
@@ -1604,6 +1743,55 @@ template&lt;typename Broker&gt; </div>
 <p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00936">936</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00936">weight_target()</a>.</p>
+
+</div>
+</div>
+<a id="a335cd32ad059a2a7f8805e4e45940995" name="a335cd32ad059a2a7f8805e4e45940995"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a335cd32ad059a2a7f8805e4e45940995">&#9670;&#160;</a></span>window_market_session()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a> algotradelib::strategy::window_market_session </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>window</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>calendar</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::chrono::system_clock::time_point</td>          <td class="paramname"><span class="paramname"><em>now</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the session an instant belongs to, from a session window and the calendar's trading days. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">window</td><td>The window. </td></tr>
+    <tr><td class="paramname">calendar</td><td>The calendar. </td></tr>
+    <tr><td class="paramname">now</td><td>The instant. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The window's phase and local date. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00381">381</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00381">window_market_session()</a>.</p>
 
 </div>
 </div>
