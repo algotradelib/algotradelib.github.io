@@ -1,5 +1,9 @@
 var NAVTREEINDEX27 =
 {
+"structalgotradelib_1_1strategy_1_1RiskLimits.html#a0af48d7dd5e99dc03fa0a217e977692f":[2,0,0,12,24,0],
+"structalgotradelib_1_1strategy_1_1RiskLimits.html#a1bb82c07b4bfcf64fcec7b879933aea2":[1,0,0,13,25,7],
+"structalgotradelib_1_1strategy_1_1RiskLimits.html#a1bb82c07b4bfcf64fcec7b879933aea2":[2,0,0,12,24,7],
+"structalgotradelib_1_1strategy_1_1RiskLimits.html#a27555be7ad82a4bf8e25f930d0d11161":[1,0,0,13,25,9],
 "structalgotradelib_1_1strategy_1_1RiskLimits.html#a27555be7ad82a4bf8e25f930d0d11161":[2,0,0,12,24,9],
 "structalgotradelib_1_1strategy_1_1RiskLimits.html#a3c05391e9208cb10442385f8ef71e065":[1,0,0,13,25,2],
 "structalgotradelib_1_1strategy_1_1RiskLimits.html#a3c05391e9208cb10442385f8ef71e065":[2,0,0,12,24,2],

@@ -1,5 +1,9 @@
 var NAVTREEINDEX18 =
 {
+"structalgotradelib_1_1OrderExecution.html":[2,0,0,51],
+"structalgotradelib_1_1OrderExecution.html#a0cc43cf570b015a6a548c4ad4049ecc3":[1,0,0,53,1],
+"structalgotradelib_1_1OrderExecution.html#a0cc43cf570b015a6a548c4ad4049ecc3":[2,0,0,51,1],
+"structalgotradelib_1_1OrderExecution.html#a100fdef8584c517c0eb7bbb638b1fdb1":[1,0,0,53,4],
 "structalgotradelib_1_1OrderExecution.html#a100fdef8584c517c0eb7bbb638b1fdb1":[2,0,0,51,4],
 "structalgotradelib_1_1OrderExecution.html#a1062559611891527a7c4aeef1ce77e70":[1,0,0,53,0],
 "structalgotradelib_1_1OrderExecution.html#a1062559611891527a7c4aeef1ce77e70":[2,0,0,51,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX18 =
 "structalgotradelib_1_1TradingCalendar.html":[2,0,0,70],
 "structalgotradelib_1_1TradingCalendar.html#a45f91eb94f4349df3d2313f5f2b0c156":[1,0,0,72,1],
 "structalgotradelib_1_1TradingCalendar.html#a45f91eb94f4349df3d2313f5f2b0c156":[2,0,0,70,1],
-"structalgotradelib_1_1TradingCalendar.html#a7465a36094773907e13048acefddbc6a":[1,0,0,72,2],
-"structalgotradelib_1_1TradingCalendar.html#a7465a36094773907e13048acefddbc6a":[2,0,0,70,2],
-"structalgotradelib_1_1TradingCalendar.html#a8c0f4a0c7f71b0521bf911509ca31b19":[1,0,0,72,7],
-"structalgotradelib_1_1TradingCalendar.html#a8c0f4a0c7f71b0521bf911509ca31b19":[2,0,0,70,7],
-"structalgotradelib_1_1TradingCalendar.html#aaa0b10da90f739a24e768b6c6ee8b86a":[1,0,0,72,6]
+"structalgotradelib_1_1TradingCalendar.html#a7465a36094773907e13048acefddbc6a":[1,0,0,72,2]
 };

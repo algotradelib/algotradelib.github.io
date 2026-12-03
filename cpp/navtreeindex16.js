@@ -1,5 +1,9 @@
 var NAVTREEINDEX16 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2276d3f898402d07ca6db51aa90ee14b":[2,0,0,29,31],
+"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a268f21cf3de9d54969f91d4c3a2a6540":[1,0,0,31,48],
+"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a268f21cf3de9d54969f91d4c3a2a6540":[2,0,0,29,48],
+"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2a55decd855549da611f860f05a26c27":[1,0,0,31,23],
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2a55decd855549da611f860f05a26c27":[2,0,0,29,23],
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2baef5a68970af62a55ce181565c7b22":[1,0,0,31,33],
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2baef5a68970af62a55ce181565c7b22":[2,0,0,29,33],
@@ -245,9 +249,5 @@ var NAVTREEINDEX16 =
 "structalgotradelib_1_1CommissionRate.html#aa528d04134eeee8350796cd024543b1b":[2,0,0,34,4],
 "structalgotradelib_1_1CommissionRate.html#abfa136fda35bb59fdf53cb7b6cf0ba51":[1,0,0,36,11],
 "structalgotradelib_1_1CommissionRate.html#abfa136fda35bb59fdf53cb7b6cf0ba51":[2,0,0,34,11],
-"structalgotradelib_1_1CommissionRate.html#ac964fc3f6b50c4edf90618a27844c4d2":[1,0,0,36,9],
-"structalgotradelib_1_1CommissionRate.html#ac964fc3f6b50c4edf90618a27844c4d2":[2,0,0,34,9],
-"structalgotradelib_1_1CommissionRate.html#aef318ed5c7b63b3fb3ee534704f95668":[1,0,0,36,1],
-"structalgotradelib_1_1CommissionRate.html#aef318ed5c7b63b3fb3ee534704f95668":[2,0,0,34,1],
-"structalgotradelib_1_1CommissionRate.html#aefa38d76d3ac330d1d70950baf9d16d1":[1,0,0,36,8]
+"structalgotradelib_1_1CommissionRate.html#ac964fc3f6b50c4edf90618a27844c4d2":[1,0,0,36,9]
 };

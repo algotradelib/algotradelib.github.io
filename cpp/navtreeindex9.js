@@ -1,5 +1,9 @@
 var NAVTREEINDEX9 =
 {
+"classalgotradelib_1_1strategy_1_1ProbeContextT.html#ae99dc2cb365408cf60afe9474210d0a0":[1,0,0,13,20,4],
+"classalgotradelib_1_1strategy_1_1ProbeContextT.html#ae99dc2cb365408cf60afe9474210d0a0":[2,0,0,12,19,4],
+"classalgotradelib_1_1strategy_1_1ProbeContextT_1_1Log.html":[1,0,0,13,20,0],
+"classalgotradelib_1_1strategy_1_1ProbeContextT_1_1Log.html":[2,0,0,12,19,0],
 "classalgotradelib_1_1strategy_1_1ProbeContextT_1_1Log.html#a249a04018bde953a543265b7a48584e8":[1,0,0,13,20,0,1],
 "classalgotradelib_1_1strategy_1_1ProbeContextT_1_1Log.html#a249a04018bde953a543265b7a48584e8":[2,0,0,12,19,0,1],
 "classalgotradelib_1_1strategy_1_1ProbeContextT_1_1Log.html#ab68fe943d6a604b8eded1995a69c54b1":[1,0,0,13,20,0,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX9 =
 "context_8hpp_source.html":[3,0,0,0,7,1],
 "conversion_8hpp.html":[3,0,0,0,0,0],
 "conversion_8hpp_source.html":[3,0,0,0,0,0],
-"cost_8hpp.html":[3,0,0,0,1,2],
-"cost_8hpp_source.html":[3,0,0,0,1,2],
-"data_8hpp_source.html":[3,0,0,0,2,4,2],
-"data__only__traits_8hpp_source.html":[3,0,0,0,3,6],
-"dir_0992dfbb829f8f8aa96151e8830478b1.html":[3,0,0,0,2,0]
+"cost_8hpp.html":[3,0,0,0,1,2]
 };

@@ -18,6 +18,8 @@ var classalgotradelib_1_1runner_1_1JournalingExecutor =
     [ "requested_route", "classalgotradelib_1_1runner_1_1JournalingExecutor.html#ac03c8c90b92097b2a47c1bdd9a8e5d77", null ],
     [ "route_of", "classalgotradelib_1_1runner_1_1JournalingExecutor.html#a71140362efe56df26bd8d19ba9cde226", null ],
     [ "route_of", "classalgotradelib_1_1runner_1_1JournalingExecutor.html#a2a2e74df42b2973c45de25e24f915b84", null ],
+    [ "sellable_inquiry_basis", "classalgotradelib_1_1runner_1_1JournalingExecutor.html#a3dad99ea95dc5da9ca2c224c86a1eec8", null ],
+    [ "sellable_quantity", "classalgotradelib_1_1runner_1_1JournalingExecutor.html#a21c044ca1f517c39ab417dc3d1ec4693", null ],
     [ "set_id_prefix", "classalgotradelib_1_1runner_1_1JournalingExecutor.html#a9d480e024cafa4a6fd617c2f1ceb8fb3", null ],
     [ "set_run", "classalgotradelib_1_1runner_1_1JournalingExecutor.html#a5542a977a16ced85419028c8ac473e47", null ],
     [ "unjournaled_refusals", "classalgotradelib_1_1runner_1_1JournalingExecutor.html#a1fa56bfec5e11565e89093c2bde38dfd", null ],

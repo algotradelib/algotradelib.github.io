@@ -1,5 +1,9 @@
 var NAVTREEINDEX13 =
 {
+"namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada5b76a3d5033bd5e1f16b5a2c3c068555":[1,0,0,13,40,12],
+"namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada6c8b58ccf6674e72df180e32f616d699":[1,0,0,13,40,6],
+"namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada7df7376cf6bcbea8ebbb9ac432118fa3":[1,0,0,13,40,8],
+"namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada8db3025808ee90b2e019efbb0e6a19ff":[1,0,0,13,40,4],
 "namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badaa828697af7d84ee1c4d80becadd066ea":[1,0,0,13,40,13],
 "namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badab8f593806ee7277ca27e51dfdd3216e2":[1,0,0,13,40,7],
 "namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badabae7f8c020019539328bd7b3c5b750b1":[1,0,0,13,40,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX13 =
 "structalgotradelib_1_1AmendInstruction.html#aca106c727f494297a53d36a35d2c72d8":[2,0,0,15,0],
 "structalgotradelib_1_1Bar.html":[1,0,0,18],
 "structalgotradelib_1_1Bar.html":[2,0,0,16],
-"structalgotradelib_1_1Bar.html#a26b7321beb6b0d0b2e2f16e9abb30e1c":[1,0,0,18,6],
-"structalgotradelib_1_1Bar.html#a26b7321beb6b0d0b2e2f16e9abb30e1c":[2,0,0,16,6],
-"structalgotradelib_1_1Bar.html#a3ff594edf64981f48a959c2ad4af88a0":[1,0,0,18,1],
-"structalgotradelib_1_1Bar.html#a3ff594edf64981f48a959c2ad4af88a0":[2,0,0,16,1],
-"structalgotradelib_1_1Bar.html#a7ba2629ac0742ba2ca7f23c615308550":[1,0,0,18,0]
+"structalgotradelib_1_1Bar.html#a26b7321beb6b0d0b2e2f16e9abb30e1c":[1,0,0,18,6]
 };

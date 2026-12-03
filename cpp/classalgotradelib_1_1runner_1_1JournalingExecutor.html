@@ -176,6 +176,15 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac3e1bb18df145568f359cf9934672efd" id="r_ac3e1bb18df145568f359cf9934672efd"><td class="memTemplParams" colspan="2">template&lt;typename Executor = Inner&gt; </td></tr>
 <tr class="memitem:ac3e1bb18df145568f359cf9934672efd template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ac3e1bb18df145568f359cf9934672efd">last_error</a> () const noexcept -&gt; decltype(std::declval&lt; const Executor &amp; &gt;().last_error())</td></tr>
 <tr class="memdesc:ac3e1bb18df145568f359cf9934672efd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns why the last instruction failed, from the wrapped executor.  <br /></td></tr>
+<tr class="memitem:a21c044ca1f517c39ab417dc3d1ec4693" id="r_a21c044ca1f517c39ab417dc3d1ec4693"><td class="memTemplParams" colspan="2">template&lt;typename Executor = Inner&gt; </td></tr>
+<tr class="memitem:a21c044ca1f517c39ab417dc3d1ec4693 template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a21c044ca1f517c39ab417dc3d1ec4693">sellable_quantity</a> (const <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &amp;instrument) -&gt; decltype(std::declval&lt; Executor &amp; &gt;().sellable_quantity(instrument))</td></tr>
+<tr class="memdesc:a21c044ca1f517c39ab417dc3d1ec4693"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asks the wrapped executor how much of an instrument may be sold; journals nothing.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a3dad99ea95dc5da9ca2c224c86a1eec8" id="r_a3dad99ea95dc5da9ca2c224c86a1eec8"><td class="memTemplParams" colspan="2">template&lt;typename Executor = Inner&gt; </td></tr>
+<tr class="memitem:a3dad99ea95dc5da9ca2c224c86a1eec8 template"><td class="memItemLeft">static constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a3dad99ea95dc5da9ca2c224c86a1eec8">sellable_inquiry_basis</a> () -&gt; decltype(Executor::sellable_inquiry_basis())</td></tr>
+<tr class="memdesc:a3dad99ea95dc5da9ca2c224c86a1eec8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns what the wrapped executor's sellable inquiry establishes.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -906,6 +915,92 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">order.venue_</span>. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00921">921</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a3dad99ea95dc5da9ca2c224c86a1eec8" name="a3dad99ea95dc5da9ca2c224c86a1eec8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3dad99ea95dc5da9ca2c224c86a1eec8">&#9670;&#160;</a></span>sellable_inquiry_basis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; </div>
+<div class="memtemplate">
+template&lt;typename Executor = Inner&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr auto <a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html">algotradelib::runner::JournalingExecutor</a>&lt; Inner, Journal, Clock &gt;::sellable_inquiry_basis </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt; decltype(Executor::sellable_inquiry_basis())</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns what the wrapped executor's sellable inquiry establishes. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Executor</td><td>The wrapped executor type (deduced). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The wrapped executor's basis. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01148">1148</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a21c044ca1f517c39ab417dc3d1ec4693" name="a21c044ca1f517c39ab417dc3d1ec4693"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21c044ca1f517c39ab417dc3d1ec4693">&#9670;&#160;</a></span>sellable_quantity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; </div>
+<div class="memtemplate">
+template&lt;typename Executor = Inner&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto <a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html">algotradelib::runner::JournalingExecutor</a>&lt; Inner, Journal, Clock &gt;::sellable_quantity </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>instrument</em></span></td><td>)</td>
+          <td> -&gt; decltype(std::declval&lt; Executor &amp; &gt;().sellable_quantity(instrument))</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Asks the wrapped executor how much of an instrument may be sold; journals nothing. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Executor</td><td>The wrapped executor type (deduced). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument</td><td>The instrument. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The wrapped executor's answer. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01137">1137</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>

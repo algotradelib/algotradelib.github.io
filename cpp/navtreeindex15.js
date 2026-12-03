@@ -1,5 +1,9 @@
 var NAVTREEINDEX15 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#afb816cb310f75b1c217e179b4e5b5da6":[2,0,0,24,48],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#afcc64a03f0ea10ecb27bb3cdc8aa4925":[1,0,0,26,1],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#afcc64a03f0ea10ecb27bb3cdc8aa4925":[2,0,0,24,1],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#afda45ee94e3c08a45613f2ed2f4f7543":[1,0,0,26,38],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#afda45ee94e3c08a45613f2ed2f4f7543":[2,0,0,24,38],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#afe972bbffd8e55aa461b6fbd1c629151":[1,0,0,26,40],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#afe972bbffd8e55aa461b6fbd1c629151":[2,0,0,24,40],
@@ -245,9 +249,5 @@ var NAVTREEINDEX15 =
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a1bd477204fb993c5e2cb485882d26539":[2,0,0,29,47],
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a1ddde8fc1889598192cb9af822a41fbe":[1,0,0,31,17],
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a1ddde8fc1889598192cb9af822a41fbe":[2,0,0,29,17],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2276d3f898402d07ca6db51aa90ee14b":[1,0,0,31,31],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2276d3f898402d07ca6db51aa90ee14b":[2,0,0,29,31],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a268f21cf3de9d54969f91d4c3a2a6540":[1,0,0,31,48],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a268f21cf3de9d54969f91d4c3a2a6540":[2,0,0,29,48],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2a55decd855549da611f860f05a26c27":[1,0,0,31,23]
+"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2276d3f898402d07ca6db51aa90ee14b":[1,0,0,31,31]
 };
