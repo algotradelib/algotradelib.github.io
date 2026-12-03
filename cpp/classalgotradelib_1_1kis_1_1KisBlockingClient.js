@@ -6,6 +6,7 @@ var classalgotradelib_1_1kis_1_1KisBlockingClient =
     [ "buying_power", "classalgotradelib_1_1kis_1_1KisBlockingClient.html#a476e39f0a0accce5559dde74e63ed188", null ],
     [ "calendar", "classalgotradelib_1_1kis_1_1KisBlockingClient.html#a0c1ae50a9fc933f056a98c442c88be55", null ],
     [ "cancel_order", "classalgotradelib_1_1kis_1_1KisBlockingClient.html#afa3992248fa67539afb47272d67dd735", null ],
+    [ "config", "classalgotradelib_1_1kis_1_1KisBlockingClient.html#a39eb2fd49a349e3dde4a8b85d6cf5bcd", null ],
     [ "depth", "classalgotradelib_1_1kis_1_1KisBlockingClient.html#aad51669d1699652585732e004f92c83b", null ],
     [ "holdings", "classalgotradelib_1_1kis_1_1KisBlockingClient.html#a83c8ef12981a0407d4611379e9b19001", null ],
     [ "instrument", "classalgotradelib_1_1kis_1_1KisBlockingClient.html#a8d99f5a30be47d87f86a79812ee9d843", null ],

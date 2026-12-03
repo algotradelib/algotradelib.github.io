@@ -16,6 +16,7 @@ var namespacealgotradelib_1_1network =
     [ "RateLimitGroupStats", "structalgotradelib_1_1network_1_1RateLimitGroupStats.html", "structalgotradelib_1_1network_1_1RateLimitGroupStats" ],
     [ "RateLimitStats", "structalgotradelib_1_1network_1_1RateLimitStats.html", "structalgotradelib_1_1network_1_1RateLimitStats" ],
     [ "StoredToken", "structalgotradelib_1_1network_1_1StoredToken.html", "structalgotradelib_1_1network_1_1StoredToken" ],
+    [ "StreamThread", "classalgotradelib_1_1network_1_1StreamThread.html", "classalgotradelib_1_1network_1_1StreamThread" ],
     [ "TokenStore", "classalgotradelib_1_1network_1_1TokenStore.html", "classalgotradelib_1_1network_1_1TokenStore" ],
     [ "WebSocketSessionBase", "classalgotradelib_1_1network_1_1WebSocketSessionBase.html", "classalgotradelib_1_1network_1_1WebSocketSessionBase" ],
     [ "WebSocketSessionOptions", "structalgotradelib_1_1network_1_1WebSocketSessionOptions.html", "structalgotradelib_1_1network_1_1WebSocketSessionOptions" ],

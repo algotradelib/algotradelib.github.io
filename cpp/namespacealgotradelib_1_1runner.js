@@ -70,6 +70,8 @@ var namespacealgotradelib_1_1runner =
     [ "source_states_calendar_sessions&lt; Source, std::void_t&lt; decltype(Source::states_calendar_sessions)&gt; &gt;", "structalgotradelib_1_1runner_1_1source__states__calendar__sessions_3_01Source_00_01std_1_1void__497b593350037081ad2186f1435eb9d0.html", null ],
     [ "source_states_charged_costs", "structalgotradelib_1_1runner_1_1source__states__charged__costs.html", null ],
     [ "source_states_charged_costs&lt; Source, std::void_t&lt; decltype(std::declval&lt; const Source &amp; &gt;().charged_costs())&gt; &gt;", "structalgotradelib_1_1runner_1_1source__states__charged__costs_3_01Source_00_01std_1_1void__t_3_18ee40020b45d1e61f73c6245e3686dd.html", null ],
+    [ "source_streams_order_notices", "structalgotradelib_1_1runner_1_1source__streams__order__notices.html", null ],
+    [ "source_streams_order_notices&lt; Source, std::void_t&lt; decltype(Source::streams_order_notices)&gt; &gt;", "structalgotradelib_1_1runner_1_1source__streams__order__notices_3_01Source_00_01std_1_1void__t_3bbaa7c41acec08c42d1a15f2cd2f5f9e.html", null ],
     [ "SteadyClock", "classalgotradelib_1_1runner_1_1SteadyClock.html", "classalgotradelib_1_1runner_1_1SteadyClock" ],
     [ "StopSource", "classalgotradelib_1_1runner_1_1StopSource.html", "classalgotradelib_1_1runner_1_1StopSource" ],
     [ "TargetPosition", "structalgotradelib_1_1runner_1_1TargetPosition.html", "structalgotradelib_1_1runner_1_1TargetPosition" ],

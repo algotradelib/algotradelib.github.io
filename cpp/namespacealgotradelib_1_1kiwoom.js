@@ -17,6 +17,7 @@ var namespacealgotradelib_1_1kiwoom =
     [ "KiwoomOrderAck", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderAck.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderAck" ],
     [ "KiwoomOrderRef", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef" ],
     [ "KiwoomOrderShapeRow", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow" ],
+    [ "KiwoomOrderStream", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream" ],
     [ "KiwoomRest", "structalgotradelib_1_1kiwoom_1_1KiwoomRest.html", "structalgotradelib_1_1kiwoom_1_1KiwoomRest" ],
     [ "KiwoomHttpClient", "namespacealgotradelib_1_1kiwoom.html#afca2eac78dbc8fa664dcb64590294cfd", null ],
     [ "KiwoomOrderOperation", "namespacealgotradelib_1_1kiwoom.html#a81273452c1c3893362d6cac26cc0c6da", [
@@ -44,8 +45,18 @@ var namespacealgotradelib_1_1kiwoom =
       [ "KRX", "namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1a97473ff9c0026db14da7c5377c92ae0a", null ],
       [ "NXT", "namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1a3f15fada7994f98f3bc6207bed01c16b", null ]
     ] ],
+    [ "StreamFrame", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212", [
+      [ "PING", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212ae07ff41a486c27c095a15898dcca34d1", null ],
+      [ "LOGIN_ACCEPTED", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a4f7b22977f829c0ba3cb281ede7a3a54", null ],
+      [ "LOGIN_REFUSED", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a521f59d16b9c6ee8cbec5db7a2f375f6", null ],
+      [ "REG_ACCEPTED", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a152228ac96cd22b33da72cfbde0bb3e1", null ],
+      [ "REG_REFUSED", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a831dc22703a7598f10d84133858d6ec2", null ],
+      [ "ORDER_NOTICE", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212ab22b7c7cf959855824164a7b5fda1aad", null ],
+      [ "OTHER", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a03570470bad94692ce93e32700d2e1cb", null ]
+    ] ],
     [ "chart_api_id", "namespacealgotradelib_1_1kiwoom.html#accb85f5f6ae37d637cf9af638f1fcfa9", null ],
     [ "chart_rows_field", "namespacealgotradelib_1_1kiwoom.html#a4d35449100bce7688f23435faaf5aeb6", null ],
+    [ "classify_stream_frame", "namespacealgotradelib_1_1kiwoom.html#a85a74b5aa1ad0198097abf56795803c2", null ],
     [ "exchange_code", "namespacealgotradelib_1_1kiwoom.html#a03a30d37584a6c2b117404083eca4d41", null ],
     [ "invalid_trigger", "namespacealgotradelib_1_1kiwoom.html#a8eb1ba4f3663475806ef5525223f76c0", null ],
     [ "kiwoom_declared_error", "namespacealgotradelib_1_1kiwoom.html#a31eb55a25e793175c968e6fc670420b5", null ],

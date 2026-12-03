@@ -6,6 +6,7 @@ var structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4 =
     [ "Client", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a3070005d1700d24c3e4dc3d4edfcd8fa", null ],
     [ "Config", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a29c0130b3a924fb81d6183041966f992", null ],
     [ "HistoryQuery", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a3d5994e3af1e57ae74d08d987cfb3463", null ],
+    [ "OrderStream", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#acdf0d1fc2157e0f24a535db61abf7e46", null ],
     [ "PlaceAck", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#af6c796d9236352ea415c6d3d1ae0247a", null ],
     [ "WorkingOrdersResult", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#aec812a7b9759382698c1b81acd97e588", null ],
     [ "bars", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a243bf5af8f1e6a7f679971422d493900", null ],

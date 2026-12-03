@@ -37,5 +37,6 @@ var searchData=
   ['holdings_5fvenue_5f_34',['holdings_venue_',['../structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#ae40058d6aa110aa6c5479c972c39619e',1,'algotradelib::kiwoom::KiwoomConfig']]],
   ['host_5f_35',['host_',['../classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a13f1e2345e69d100e30df84c5a20f1c2',1,'algotradelib::network::WebSocketSessionBase']]],
   ['host_5fheader_5f_36',['host_header_',['../classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a65c06cb2dc924042fd3bb988fc0b3cd8',1,'algotradelib::network::WebSocketSessionBase']]],
-  ['http_5fstatus_5f_37',['http_status_',['../structalgotradelib_1_1BrokerError.html#a1920742a3829097369e9c11f713bd96d',1,'algotradelib::BrokerError']]]
+  ['hts_5fid_5f_37',['hts_id_',['../structalgotradelib_1_1kis_1_1KisConfig.html#a89ab0ef548a8d50c26c50d9fe1334e64',1,'algotradelib::kis::KisConfig']]],
+  ['http_5fstatus_5f_38',['http_status_',['../structalgotradelib_1_1BrokerError.html#a1920742a3829097369e9c11f713bd96d',1,'algotradelib::BrokerError']]]
 ];

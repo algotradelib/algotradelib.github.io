@@ -7,6 +7,7 @@ var structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4 =
     [ "Client", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#aa92dd0abacb13b1db57366d4e191e5c8", null ],
     [ "Config", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#af4234ab16ebbad985bfd770799267229", null ],
     [ "HistoryQuery", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a9ee3db018dc21bb79afbc4da258116b6", null ],
+    [ "OrderStream", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a42e2c386aeb6147e183d7a7095125e06", null ],
     [ "PlaceAck", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a7f8cc5dc24fd911d1f299621e6703dd1", null ],
     [ "WorkingOrdersResult", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#aae4270d69bec4cae1c109ff0c64f78e3", null ],
     [ "accounts", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a30b82f0dc3aee136c09ddbb9b3133da0", null ],

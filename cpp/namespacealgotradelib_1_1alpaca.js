@@ -7,5 +7,6 @@ var namespacealgotradelib_1_1alpaca =
     [ "AlpacaConfig", "structalgotradelib_1_1alpaca_1_1AlpacaConfig.html", "structalgotradelib_1_1alpaca_1_1AlpacaConfig" ],
     [ "AlpacaOpenOrders", "structalgotradelib_1_1alpaca_1_1AlpacaOpenOrders.html", "structalgotradelib_1_1alpaca_1_1AlpacaOpenOrders" ],
     [ "AlpacaOrderAck", "structalgotradelib_1_1alpaca_1_1AlpacaOrderAck.html", "structalgotradelib_1_1alpaca_1_1AlpacaOrderAck" ],
+    [ "AlpacaOrderStream", "classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html", "classalgotradelib_1_1alpaca_1_1AlpacaOrderStream" ],
     [ "Broker", "structalgotradelib_1_1alpaca_1_1Broker.html", "structalgotradelib_1_1alpaca_1_1Broker" ]
 ];

@@ -9,12 +9,15 @@ var searchData=
   ['recovery_5fhalted_6',['RECOVERY_HALTED',['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea9e7b94a76479c5d8e43f57abfaa5393b',1,'live_program']]],
   ['reference_7',['REFERENCE',['../namespacealgotradelib_1_1network.html#a083ad43ca671110d78741e3c5b113940adcd320d017d7f3c317bc8b234287bc9f',1,'algotradelib::network']]],
   ['reference_5funreadable_8',['REFERENCE_UNREADABLE',['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea7a5dbd9daedce6626026aadf31fd3e8b',1,'live_program']]],
-  ['refused_5flocally_9',['REFUSED_LOCALLY',['../namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218cccaeaf76cfd16204ceb09ddda1fe5f9e722',1,'algotradelib::runner']]],
-  ['regular_10',['REGULAR',['../namespacealgotradelib.html#a9fc162948f78288f2fbe4f0ed8e1de5ea820ead78f0fa32544c7ba38fe7ff53d9',1,'algotradelib']]],
-  ['rejected_11',['REJECTED',['../namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccca9cc8ad3d99798c6726d4af0bd14e49d2',1,'algotradelib::runner::REJECTED'],['../namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56ea9cc8ad3d99798c6726d4af0bd14e49d2',1,'algotradelib::runner::REJECTED']]],
-  ['resolved_12',['RESOLVED',['../namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56ea874584b84df5da74c3964d8efbff7a02',1,'algotradelib::runner']]],
-  ['run_5fbudget_5fexceeded_13',['RUN_BUDGET_EXCEEDED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badaf8867ce9876505d51d517687dd9c2555',1,'algotradelib::strategy']]],
-  ['run_5fbuy_5fneeds_5flimit_14',['RUN_BUY_NEEDS_LIMIT',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada5b76a3d5033bd5e1f16b5a2c3c068555',1,'algotradelib::strategy']]],
-  ['run_5fholding_5fexceeded_15',['RUN_HOLDING_EXCEEDED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badaa828697af7d84ee1c4d80becadd066ea',1,'algotradelib::strategy']]],
-  ['run_5fledger_5funsettled_16',['RUN_LEDGER_UNSETTLED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada184abf310ed7c4b106a2890730ed7b13',1,'algotradelib::strategy']]]
+  ['refused_9',['REFUSED',['../namespacealgotradelib_1_1kis.html#ab94d198b0a2bf81dcb3ac5afc0e069c4a392253eaea22aafdb199bc238bafc082',1,'algotradelib::kis']]],
+  ['refused_5flocally_10',['REFUSED_LOCALLY',['../namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218cccaeaf76cfd16204ceb09ddda1fe5f9e722',1,'algotradelib::runner']]],
+  ['reg_5faccepted_11',['REG_ACCEPTED',['../namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a152228ac96cd22b33da72cfbde0bb3e1',1,'algotradelib::kiwoom']]],
+  ['reg_5frefused_12',['REG_REFUSED',['../namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a831dc22703a7598f10d84133858d6ec2',1,'algotradelib::kiwoom']]],
+  ['regular_13',['REGULAR',['../namespacealgotradelib.html#a9fc162948f78288f2fbe4f0ed8e1de5ea820ead78f0fa32544c7ba38fe7ff53d9',1,'algotradelib']]],
+  ['rejected_14',['REJECTED',['../namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccca9cc8ad3d99798c6726d4af0bd14e49d2',1,'algotradelib::runner::REJECTED'],['../namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56ea9cc8ad3d99798c6726d4af0bd14e49d2',1,'algotradelib::runner::REJECTED']]],
+  ['resolved_15',['RESOLVED',['../namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56ea874584b84df5da74c3964d8efbff7a02',1,'algotradelib::runner']]],
+  ['run_5fbudget_5fexceeded_16',['RUN_BUDGET_EXCEEDED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badaf8867ce9876505d51d517687dd9c2555',1,'algotradelib::strategy']]],
+  ['run_5fbuy_5fneeds_5flimit_17',['RUN_BUY_NEEDS_LIMIT',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada5b76a3d5033bd5e1f16b5a2c3c068555',1,'algotradelib::strategy']]],
+  ['run_5fholding_5fexceeded_18',['RUN_HOLDING_EXCEEDED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badaa828697af7d84ee1c4d80becadd066ea',1,'algotradelib::strategy']]],
+  ['run_5fledger_5funsettled_19',['RUN_LEDGER_UNSETTLED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada184abf310ed7c4b106a2890730ed7b13',1,'algotradelib::strategy']]]
 ];

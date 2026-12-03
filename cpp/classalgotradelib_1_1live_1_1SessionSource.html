@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>algotradelib: algotradelib::live::SessionSource&lt; Session, Journal, MarketData &gt; Class Template Reference</title>
+<title>algotradelib: algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt; Class Template Reference</title>
 <link rel="icon" href="favicon.ico" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -118,7 +118,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">algotradelib::live::SessionSource&lt; Session, Journal, MarketData &gt; Class Template Reference</div></div>
+  <div class="headertitle"><div class="title">algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt; Class Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -126,6 +126,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="session__source_8hpp_source.html">algotradelib/src/live/session_source.hpp</a>&gt;</code></p>
+<div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Inheritance diagram for algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;:</div>
+<div id="dynsection-0-summary" class="dynsummary">
+</div>
+<div id="dynsection-0-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1live_1_1SessionSource__inherit__graph.svg" width="235" height="319"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
+<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;:</div>
+<div id="dynsection-1-summary" class="dynsummary">
+</div>
+<div id="dynsection-1-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1live_1_1SessionSource__coll__graph.svg" width="235" height="319"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -136,135 +148,158 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
-<tr class="memitem:a49a837f51b496c9ada023e75863c5d3a" id="r_a49a837f51b496c9ada023e75863c5d3a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a49a837f51b496c9ada023e75863c5d3a">Caps</a> = typename Session::Caps</td></tr>
-<tr class="memdesc:a49a837f51b496c9ada023e75863c5d3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The broker's capabilities, from the account session.  <br /></td></tr>
-<tr class="memitem:a6e706515bc6633d55fe9a5de5bbd780b" id="r_a6e706515bc6633d55fe9a5de5bbd780b"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a6e706515bc6633d55fe9a5de5bbd780b">BrokerTag</a> = typename Session::BrokerTag</td></tr>
-<tr class="memdesc:a6e706515bc6633d55fe9a5de5bbd780b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The broker tag, from the account session.  <br /></td></tr>
+<tr class="memitem:a4691d2c06e22d91729e7d82a22f8a425" id="r_a4691d2c06e22d91729e7d82a22f8a425"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a4691d2c06e22d91729e7d82a22f8a425">Caps</a> = typename Session::Caps</td></tr>
+<tr class="memdesc:a4691d2c06e22d91729e7d82a22f8a425"><td class="mdescLeft">&#160;</td><td class="mdescRight">The broker's capabilities, from the account session.  <br /></td></tr>
+<tr class="memitem:ab3c39d2421615b19d3786e5f6fd9564e" id="r_ab3c39d2421615b19d3786e5f6fd9564e"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ab3c39d2421615b19d3786e5f6fd9564e">BrokerTag</a> = typename Session::BrokerTag</td></tr>
+<tr class="memdesc:ab3c39d2421615b19d3786e5f6fd9564e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The broker tag, from the account session.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a33ab5811daad60e0235c2d95b21c6507" id="r_a33ab5811daad60e0235c2d95b21c6507"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a33ab5811daad60e0235c2d95b21c6507">SessionSource</a> (Session &amp;session, std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt; universe)</td></tr>
-<tr class="memdesc:a33ab5811daad60e0235c2d95b21c6507"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a source that reads everything from one session.  <br /></td></tr>
-<tr class="memitem:a3a812b62ba4b74ef070d8001259763e2" id="r_a3a812b62ba4b74ef070d8001259763e2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3a812b62ba4b74ef070d8001259763e2">SessionSource</a> (Session &amp;session, MarketData &amp;market_data, std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt; universe)</td></tr>
-<tr class="memdesc:a3a812b62ba4b74ef070d8001259763e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a source that reads market data from a second session.  <br /></td></tr>
-<tr class="memitem:abd079695b627bc66b05b8d788d81a449" id="r_abd079695b627bc66b05b8d788d81a449"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abd079695b627bc66b05b8d788d81a449">set_journal</a> (Journal &amp;journal)</td></tr>
-<tr class="memdesc:abd079695b627bc66b05b8d788d81a449"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the journal each order listing is checked against.  <br /></td></tr>
-<tr class="memitem:a90502c01f2ea7d1531fb2f5564ebb079" id="r_a90502c01f2ea7d1531fb2f5564ebb079"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a90502c01f2ea7d1531fb2f5564ebb079">set_match_window</a> (<a class="el" href="structalgotradelib_1_1runner_1_1MatchWindow.html">runner::MatchWindow</a> window)</td></tr>
-<tr class="memdesc:a90502c01f2ea7d1531fb2f5564ebb079"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the tolerance used to match listed orders to journal entries without a broker reference.  <br /></td></tr>
-<tr class="memitem:a56d808b4b94adcb78edf350861c78bbc" id="r_a56d808b4b94adcb78edf350861c78bbc"><td class="memItemLeft">const <a class="el" href="structalgotradelib_1_1runner_1_1ReconcileReport.html">runner::ReconcileReport</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a56d808b4b94adcb78edf350861c78bbc">last_reconcile</a> () const noexcept</td></tr>
-<tr class="memdesc:a56d808b4b94adcb78edf350861c78bbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns what the last check against the journal resolved and left unresolved.  <br /></td></tr>
-<tr class="memitem:a7382532c84212727bea6ceaf08318f49" id="r_a7382532c84212727bea6ceaf08318f49"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7382532c84212727bea6ceaf08318f49">set_buying_power_currencies</a> (std::vector&lt; <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &gt; currencies)</td></tr>
-<tr class="memdesc:a7382532c84212727bea6ceaf08318f49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the currencies a buying-power poll asks about (one request per currency).  <br /></td></tr>
-<tr class="memitem:ac06b51a7dd1bbe05b359a35844e9592d" id="r_ac06b51a7dd1bbe05b359a35844e9592d"><td class="memItemLeft">const std::vector&lt; <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac06b51a7dd1bbe05b359a35844e9592d">buying_power_currencies</a> () const noexcept</td></tr>
-<tr class="memdesc:ac06b51a7dd1bbe05b359a35844e9592d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the buying-power currencies; with <span class="tt">RiskLimits::enforce_buying_power_</span> on, the loop holds placements until each has a usable reading.  <br /></td></tr>
-<tr class="memitem:ad14cd46cb2ff2addb1367b4e23474683" id="r_ad14cd46cb2ff2addb1367b4e23474683"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#ad14cd46cb2ff2addb1367b4e23474683">bars_not_yet_closed</a> () const noexcept</td></tr>
-<tr class="memdesc:ad14cd46cb2ff2addb1367b4e23474683"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many bars were left for a later poll because their period had not ended.  <br /></td></tr>
-<tr class="memitem:a688e84872c3ae9c564ad09a38c0d9c4b" id="r_a688e84872c3ae9c564ad09a38c0d9c4b"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a688e84872c3ae9c564ad09a38c0d9c4b">bars_without_session_feed</a> () const noexcept</td></tr>
-<tr class="memdesc:a688e84872c3ae9c564ad09a38c0d9c4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many intraday bars were fed as history because the runner turned the intraday policy on without <span class="tt">session_now</span> or <span class="tt">feed(event, began_in)</span>.  <br /></td></tr>
-<tr class="memitem:a4b61730375446d0ef773f9ac14e6896b" id="r_a4b61730375446d0ef773f9ac14e6896b"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a4b61730375446d0ef773f9ac14e6896b">bars_fed_as_warmup</a> () const noexcept</td></tr>
-<tr class="memdesc:a4b61730375446d0ef773f9ac14e6896b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many bars were fed as history (<span class="tt">Runner::feed_warmup</span>), so their decisions were discarded.  <br /></td></tr>
-<tr class="memitem:a04ada8941c9bf9ec30d3b3076f14046c" id="r_a04ada8941c9bf9ec30d3b3076f14046c"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a04ada8941c9bf9ec30d3b3076f14046c">bars_not_delivered</a> () const noexcept</td></tr>
-<tr class="memdesc:a04ada8941c9bf9ec30d3b3076f14046c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many bars a strategy declaring <span class="tt">on_bars</span> was not shown.  <br /></td></tr>
-<tr class="memitem:adbfd14bae84d4a2d45935a6998da178a" id="r_adbfd14bae84d4a2d45935a6998da178a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adbfd14bae84d4a2d45935a6998da178a">set_bar_query</a> (<a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, int count)</td></tr>
-<tr class="memdesc:adbfd14bae84d4a2d45935a6998da178a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the bars each poll requests.  <br /></td></tr>
-<tr class="memitem:a9c12a5c35ef4792ee6d6969299ee9aeb" id="r_a9c12a5c35ef4792ee6d6969299ee9aeb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9c12a5c35ef4792ee6d6969299ee9aeb">set_calendar_country</a> (<a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> country)</td></tr>
-<tr class="memdesc:a9c12a5c35ef4792ee6d6969299ee9aeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the market whose trading calendar the calendar poll asks for (<span class="tt">Country::KR</span> by default).  <br /></td></tr>
-<tr class="memitem:afa5f26bda14386cbe1a65e5e8f54244f" id="r_afa5f26bda14386cbe1a65e5e8f54244f"><td class="memItemLeft"><a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a>&#160;</td><td class="memItemRight"><a class="el" href="#afa5f26bda14386cbe1a65e5e8f54244f">calendar_country</a> () const noexcept</td></tr>
-<tr class="memdesc:afa5f26bda14386cbe1a65e5e8f54244f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the market the calendar poll asks about.  <br /></td></tr>
-<tr class="memitem:ac53e4e05d97faea590d431200f0fe64e" id="r_ac53e4e05d97faea590d431200f0fe64e"><td class="memItemLeft">const std::optional&lt; <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac53e4e05d97faea590d431200f0fe64e">last_error</a> () const noexcept</td></tr>
-<tr class="memdesc:ac53e4e05d97faea590d431200f0fe64e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the error recorded by the most recent failing read.  <br /></td></tr>
-<tr class="memitem:a65ae2fe241932b4e7fbc0343b6a04627" id="r_a65ae2fe241932b4e7fbc0343b6a04627"><td class="memTemplParams" colspan="2">template&lt;typename Runner&gt; </td></tr>
-<tr class="memitem:a65ae2fe241932b4e7fbc0343b6a04627 template"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#a65ae2fe241932b4e7fbc0343b6a04627">poll</a> (<a class="el" href="namespacealgotradelib_1_1runner.html#a3cc0ab250b8a6e9c3e107ddc121d875a">runner::PollKind</a> kind, Runner &amp;runner_instance)</td></tr>
-<tr class="memdesc:a65ae2fe241932b4e7fbc0343b6a04627"><td class="mdescLeft">&#160;</td><td class="mdescRight">Polls one kind of data and feeds or installs what arrived in the runner.  <br /></td></tr>
-<tr class="memitem:a530929621b505d73267ce72a23cb2c4a" id="r_a530929621b505d73267ce72a23cb2c4a"><td class="memTemplParams" colspan="2">template&lt;typename Runner&gt; </td></tr>
-<tr class="memitem:a530929621b505d73267ce72a23cb2c4a template"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#a530929621b505d73267ce72a23cb2c4a">read_order_list</a> (Runner &amp;runner_instance)</td></tr>
-<tr class="memdesc:a530929621b505d73267ce72a23cb2c4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the broker's order list once, which lifts <span class="tt">PollingLoop</span>'s startup hold.  <br /></td></tr>
-<tr class="memitem:a4b1088d89b6312b1010fec93c14bff73" id="r_a4b1088d89b6312b1010fec93c14bff73"><td class="memItemLeft">const <a class="el" href="structalgotradelib_1_1runner_1_1ChargedCosts.html">runner::ChargedCosts</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a4b1088d89b6312b1010fec93c14bff73">charged_costs</a> () const noexcept</td></tr>
-<tr class="memdesc:a4b1088d89b6312b1010fec93c14bff73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the commission and tax the broker stated on the orders this source has seen.  <br /></td></tr>
+<tr class="memitem:a198744af4d4e46eb2e2ae01ad58bbe38" id="r_a198744af4d4e46eb2e2ae01ad58bbe38"><td class="memTemplParams" colspan="2">template&lt;typename S = Stream, std::enable_if_t&lt;!<a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </td></tr>
+<tr class="memitem:a198744af4d4e46eb2e2ae01ad58bbe38 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a198744af4d4e46eb2e2ae01ad58bbe38">SessionSource</a> (Session &amp;session, std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt; universe)</td></tr>
+<tr class="memdesc:a198744af4d4e46eb2e2ae01ad58bbe38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a source that reads everything from one session.  <br /></td></tr>
+<tr class="memitem:a14f251feb75854f4cee53512ad850881" id="r_a14f251feb75854f4cee53512ad850881"><td class="memTemplParams" colspan="2">template&lt;typename S = Stream, std::enable_if_t&lt;!<a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </td></tr>
+<tr class="memitem:a14f251feb75854f4cee53512ad850881 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a14f251feb75854f4cee53512ad850881">SessionSource</a> (Session &amp;session, MarketData &amp;market_data, std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt; universe)</td></tr>
+<tr class="memdesc:a14f251feb75854f4cee53512ad850881"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a source that reads market data from a second session.  <br /></td></tr>
+<tr class="memitem:a8c8eefa9cb13c4f705aec0dedc579043" id="r_a8c8eefa9cb13c4f705aec0dedc579043"><td class="memTemplParams" colspan="2">template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </td></tr>
+<tr class="memitem:a8c8eefa9cb13c4f705aec0dedc579043 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8c8eefa9cb13c4f705aec0dedc579043">SessionSource</a> (Session &amp;session, typename session_source_detail::NotDeduced&lt; Stream &gt;::type &amp;stream, std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt; universe)</td></tr>
+<tr class="memdesc:a8c8eefa9cb13c4f705aec0dedc579043"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a source that reads everything from one session, with an order stream.  <br /></td></tr>
+<tr class="memitem:af7d04cfb4fe0c7be27e1b4d71084d7d0" id="r_af7d04cfb4fe0c7be27e1b4d71084d7d0"><td class="memTemplParams" colspan="2">template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </td></tr>
+<tr class="memitem:af7d04cfb4fe0c7be27e1b4d71084d7d0 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af7d04cfb4fe0c7be27e1b4d71084d7d0">SessionSource</a> (Session &amp;session, MarketData &amp;market_data, typename session_source_detail::NotDeduced&lt; Stream &gt;::type &amp;stream, std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt; universe)</td></tr>
+<tr class="memdesc:af7d04cfb4fe0c7be27e1b4d71084d7d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a source that reads market data from a second session, with an order stream.  <br /></td></tr>
+<tr class="memitem:adc83fa36d60ba38bde17a7d385a952b1" id="r_adc83fa36d60ba38bde17a7d385a952b1"><td class="memTemplParams" colspan="2">template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </td></tr>
+<tr class="memitem:adc83fa36d60ba38bde17a7d385a952b1 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adc83fa36d60ba38bde17a7d385a952b1">take_order_notices</a> ()</td></tr>
+<tr class="memdesc:adc83fa36d60ba38bde17a7d385a952b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Takes the stream's pending notice (with an order stream only).  <br /></td></tr>
+<tr class="memitem:a4d6ff81cc97687648c2b2178cb57cbab" id="r_a4d6ff81cc97687648c2b2178cb57cbab"><td class="memTemplParams" colspan="2">template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </td></tr>
+<tr class="memitem:a4d6ff81cc97687648c2b2178cb57cbab template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4d6ff81cc97687648c2b2178cb57cbab">order_stream_given_up</a> () const</td></tr>
+<tr class="memdesc:a4d6ff81cc97687648c2b2178cb57cbab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the stream gave up for the run (with an order stream only).  <br /></td></tr>
+<tr class="memitem:a1bd6148db1f9fac549935401769f8665" id="r_a1bd6148db1f9fac549935401769f8665"><td class="memTemplParams" colspan="2">template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </td></tr>
+<tr class="memitem:a1bd6148db1f9fac549935401769f8665 template"><td class="memItemLeft">std::chrono::nanoseconds&#160;</td><td class="memItemRight"><a class="el" href="#a1bd6148db1f9fac549935401769f8665">order_notice_settle</a> () const</td></tr>
+<tr class="memdesc:a1bd6148db1f9fac549935401769f8665"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how long after a notice the broker's REST reads show it (<span class="tt">Stream::settle</span>; with a stream only).  <br /></td></tr>
+<tr class="memitem:aba77d1784ceadc81742d0ef6bb969c5d" id="r_aba77d1784ceadc81742d0ef6bb969c5d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aba77d1784ceadc81742d0ef6bb969c5d">set_journal</a> (Journal &amp;journal)</td></tr>
+<tr class="memdesc:aba77d1784ceadc81742d0ef6bb969c5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the journal each order listing is checked against.  <br /></td></tr>
+<tr class="memitem:a07cd15e92a9e548ceb2fce098e8b17ba" id="r_a07cd15e92a9e548ceb2fce098e8b17ba"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a07cd15e92a9e548ceb2fce098e8b17ba">set_match_window</a> (<a class="el" href="structalgotradelib_1_1runner_1_1MatchWindow.html">runner::MatchWindow</a> window)</td></tr>
+<tr class="memdesc:a07cd15e92a9e548ceb2fce098e8b17ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the tolerance used to match listed orders to journal entries without a broker reference.  <br /></td></tr>
+<tr class="memitem:a65a826bac62836d3b8e966ba5e9f009f" id="r_a65a826bac62836d3b8e966ba5e9f009f"><td class="memItemLeft">const <a class="el" href="structalgotradelib_1_1runner_1_1ReconcileReport.html">runner::ReconcileReport</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a65a826bac62836d3b8e966ba5e9f009f">last_reconcile</a> () const noexcept</td></tr>
+<tr class="memdesc:a65a826bac62836d3b8e966ba5e9f009f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns what the last check against the journal resolved and left unresolved.  <br /></td></tr>
+<tr class="memitem:acd5a3d74fdc88bf8953ba0c966e8edbd" id="r_acd5a3d74fdc88bf8953ba0c966e8edbd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acd5a3d74fdc88bf8953ba0c966e8edbd">set_buying_power_currencies</a> (std::vector&lt; <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &gt; currencies)</td></tr>
+<tr class="memdesc:acd5a3d74fdc88bf8953ba0c966e8edbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the currencies a buying-power poll asks about (one request per currency).  <br /></td></tr>
+<tr class="memitem:a2c0ebc1a3c88a9f1b3a69bc942128e21" id="r_a2c0ebc1a3c88a9f1b3a69bc942128e21"><td class="memItemLeft">const std::vector&lt; <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a2c0ebc1a3c88a9f1b3a69bc942128e21">buying_power_currencies</a> () const noexcept</td></tr>
+<tr class="memdesc:a2c0ebc1a3c88a9f1b3a69bc942128e21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the buying-power currencies; with <span class="tt">RiskLimits::enforce_buying_power_</span> on, the loop holds placements until each has a usable reading.  <br /></td></tr>
+<tr class="memitem:a16ded04440cc2987c91c348859d2e88e" id="r_a16ded04440cc2987c91c348859d2e88e"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a16ded04440cc2987c91c348859d2e88e">bars_not_yet_closed</a> () const noexcept</td></tr>
+<tr class="memdesc:a16ded04440cc2987c91c348859d2e88e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many bars were left for a later poll because their period had not ended.  <br /></td></tr>
+<tr class="memitem:af5c97868e683dc86acc5db61c475f0fd" id="r_af5c97868e683dc86acc5db61c475f0fd"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#af5c97868e683dc86acc5db61c475f0fd">bars_without_session_feed</a> () const noexcept</td></tr>
+<tr class="memdesc:af5c97868e683dc86acc5db61c475f0fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many intraday bars were fed as history because the runner turned the intraday policy on without <span class="tt">session_now</span> or <span class="tt">feed(event, began_in)</span>.  <br /></td></tr>
+<tr class="memitem:aea06fc3f9dd42ecfdc14f3556dce372f" id="r_aea06fc3f9dd42ecfdc14f3556dce372f"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#aea06fc3f9dd42ecfdc14f3556dce372f">bars_fed_as_warmup</a> () const noexcept</td></tr>
+<tr class="memdesc:aea06fc3f9dd42ecfdc14f3556dce372f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many bars were fed as history (<span class="tt">Runner::feed_warmup</span>), so their decisions were discarded.  <br /></td></tr>
+<tr class="memitem:afcabc62d3c83d2079d2ea339f838d2bf" id="r_afcabc62d3c83d2079d2ea339f838d2bf"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#afcabc62d3c83d2079d2ea339f838d2bf">bars_not_delivered</a> () const noexcept</td></tr>
+<tr class="memdesc:afcabc62d3c83d2079d2ea339f838d2bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many bars a strategy declaring <span class="tt">on_bars</span> was not shown.  <br /></td></tr>
+<tr class="memitem:aa0b6cd26df0744d862bfad13beff0ea1" id="r_aa0b6cd26df0744d862bfad13beff0ea1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa0b6cd26df0744d862bfad13beff0ea1">set_bar_query</a> (<a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, int count)</td></tr>
+<tr class="memdesc:aa0b6cd26df0744d862bfad13beff0ea1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the bars each poll requests.  <br /></td></tr>
+<tr class="memitem:ae7766d1def84f7872514aec562dc158b" id="r_ae7766d1def84f7872514aec562dc158b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae7766d1def84f7872514aec562dc158b">set_calendar_country</a> (<a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> country)</td></tr>
+<tr class="memdesc:ae7766d1def84f7872514aec562dc158b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the market whose trading calendar the calendar poll asks for (<span class="tt">Country::KR</span> by default).  <br /></td></tr>
+<tr class="memitem:afa08d04977ea36755a216b2254799628" id="r_afa08d04977ea36755a216b2254799628"><td class="memItemLeft"><a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a>&#160;</td><td class="memItemRight"><a class="el" href="#afa08d04977ea36755a216b2254799628">calendar_country</a> () const noexcept</td></tr>
+<tr class="memdesc:afa08d04977ea36755a216b2254799628"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the market the calendar poll asks about.  <br /></td></tr>
+<tr class="memitem:a43a218c9eb00f91265cdddd79b46c726" id="r_a43a218c9eb00f91265cdddd79b46c726"><td class="memItemLeft">const std::optional&lt; <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a43a218c9eb00f91265cdddd79b46c726">last_error</a> () const noexcept</td></tr>
+<tr class="memdesc:a43a218c9eb00f91265cdddd79b46c726"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the error recorded by the most recent failing read.  <br /></td></tr>
+<tr class="memitem:aea9d3b5e3c5e029ecaf31f0f952dd1e7" id="r_aea9d3b5e3c5e029ecaf31f0f952dd1e7"><td class="memTemplParams" colspan="2">template&lt;typename Runner&gt; </td></tr>
+<tr class="memitem:aea9d3b5e3c5e029ecaf31f0f952dd1e7 template"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#aea9d3b5e3c5e029ecaf31f0f952dd1e7">poll</a> (<a class="el" href="namespacealgotradelib_1_1runner.html#a3cc0ab250b8a6e9c3e107ddc121d875a">runner::PollKind</a> kind, Runner &amp;runner_instance)</td></tr>
+<tr class="memdesc:aea9d3b5e3c5e029ecaf31f0f952dd1e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Polls one kind of data and feeds or installs what arrived in the runner.  <br /></td></tr>
+<tr class="memitem:a391a2b7ab6e032808e6f37f3be70ff3b" id="r_a391a2b7ab6e032808e6f37f3be70ff3b"><td class="memTemplParams" colspan="2">template&lt;typename Runner&gt; </td></tr>
+<tr class="memitem:a391a2b7ab6e032808e6f37f3be70ff3b template"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#a391a2b7ab6e032808e6f37f3be70ff3b">read_order_list</a> (Runner &amp;runner_instance)</td></tr>
+<tr class="memdesc:a391a2b7ab6e032808e6f37f3be70ff3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the broker's order list once, which lifts <span class="tt">PollingLoop</span>'s startup hold.  <br /></td></tr>
+<tr class="memitem:ab2b65ce3dca9197ecf69338bfbaae406" id="r_ab2b65ce3dca9197ecf69338bfbaae406"><td class="memItemLeft">const <a class="el" href="structalgotradelib_1_1runner_1_1ChargedCosts.html">runner::ChargedCosts</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ab2b65ce3dca9197ecf69338bfbaae406">charged_costs</a> () const noexcept</td></tr>
+<tr class="memdesc:ab2b65ce3dca9197ecf69338bfbaae406"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the commission and tax the broker stated on the orders this source has seen.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:a9e850d32307ae5788d48b0a2464aeac2" id="r_a9e850d32307ae5788d48b0a2464aeac2"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a9e850d32307ae5788d48b0a2464aeac2">provides_working_orders</a> = Caps::has_working_orders</td></tr>
-<tr class="memdesc:a9e850d32307ae5788d48b0a2464aeac2"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> if an order-list read installs the broker's working orders in the portfolio.  <br /></td></tr>
-<tr class="memitem:ae5b892001bf2fc1f582b942103ed5e5e" id="r_ae5b892001bf2fc1f582b942103ed5e5e"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ae5b892001bf2fc1f582b942103ed5e5e">reports_buying_power</a> = Caps::has_buying_power</td></tr>
-<tr class="memdesc:ae5b892001bf2fc1f582b942103ed5e5e"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> if the trading session's broker reports buying power (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#a7d4f0e47e9624b4d023cd451b5e83d02" title="Whether the broker reports buying power.">BrokerCaps::has_buying_power</a></span>).  <br /></td></tr>
-<tr class="memitem:ac1d9f345e1305c4cd892aa0dc8b18694" id="r_ac1d9f345e1305c4cd892aa0dc8b18694"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ac1d9f345e1305c4cd892aa0dc8b18694">states_calendar_sessions</a> = MarketData::Caps::has_calendar_sessions</td></tr>
-<tr class="memdesc:ac1d9f345e1305c4cd892aa0dc8b18694"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> if the market-data session's adapter fills each open day's session hours in the calendar it installs (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#ad31ccf8f326edd3161d956c84822d2a5" title="Whether the adapter fills each open day&#39;s session hours (TradingDay::regular_, extended_); a live loo...">BrokerCaps::has_calendar_sessions</a></span>), so <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> takes the phase from them.  <br /></td></tr>
+<tr class="memitem:ab06e154af3cf3de22ce8a65857a6d6cc" id="r_ab06e154af3cf3de22ce8a65857a6d6cc"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ab06e154af3cf3de22ce8a65857a6d6cc">provides_working_orders</a> = Caps::has_working_orders</td></tr>
+<tr class="memdesc:ab06e154af3cf3de22ce8a65857a6d6cc"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> if an order-list read installs the broker's working orders in the portfolio.  <br /></td></tr>
+<tr class="memitem:a50a880b915941b33e1eaf6b97387acea" id="r_a50a880b915941b33e1eaf6b97387acea"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a50a880b915941b33e1eaf6b97387acea">reports_buying_power</a> = Caps::has_buying_power</td></tr>
+<tr class="memdesc:a50a880b915941b33e1eaf6b97387acea"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> if the trading session's broker reports buying power (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#a7d4f0e47e9624b4d023cd451b5e83d02" title="Whether the broker reports buying power.">BrokerCaps::has_buying_power</a></span>).  <br /></td></tr>
+<tr class="memitem:afa4c606d865a2f7614b019d466259ed8" id="r_afa4c606d865a2f7614b019d466259ed8"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#afa4c606d865a2f7614b019d466259ed8">states_calendar_sessions</a> = MarketData::Caps::has_calendar_sessions</td></tr>
+<tr class="memdesc:afa4c606d865a2f7614b019d466259ed8"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> if the market-data session's adapter fills each open day's session hours in the calendar it installs (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#ad31ccf8f326edd3161d956c84822d2a5" title="Whether the adapter fills each open day&#39;s session hours (TradingDay::regular_, extended_); a live loo...">BrokerCaps::has_calendar_sessions</a></span>), so <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> takes the phase from them.  <br /></td></tr>
+<tr class="memitem:acec1edc1f417747257747e92461c4ee8" id="r_acec1edc1f417747257747e92461c4ee8"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#acec1edc1f417747257747e92461c4ee8">streams_order_notices</a> = <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt;Stream&gt;</td></tr>
+<tr class="memdesc:acec1edc1f417747257747e92461c4ee8"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> with an order stream: <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> then reads the account soon after its notices.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt;<br />
-class algotradelib::live::SessionSource&lt; Session, Journal, MarketData &gt;</div><p>The source a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> polls: reads a broker session and feeds bars, quotes, holdings, orders, buying power, price bands and the calendar to a runner. </p>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt;<br />
+class algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;</div><p>The source a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> polls: reads a broker session and feeds bars, quotes, holdings, orders, buying power, price bands and the calendar to a runner. </p>
 <p>Bars: each poll reads every instrument, then feeds the bars not fed before in period-end order across instruments. A bar whose period has not ended by the later of <span class="tt">Runner::observed_at()</span> and the series' receipt time is left for a later poll (a daily bar read during the session waits); this check applies to close-stamped bars and to daily and minute bars, and only once either instant is known (open-stamped weekly, monthly and yearly bars are fed unchecked). Of the bars collected, only each instrument's newest (which may be yesterday's, if today's is still forming) is fed live, and only if it ended strictly after every older bar collected in the same poll, of any instrument (a tie is history; instruments' newest bars are not compared with each other). The rest go through <span class="tt">Runner::feed_warmup</span>, so a restart does not act on the history it reads. This does not make the newest bar recent.</p>
 <p>Under the runner's intraday policy (<span class="tt">Runner::set_intraday_live</span>), an instrument's newest intraday bar that ended after <span class="tt">Runner::observed_at()</span> is left for the next read, and a newest bar sends only if it began in the session the market is in when it is delivered (<span class="tt">Runner::session_now</span>, in a phase <span class="tt">RiskLimits::permitted_phases_</span> names); otherwise it is history.</p>
-<p>For a strategy declaring <span class="tt">on_bars</span>, the same bars are recorded in the same order and each period's bars are delivered together (<span class="tt">Runner::feed</span> or <span class="tt">feed_warmup</span> of a <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarSlice.html" title="Every instrument&#39;s bar of one interval for one period end, delivered to on_bars.">strategy::BarSlice</a></span>, one per interval) before a later period's. A bar arriving after its period was delivered is cached but not delivered; see <span class="tt"><a class="el" href="#a04ada8941c9bf9ec30d3b3076f14046c" title="Returns how many bars a strategy declaring on_bars was not shown.">bars_not_delivered</a></span>. An exception during such a poll (a bar the cache refuses, a handler that throws) stops the source: its period may be partly recorded and partly delivered, so every later bar poll throws <span class="tt">std::logic_error</span>. Restart the program with a fresh runner and source: older periods warm up the strategy, and the newest eligible period may trade.</p>
+<p>For a strategy declaring <span class="tt">on_bars</span>, the same bars are recorded in the same order and each period's bars are delivered together (<span class="tt">Runner::feed</span> or <span class="tt">feed_warmup</span> of a <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarSlice.html" title="Every instrument&#39;s bar of one interval for one period end, delivered to on_bars.">strategy::BarSlice</a></span>, one per interval) before a later period's. A bar arriving after its period was delivered is cached but not delivered; see <span class="tt"><a class="el" href="#afcabc62d3c83d2079d2ea339f838d2bf" title="Returns how many bars a strategy declaring on_bars was not shown.">bars_not_delivered</a></span>. An exception during such a poll (a bar the cache refuses, a handler that throws) stops the source: its period may be partly recorded and partly delivered, so every later bar poll throws <span class="tt">std::logic_error</span>. Restart the program with a fresh runner and source: older periods warm up the strategy, and the newest eligible period may trade.</p>
 <p>Requests are tagged by kind, so a client budget with a trading reserve (<span class="tt"><a class="el" href="structalgotradelib_1_1network_1_1RateLimitBudget.html#a471d3ca7b4f1499bd6d9d058cb7fd05f" title="The part of burst_ only AUTH and TRADING requests may use, so polling cannot use up the capacity an o...">network::RateLimitBudget::trading_reserve_</a></span>) keeps capacity for orders. A kind the broker does not offer compiles to no request and returns <span class="tt">UNCHANGED</span>. A failed poll leaves the previous calendar, buying power and price bands in place.</p>
-<p>With a journal (<span class="tt"><a class="el" href="#abd079695b627bc66b05b8d788d81a449" title="Sets the journal each order listing is checked against.">set_journal</a></span>), every order listing is also checked against the instructions the journal holds as unresolved, resolving them in the runner's ledger where the broker's rows settle them.</p>
+<p>With a journal (<span class="tt"><a class="el" href="#aba77d1784ceadc81742d0ef6bb969c5d" title="Sets the journal each order listing is checked against.">set_journal</a></span>), every order listing is also checked against the instructions the journal holds as unresolved, resolving them in the runner's ledger where the broker's rows settle them.</p>
 <p>Market data can come from a second session (<span class="tt">MarketData</span>): bars, quotes, price bands and the calendar are read from it, everything about the account from <span class="tt">Session</span>. For example, a KIS demo account cannot read the calendar, so it is read through a session built from a real account's keys and an empty <span class="tt">KisAccount</span> (which refuses every account request and order before any I/O).</p>
+<p>With an order stream (<span class="tt">Stream</span>, see <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span>), the first poll starts it and every poll first calls its <span class="tt">prepare()</span>; <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> then reads working orders and holdings soon after a notice. A stream's failure is the stream's (it gives up, and polling goes on as without it), never a poll's.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Session</td><td>The broker session for the account (not a market-data-only source). </td></tr>
     <tr><td class="paramname">Journal</td><td>The journal type, if one is set. </td></tr>
     <tr><td class="paramname">MarketData</td><td>The session market data is read from (<span class="tt">Session</span> by default). </td></tr>
+    <tr><td class="paramname">Stream</td><td>The broker's order stream; <span class="tt"><a class="el" href="structalgotradelib_1_1NoStream.html" title="The order stream of a broker without one: a live::SessionSource over it polls exactly as before.">NoStream</a></span> (the default) for none. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00187">187</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00212">212</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
-<a id="a6e706515bc6633d55fe9a5de5bbd780b" name="a6e706515bc6633d55fe9a5de5bbd780b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6e706515bc6633d55fe9a5de5bbd780b">&#9670;&#160;</a></span>BrokerTag</h2>
+<a id="ab3c39d2421615b19d3786e5f6fd9564e" name="ab3c39d2421615b19d3786e5f6fd9564e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3c39d2421615b19d3786e5f6fd9564e">&#9670;&#160;</a></span>BrokerTag</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::BrokerTag = typename Session::BrokerTag</td>
+          <td class="memname">using <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::BrokerTag = typename Session::BrokerTag</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>The broker tag, from the account session. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00210">210</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00235">235</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a49a837f51b496c9ada023e75863c5d3a" name="a49a837f51b496c9ada023e75863c5d3a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a49a837f51b496c9ada023e75863c5d3a">&#9670;&#160;</a></span>Caps</h2>
+<a id="a4691d2c06e22d91729e7d82a22f8a425" name="a4691d2c06e22d91729e7d82a22f8a425"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4691d2c06e22d91729e7d82a22f8a425">&#9670;&#160;</a></span>Caps</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::Caps = typename Session::Caps</td>
+          <td class="memname">using <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::Caps = typename Session::Caps</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>The broker's capabilities, from the account session. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00208">208</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00233">233</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a33ab5811daad60e0235c2d95b21c6507" name="a33ab5811daad60e0235c2d95b21c6507"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a33ab5811daad60e0235c2d95b21c6507">&#9670;&#160;</a></span>SessionSource() <span class="overload">[1/2]</span></h2>
+<a id="a198744af4d4e46eb2e2ae01ad58bbe38" name="a198744af4d4e46eb2e2ae01ad58bbe38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a198744af4d4e46eb2e2ae01ad58bbe38">&#9670;&#160;</a></span>SessionSource() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<div class="memtemplate">
+template&lt;typename S = Stream, std::enable_if_t&lt;!<a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::SessionSource </td>
+          <td class="memname"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::SessionSource </td>
           <td>(</td>
           <td class="paramtype">Session &amp;</td>          <td class="paramname"><span class="paramname"><em>session</em></span>, </td>
         </tr>
@@ -290,23 +325,25 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00250">250</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00276">276</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a3a812b62ba4b74ef070d8001259763e2" name="a3a812b62ba4b74ef070d8001259763e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a812b62ba4b74ef070d8001259763e2">&#9670;&#160;</a></span>SessionSource() <span class="overload">[2/2]</span></h2>
+<a id="a14f251feb75854f4cee53512ad850881" name="a14f251feb75854f4cee53512ad850881"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14f251feb75854f4cee53512ad850881">&#9670;&#160;</a></span>SessionSource() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<div class="memtemplate">
+template&lt;typename S = Stream, std::enable_if_t&lt;!<a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::SessionSource </td>
+          <td class="memname"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::SessionSource </td>
           <td>(</td>
           <td class="paramtype">Session &amp;</td>          <td class="paramname"><span class="paramname"><em>session</em></span>, </td>
         </tr>
@@ -338,24 +375,130 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00260">260</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00287">287</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a4b61730375446d0ef773f9ac14e6896b" name="a4b61730375446d0ef773f9ac14e6896b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4b61730375446d0ef773f9ac14e6896b">&#9670;&#160;</a></span>bars_fed_as_warmup()</h2>
+<a id="a8c8eefa9cb13c4f705aec0dedc579043" name="a8c8eefa9cb13c4f705aec0dedc579043"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c8eefa9cb13c4f705aec0dedc579043">&#9670;&#160;</a></span>SessionSource() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<div class="memtemplate">
+template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::bars_fed_as_warmup </td>
+          <td class="memname"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::SessionSource </td>
+          <td>(</td>
+          <td class="paramtype">Session &amp;</td>          <td class="paramname"><span class="paramname"><em>session</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">typename session_source_detail::NotDeduced&lt; Stream &gt;::type &amp;</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>universe</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs a source that reads everything from one session, with an order stream. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">session</td><td>The session; borrowed, and must outlive the source. </td></tr>
+    <tr><td class="paramname">stream</td><td>The broker's order stream; borrowed, and must outlive the source. Its owner stops it. </td></tr>
+    <tr><td class="paramname">universe</td><td>The instruments to poll. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00297">297</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a id="af7d04cfb4fe0c7be27e1b4d71084d7d0" name="af7d04cfb4fe0c7be27e1b4d71084d7d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7d04cfb4fe0c7be27e1b4d71084d7d0">&#9670;&#160;</a></span>SessionSource() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<div class="memtemplate">
+template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::SessionSource </td>
+          <td>(</td>
+          <td class="paramtype">Session &amp;</td>          <td class="paramname"><span class="paramname"><em>session</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MarketData &amp;</td>          <td class="paramname"><span class="paramname"><em>market_data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">typename session_source_detail::NotDeduced&lt; Stream &gt;::type &amp;</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>universe</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs a source that reads market data from a second session, with an order stream. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">session</td><td>The account session; borrowed, and must outlive the source. </td></tr>
+    <tr><td class="paramname">market_data</td><td>The session market data is read from; borrowed. </td></tr>
+    <tr><td class="paramname">stream</td><td>The account broker's order stream; borrowed, and must outlive the source. Its owner stops it. </td></tr>
+    <tr><td class="paramname">universe</td><td>The instruments to poll. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00314">314</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="aea06fc3f9dd42ecfdc14f3556dce372f" name="aea06fc3f9dd42ecfdc14f3556dce372f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea06fc3f9dd42ecfdc14f3556dce372f">&#9670;&#160;</a></span>bars_fed_as_warmup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::bars_fed_as_warmup </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -371,23 +514,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns how many bars were fed as history (<span class="tt">Runner::feed_warmup</span>), so their decisions were discarded. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the source's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00338">338</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00428">428</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a04ada8941c9bf9ec30d3b3076f14046c" name="a04ada8941c9bf9ec30d3b3076f14046c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a04ada8941c9bf9ec30d3b3076f14046c">&#9670;&#160;</a></span>bars_not_delivered()</h2>
+<a id="afcabc62d3c83d2079d2ea339f838d2bf" name="afcabc62d3c83d2079d2ea339f838d2bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcabc62d3c83d2079d2ea339f838d2bf">&#9670;&#160;</a></span>bars_not_delivered()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::bars_not_delivered </td>
+          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::bars_not_delivered </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -404,23 +547,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>A bar whose period was already delivered (a name that missed its period's poll and reported in a later one) is cached for its own series, without moving the last price or the clock, and not delivered: a second slice for that period, or an older one after a newer, would decide twice or backwards. A second bar of one instrument and interval for one period is skipped. Zero for a strategy with <span class="tt">on_bar</span>.</p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the source's life (each bar counted once). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00353">353</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00443">443</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="ad14cd46cb2ff2addb1367b4e23474683" name="ad14cd46cb2ff2addb1367b4e23474683"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad14cd46cb2ff2addb1367b4e23474683">&#9670;&#160;</a></span>bars_not_yet_closed()</h2>
+<a id="a16ded04440cc2987c91c348859d2e88e" name="a16ded04440cc2987c91c348859d2e88e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16ded04440cc2987c91c348859d2e88e">&#9670;&#160;</a></span>bars_not_yet_closed()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::bars_not_yet_closed </td>
+          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::bars_not_yet_closed </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -437,23 +580,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Nonzero is normal for daily bars polled during the session.</p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the source's life (each bar counted once). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00320">320</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00410">410</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a688e84872c3ae9c564ad09a38c0d9c4b" name="a688e84872c3ae9c564ad09a38c0d9c4b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a688e84872c3ae9c564ad09a38c0d9c4b">&#9670;&#160;</a></span>bars_without_session_feed()</h2>
+<a id="af5c97868e683dc86acc5db61c475f0fd" name="af5c97868e683dc86acc5db61c475f0fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5c97868e683dc86acc5db61c475f0fd">&#9670;&#160;</a></span>bars_without_session_feed()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::bars_without_session_feed </td>
+          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::bars_without_session_feed </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -469,23 +612,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns how many intraday bars were fed as history because the runner turned the intraday policy on without <span class="tt">session_now</span> or <span class="tt">feed(event, began_in)</span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the source's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00329">329</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00419">419</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="ac06b51a7dd1bbe05b359a35844e9592d" name="ac06b51a7dd1bbe05b359a35844e9592d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac06b51a7dd1bbe05b359a35844e9592d">&#9670;&#160;</a></span>buying_power_currencies()</h2>
+<a id="a2c0ebc1a3c88a9f1b3a69bc942128e21" name="a2c0ebc1a3c88a9f1b3a69bc942128e21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c0ebc1a3c88a9f1b3a69bc942128e21">&#9670;&#160;</a></span>buying_power_currencies()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const std::vector&lt; <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &gt; &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::buying_power_currencies </td>
+          <td class="memname">const std::vector&lt; <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &gt; &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::buying_power_currencies </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -501,23 +644,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns the buying-power currencies; with <span class="tt">RiskLimits::enforce_buying_power_</span> on, the loop holds placements until each has a usable reading. </p>
 <dl class="section return"><dt>Returns</dt><dd>The currencies. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00309">309</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00399">399</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="afa5f26bda14386cbe1a65e5e8f54244f" name="afa5f26bda14386cbe1a65e5e8f54244f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afa5f26bda14386cbe1a65e5e8f54244f">&#9670;&#160;</a></span>calendar_country()</h2>
+<a id="afa08d04977ea36755a216b2254799628" name="afa08d04977ea36755a216b2254799628"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa08d04977ea36755a216b2254799628">&#9670;&#160;</a></span>calendar_country()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::calendar_country </td>
+          <td class="memname"><a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::calendar_country </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -533,23 +676,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns the market the calendar poll asks about. </p>
 <dl class="section return"><dt>Returns</dt><dd>The market. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00383">383</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00473">473</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a4b1088d89b6312b1010fec93c14bff73" name="a4b1088d89b6312b1010fec93c14bff73"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4b1088d89b6312b1010fec93c14bff73">&#9670;&#160;</a></span>charged_costs()</h2>
+<a id="ab2b65ce3dca9197ecf69338bfbaae406" name="ab2b65ce3dca9197ecf69338bfbaae406"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2b65ce3dca9197ecf69338bfbaae406">&#9670;&#160;</a></span>charged_costs()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structalgotradelib_1_1runner_1_1ChargedCosts.html">runner::ChargedCosts</a> &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::charged_costs </td>
+          <td class="memname">const <a class="el" href="structalgotradelib_1_1runner_1_1ChargedCosts.html">runner::ChargedCosts</a> &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::charged_costs </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -566,23 +709,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>A subtotal: a listing cannot show an order that filled between two polls (see <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1ChargedCosts.html" title="Commission and tax the broker stated on the orders a loop happened to poll (Toss states them; KIS doe...">runner::ChargedCosts</a></span>). It accumulates over the source's life; <span class="tt">PollingLoop::run</span> reports each run's difference.</p>
 <dl class="section return"><dt>Returns</dt><dd>The costs. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00518">518</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00611">611</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="ac53e4e05d97faea590d431200f0fe64e" name="ac53e4e05d97faea590d431200f0fe64e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac53e4e05d97faea590d431200f0fe64e">&#9670;&#160;</a></span>last_error()</h2>
+<a id="a43a218c9eb00f91265cdddd79b46c726" name="a43a218c9eb00f91265cdddd79b46c726"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43a218c9eb00f91265cdddd79b46c726">&#9670;&#160;</a></span>last_error()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const std::optional&lt; <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &gt; &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::last_error </td>
+          <td class="memname">const std::optional&lt; <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &gt; &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::last_error </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -599,23 +742,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>A diagnostic, not the outcome of the last poll: a poll that does nothing (a kind the broker does not offer, or nothing configured) leaves it as it was, and a working-order poll can return <span class="tt">UPDATED</span> while recording a failed journal-reconciliation history read here.</p>
 <dl class="section return"><dt>Returns</dt><dd>The error, or empty if cleared by a later successful read. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00396">396</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00486">486</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a56d808b4b94adcb78edf350861c78bbc" name="a56d808b4b94adcb78edf350861c78bbc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a56d808b4b94adcb78edf350861c78bbc">&#9670;&#160;</a></span>last_reconcile()</h2>
+<a id="a65a826bac62836d3b8e966ba5e9f009f" name="a65a826bac62836d3b8e966ba5e9f009f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65a826bac62836d3b8e966ba5e9f009f">&#9670;&#160;</a></span>last_reconcile()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structalgotradelib_1_1runner_1_1ReconcileReport.html">runner::ReconcileReport</a> &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::last_reconcile </td>
+          <td class="memname">const <a class="el" href="structalgotradelib_1_1runner_1_1ReconcileReport.html">runner::ReconcileReport</a> &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::last_reconcile </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -631,17 +774,85 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns what the last check against the journal resolved and left unresolved. </p>
 <dl class="section return"><dt>Returns</dt><dd>The report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00289">289</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00379">379</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a65ae2fe241932b4e7fbc0343b6a04627" name="a65ae2fe241932b4e7fbc0343b6a04627"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a65ae2fe241932b4e7fbc0343b6a04627">&#9670;&#160;</a></span>poll()</h2>
+<a id="a1bd6148db1f9fac549935401769f8665" name="a1bd6148db1f9fac549935401769f8665"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bd6148db1f9fac549935401769f8665">&#9670;&#160;</a></span>order_notice_settle()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<div class="memtemplate">
+template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::chrono::nanoseconds <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::order_notice_settle </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns how long after a notice the broker's REST reads show it (<span class="tt">Stream::settle</span>; with a stream only). </p>
+<dl class="section return"><dt>Returns</dt><dd>The delay. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00349">349</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a4d6ff81cc97687648c2b2178cb57cbab" name="a4d6ff81cc97687648c2b2178cb57cbab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d6ff81cc97687648c2b2178cb57cbab">&#9670;&#160;</a></span>order_stream_given_up()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<div class="memtemplate">
+template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::order_stream_given_up </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns whether the stream gave up for the run (with an order stream only). </p>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> once it did. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00340">340</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a id="aea9d3b5e3c5e029ecaf31f0f952dd1e7" name="aea9d3b5e3c5e029ecaf31f0f952dd1e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea9d3b5e3c5e029ecaf31f0f952dd1e7">&#9670;&#160;</a></span>poll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <div class="memtemplate">
 template&lt;typename Runner&gt; </div>
 <table class="mlabels">
@@ -649,7 +860,7 @@ template&lt;typename Runner&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a> <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::poll </td>
+          <td class="memname"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a> <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::poll </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="namespacealgotradelib_1_1runner.html#a3cc0ab250b8a6e9c3e107ddc121d875a">runner::PollKind</a></td>          <td class="paramname"><span class="paramname"><em>kind</em></span>, </td>
         </tr>
@@ -667,7 +878,7 @@ template&lt;typename Runner&gt; </div>
 </div><div class="memdoc">
 
 <p>Polls one kind of data and feeds or installs what arrived in the runner. </p>
-<p>A poll is not atomic. Buying power and price bands ask for every currency or instrument even after one fails: the answers that arrived are installed, and the poll returns the failure (a failure outranks a rate-limit refusal). A quote poll stops at the first failure, with the quotes before it already fed. A bar poll that fails feeds nothing. A working-order poll installs the listing, reconciles, then feeds order updates, before it reads any history the runner needs; if that read fails it returns the failure with those effects kept. <span class="tt">UPDATED</span> does not mean journal reconciliation succeeded (see <span class="tt"><a class="el" href="#a56d808b4b94adcb78edf350861c78bbc" title="Returns what the last check against the journal resolved and left unresolved.">last_reconcile()</a></span> and <span class="tt"><a class="el" href="#ac53e4e05d97faea590d431200f0fe64e" title="Returns the error recorded by the most recent failing read.">last_error()</a></span>).</p>
+<p>A poll is not atomic. Buying power and price bands ask for every currency or instrument even after one fails: the answers that arrived are installed, and the poll returns the failure (a failure outranks a rate-limit refusal). A quote poll stops at the first failure, with the quotes before it already fed. A bar poll that fails feeds nothing. A working-order poll installs the listing, reconciles, then feeds order updates, before it reads any history the runner needs; if that read fails it returns the failure with those effects kept. <span class="tt">UPDATED</span> does not mean journal reconciliation succeeded (see <span class="tt"><a class="el" href="#a65a826bac62836d3b8e966ba5e9f009f" title="Returns what the last check against the journal resolved and left unresolved.">last_reconcile()</a></span> and <span class="tt"><a class="el" href="#a43a218c9eb00f91265cdddd79b46c726" title="Returns the error recorded by the most recent failing read.">last_error()</a></span>).</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Runner</td><td>The runner type. </td></tr>
@@ -681,19 +892,19 @@ template&lt;typename Runner&gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd><span class="tt">UPDATED</span> if a read succeeded and fed or installed something (holdings and working orders: every successful read), <span class="tt">UNCHANGED</span> if nothing arrived (or the broker does not offer the kind), <span class="tt">FAILED</span> or <span class="tt">RATE_LIMITED</span> on an error (see <span class="tt"><a class="el" href="#ac53e4e05d97faea590d431200f0fe64e" title="Returns the error recorded by the most recent failing read.">last_error()</a></span>). </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">UPDATED</span> if a read succeeded and fed or installed something (holdings and working orders: every successful read), <span class="tt">UNCHANGED</span> if nothing arrived (or the broker does not offer the kind), <span class="tt">FAILED</span> or <span class="tt">RATE_LIMITED</span> on an error (see <span class="tt"><a class="el" href="#a43a218c9eb00f91265cdddd79b46c726" title="Returns the error recorded by the most recent failing read.">last_error()</a></span>). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00419">419</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00509">509</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a530929621b505d73267ce72a23cb2c4a" name="a530929621b505d73267ce72a23cb2c4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a530929621b505d73267ce72a23cb2c4a">&#9670;&#160;</a></span>read_order_list()</h2>
+<a id="a391a2b7ab6e032808e6f37f3be70ff3b" name="a391a2b7ab6e032808e6f37f3be70ff3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a391a2b7ab6e032808e6f37f3be70ff3b">&#9670;&#160;</a></span>read_order_list()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <div class="memtemplate">
 template&lt;typename Runner&gt; </div>
 <table class="mlabels">
@@ -701,7 +912,7 @@ template&lt;typename Runner&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a> <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::read_order_list </td>
+          <td class="memname"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a> <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::read_order_list </td>
           <td>(</td>
           <td class="paramtype">Runner &amp;</td>          <td class="paramname"><span class="paramname"><em>runner_instance</em></span></td><td>)</td>
           <td></td>
@@ -730,23 +941,23 @@ template&lt;typename Runner&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">UPDATED</span> on success, otherwise <span class="tt">FAILED</span> or <span class="tt">RATE_LIMITED</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00455">455</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00548">548</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="adbfd14bae84d4a2d45935a6998da178a" name="adbfd14bae84d4a2d45935a6998da178a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adbfd14bae84d4a2d45935a6998da178a">&#9670;&#160;</a></span>set_bar_query()</h2>
+<a id="aa0b6cd26df0744d862bfad13beff0ea1" name="aa0b6cd26df0744d862bfad13beff0ea1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0b6cd26df0744d862bfad13beff0ea1">&#9670;&#160;</a></span>set_bar_query()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::set_bar_query </td>
+          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::set_bar_query </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span>, </td>
         </tr>
@@ -772,23 +983,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00362">362</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00452">452</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a7382532c84212727bea6ceaf08318f49" name="a7382532c84212727bea6ceaf08318f49"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7382532c84212727bea6ceaf08318f49">&#9670;&#160;</a></span>set_buying_power_currencies()</h2>
+<a id="acd5a3d74fdc88bf8953ba0c966e8edbd" name="acd5a3d74fdc88bf8953ba0c966e8edbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd5a3d74fdc88bf8953ba0c966e8edbd">&#9670;&#160;</a></span>set_buying_power_currencies()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::set_buying_power_currencies </td>
+          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::set_buying_power_currencies </td>
           <td>(</td>
           <td class="paramtype">std::vector&lt; <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>currencies</em></span></td><td>)</td>
           <td></td>
@@ -810,23 +1021,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00300">300</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00390">390</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a9c12a5c35ef4792ee6d6969299ee9aeb" name="a9c12a5c35ef4792ee6d6969299ee9aeb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9c12a5c35ef4792ee6d6969299ee9aeb">&#9670;&#160;</a></span>set_calendar_country()</h2>
+<a id="ae7766d1def84f7872514aec562dc158b" name="ae7766d1def84f7872514aec562dc158b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7766d1def84f7872514aec562dc158b">&#9670;&#160;</a></span>set_calendar_country()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::set_calendar_country </td>
+          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::set_calendar_country </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a></td>          <td class="paramname"><span class="paramname"><em>country</em></span></td><td>)</td>
           <td></td>
@@ -848,23 +1059,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00375">375</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00465">465</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="abd079695b627bc66b05b8d788d81a449" name="abd079695b627bc66b05b8d788d81a449"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abd079695b627bc66b05b8d788d81a449">&#9670;&#160;</a></span>set_journal()</h2>
+<a id="aba77d1784ceadc81742d0ef6bb969c5d" name="aba77d1784ceadc81742d0ef6bb969c5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba77d1784ceadc81742d0ef6bb969c5d">&#9670;&#160;</a></span>set_journal()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::set_journal </td>
+          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::set_journal </td>
           <td>(</td>
           <td class="paramtype">Journal &amp;</td>          <td class="paramname"><span class="paramname"><em>journal</em></span></td><td>)</td>
           <td></td>
@@ -886,23 +1097,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00272">272</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00362">362</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a90502c01f2ea7d1531fb2f5564ebb079" name="a90502c01f2ea7d1531fb2f5564ebb079"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a90502c01f2ea7d1531fb2f5564ebb079">&#9670;&#160;</a></span>set_match_window()</h2>
+<a id="a07cd15e92a9e548ceb2fce098e8b17ba" name="a07cd15e92a9e548ceb2fce098e8b17ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07cd15e92a9e548ceb2fce098e8b17ba">&#9670;&#160;</a></span>set_match_window()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::set_match_window </td>
+          <td class="memname">void <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::set_match_window </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structalgotradelib_1_1runner_1_1MatchWindow.html">runner::MatchWindow</a></td>          <td class="paramname"><span class="paramname"><em>window</em></span></td><td>)</td>
           <td></td>
@@ -923,24 +1134,58 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00281">281</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00371">371</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a9e850d32307ae5788d48b0a2464aeac2" name="a9e850d32307ae5788d48b0a2464aeac2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9e850d32307ae5788d48b0a2464aeac2">&#9670;&#160;</a></span>provides_working_orders</h2>
+<a id="adc83fa36d60ba38bde17a7d385a952b1" name="adc83fa36d60ba38bde17a7d385a952b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc83fa36d60ba38bde17a7d385a952b1">&#9670;&#160;</a></span>take_order_notices()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<div class="memtemplate">
+template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt; S &gt;, int &gt; = 0&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::provides_working_orders = Caps::has_working_orders</td>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::take_order_notices </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Takes the stream's pending notice (with an order stream only). </p>
+<dl class="section return"><dt>Returns</dt><dd>Whether one was pending. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00331">331</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="ab06e154af3cf3de22ce8a65857a6d6cc" name="ab06e154af3cf3de22ce8a65857a6d6cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab06e154af3cf3de22ce8a65857a6d6cc">&#9670;&#160;</a></span>provides_working_orders</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::provides_working_orders = Caps::has_working_orders</td>
         </tr>
       </table>
   </td>
@@ -953,23 +1198,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p><span class="tt">true</span> if an order-list read installs the broker's working orders in the portfolio. </p>
 <p><span class="tt">false</span> at a broker without a working-order inquiry: the list is read from history, which lifts the loop's startup gate but lists nothing to cancel, so a closing pass cannot know what rests. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00227">227</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00252">252</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="ae5b892001bf2fc1f582b942103ed5e5e" name="ae5b892001bf2fc1f582b942103ed5e5e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae5b892001bf2fc1f582b942103ed5e5e">&#9670;&#160;</a></span>reports_buying_power</h2>
+<a id="a50a880b915941b33e1eaf6b97387acea" name="a50a880b915941b33e1eaf6b97387acea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50a880b915941b33e1eaf6b97387acea">&#9670;&#160;</a></span>reports_buying_power</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::reports_buying_power = Caps::has_buying_power</td>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::reports_buying_power = Caps::has_buying_power</td>
         </tr>
       </table>
   </td>
@@ -982,23 +1227,23 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p><span class="tt">true</span> if the trading session's broker reports buying power (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#a7d4f0e47e9624b4d023cd451b5e83d02" title="Whether the broker reports buying power.">BrokerCaps::has_buying_power</a></span>). </p>
 <p><span class="tt">false</span> (Alpaca): <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> then holds every placement unless <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1RiskLimits.html#a27555be7ad82a4bf8e25f930d0d11161" title="The run&#39;s starting cash, in one currency: buys spend it, sells return their proceeds,...">strategy::RiskLimits::run_budget_</a></span> is set and <span class="tt">enforce_buying_power_</span> is off; a runner that sends to a broker takes a budget only when serialized and journaled (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#ac1e7d875c06c6ce4ec4df857e51c823a" title="Sets how runner::recover_runner opens a budgeted runner&#39;s run from its journal: a new run by default,...">runner::Runner::set_run_opening</a></span>). A source wrapping this one by composition must forward it. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00237">237</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00262">262</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
-<a id="ac1d9f345e1305c4cd892aa0dc8b18694" name="ac1d9f345e1305c4cd892aa0dc8b18694"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac1d9f345e1305c4cd892aa0dc8b18694">&#9670;&#160;</a></span>states_calendar_sessions</h2>
+<a id="afa4c606d865a2f7614b019d466259ed8" name="afa4c606d865a2f7614b019d466259ed8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa4c606d865a2f7614b019d466259ed8">&#9670;&#160;</a></span>states_calendar_sessions</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session&gt; </div>
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData &gt;::states_calendar_sessions = MarketData::Caps::has_calendar_sessions</td>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::states_calendar_sessions = MarketData::Caps::has_calendar_sessions</td>
         </tr>
       </table>
   </td>
@@ -1010,7 +1255,35 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 
 <p><span class="tt">true</span> if the market-data session's adapter fills each open day's session hours in the calendar it installs (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#ad31ccf8f326edd3161d956c84822d2a5" title="Whether the adapter fills each open day&#39;s session hours (TradingDay::regular_, extended_); a live loo...">BrokerCaps::has_calendar_sessions</a></span>), so <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> takes the phase from them. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00243">243</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00268">268</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a id="acec1edc1f417747257747e92461c4ee8" name="acec1edc1f417747257747e92461c4ee8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acec1edc1f417747257747e92461c4ee8">&#9670;&#160;</a></span>streams_order_notices</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::streams_order_notices = <a class="el" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a>&lt;Stream&gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt">true</span> with an order stream: <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> then reads the account soon after its notices. </p>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00324">324</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>

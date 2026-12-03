@@ -33,6 +33,6 @@ var searchData=
   ['priced_5fby_5frule_5f_30',['priced_by_rule_',['../structalgotradelib_1_1backtest_1_1FillDecision.html#aba1ec595c9b223097b8779c2598c6364',1,'algotradelib::backtest::FillDecision']]],
   ['primary_5f_31',['primary_',['../structalgotradelib_1_1OrderRef.html#aa6c1afe535fc47e6772eda90416e97fe',1,'algotradelib::OrderRef']]],
   ['product_5fcode_5f_32',['product_code_',['../structalgotradelib_1_1kis_1_1KisAccount.html#a9892bb7b87046199e592998414456f3b',1,'algotradelib::kis::KisAccount']]],
-  ['provides_5fworking_5forders_33',['provides_working_orders',['../classalgotradelib_1_1live_1_1SessionSource.html#a9e850d32307ae5788d48b0a2464aeac2',1,'algotradelib::live::SessionSource::provides_working_orders'],['../classalgotradelib_1_1runner_1_1ManualSource.html#a1de3bd9e1154b7521ae2ab9cdb06c3d9',1,'algotradelib::runner::ManualSource::provides_working_orders']]],
+  ['provides_5fworking_5forders_33',['provides_working_orders',['../classalgotradelib_1_1live_1_1SessionSource.html#ab06e154af3cf3de22ce8a65857a6d6cc',1,'algotradelib::live::SessionSource::provides_working_orders'],['../classalgotradelib_1_1runner_1_1ManualSource.html#a1de3bd9e1154b7521ae2ab9cdb06c3d9',1,'algotradelib::runner::ManualSource::provides_working_orders']]],
   ['purchase_5fvalue_5f_34',['purchase_value_',['../structalgotradelib_1_1HoldingPosition.html#a72f850778dc8bf050f392118fbf56b84',1,'algotradelib::HoldingPosition::purchase_value_'],['../structalgotradelib_1_1HoldingsTotals.html#a94bb754fc7df87e444c21cc34548fc9f',1,'algotradelib::HoldingsTotals::purchase_value_']]]
 ];

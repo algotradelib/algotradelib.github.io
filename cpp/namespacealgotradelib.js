@@ -57,9 +57,11 @@ var namespacealgotradelib =
     [ "InstrumentId", "structalgotradelib_1_1InstrumentId.html", "structalgotradelib_1_1InstrumentId" ],
     [ "MarketSegment", "structalgotradelib_1_1MarketSegment.html", "structalgotradelib_1_1MarketSegment" ],
     [ "Money", "structalgotradelib_1_1Money.html", "structalgotradelib_1_1Money" ],
+    [ "NoStream", "structalgotradelib_1_1NoStream.html", "structalgotradelib_1_1NoStream" ],
     [ "OrderAck", "structalgotradelib_1_1OrderAck.html", "structalgotradelib_1_1OrderAck" ],
     [ "OrderExecution", "structalgotradelib_1_1OrderExecution.html", "structalgotradelib_1_1OrderExecution" ],
     [ "OrderHistoryQuery", "structalgotradelib_1_1OrderHistoryQuery.html", "structalgotradelib_1_1OrderHistoryQuery" ],
+    [ "OrderNoticeInbox", "classalgotradelib_1_1OrderNoticeInbox.html", "classalgotradelib_1_1OrderNoticeInbox" ],
     [ "OrderPage", "structalgotradelib_1_1OrderPage.html", "structalgotradelib_1_1OrderPage" ],
     [ "OrderRef", "structalgotradelib_1_1OrderRef.html", "structalgotradelib_1_1OrderRef" ],
     [ "OrderRequest", "structalgotradelib_1_1OrderRequest.html", "structalgotradelib_1_1OrderRequest" ],
@@ -84,6 +86,7 @@ var namespacealgotradelib =
     [ "WorkingOrder", "structalgotradelib_1_1WorkingOrder.html", "structalgotradelib_1_1WorkingOrder" ],
     [ "WorkingOrders", "structalgotradelib_1_1WorkingOrders.html", "structalgotradelib_1_1WorkingOrders" ],
     [ "builtin_brokers", "namespacealgotradelib.html#aed383668aabfd0ef30517b9b0a34f79c", null ],
+    [ "order_stream_t", "namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c", null ],
     [ "tcp", "namespacealgotradelib.html#ad4cc4cfbaae4e7d14288fd523c8a73e3", null ],
     [ "BarInterval", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4", [
       [ "FIVE_MINUTES", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a0cf459333080acbf409155b1440745be", null ],
@@ -211,5 +214,6 @@ var namespacealgotradelib =
     [ "all_order_sides", "namespacealgotradelib.html#abb26206f7f47d73b0f4476af6af4537b", null ],
     [ "all_order_types", "namespacealgotradelib.html#a5c2ce28eb39f75faf5244d4116906130", null ],
     [ "all_times_in_force", "namespacealgotradelib.html#ac93e69b5506de70260d7db470aec4210", null ],
-    [ "all_venues", "namespacealgotradelib.html#a2bf2e6f5bea43948325db73914e16bb9", null ]
+    [ "all_venues", "namespacealgotradelib.html#a2bf2e6f5bea43948325db73914e16bb9", null ],
+    [ "is_order_stream", "namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123", null ]
 ];

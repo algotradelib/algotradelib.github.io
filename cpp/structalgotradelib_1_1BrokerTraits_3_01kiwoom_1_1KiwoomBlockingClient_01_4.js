@@ -7,6 +7,7 @@ var structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4 =
     [ "Client", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a2dfdf445c4db7821cc953d675efbdb39", null ],
     [ "Config", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a9a2ad40c94320ba6c80b800f40b287b7", null ],
     [ "HistoryQuery", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a63580213bb19c655c0af8b208fb09788", null ],
+    [ "OrderStream", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a429695f17d63c3a9687893af9fc00762", null ],
     [ "PlaceAck", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a87c8979289dacf3d49873091a075eace", null ],
     [ "WorkingOrdersResult", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a5a81ba902b43829410a1ba0ed5fb18c0", null ],
     [ "accounts", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#ae55fc27664ead6462ef261451b85be94", null ],

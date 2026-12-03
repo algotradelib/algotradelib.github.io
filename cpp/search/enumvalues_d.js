@@ -19,6 +19,7 @@ var searchData=
   ['not_5frepresentable_16',['NOT_REPRESENTABLE',['../namespacealgotradelib_1_1strategy.html#aae377ebdae21b45a09b6e1132773163fa4c786ffea7d608153f2ededf8eab455b',1,'algotradelib::strategy']]],
   ['not_5fstated_17',['NOT_STATED',['../classalgotradelib_1_1StatedDate.html#a0dfab292f116b371859c2abc62d7d614af1686678cb22f32699dd6c77841fafc4',1,'algotradelib::StatedDate']]],
   ['not_5fwritten_18',['NOT_WRITTEN',['../classalgotradelib_1_1mock_1_1MarketFileError.html#af8953c4d76746e3aad14035191ffa92daed57a430ad12f0b2ae1cc29611de8906',1,'algotradelib::mock::MarketFileError']]],
-  ['notional_19',['NOTIONAL',['../namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f',1,'algotradelib::strategy']]],
-  ['nxt_20',['NXT',['../namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289a3f15fada7994f98f3bc6207bed01c16b',1,'algotradelib::kis::NXT'],['../namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1a3f15fada7994f98f3bc6207bed01c16b',1,'algotradelib::kiwoom::NXT']]]
+  ['notice_19',['NOTICE',['../namespacealgotradelib_1_1kis.html#ab94d198b0a2bf81dcb3ac5afc0e069c4aaa14599dc3fdfa9cc81a7c3c247b77b9',1,'algotradelib::kis']]],
+  ['notional_20',['NOTIONAL',['../namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f',1,'algotradelib::strategy']]],
+  ['nxt_21',['NXT',['../namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289a3f15fada7994f98f3bc6207bed01c16b',1,'algotradelib::kis::NXT'],['../namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1a3f15fada7994f98f3bc6207bed01c16b',1,'algotradelib::kiwoom::NXT']]]
 ];

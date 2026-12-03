@@ -29,10 +29,13 @@ var searchData=
   ['source_5fstates_5fcalendar_5fsessions_3c_20source_2c_20std_3a_3avoid_5ft_3c_20decltype_28source_3a_3astates_5fcalendar_5fsessions_29_3e_20_3e_26',['source_states_calendar_sessions&lt; Source, std::void_t&lt; decltype(Source::states_calendar_sessions)&gt; &gt;',['../structalgotradelib_1_1runner_1_1source__states__calendar__sessions_3_01Source_00_01std_1_1void__497b593350037081ad2186f1435eb9d0.html',1,'algotradelib::runner']]],
   ['source_5fstates_5fcharged_5fcosts_27',['source_states_charged_costs',['../structalgotradelib_1_1runner_1_1source__states__charged__costs.html',1,'algotradelib::runner']]],
   ['source_5fstates_5fcharged_5fcosts_3c_20source_2c_20std_3a_3avoid_5ft_3c_20decltype_28std_3a_3adeclval_3c_20const_20source_20_26_20_3e_28_29_2echarged_5fcosts_28_29_29_3e_20_3e_28',['source_states_charged_costs&lt; Source, std::void_t&lt; decltype(std::declval&lt; const Source &amp; &gt;().charged_costs())&gt; &gt;',['../structalgotradelib_1_1runner_1_1source__states__charged__costs_3_01Source_00_01std_1_1void__t_3_18ee40020b45d1e61f73c6245e3686dd.html',1,'algotradelib::runner']]],
-  ['stateddate_29',['StatedDate',['../classalgotradelib_1_1StatedDate.html',1,'algotradelib']]],
-  ['statedtotal_30',['StatedTotal',['../structalgotradelib_1_1runner_1_1ChargedCosts_1_1StatedTotal.html',1,'algotradelib::runner::ChargedCosts']]],
-  ['steadyclock_31',['SteadyClock',['../classalgotradelib_1_1runner_1_1SteadyClock.html',1,'algotradelib::runner']]],
-  ['stopsource_32',['StopSource',['../classalgotradelib_1_1runner_1_1StopSource.html',1,'algotradelib::runner']]],
-  ['storedtoken_33',['StoredToken',['../structalgotradelib_1_1network_1_1StoredToken.html',1,'algotradelib::network']]],
-  ['strategyconformance_34',['StrategyConformance',['../structalgotradelib_1_1strategy_1_1StrategyConformance.html',1,'algotradelib::strategy']]]
+  ['source_5fstreams_5forder_5fnotices_29',['source_streams_order_notices',['../structalgotradelib_1_1runner_1_1source__streams__order__notices.html',1,'algotradelib::runner']]],
+  ['source_5fstreams_5forder_5fnotices_3c_20source_2c_20std_3a_3avoid_5ft_3c_20decltype_28source_3a_3astreams_5forder_5fnotices_29_3e_20_3e_30',['source_streams_order_notices&lt; Source, std::void_t&lt; decltype(Source::streams_order_notices)&gt; &gt;',['../structalgotradelib_1_1runner_1_1source__streams__order__notices_3_01Source_00_01std_1_1void__t_3bbaa7c41acec08c42d1a15f2cd2f5f9e.html',1,'algotradelib::runner']]],
+  ['stateddate_31',['StatedDate',['../classalgotradelib_1_1StatedDate.html',1,'algotradelib']]],
+  ['statedtotal_32',['StatedTotal',['../structalgotradelib_1_1runner_1_1ChargedCosts_1_1StatedTotal.html',1,'algotradelib::runner::ChargedCosts']]],
+  ['steadyclock_33',['SteadyClock',['../classalgotradelib_1_1runner_1_1SteadyClock.html',1,'algotradelib::runner']]],
+  ['stopsource_34',['StopSource',['../classalgotradelib_1_1runner_1_1StopSource.html',1,'algotradelib::runner']]],
+  ['storedtoken_35',['StoredToken',['../structalgotradelib_1_1network_1_1StoredToken.html',1,'algotradelib::network']]],
+  ['strategyconformance_36',['StrategyConformance',['../structalgotradelib_1_1strategy_1_1StrategyConformance.html',1,'algotradelib::strategy']]],
+  ['streamthread_37',['StreamThread',['../classalgotradelib_1_1network_1_1StreamThread.html',1,'algotradelib::network']]]
 ];

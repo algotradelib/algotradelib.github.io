@@ -126,6 +126,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="loop_8hpp_source.html">algotradelib/src/runner/loop.hpp</a>&gt;</code></p>
+<div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Inheritance diagram for algotradelib::runner::PollingLoop&lt; Runner, Source, Clock &gt;:</div>
+<div id="dynsection-0-summary" class="dynsummary">
+</div>
+<div id="dynsection-0-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1runner_1_1PollingLoop__inherit__graph.svg" width="100%" height="373"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
+<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for algotradelib::runner::PollingLoop&lt; Runner, Source, Clock &gt;:</div>
+<div id="dynsection-1-summary" class="dynsummary">
+</div>
+<div id="dynsection-1-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1runner_1_1PollingLoop__coll__graph.svg" width="100%" height="373"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -172,6 +184,7 @@ Public Member Functions</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">Runner</a>, typename Source, typename Clock = SteadyClock&gt;<br />
 class algotradelib::runner::PollingLoop&lt; Runner, Source, Clock &gt;</div><p>Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market phase, and honours stop requests. </p>
 <p>Each iteration: check for a stop (a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1StopSource.html" title="A stop request the loop polls; safe to set from a signal handler.">StopSource</a></span> or the control file); derive and install the market phase from the polled calendar and either the session hours it states (for a source that declares <span class="tt">states_calendar_sessions</span>) or the <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1SessionWindow.html" title="The intraday session of a market, as the operator states it.">SessionWindow</a></span>; make sure the broker's order list has been read once (until it has, placements are held); poll whatever is due, in <span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a83a408937aeb3dfebceb85876482a96a" title="Every poll kind, in the order an iteration polls them.">all_poll_kinds</a></span> order, deriving the phase again before each poll; announce a phase change; retry retained targets.</p>
+<p>Over a source with a broker order stream (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1source__streams__order__notices.html" title="Detects whether a source declares static constexpr bool streams_order_notices = true,...">source_streams_order_notices</a></span>), once an iteration has read both working orders and holdings, a notice during the wait makes the loop read the listing, then holdings, the source's settle time after it (and after the last account read), under the same phase and gate as an iteration and nothing else; the iteration cadence is unchanged, and an iteration due then that reads both kinds takes its place. The control file is read first, and a stop ends the wait and the triggered read. A failed or refused triggered read turns this off until an iteration reads both again; it is not counted by the <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1FailurePolicy.html" title="How a PollingLoop responds to polls that keep failing.">FailurePolicy</a></span> or in <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1LoopReport.html#ae0a8611e86b80f5ebe652a334a7fa129" title="How many polls of each kind were attempted, indexed by PollKind; see attempted().">LoopReport::attempted_</a></span>. A waiting stop and the wait after the last permitted iteration ignore the stream.</p>
 <p>Placements are held through holds on the runner's <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1RiskGuard.html" title="Checks planned orders against RiskLimits, holds trading stopped, and counts orders sent.">strategy::RiskGuard</a></span>: <span class="tt">ORDER_LIST_UNREAD</span>, <span class="tt">PORTFOLIO_ABSENT</span>, <span class="tt">PORTFOLIO_STALE</span>, <span class="tt">BUYING_POWER_UNREAD</span> and <span class="tt">POLL_FAILING</span> are data holds, under which named cancellations still go (see <span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#a7228fc16246626c17eff06ce08e8932c" title="Tests whether a hold stops an instruction of a given class.">strategy::halt_blocks</a></span>), so a stop can withdraw known orders even when the order list could not be read. <span class="tt">STOPPING</span>, taken while a stop is honoured and left in place after it, blocks cancellations too; the loop lifts it only for its own closing instructions. The loop never takes or releases <span class="tt">OPERATOR</span> or <span class="tt">LOCAL_FAILURE</span>, which also block cancellations.</p>
 <p><b>State a holdings age policy</b> (<span class="tt"><a class="el" href="#a00b24b592bb0a14a40bda001a309c7bc" title="Sets how old the holdings (and, for a runner that sends to a broker, the working-order listing) may b...">set_maximum_portfolio_age</a></span> or <span class="tt"><a class="el" href="#abb7a13500d8d0c3a8dcf245f33c916e8" title="Accepts holdings of any age, instead of stating a maximum.">allow_unbounded_portfolio_age</a></span>): without one, every placement is held as <span class="tt">PORTFOLIO_STALE</span>.</p>
 <p><b>Over a broker that reports no buying power, every placement is held as <span class="tt">BUYING_POWER_UNREAD</span></b> unless <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1RiskLimits.html#a27555be7ad82a4bf8e25f930d0d11161" title="The run&#39;s starting cash, in one currency: buys spend it, sells return their proceeds,...">strategy::RiskLimits::run_budget_</a></span> is set and <span class="tt">enforce_buying_power_</span> is off, as it is for a source that does not declare <span class="tt">reports_buying_power</span> (see <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1source__reports__buying__power.html" title="Detects whether a source declares static constexpr bool reports_buying_power = true,...">source_reports_buying_power</a></span>). The hold stands before the startup order-list read and through a stop's closing pass, which still withdraws but places no close. Over such a broker a live runner places only with a budget, which it takes when serialized and journaled (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#ac1e7d875c06c6ce4ec4df857e51c823a" title="Sets how runner::recover_runner opens a budgeted runner&#39;s run from its journal: a new run by default,...">Runner::set_run_opening</a></span>); a budgeted dry run places too.</p>
@@ -186,7 +199,7 @@ class algotradelib::runner::PollingLoop&lt; Runner, Source, Clock &gt;</div><p>R
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01103">1103</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01139">1139</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ae7239741c5fe46cf63be8a4191fc372f" name="ae7239741c5fe46cf63be8a4191fc372f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae7239741c5fe46cf63be8a4191fc372f">&#9670;&#160;</a></span>PollingLoop()</h2>
@@ -238,9 +251,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01112">1112</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01148">1148</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01440">run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01476">run()</a>.</p>
 
 </div>
 </div>
@@ -273,7 +286,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Lets the run place orders before holdings have ever been read (for a broker without a holdings inquiry, or a run deliberately without that poll). </p>
 <p>It lifts the <span class="tt">PORTFOLIO_ABSENT</span> hold, but not an age limit on holdings that were read, and a plan that would cancel something is still held back until holdings are read. </p>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01347">1347</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01383">1383</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -306,7 +319,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>It does not lift the hold for holdings never read, nor the one for a runner whose working-order listing never arrives.</p>
 <dl class="section warning"><dt>Warning</dt><dd>A listing is then never too old. If account polls keep being refused for the rate limit (which never exhausts the failure budget), the loop keeps placing against the last listing, and sent orders can stay counted as working indefinitely. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01320">1320</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01356">1356</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="example-live-loop_8cpp_source.html#l00199">main()</a>.</p>
 
@@ -339,7 +352,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 
 <p>Applies price bands of any age (see <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a6674b37271739ba96b6d1bbf1fee7b2a" title="Applies price bands of any age (replacing a stated maximum).">Runner::allow_unbounded_price_limits_age</a></span>). </p>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01336">1336</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01372">1372</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -371,7 +384,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns the clock. </p>
 <dl class="section return"><dt>Returns</dt><dd>The clock. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01123">1123</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01159">1159</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -403,7 +416,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns the clock, for a test to advance. </p>
 <dl class="section return"><dt>Returns</dt><dd>The clock. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01130">1130</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01166">1166</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -435,7 +448,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns what the last iteration did. </p>
 <dl class="section return"><dt>Returns</dt><dd>The iteration report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01632">1632</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01685">1685</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -480,7 +493,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The run's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01440">1440</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01476">1476</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -512,9 +525,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns the schedule. </p>
 <dl class="section return"><dt>Returns</dt><dd>The schedule. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01138">1138</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01174">1174</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01112">PollingLoop()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01148">PollingLoop()</a>.</p>
 
 </div>
 </div>
@@ -546,7 +559,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns the session window. </p>
 <dl class="section return"><dt>Returns</dt><dd>The window. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01373">1373</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01409">1409</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -592,7 +605,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01252">1252</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01288">1288</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -629,7 +642,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01415">1415</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01451">1451</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -668,7 +681,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01401">1401</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01437">1437</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -705,7 +718,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01381">1381</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01417">1417</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -735,7 +748,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </div><div class="memdoc">
 
 <p>Sets how old buying-power readings may be. </p>
-<p>Used only with <span class="tt">RiskLimits::enforce_buying_power_</span> on, over a source whose broker reports buying power (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1source__reports__buying__power.html" title="Detects whether a source declares static constexpr bool reports_buying_power = true,...">source_reports_buying_power</a></span>). Then a missing or too-old reading holds every placement, sells included (<span class="tt">BUYING_POWER_UNREAD</span>); named cancellations still go. The readings needed: one per currency the source names (<span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html#a7382532c84212727bea6ceaf08318f49" title="Sets the currencies a buying-power poll asks about (one request per currency).">live::SessionSource::set_buying_power_currencies</a></span>), or, if it names none, at least one, with every reading present fresh.</p>
+<p>Used only with <span class="tt">RiskLimits::enforce_buying_power_</span> on, over a source whose broker reports buying power (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1source__reports__buying__power.html" title="Detects whether a source declares static constexpr bool reports_buying_power = true,...">source_reports_buying_power</a></span>). Then a missing or too-old reading holds every placement, sells included (<span class="tt">BUYING_POWER_UNREAD</span>); named cancellations still go. The readings needed: one per currency the source names (<span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html#acd5a3d74fdc88bf8953ba0c966e8edbd" title="Sets the currencies a buying-power poll asks about (one request per currency).">live::SessionSource::set_buying_power_currencies</a></span>), or, if it names none, at least one, with every reading present fresh.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">age</td><td>The maximum age. </td></tr>
@@ -743,7 +756,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l02491">2491</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l02544">2544</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -781,7 +794,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01213">1213</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01249">1249</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -818,7 +831,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01331">1331</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01367">1367</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -860,7 +873,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01306">1306</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01342">1342</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -898,7 +911,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01364">1364</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01400">1400</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>

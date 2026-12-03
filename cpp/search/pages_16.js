@@ -1,11 +1,11 @@
 var searchData=
 [
   ['umbrellas_20and_20the_20line_20between_20them_0',['Three umbrellas, and the line between them',['../binding-a-broker.html#autotoc_md29',1,'']]],
-  ['under_20pressure_1',['Reading it under pressure',['../recovering-after-a-crash.html#autotoc_md84',1,'']]],
-  ['underneath_2',['Underneath',['../guide.html#autotoc_md58',1,'']]],
+  ['under_20pressure_1',['Reading it under pressure',['../recovering-after-a-crash.html#autotoc_md85',1,'']]],
+  ['underneath_2',['Underneath',['../guide.html#autotoc_md59',1,'']]],
   ['underneath_20it_3',['The dependency rule, and the rule underneath it',['../architecture.html#autotoc_md22',1,'']]],
   ['units_20and_20why_20one_20share_20count_20is_20the_20weakest_4',['Three units, and why one share count is the weakest',['../binding-a-broker.html#autotoc_md33',1,'']]],
-  ['up_5',['Warm-up',['../writing-a-strategy.html#autotoc_md124',1,'']]],
+  ['up_5',['Warm-up',['../writing-a-strategy.html#autotoc_md126',1,'']]],
   ['user_20guide_6',['User guide',['../guide.html',1,'']]],
   ['using_20it_7',['Using it',['../index.html#autotoc_md8',1,'']]]
 ];

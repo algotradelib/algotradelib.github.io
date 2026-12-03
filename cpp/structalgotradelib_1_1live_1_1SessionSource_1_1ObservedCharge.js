@@ -1,6 +1,6 @@
 var structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge =
 [
-    [ "commission_", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#ae93dc2d0ded9049875e01e027107b250", null ],
-    [ "counted_cost_", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#a7539cb67b5cdd55abd877e4b86c25459", null ],
-    [ "tax_", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#aaea0476d2acb83491683525ca124d2b6", null ]
+    [ "commission_", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#a12410135bbe7448affd17c0ad37398cc", null ],
+    [ "counted_cost_", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#a4d30b1764257b117fb324367d9be43c9", null ],
+    [ "tax_", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#af115b413e8d0f3a2bd2cb9b7f121c411", null ]
 ];

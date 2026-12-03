@@ -8,6 +8,7 @@ var hierarchy =
     [ "algotradelib::alpaca::AlpacaBlockingClient", "classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html", null ],
     [ "algotradelib::alpaca::AlpacaOpenOrders", "structalgotradelib_1_1alpaca_1_1AlpacaOpenOrders.html", null ],
     [ "algotradelib::alpaca::AlpacaOrderAck", "structalgotradelib_1_1alpaca_1_1AlpacaOrderAck.html", null ],
+    [ "algotradelib::alpaca::AlpacaOrderStream", "classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html", null ],
     [ "algotradelib::AmendInstruction", "structalgotradelib_1_1AmendInstruction.html", null ],
     [ "algotradelib::backtest::AppliedRate", "structalgotradelib_1_1backtest_1_1AppliedRate.html", null ],
     [ "algotradelib::network::AuthBody&lt; BrokerType &gt;", "structalgotradelib_1_1network_1_1AuthBody.html", null ],
@@ -34,7 +35,8 @@ var hierarchy =
       [ "algotradelib::runner::runner_keeps_sent_orders< Runner, std::void_t< decltype(Runner::keeps_sent_orders_until_listed)> >", "structalgotradelib_1_1runner_1_1runner__keeps__sent__orders_3_01Runner_00_01std_1_1void__t_3_01dc42259f5f4ab53d8a5931c691f917354.html", null ],
       [ "algotradelib::runner::source_provides_working_orders< Source, std::void_t< decltype(Source::provides_working_orders)> >", "structalgotradelib_1_1runner_1_1source__provides__working__orders_3_01Source_00_01std_1_1void__t562c699d9cec6741d83998265efb1a47.html", null ],
       [ "algotradelib::runner::source_reports_buying_power< Source, std::void_t< decltype(Source::reports_buying_power)> >", "structalgotradelib_1_1runner_1_1source__reports__buying__power_3_01Source_00_01std_1_1void__t_3_92db6da9b3ec39970741f2475c559258.html", null ],
-      [ "algotradelib::runner::source_states_calendar_sessions< Source, std::void_t< decltype(Source::states_calendar_sessions)> >", "structalgotradelib_1_1runner_1_1source__states__calendar__sessions_3_01Source_00_01std_1_1void__497b593350037081ad2186f1435eb9d0.html", null ]
+      [ "algotradelib::runner::source_states_calendar_sessions< Source, std::void_t< decltype(Source::states_calendar_sessions)> >", "structalgotradelib_1_1runner_1_1source__states__calendar__sessions_3_01Source_00_01std_1_1void__497b593350037081ad2186f1435eb9d0.html", null ],
+      [ "algotradelib::runner::source_streams_order_notices< Source, std::void_t< decltype(Source::streams_order_notices)> >", "structalgotradelib_1_1runner_1_1source__streams__order__notices_3_01Source_00_01std_1_1void__t_3bbaa7c41acec08c42d1a15f2cd2f5f9e.html", null ]
     ] ],
     [ "algotradelib::alpaca::Broker", "structalgotradelib_1_1alpaca_1_1Broker.html", null ],
     [ "algotradelib::kis::Broker", "structalgotradelib_1_1kis_1_1Broker.html", null ],
@@ -106,10 +108,14 @@ var hierarchy =
     [ "algotradelib::runner::DryTag", "structalgotradelib_1_1runner_1_1DryTag.html", null ],
     [ "std::enable_shared_from_this", null, [
       [ "algotradelib::network::WebSocketSessionBase< WsSession, websocket::stream< beast::tcp_stream > >", "classalgotradelib_1_1network_1_1WebSocketSessionBase.html", [
-        [ "algotradelib::network::WsSession", "classalgotradelib_1_1network_1_1WsSession.html", null ]
+        [ "algotradelib::network::WsSession", "classalgotradelib_1_1network_1_1WsSession.html", [
+          [ "algotradelib::kis::KisNoticeSession", "classalgotradelib_1_1kis_1_1KisNoticeSession.html", null ]
+        ] ]
       ] ],
       [ "algotradelib::network::WebSocketSessionBase< WssSession, websocket::stream< ssl::stream< beast::tcp_stream > > >", "classalgotradelib_1_1network_1_1WebSocketSessionBase.html", [
-        [ "algotradelib::network::WssSession", "classalgotradelib_1_1network_1_1WssSession.html", null ]
+        [ "algotradelib::network::WssSession", "classalgotradelib_1_1network_1_1WssSession.html", [
+          [ "algotradelib::alpaca::detail::OrderStreamSession", "classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html", null ]
+        ] ]
       ] ],
       [ "algotradelib::kis::KisClient", "classalgotradelib_1_1kis_1_1KisClient.html", null ],
       [ "algotradelib::kiwoom::KiwoomClient", "classalgotradelib_1_1kiwoom_1_1KiwoomClient.html", null ],
@@ -134,6 +140,7 @@ var hierarchy =
       [ "algotradelib::runner::source_reports_buying_power< Source, std::void_t< decltype(Source::reports_buying_power)> >", "structalgotradelib_1_1runner_1_1source__reports__buying__power_3_01Source_00_01std_1_1void__t_3_92db6da9b3ec39970741f2475c559258.html", null ],
       [ "algotradelib::runner::source_states_calendar_sessions< Source, std::void_t< decltype(Source::states_calendar_sessions)> >", "structalgotradelib_1_1runner_1_1source__states__calendar__sessions_3_01Source_00_01std_1_1void__497b593350037081ad2186f1435eb9d0.html", null ],
       [ "algotradelib::runner::source_states_charged_costs< Source, std::void_t< decltype(std::declval< const Source & >().charged_costs())> >", "structalgotradelib_1_1runner_1_1source__states__charged__costs_3_01Source_00_01std_1_1void__t_3_18ee40020b45d1e61f73c6245e3686dd.html", null ],
+      [ "algotradelib::runner::source_streams_order_notices< Source, std::void_t< decltype(Source::streams_order_notices)> >", "structalgotradelib_1_1runner_1_1source__streams__order__notices_3_01Source_00_01std_1_1void__t_3bbaa7c41acec08c42d1a15f2cd2f5f9e.html", null ],
       [ "algotradelib::backtest::is_price_join< Join, typename >", "structalgotradelib_1_1backtest_1_1is__price__join.html", null ],
       [ "algotradelib::backtest::is_window_scheme< Scheme, typename >", "structalgotradelib_1_1backtest_1_1is__window__scheme.html", null ],
       [ "algotradelib::runner::runner_counts_kept_drops< Runner, typename >", "structalgotradelib_1_1runner_1_1runner__counts__kept__drops.html", null ],
@@ -145,7 +152,8 @@ var hierarchy =
       [ "algotradelib::runner::source_provides_working_orders< Source, typename >", "structalgotradelib_1_1runner_1_1source__provides__working__orders.html", null ],
       [ "algotradelib::runner::source_reports_buying_power< Source, typename >", "structalgotradelib_1_1runner_1_1source__reports__buying__power.html", null ],
       [ "algotradelib::runner::source_states_calendar_sessions< Source, typename >", "structalgotradelib_1_1runner_1_1source__states__calendar__sessions.html", null ],
-      [ "algotradelib::runner::source_states_charged_costs< Source, typename >", "structalgotradelib_1_1runner_1_1source__states__charged__costs.html", null ]
+      [ "algotradelib::runner::source_states_charged_costs< Source, typename >", "structalgotradelib_1_1runner_1_1source__states__charged__costs.html", null ],
+      [ "algotradelib::runner::source_streams_order_notices< Source, typename >", "structalgotradelib_1_1runner_1_1source__streams__order__notices.html", null ]
     ] ],
     [ "algotradelib::runner::FileJournal", "classalgotradelib_1_1runner_1_1FileJournal.html", null ],
     [ "algotradelib::runner::FileStopChannel", "classalgotradelib_1_1runner_1_1FileStopChannel.html", null ],
@@ -183,6 +191,7 @@ var hierarchy =
     [ "algotradelib::kis::KisOpenOrderPage", "structalgotradelib_1_1kis_1_1KisOpenOrderPage.html", null ],
     [ "algotradelib::kis::KisOrderAck", "structalgotradelib_1_1kis_1_1KisOrderAck.html", null ],
     [ "algotradelib::kis::KisOrderRef", "structalgotradelib_1_1kis_1_1KisOrderRef.html", null ],
+    [ "algotradelib::kis::KisOrderStream&lt; Client &gt;", "classalgotradelib_1_1kis_1_1KisOrderStream.html", null ],
     [ "algotradelib::kis::KisWebsocket", "structalgotradelib_1_1kis_1_1KisWebsocket.html", null ],
     [ "algotradelib::kiwoom::KiwoomAccount", "structalgotradelib_1_1kiwoom_1_1KiwoomAccount.html", null ],
     [ "algotradelib::kiwoom::KiwoomAccountInfo", "structalgotradelib_1_1kiwoom_1_1KiwoomAccountInfo.html", null ],
@@ -198,6 +207,7 @@ var hierarchy =
     [ "algotradelib::kiwoom::KiwoomOrderAck", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderAck.html", null ],
     [ "algotradelib::kiwoom::KiwoomOrderRef", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef.html", null ],
     [ "algotradelib::kiwoom::KiwoomOrderShapeRow", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html", null ],
+    [ "algotradelib::kiwoom::KiwoomOrderStream", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html", null ],
     [ "algotradelib::backtest::Levels", "structalgotradelib_1_1backtest_1_1Levels.html", null ],
     [ "algotradelib::network::TokenStore::Lock", "classalgotradelib_1_1network_1_1TokenStore_1_1Lock.html", null ],
     [ "algotradelib::runner::Context&lt; BrokerTag, CapsType &gt;::Log", "classalgotradelib_1_1runner_1_1Context_1_1Log.html", null ],
@@ -239,11 +249,12 @@ var hierarchy =
       [ "algotradelib::BrokerTraits< tossinvest::TossBlockingClient >", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html", null ],
       [ "algotradelib::BrokerTraits< tossinvest::TossClient >", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html", null ]
     ] ],
+    [ "algotradelib::NoStream", "structalgotradelib_1_1NoStream.html", null ],
     [ "algotradelib::data_only::NoWorkingOrders", "structalgotradelib_1_1data__only_1_1NoWorkingOrders.html", null ],
     [ "algotradelib::runner::Obligation", "structalgotradelib_1_1runner_1_1Obligation.html", null ],
     [ "algotradelib::math::Observed", "structalgotradelib_1_1math_1_1Observed.html", null ],
-    [ "algotradelib::live::SessionSource&lt; Session, Journal, MarketData &gt;::ObservedCharge", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html", null ],
-    [ "algotradelib::live::SessionSource&lt; Session, Journal, MarketData &gt;::ObservedFigure", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedFigure.html", null ],
+    [ "algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;::ObservedCharge", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html", null ],
+    [ "algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;::ObservedFigure", "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedFigure.html", null ],
     [ "algotradelib::runner::OpenInstruction", "structalgotradelib_1_1runner_1_1OpenInstruction.html", null ],
     [ "algotradelib::OrderAck", "structalgotradelib_1_1OrderAck.html", null ],
     [ "algotradelib::OrderExecution", "structalgotradelib_1_1OrderExecution.html", null ],
@@ -251,6 +262,7 @@ var hierarchy =
     [ "algotradelib::runner::OrderIntent", "classalgotradelib_1_1runner_1_1OrderIntent.html", null ],
     [ "algotradelib::strategy::OrderIntent", "classalgotradelib_1_1strategy_1_1OrderIntent.html", null ],
     [ "algotradelib::runner::OrderMatch", "structalgotradelib_1_1runner_1_1OrderMatch.html", null ],
+    [ "algotradelib::OrderNoticeInbox", "classalgotradelib_1_1OrderNoticeInbox.html", null ],
     [ "algotradelib::OrderPage", "structalgotradelib_1_1OrderPage.html", null ],
     [ "algotradelib::OrderRef&lt; Broker &gt;", "structalgotradelib_1_1OrderRef.html", null ],
     [ "algotradelib::OrderRequest", "structalgotradelib_1_1OrderRequest.html", null ],
@@ -262,7 +274,6 @@ var hierarchy =
     [ "algotradelib::conformance::PlainCallback", "structalgotradelib_1_1conformance_1_1PlainCallback.html", null ],
     [ "algotradelib::strategy::Plan&lt; Broker &gt;", "structalgotradelib_1_1strategy_1_1Plan.html", null ],
     [ "algotradelib::strategy::PlannedOrder", "structalgotradelib_1_1strategy_1_1PlannedOrder.html", null ],
-    [ "algotradelib::runner::PollingLoop&lt; Runner, Source, Clock &gt;", "classalgotradelib_1_1runner_1_1PollingLoop.html", null ],
     [ "algotradelib::runner::PollSchedule", "structalgotradelib_1_1runner_1_1PollSchedule.html", null ],
     [ "algotradelib::runner::Portfolio&lt; Broker &gt;", "structalgotradelib_1_1runner_1_1Portfolio.html", null ],
     [ "algotradelib::strategy::Portfolio&lt; Broker &gt;", "structalgotradelib_1_1strategy_1_1Portfolio.html", null ],
@@ -326,7 +337,6 @@ var hierarchy =
     [ "algotradelib::strategy::SessionEdges", "classalgotradelib_1_1strategy_1_1SessionEdges.html", null ],
     [ "algotradelib::live::SessionExecutor&lt; Session &gt;", "classalgotradelib_1_1live_1_1SessionExecutor.html", null ],
     [ "algotradelib::SessionHours", "structalgotradelib_1_1SessionHours.html", null ],
-    [ "algotradelib::live::SessionSource&lt; Session, Journal, MarketData &gt;", "classalgotradelib_1_1live_1_1SessionSource.html", null ],
     [ "algotradelib::runner::SessionWindow", "structalgotradelib_1_1runner_1_1SessionWindow.html", null ],
     [ "algotradelib::strategy::SessionWindow", "structalgotradelib_1_1strategy_1_1SessionWindow.html", null ],
     [ "live_program::Settings", "structlive__program_1_1Settings.html", null ],
@@ -339,6 +349,10 @@ var hierarchy =
     [ "algotradelib::runner::StopSource", "classalgotradelib_1_1runner_1_1StopSource.html", null ],
     [ "algotradelib::network::StoredToken", "structalgotradelib_1_1network_1_1StoredToken.html", null ],
     [ "algotradelib::strategy::StrategyConformance&lt; S, Ctx &gt;", "structalgotradelib_1_1strategy_1_1StrategyConformance.html", null ],
+    [ "algotradelib::live::session_source_detail::StreamSlot&lt; NoStream &gt;", null, [
+      [ "algotradelib::live::SessionSource< Session, Journal, MarketData, Stream >", "classalgotradelib_1_1live_1_1SessionSource.html", null ]
+    ] ],
+    [ "algotradelib::network::StreamThread", "classalgotradelib_1_1network_1_1StreamThread.html", null ],
     [ "algotradelib::runner::TargetPosition", "structalgotradelib_1_1runner_1_1TargetPosition.html", null ],
     [ "algotradelib::strategy::TargetPosition", "structalgotradelib_1_1strategy_1_1TargetPosition.html", null ],
     [ "algotradelib::TickBand", "structalgotradelib_1_1TickBand.html", null ],
@@ -356,6 +370,9 @@ var hierarchy =
     [ "algotradelib::strategy::TradeTolerance", "structalgotradelib_1_1strategy_1_1TradeTolerance.html", null ],
     [ "algotradelib::TradingCalendar", "structalgotradelib_1_1TradingCalendar.html", null ],
     [ "algotradelib::TradingDay", "structalgotradelib_1_1TradingDay.html", null ],
+    [ "algotradelib::runner::loop_detail::TriggerState&lt; source_streams_order_notices&lt; Source &gt;::value &gt;", null, [
+      [ "algotradelib::runner::PollingLoop< Runner, Source, Clock >", "classalgotradelib_1_1runner_1_1PollingLoop.html", null ]
+    ] ],
     [ "std::true_type", null, [
       [ "algotradelib::runner::runner_keeps_sent_orders< Runner, std::void_t< decltype(Runner::keeps_sent_orders_until_listed)> >", "structalgotradelib_1_1runner_1_1runner__keeps__sent__orders_3_01Runner_00_01std_1_1void__t_3_01dc42259f5f4ab53d8a5931c691f917354.html", null ],
       [ "algotradelib::backtest::is_price_join< Join, std::enable_if_t< std::is_convertible_v< decltype(std::declval< const Join & >().join(double{}, double{}, double{})), double > > >", "structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html", null ],

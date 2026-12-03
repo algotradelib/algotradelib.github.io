@@ -22,5 +22,6 @@ var searchData=
   ['update_19',['update',['../classalgotradelib_1_1backtest_1_1ReplayLedger.html#ab0f5d98e8efc47fae3eedf0e92c98e37',1,'algotradelib::backtest::ReplayLedger']]],
   ['updated_20',['updated',['../structalgotradelib_1_1runner_1_1IterationReport.html#a2b5fc30a64932dd8fc11e1bb856739f7',1,'algotradelib::runner::IterationReport']]],
   ['usable_5fburst_21',['usable_burst',['../namespacealgotradelib_1_1network.html#a3acbcbad72597790e84e409ed51ff185',1,'algotradelib::network']]],
-  ['usd_22',['usd',['../classalgotradelib_1_1Currency.html#a13193725796b2649f3789b616fa6d53b',1,'algotradelib::Currency']]]
+  ['usd_22',['usd',['../classalgotradelib_1_1Currency.html#a13193725796b2649f3789b616fa6d53b',1,'algotradelib::Currency']]],
+  ['use_5fkey_23',['use_key',['../classalgotradelib_1_1kis_1_1KisNoticeSession.html#ac185943396c40d61ed350a039e37cb2e',1,'algotradelib::kis::KisNoticeSession']]]
 ];

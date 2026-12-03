@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structalgotrad
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a7c27a3f5d1f3c59da018f5b534ae3aec" id="r_a7c27a3f5d1f3c59da018f5b534ae3aec"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7c27a3f5d1f3c59da018f5b534ae3aec">from_env_impl</a> ()</td></tr>
-<tr class="memdesc:a7c27a3f5d1f3c59da018f5b534ae3aec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the credentials from <span class="tt">KIS_APP_KEY</span> and <span class="tt">KIS_APP_SECRET</span>, and the environment from <span class="tt">KIS_DEMO</span> (see <span class="tt"><a class="el" href="#a81602ed434ef305394f26366cefa0319" title="Reads KIS_DEMO.">demo_from_env</a></span>); called by <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1ClientCredentials.html#a2c0bfa081b4a52d8f79b5772c4ceca96">from_env()</a></span>. Nothing changes if it throws.  <br /></td></tr>
+<tr class="memdesc:a7c27a3f5d1f3c59da018f5b534ae3aec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the credentials from <span class="tt">KIS_APP_KEY</span> and <span class="tt">KIS_APP_SECRET</span>, the environment from <span class="tt">KIS_DEMO</span> (see <span class="tt"><a class="el" href="#a81602ed434ef305394f26366cefa0319" title="Reads KIS_DEMO.">demo_from_env</a></span>) and the HTS ID from <span class="tt">KIS_HTS_ID</span> (empty if unset); called by <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1ClientCredentials.html#a2c0bfa081b4a52d8f79b5772c4ceca96">from_env()</a></span>. Nothing changes if it throws.  <br /></td></tr>
 <tr class="memitem:a63a6301d52e3314d842471b859a2fe76" id="r_a63a6301d52e3314d842471b859a2fe76"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a63a6301d52e3314d842471b859a2fe76">from_json_impl</a> (const std::string &amp;filename)</td></tr>
 <tr class="memdesc:a63a6301d52e3314d842471b859a2fe76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the credentials from a JSON file; called by <span class="tt">from_json(filename)</span>. Nothing changes if it throws.  <br /></td></tr>
 <tr class="memitem:a3629bc62051b216a9cde8f6a229fd53b" id="r_a3629bc62051b216a9cde8f6a229fd53b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3629bc62051b216a9cde8f6a229fd53b">from_json_text_impl</a> (std::string_view text, const std::string &amp;origin)</td></tr>
@@ -192,6 +192,8 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a18b4f5e769ff62c8075c0a731e372b92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether to use KIS's demo (모의투자) endpoints; <b><span class="tt">true</span> unless stated otherwise</b>.  <br /></td></tr>
 <tr class="memitem:a02f92126bffd4475f0faa73e38756504" id="r_a02f92126bffd4475f0faa73e38756504"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289">MarketTape</a>&#160;</td><td class="memItemRight"><a class="el" href="#a02f92126bffd4475f0faa73e38756504">market_tape_</a> = <a class="el" href="namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289a7daff20b3b10dc2e854db794154096b6">MarketTape::CONSOLIDATED</a></td></tr>
 <tr class="memdesc:a02f92126bffd4475f0faa73e38756504"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which venue's prices every KIS market-data request reads (quotes, bars, depth, price bands, trades); KRX and NXT combined by default, as Toss reports.  <br /></td></tr>
+<tr class="memitem:a89ab0ef548a8d50c26c50d9fe1334e64" id="r_a89ab0ef548a8d50c26c50d9fe1334e64"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a89ab0ef548a8d50c26c50d9fe1334e64">hts_id_</a></td></tr>
+<tr class="memdesc:a89ab0ef548a8d50c26c50d9fe1334e64"><td class="mdescLeft">&#160;</td><td class="mdescRight">The HTS ID, which KIS's order-notice stream subscribes with (<span class="tt"><a class="el" href="classalgotradelib_1_1kis_1_1KisOrderStream.html" title="KIS&#39;s order-notice stream (H0STCNI0, demo H0STCNI9) for live::SessionSource: a notice makes the loop ...">KisOrderStream</a></span>); empty for none, and then the stream does not start. Not a secret, but not logged.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -206,7 +208,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>KIS credentials (app key and secret), demo or real account, and the market-data tape. </p>
-<p>Load with <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1ClientCredentials.html#a2c0bfa081b4a52d8f79b5772c4ceca96">from_env()</a></span> (<span class="tt">KIS_APP_KEY</span>, <span class="tt">KIS_APP_SECRET</span>, <span class="tt">KIS_DEMO</span>), <span class="tt">from_json(filename)</span> or <span class="tt">from_json_text(text, origin)</span>. </p>
+<p>Load with <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1ClientCredentials.html#a2c0bfa081b4a52d8f79b5772c4ceca96">from_env()</a></span> (<span class="tt">KIS_APP_KEY</span>, <span class="tt">KIS_APP_SECRET</span>, <span class="tt">KIS_DEMO</span>, optionally <span class="tt">KIS_HTS_ID</span>), <span class="tt">from_json(filename)</span> or <span class="tt">from_json_text(text, origin)</span>. </p>
 
 <p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00083">83</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
@@ -242,9 +244,9 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00178">178</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00192">192</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00109">from_env_impl()</a>, and <a class="el" href="kis__credentials_8hpp_source.html#l00127">kis_credentials::load()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00116">from_env_impl()</a>, and <a class="el" href="kis__credentials_8hpp_source.html#l00127">kis_credentials::load()</a>.</p>
 
 </div>
 </div>
@@ -291,9 +293,9 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00200">200</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00214">214</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00150">from_json_text_impl()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00159">from_json_text_impl()</a>.</p>
 
 </div>
 </div>
@@ -320,7 +322,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reads the credentials from <span class="tt">KIS_APP_KEY</span> and <span class="tt">KIS_APP_SECRET</span>, and the environment from <span class="tt">KIS_DEMO</span> (see <span class="tt"><a class="el" href="#a81602ed434ef305394f26366cefa0319" title="Reads KIS_DEMO.">demo_from_env</a></span>); called by <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1ClientCredentials.html#a2c0bfa081b4a52d8f79b5772c4ceca96">from_env()</a></span>. Nothing changes if it throws. </p>
+<p>Reads the credentials from <span class="tt">KIS_APP_KEY</span> and <span class="tt">KIS_APP_SECRET</span>, the environment from <span class="tt">KIS_DEMO</span> (see <span class="tt"><a class="el" href="#a81602ed434ef305394f26366cefa0319" title="Reads KIS_DEMO.">demo_from_env</a></span>) and the HTS ID from <span class="tt">KIS_HTS_ID</span> (empty if unset); called by <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1ClientCredentials.html#a2c0bfa081b4a52d8f79b5772c4ceca96">from_env()</a></span>. Nothing changes if it throws. </p>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::runtime_error</td><td>if a key variable is missing or <span class="tt">KIS_DEMO</span> is invalid. </td></tr>
@@ -328,7 +330,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00109">109</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00116">116</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -356,7 +358,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reads the credentials from a JSON file; called by <span class="tt">from_json(filename)</span>. Nothing changes if it throws. </p>
-<p>Format: <span class="tt">{ "app_key": "...", "app_secret": "...", "demo": false }</span>; without <span class="tt">"demo"</span> the config is demo.</p>
+<p>Format: <span class="tt">{ "app_key": "...", "app_secret": "...", "demo": false, "hts_id": "..." }</span>; without <span class="tt">"demo"</span> the config is demo, and without <span class="tt">"hts_id"</span> it has no HTS ID.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">filename</td><td>The file. </td></tr>
@@ -365,12 +367,12 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>if the file cannot be read or parsed, a key is missing or not a string, or <span class="tt">"demo"</span> is not a boolean. </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>if the file cannot be read or parsed, a key is missing or not a string, <span class="tt">"demo"</span> is not a boolean, or <span class="tt">"hts_id"</span> is not a string. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00133">133</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00142">142</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -411,14 +413,14 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>if the text cannot be parsed, a key is missing or not a string, or <span class="tt">"demo"</span> is not a boolean. </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>if the text cannot be parsed, a key is missing or not a string, <span class="tt">"demo"</span> is not a boolean, or <span class="tt">"hts_id"</span> is not a string. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00150">150</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00159">159</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00133">from_json_impl()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00142">from_json_impl()</a>.</p>
 
 </div>
 </div>
@@ -448,7 +450,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Returns the token request's field for the app key. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">"appkey"</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00219">219</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00233">233</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -478,7 +480,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Returns the REST host for the environment. </p>
 <dl class="section return"><dt>Returns</dt><dd>The host name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00243">243</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00257">257</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -508,7 +510,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Returns the REST port for the environment. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">"29443"</span> (demo) or <span class="tt">"9443"</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00251">251</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00265">265</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -538,7 +540,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Returns the token request's field for the app secret. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">"appsecret"</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00227">227</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00241">241</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -568,7 +570,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Names what a token of these credentials may not outlive, for a <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html" title="Where blocking broker clients on one key share its access token, across threads and processes.">network::TokenStore</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">kis-demo-</span> or <span class="tt">kis-real-</span>, then the app key's SHA-256 digest. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00235">235</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00249">249</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -598,7 +600,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Returns the WebSocket host (the same for both environments). </p>
 <dl class="section return"><dt>Returns</dt><dd>The host name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00259">259</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00273">273</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -628,7 +630,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Returns the WebSocket port for the environment. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">"31000"</span> (demo) or <span class="tt">"21000"</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00267">267</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00281">281</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -658,11 +660,31 @@ Additional Inherited Members</h2></td></tr>
 <p>Builds the WebSocket approval-key request body (the secret under <span class="tt">secretkey</span>). </p>
 <dl class="section return"><dt>Returns</dt><dd>The JSON body. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00275">275</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00289">289</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a89ab0ef548a8d50c26c50d9fe1334e64" name="a89ab0ef548a8d50c26c50d9fe1334e64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89ab0ef548a8d50c26c50d9fe1334e64">&#9670;&#160;</a></span>hts_id_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string algotradelib::kis::KisConfig::hts_id_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The HTS ID, which KIS's order-notice stream subscribes with (<span class="tt"><a class="el" href="classalgotradelib_1_1kis_1_1KisOrderStream.html" title="KIS&#39;s order-notice stream (H0STCNI0, demo H0STCNI9) for live::SessionSource: a notice makes the loop ...">KisOrderStream</a></span>); empty for none, and then the stream does not start. Not a secret, but not logged. </p>
+
+<p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00108">108</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00116">from_env_impl()</a>, and <a class="el" href="kis_2config_8hpp_source.html#l00159">from_json_text_impl()</a>.</p>
+
+</div>
+</div>
 <a id="a18b4f5e769ff62c8075c0a731e372b92" name="a18b4f5e769ff62c8075c0a731e372b92"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a18b4f5e769ff62c8075c0a731e372b92">&#9670;&#160;</a></span>is_demo_</h2>
 
@@ -680,7 +702,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="kis_2config_8hpp_source.html#l00094">94</a> of file <a class="el" href="kis_2config_8hpp_source.html">config.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00109">from_env_impl()</a>, <a class="el" href="kis_2config_8hpp_source.html#l00150">from_json_text_impl()</a>, <a class="el" href="kis__credentials_8hpp_source.html#l00109">kis_credentials::load_config()</a>, <a class="el" href="kis_2config_8hpp_source.html#l00243">rest_host()</a>, <a class="el" href="kis_2config_8hpp_source.html#l00251">rest_port()</a>, <a class="el" href="kis_2config_8hpp_source.html#l00235">token_identity()</a>, and <a class="el" href="kis_2config_8hpp_source.html#l00267">ws_port()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00116">from_env_impl()</a>, <a class="el" href="kis_2config_8hpp_source.html#l00159">from_json_text_impl()</a>, <a class="el" href="kis__credentials_8hpp_source.html#l00109">kis_credentials::load_config()</a>, <a class="el" href="kis_2config_8hpp_source.html#l00257">rest_host()</a>, <a class="el" href="kis_2config_8hpp_source.html#l00265">rest_port()</a>, <a class="el" href="kis_2config_8hpp_source.html#l00249">token_identity()</a>, and <a class="el" href="kis_2config_8hpp_source.html#l00281">ws_port()</a>.</p>
 
 </div>
 </div>

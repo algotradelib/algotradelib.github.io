@@ -161,6 +161,8 @@ struct algotradelib::BrokerTraits&lt; Client &gt;</div><p>Describes one broker c
 <td class="markdownTableBodyNone"><span class="tt">display_of(const Account&amp;)</span>, the account's number  </td><td class="markdownTableBodyNone">where <span class="tt">has_account_discovery</span> is not claimed and <span class="tt"><a class="el" href="namespacealgotradelib.html#a4d621fda4d9d1d8f6d4fa0a23350146c" title="Names the one account a session should bind, or refuses; never guesses.">resolve_account</a></span> is used  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">no_account()</span>, an <span class="tt">Account</span> for a session that reads market data only  </td><td class="markdownTableBodyNone">optional: only where every account path refuses that value before I/O  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">OrderStream</span>, the broker's order-notice stream (<span class="tt"><a class="el" href="order__stream_8hpp_source.html">core/order_stream.hpp</a></span>)  </td><td class="markdownTableBodyNone">optional: without it, <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span> is <span class="tt"><a class="el" href="structalgotradelib_1_1NoStream.html" title="The order stream of a broker without one: a live::SessionSource over it polls exactly as before.">NoStream</a></span>  </td></tr>
 </table>
 <p>A blocking client (<span class="tt">blocking = true</span>) returns each result; an asynchronous one takes a completion handler as its last argument. A market-data vendor can inherit <span class="tt"><a class="el" href="structalgotradelib_1_1DataOnlyTraits.html" title="A base for the BrokerTraits of a market-data client that cannot trade.">DataOnlyTraits</a>&lt;Tag&gt;</span>, which answers the account side.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
@@ -170,7 +172,7 @@ struct algotradelib::BrokerTraits&lt; Client &gt;</div><p>Describes one broker c
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00043">43</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00044">44</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
 </div><hr/>The documentation for this struct was generated from the following file:<ul>
 <li>algotradelib/src/core/<a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a></li>
 </ul>

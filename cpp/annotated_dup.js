@@ -2,6 +2,9 @@ var annotated_dup =
 [
     [ "algotradelib", "namespacealgotradelib.html", [
       [ "alpaca", "namespacealgotradelib_1_1alpaca.html", [
+        [ "detail", null, [
+          [ "OrderStreamSession", "classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html", "classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession" ]
+        ] ],
         [ "AlpacaAccount", "structalgotradelib_1_1alpaca_1_1AlpacaAccount.html", "structalgotradelib_1_1alpaca_1_1AlpacaAccount" ],
         [ "AlpacaAccountInfo", "structalgotradelib_1_1alpaca_1_1AlpacaAccountInfo.html", "structalgotradelib_1_1alpaca_1_1AlpacaAccountInfo" ],
         [ "AlpacaAmendment", "structalgotradelib_1_1alpaca_1_1AlpacaAmendment.html", "structalgotradelib_1_1alpaca_1_1AlpacaAmendment" ],
@@ -9,6 +12,7 @@ var annotated_dup =
         [ "AlpacaConfig", "structalgotradelib_1_1alpaca_1_1AlpacaConfig.html", "structalgotradelib_1_1alpaca_1_1AlpacaConfig" ],
         [ "AlpacaOpenOrders", "structalgotradelib_1_1alpaca_1_1AlpacaOpenOrders.html", "structalgotradelib_1_1alpaca_1_1AlpacaOpenOrders" ],
         [ "AlpacaOrderAck", "structalgotradelib_1_1alpaca_1_1AlpacaOrderAck.html", "structalgotradelib_1_1alpaca_1_1AlpacaOrderAck" ],
+        [ "AlpacaOrderStream", "classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html", "classalgotradelib_1_1alpaca_1_1AlpacaOrderStream" ],
         [ "Broker", "structalgotradelib_1_1alpaca_1_1Broker.html", "structalgotradelib_1_1alpaca_1_1Broker" ]
       ] ],
       [ "analytics", "namespacealgotradelib_1_1analytics.html", [
@@ -74,10 +78,12 @@ var annotated_dup =
         [ "KisClient", "classalgotradelib_1_1kis_1_1KisClient.html", "classalgotradelib_1_1kis_1_1KisClient" ],
         [ "KisConfig", "structalgotradelib_1_1kis_1_1KisConfig.html", "structalgotradelib_1_1kis_1_1KisConfig" ],
         [ "KisHistoryRange", "structalgotradelib_1_1kis_1_1KisHistoryRange.html", "structalgotradelib_1_1kis_1_1KisHistoryRange" ],
+        [ "KisNoticeSession", "classalgotradelib_1_1kis_1_1KisNoticeSession.html", "classalgotradelib_1_1kis_1_1KisNoticeSession" ],
         [ "KisOpenOrder", "structalgotradelib_1_1kis_1_1KisOpenOrder.html", "structalgotradelib_1_1kis_1_1KisOpenOrder" ],
         [ "KisOpenOrderPage", "structalgotradelib_1_1kis_1_1KisOpenOrderPage.html", "structalgotradelib_1_1kis_1_1KisOpenOrderPage" ],
         [ "KisOrderAck", "structalgotradelib_1_1kis_1_1KisOrderAck.html", "structalgotradelib_1_1kis_1_1KisOrderAck" ],
         [ "KisOrderRef", "structalgotradelib_1_1kis_1_1KisOrderRef.html", "structalgotradelib_1_1kis_1_1KisOrderRef" ],
+        [ "KisOrderStream", "classalgotradelib_1_1kis_1_1KisOrderStream.html", "classalgotradelib_1_1kis_1_1KisOrderStream" ],
         [ "KisRest", "structalgotradelib_1_1kis_1_1KisRest.html", "structalgotradelib_1_1kis_1_1KisRest" ],
         [ "KisWebsocket", "structalgotradelib_1_1kis_1_1KisWebsocket.html", "structalgotradelib_1_1kis_1_1KisWebsocket" ]
       ] ],
@@ -99,6 +105,7 @@ var annotated_dup =
         [ "KiwoomOrderAck", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderAck.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderAck" ],
         [ "KiwoomOrderRef", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef" ],
         [ "KiwoomOrderShapeRow", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow" ],
+        [ "KiwoomOrderStream", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream" ],
         [ "KiwoomRest", "structalgotradelib_1_1kiwoom_1_1KiwoomRest.html", "structalgotradelib_1_1kiwoom_1_1KiwoomRest" ]
       ] ],
       [ "live", "namespacealgotradelib_1_1live.html", [
@@ -137,6 +144,7 @@ var annotated_dup =
         [ "RateLimitGroupStats", "structalgotradelib_1_1network_1_1RateLimitGroupStats.html", "structalgotradelib_1_1network_1_1RateLimitGroupStats" ],
         [ "RateLimitStats", "structalgotradelib_1_1network_1_1RateLimitStats.html", "structalgotradelib_1_1network_1_1RateLimitStats" ],
         [ "StoredToken", "structalgotradelib_1_1network_1_1StoredToken.html", "structalgotradelib_1_1network_1_1StoredToken" ],
+        [ "StreamThread", "classalgotradelib_1_1network_1_1StreamThread.html", "classalgotradelib_1_1network_1_1StreamThread" ],
         [ "TokenStore", "classalgotradelib_1_1network_1_1TokenStore.html", "classalgotradelib_1_1network_1_1TokenStore" ],
         [ "WebSocketSessionBase", "classalgotradelib_1_1network_1_1WebSocketSessionBase.html", "classalgotradelib_1_1network_1_1WebSocketSessionBase" ],
         [ "WebSocketSessionOptions", "structalgotradelib_1_1network_1_1WebSocketSessionOptions.html", "structalgotradelib_1_1network_1_1WebSocketSessionOptions" ],
@@ -214,6 +222,8 @@ var annotated_dup =
         [ "source_states_calendar_sessions&lt; Source, std::void_t&lt; decltype(Source::states_calendar_sessions)&gt; &gt;", "structalgotradelib_1_1runner_1_1source__states__calendar__sessions_3_01Source_00_01std_1_1void__497b593350037081ad2186f1435eb9d0.html", null ],
         [ "source_states_charged_costs", "structalgotradelib_1_1runner_1_1source__states__charged__costs.html", null ],
         [ "source_states_charged_costs&lt; Source, std::void_t&lt; decltype(std::declval&lt; const Source &amp; &gt;().charged_costs())&gt; &gt;", "structalgotradelib_1_1runner_1_1source__states__charged__costs_3_01Source_00_01std_1_1void__t_3_18ee40020b45d1e61f73c6245e3686dd.html", null ],
+        [ "source_streams_order_notices", "structalgotradelib_1_1runner_1_1source__streams__order__notices.html", null ],
+        [ "source_streams_order_notices&lt; Source, std::void_t&lt; decltype(Source::streams_order_notices)&gt; &gt;", "structalgotradelib_1_1runner_1_1source__streams__order__notices_3_01Source_00_01std_1_1void__t_3bbaa7c41acec08c42d1a15f2cd2f5f9e.html", null ],
         [ "SteadyClock", "classalgotradelib_1_1runner_1_1SteadyClock.html", "classalgotradelib_1_1runner_1_1SteadyClock" ],
         [ "StopSource", "classalgotradelib_1_1runner_1_1StopSource.html", "classalgotradelib_1_1runner_1_1StopSource" ],
         [ "TargetPosition", "structalgotradelib_1_1runner_1_1TargetPosition.html", "structalgotradelib_1_1runner_1_1TargetPosition" ],
@@ -304,9 +314,11 @@ var annotated_dup =
       [ "InstrumentId", "structalgotradelib_1_1InstrumentId.html", "structalgotradelib_1_1InstrumentId" ],
       [ "MarketSegment", "structalgotradelib_1_1MarketSegment.html", "structalgotradelib_1_1MarketSegment" ],
       [ "Money", "structalgotradelib_1_1Money.html", "structalgotradelib_1_1Money" ],
+      [ "NoStream", "structalgotradelib_1_1NoStream.html", "structalgotradelib_1_1NoStream" ],
       [ "OrderAck", "structalgotradelib_1_1OrderAck.html", "structalgotradelib_1_1OrderAck" ],
       [ "OrderExecution", "structalgotradelib_1_1OrderExecution.html", "structalgotradelib_1_1OrderExecution" ],
       [ "OrderHistoryQuery", "structalgotradelib_1_1OrderHistoryQuery.html", "structalgotradelib_1_1OrderHistoryQuery" ],
+      [ "OrderNoticeInbox", "classalgotradelib_1_1OrderNoticeInbox.html", "classalgotradelib_1_1OrderNoticeInbox" ],
       [ "OrderPage", "structalgotradelib_1_1OrderPage.html", "structalgotradelib_1_1OrderPage" ],
       [ "OrderRef", "structalgotradelib_1_1OrderRef.html", "structalgotradelib_1_1OrderRef" ],
       [ "OrderRequest", "structalgotradelib_1_1OrderRequest.html", "structalgotradelib_1_1OrderRequest" ],

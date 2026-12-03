@@ -6,5 +6,6 @@ var searchData=
   ['noamendment_3',['NoAmendment',['../structalgotradelib_1_1data__only_1_1NoAmendment.html',1,'algotradelib::data_only']]],
   ['nocaps_4',['NoCaps',['../structalgotradelib_1_1strategy_1_1NoCaps.html',1,'algotradelib::strategy']]],
   ['nohistoryquery_5',['NoHistoryQuery',['../structalgotradelib_1_1data__only_1_1NoHistoryQuery.html',1,'algotradelib::data_only']]],
-  ['noworkingorders_6',['NoWorkingOrders',['../structalgotradelib_1_1data__only_1_1NoWorkingOrders.html',1,'algotradelib::data_only']]]
+  ['nostream_6',['NoStream',['../structalgotradelib_1_1NoStream.html',1,'algotradelib']]],
+  ['noworkingorders_7',['NoWorkingOrders',['../structalgotradelib_1_1data__only_1_1NoWorkingOrders.html',1,'algotradelib::data_only']]]
 ];

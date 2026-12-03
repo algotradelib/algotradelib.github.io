@@ -7,7 +7,9 @@ var searchData=
   ['operator_4',['OPERATOR',['../namespacealgotradelib_1_1runner.html#acf9bb5d24156a671ddad6f45253135c7a986496ca5b23669b8661171566a167c3',1,'algotradelib::runner::OPERATOR'],['../namespacealgotradelib_1_1strategy.html#aff76e0ec02bd1189fad25036355a2752a986496ca5b23669b8661171566a167c3',1,'algotradelib::strategy::OPERATOR']]],
   ['order_5fhistory_5',['ORDER_HISTORY',['../namespacealgotradelib_1_1mock.html#a7a359c73edbc93ce3f1c596cf39e4b7ea1bd861aa6fa7eade5f3d60e8d990f529',1,'algotradelib::mock']]],
   ['order_5flist_5funread_6',['ORDER_LIST_UNREAD',['../namespacealgotradelib_1_1strategy.html#aff76e0ec02bd1189fad25036355a2752a4c5f36b83e772a0359c29945bc588736',1,'algotradelib::strategy']]],
-  ['order_5fnotional_5ftoo_5flarge_7',['ORDER_NOTIONAL_TOO_LARGE',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada23969c046725dd1713c403e56ca5e886',1,'algotradelib::strategy']]],
-  ['order_5frate_5fexceeded_8',['ORDER_RATE_EXCEEDED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada6c8b58ccf6674e72df180e32f616d699',1,'algotradelib::strategy']]],
-  ['owed_5forder_9',['OWED_ORDER',['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea916276e8fb86ace892417e861bf90f4e',1,'live_program']]]
+  ['order_5fnotice_7',['ORDER_NOTICE',['../namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212ab22b7c7cf959855824164a7b5fda1aad',1,'algotradelib::kiwoom']]],
+  ['order_5fnotional_5ftoo_5flarge_8',['ORDER_NOTIONAL_TOO_LARGE',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada23969c046725dd1713c403e56ca5e886',1,'algotradelib::strategy']]],
+  ['order_5frate_5fexceeded_9',['ORDER_RATE_EXCEEDED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada6c8b58ccf6674e72df180e32f616d699',1,'algotradelib::strategy']]],
+  ['other_10',['OTHER',['../namespacealgotradelib_1_1kis.html#ab94d198b0a2bf81dcb3ac5afc0e069c4a03570470bad94692ce93e32700d2e1cb',1,'algotradelib::kis::OTHER'],['../namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a03570470bad94692ce93e32700d2e1cb',1,'algotradelib::kiwoom::OTHER']]],
+  ['owed_5forder_11',['OWED_ORDER',['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea916276e8fb86ace892417e861bf90f4e',1,'live_program']]]
 ];

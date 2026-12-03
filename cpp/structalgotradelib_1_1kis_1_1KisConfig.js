@@ -13,6 +13,7 @@ var structalgotradelib_1_1kis_1_1KisConfig =
     [ "ws_host", "structalgotradelib_1_1kis_1_1KisConfig.html#ae9b3627863aa73bb7c97fed7c8ed95f3", null ],
     [ "ws_port", "structalgotradelib_1_1kis_1_1KisConfig.html#a23c42a07aea6493f08a1c0017357114e", null ],
     [ "ws_to_jsonbody", "structalgotradelib_1_1kis_1_1KisConfig.html#ab0f55dc426ce93f5e11ec913979644a9", null ],
+    [ "hts_id_", "structalgotradelib_1_1kis_1_1KisConfig.html#a89ab0ef548a8d50c26c50d9fe1334e64", null ],
     [ "is_demo_", "structalgotradelib_1_1kis_1_1KisConfig.html#a18b4f5e769ff62c8075c0a731e372b92", null ],
     [ "market_tape_", "structalgotradelib_1_1kis_1_1KisConfig.html#a02f92126bffd4475f0faa73e38756504", null ]
 ];
