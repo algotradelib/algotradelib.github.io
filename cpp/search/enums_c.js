@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['obligationstate_0',['ObligationState',['../namespacealgotradelib_1_1runner.html#acf9bb5d24156a671ddad6f45253135c7',1,'algotradelib::runner']]],
-  ['ordersession_1',['OrderSession',['../namespacealgotradelib.html#a9fc162948f78288f2fbe4f0ed8e1de5e',1,'algotradelib']]],
-  ['orderside_2',['OrderSide',['../namespacealgotradelib.html#ae2d6f37a7311b1956dac26c57b416067',1,'algotradelib']]],
-  ['orderstatus_3',['OrderStatus',['../namespacealgotradelib.html#a1ed2d4b30116f2717c1210b808f45058',1,'algotradelib']]],
-  ['ordertype_4',['OrderType',['../namespacealgotradelib.html#a431efa8049bf5c7f539e97b34e8bcbce',1,'algotradelib']]]
+  ['marketphase_0',['MarketPhase',['../namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18f',1,'algotradelib::strategy::MarketPhase'],['../namespacealgotradelib_1_1runner.html#a268f818d283919cc59717ac4ea8fe18f',1,'algotradelib::runner::MarketPhase']]],
+  ['marketprice_1',['MarketPrice',['../namespacealgotradelib_1_1backtest.html#a2c177881db0340a5861367236639ded4',1,'algotradelib::backtest']]],
+  ['markettape_2',['MarketTape',['../namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289',1,'algotradelib::kis::MarketTape'],['../namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1',1,'algotradelib::kiwoom::MarketTape']]],
+  ['matchverdict_3',['MatchVerdict',['../namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6',1,'algotradelib::runner']]],
+  ['mergequalification_4',['MergeQualification',['../namespacealgotradelib.html#a7c1bb4d7fec192c1fef03b202bf72806',1,'algotradelib']]]
 ];

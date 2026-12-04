@@ -21,12 +21,13 @@ var searchData=
   ['maximum_5fportfolio_5fage_5f_18',['maximum_portfolio_age_',['../structlive__program_1_1Settings.html#a5244947b3ce00219d4798fbd9288f331',1,'live_program::Settings']]],
   ['maximum_5fprice_5flimits_5fage_5f_19',['maximum_price_limits_age_',['../structlive__program_1_1Settings.html#a5cca8948114d1b36914c68aa7b9237de',1,'live_program::Settings']]],
   ['maximum_5frequest_5f_20',['maximum_request_',['../structalgotradelib_1_1runner_1_1MatchWindow.html#afafa70f37c5b3f0f08acc8981a84729a',1,'algotradelib::runner::MatchWindow']]],
-  ['message_5f_21',['message_',['../structalgotradelib_1_1BrokerError.html#a335cd4caaccda2f043e104afdb455cde',1,'algotradelib::BrokerError::message_'],['../structalgotradelib_1_1runner_1_1BrokerRefusal.html#a1dc73a785c2df551358730d915903c61',1,'algotradelib::runner::BrokerRefusal::message_']]],
-  ['method_5f_22',['method_',['../structalgotradelib_1_1network_1_1HttpRequest.html#aca12decaabcf89bd8ecd261b39237af3',1,'algotradelib::network::HttpRequest']]],
-  ['minimum_5f_23',['minimum_',['../structalgotradelib_1_1backtest_1_1CommissionModel.html#aa3864713685cdc4472dd42c1b9b8c7e7',1,'algotradelib::backtest::CommissionModel::minimum_'],['../structalgotradelib_1_1backtest_1_1AppliedRate.html#a466c0ebcaa58d69f8a9134f38138603c',1,'algotradelib::backtest::AppliedRate::minimum_']]],
-  ['minimum_5ffraction_5fof_5fworking_5f_24',['minimum_fraction_of_working_',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html#ae29fe30ce6b0196d043875c3b9b75457',1,'algotradelib::strategy::TradeTolerance']]],
-  ['minimum_5fnotional_5f_25',['minimum_notional_',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html#a10788bfff067248760f345def7fcd9f9',1,'algotradelib::strategy::TradeTolerance']]],
-  ['minimum_5fquantity_5f_26',['minimum_quantity_',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html#a7be070489601eeb3d7c12994f363c06b',1,'algotradelib::strategy::TradeTolerance']]],
-  ['month_5f_27',['month_',['../structalgotradelib_1_1Date.html#a6f7678b6c851df8d3d27ab20593804bd',1,'algotradelib::Date']]],
-  ['multiple_5finstruments_5f_28',['multiple_instruments_',['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#a2a2a340ac78c6f3eb5c56b7411e6e660',1,'algotradelib::backtest::ReportCaveats']]]
+  ['may_5fhold_5fseveral_5f_21',['may_hold_several_',['../structalgotradelib_1_1TradeRow.html#a95e4308aca2bb083a0155d9218353be2',1,'algotradelib::TradeRow']]],
+  ['message_5f_22',['message_',['../structalgotradelib_1_1BrokerError.html#a335cd4caaccda2f043e104afdb455cde',1,'algotradelib::BrokerError::message_'],['../structalgotradelib_1_1runner_1_1BrokerRefusal.html#a1dc73a785c2df551358730d915903c61',1,'algotradelib::runner::BrokerRefusal::message_']]],
+  ['method_5f_23',['method_',['../structalgotradelib_1_1network_1_1HttpRequest.html#aca12decaabcf89bd8ecd261b39237af3',1,'algotradelib::network::HttpRequest']]],
+  ['minimum_5f_24',['minimum_',['../structalgotradelib_1_1backtest_1_1CommissionModel.html#aa3864713685cdc4472dd42c1b9b8c7e7',1,'algotradelib::backtest::CommissionModel::minimum_'],['../structalgotradelib_1_1backtest_1_1AppliedRate.html#a466c0ebcaa58d69f8a9134f38138603c',1,'algotradelib::backtest::AppliedRate::minimum_']]],
+  ['minimum_5ffraction_5fof_5fworking_5f_25',['minimum_fraction_of_working_',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html#ae29fe30ce6b0196d043875c3b9b75457',1,'algotradelib::strategy::TradeTolerance']]],
+  ['minimum_5fnotional_5f_26',['minimum_notional_',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html#a10788bfff067248760f345def7fcd9f9',1,'algotradelib::strategy::TradeTolerance']]],
+  ['minimum_5fquantity_5f_27',['minimum_quantity_',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html#a7be070489601eeb3d7c12994f363c06b',1,'algotradelib::strategy::TradeTolerance']]],
+  ['month_5f_28',['month_',['../structalgotradelib_1_1Date.html#a6f7678b6c851df8d3d27ab20593804bd',1,'algotradelib::Date']]],
+  ['multiple_5finstruments_5f_29',['multiple_instruments_',['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#a2a2a340ac78c6f3eb5c56b7411e6e660',1,'algotradelib::backtest::ReportCaveats']]]
 ];

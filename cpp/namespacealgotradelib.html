@@ -218,6 +218,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One price level of an order book.  <a href="structalgotradelib_1_1DepthLevel.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DepthSnapshot" id="r_DepthSnapshot"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1DepthSnapshot.html">DepthSnapshot</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An instrument's order book: resting bids and offers.  <a href="structalgotradelib_1_1DepthSnapshot.html#details">More...</a><br /></td></tr>
+<tr class="memitem:FlowBuckets" id="r_FlowBuckets"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1FlowBuckets.html">FlowBuckets</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sums each lane's trades into one-minute flow, and answers a minute only when the trades prove it complete.  <a href="classalgotradelib_1_1FlowBuckets.html#details">More...</a><br /></td></tr>
+<tr class="memitem:FlowVerdict" id="r_FlowVerdict"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1FlowVerdict.html">FlowVerdict</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A minute's flow, or why it has none.  <a href="structalgotradelib_1_1FlowVerdict.html#details">More...</a><br /></td></tr>
 <tr class="memitem:HoldingPosition" id="r_HoldingPosition"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1HoldingPosition.html">HoldingPosition</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One position row in a holdings snapshot.  <a href="structalgotradelib_1_1HoldingPosition.html#details">More...</a><br /></td></tr>
 <tr class="memitem:HoldingsSnapshot" id="r_HoldingsSnapshot"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1HoldingsSnapshot.html">HoldingsSnapshot</a></td></tr>
@@ -272,8 +276,12 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One band of a price grid: the tick size from a price upward, until the next band.  <a href="structalgotradelib_1_1TickBand.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TopOfBook" id="r_TopOfBook"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1TopOfBook.html">TopOfBook</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The best bid and offer, with the size at each. An absent field was not stated, never zero.  <a href="structalgotradelib_1_1TopOfBook.html#details">More...</a><br /></td></tr>
+<tr class="memitem:TradeFlow" id="r_TradeFlow"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1TradeFlow.html">TradeFlow</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One minute's traded volume by side.  <a href="structalgotradelib_1_1TradeFlow.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TradePrint" id="r_TradePrint"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1TradePrint.html">TradePrint</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One executed trade, as the broker reported it.  <a href="structalgotradelib_1_1TradePrint.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One executed trade, as a broker's trade inquiry reported it.  <a href="structalgotradelib_1_1TradePrint.html#details">More...</a><br /></td></tr>
+<tr class="memitem:TradeRow" id="r_TradeRow"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1TradeRow.html">TradeRow</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One row of a broker's trade stream, as its parser reads it.  <a href="structalgotradelib_1_1TradeRow.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TradingCalendar" id="r_TradingCalendar"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The trading days a broker reported for one market, ascending by date.  <a href="structalgotradelib_1_1TradingCalendar.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TradingDay" id="r_TradingDay"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1TradingDay.html">TradingDay</a></td></tr>
@@ -347,6 +355,32 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">CLOSE</a>
  }</td></tr>
 <tr class="memdesc:a11debdaf7ef5c03954d44c204afff5bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which edge of its period a bar's timestamp marks.  <a href="#a11debdaf7ef5c03954d44c204afff5bd">More...</a><br /></td></tr>
+<tr class="memitem:a293a281826054d452cf1f17f93fba15e" id="r_a293a281826054d452cf1f17f93fba15e"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a293a281826054d452cf1f17f93fba15e">TradeSide</a> { <a class="el" href="#a293a281826054d452cf1f17f93fba15ea696b031073e74bf2cb98e5ef201d4aa3">UNKNOWN</a>
+, <a class="el" href="#a293a281826054d452cf1f17f93fba15eac45b496ec0828772c8088e4118f09b33">BUY</a>
+, <a class="el" href="#a293a281826054d452cf1f17f93fba15ea860926e6fc3f191e18ee7a98259164b8">SELL</a>
+ }</td></tr>
+<tr class="memdesc:a293a281826054d452cf1f17f93fba15e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The side of one trade, as the broker states it; never inferred.  <a href="#a293a281826054d452cf1f17f93fba15e">More...</a><br /></td></tr>
+<tr class="memitem:a8b45b57062265d1a82cce790929007f9" id="r_a8b45b57062265d1a82cce790929007f9"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a8b45b57062265d1a82cce790929007f9">FlowGap</a> { <br />
+&#160;&#160;<a class="el" href="#a8b45b57062265d1a82cce790929007f9ab50339a10e1de285ac99d4c3990b8693">NONE</a>
+, <a class="el" href="#a8b45b57062265d1a82cce790929007f9a21bbcf3b747cb6ee0337a3b12730634a">NOT_ACKNOWLEDGED</a>
+, <a class="el" href="#a8b45b57062265d1a82cce790929007f9afab151eea5fd4fc8778d47f2b5105b1c">GIVEN_UP</a>
+, <a class="el" href="#a8b45b57062265d1a82cce790929007f9a2b8bf6b908c5cda50c60a9e9bdd9622e">EVICTED</a>
+, <br />
+&#160;&#160;<a class="el" href="#a8b45b57062265d1a82cce790929007f9af1e623609eb9cdf51d84bc0a9baa6a16">NOT_CLOSED</a>
+, <a class="el" href="#a8b45b57062265d1a82cce790929007f9a07a49f55e763970586bbf8f4be8b21be">AUCTION</a>
+, <a class="el" href="#a8b45b57062265d1a82cce790929007f9ac5edfbb352bbee6c9d1bad1e4ed18d48">DISQUALIFIED</a>
+, <a class="el" href="#a8b45b57062265d1a82cce790929007f9a0c5cfe2fb0fcdfbc406958f409f6cf4d">AMBIGUOUS</a>
+, <br />
+&#160;&#160;<a class="el" href="#a8b45b57062265d1a82cce790929007f9a10c4a304905dd48439743b393540ce88">BROKEN</a>
+, <a class="el" href="#a8b45b57062265d1a82cce790929007f9a097b55a6d7b753b53cb2e58ff0b6db97">VOLUME_MISMATCH</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a8b45b57062265d1a82cce790929007f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Why a minute has no flow; <span class="tt">NONE</span> when it has one.  <a href="#a8b45b57062265d1a82cce790929007f9">More...</a><br /></td></tr>
+<tr class="memitem:a7c1bb4d7fec192c1fef03b202bf72806" id="r_a7c1bb4d7fec192c1fef03b202bf72806"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a7c1bb4d7fec192c1fef03b202bf72806">MergeQualification</a> { <a class="el" href="#a7c1bb4d7fec192c1fef03b202bf72806ab50339a10e1de285ac99d4c3990b8693">NONE</a>
+, <a class="el" href="#a7c1bb4d7fec192c1fef03b202bf72806aa166bdd9b2c4bb1b79293e59d43bb96b">CONSTITUENTS_ORDERED</a>
+, <a class="el" href="#a7c1bb4d7fec192c1fef03b202bf72806aa5b6124e2e4d4305da6a65d20168ec58">ONE_BOUNDARY</a>
+ }</td></tr>
+<tr class="memdesc:a7c1bb4d7fec192c1fef03b202bf72806"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a lab qualified about a feed's rows that may merge several exchange trades.  <a href="#a7c1bb4d7fec192c1fef03b202bf72806">More...</a><br /></td></tr>
 <tr class="memitem:a9ac772587aa2f4d74513bfcb82bd6fe9" id="r_a9ac772587aa2f4d74513bfcb82bd6fe9"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> { <b>KR</b>
 , <b>US</b>
  }</td></tr>
@@ -487,6 +521,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a17f3163b5d9df8ecc71ea5f3c2ce7d77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns an interval's fixed length, for an intraday interval.  <br /></td></tr>
 <tr class="memitem:afc31101e8069a02ac84ee2fe155767d0" id="r_afc31101e8069a02ac84ee2fe155767d0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afc31101e8069a02ac84ee2fe155767d0">order_depth</a> (<a class="el" href="structalgotradelib_1_1DepthSnapshot.html">DepthSnapshot</a> &amp;book)</td></tr>
 <tr class="memdesc:afc31101e8069a02ac84ee2fe155767d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts a book's levels best first: bids descending, asks ascending.  <br /></td></tr>
+<tr class="memitem:a8b4250159702f894c4c7541faac08b45" id="r_a8b4250159702f894c4c7541faac08b45"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8b4250159702f894c4c7541faac08b45">trade_flow_matches</a> (const <a class="el" href="structalgotradelib_1_1TradeFlow.html">TradeFlow</a> &amp;flow, const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;volume)</td></tr>
+<tr class="memdesc:a8b4250159702f894c4c7541faac08b45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether a flow's buy, sell and unknown volume sum to a bar's volume.  <br /></td></tr>
 <tr class="memitem:aa49b19dede2f29ad86b989492cebb3fa" id="r_aa49b19dede2f29ad86b989492cebb3fa"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#aa49b19dede2f29ad86b989492cebb3fa">venue_name</a> (<a class="el" href="#ac78f755f933a0a9a9f38040d8e56828d">Venue</a> venue) noexcept</td></tr>
 <tr class="memdesc:aa49b19dede2f29ad86b989492cebb3fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a display name for a venue, such as <span class="tt">"KRX"</span>.  <br /></td></tr>
 <tr class="memitem:a9ebb0eb54c152ac5a831521e45c1f534" id="r_a9ebb0eb54c152ac5a831521e45c1f534"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9ebb0eb54c152ac5a831521e45c1f534">decimal_normalized</a> (const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;value)</td></tr>
@@ -562,6 +598,11 @@ Variables</h2></td></tr>
 <tr class="memitem:a34fcc9016cdec94ede586049ee65d123" id="r_a34fcc9016cdec94ede586049ee65d123"><td class="memTemplParams" colspan="2">template&lt;typename Stream&gt; </td></tr>
 <tr class="memitem:a34fcc9016cdec94ede586049ee65d123 template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a> = !std::is_same_v&lt;Stream, <a class="el" href="structalgotradelib_1_1NoStream.html">NoStream</a>&gt;</td></tr>
 <tr class="memdesc:a34fcc9016cdec94ede586049ee65d123"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> for a stream type, <span class="tt">false</span> for <span class="tt"><a class="el" href="structalgotradelib_1_1NoStream.html" title="The order stream of a broker without one: a live::SessionSource over it polls exactly as before.">NoStream</a></span>.  <br /></td></tr>
+<tr class="memitem:a21cb3a43b8a386c0ebe3206f3094dadb" id="r_a21cb3a43b8a386c0ebe3206f3094dadb"><td class="memTemplParams" colspan="2">template&lt;typename Stream&gt; </td></tr>
+<tr class="memitem:a21cb3a43b8a386c0ebe3206f3094dadb template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a21cb3a43b8a386c0ebe3206f3094dadb">is_trade_stream</a> = order_stream_detail::CarriesTrades&lt;Stream&gt;::value</td></tr>
+<tr class="memdesc:a21cb3a43b8a386c0ebe3206f3094dadb"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> for an order stream that also carries trades: it provides <span class="tt"><a class="el" href="classalgotradelib_1_1FlowBuckets.html" title="Sums each lane&#39;s trades into one-minute flow, and answers a minute only when the trades prove it comp...">FlowBuckets</a>&amp; flow()</span> and <span class="tt">set_trades(const std::vector&lt;<a class="el" href="structalgotradelib_1_1InstrumentId.html" title="Identifies an instrument: its country, venue and symbol.">InstrumentId</a>&gt;&amp;)</span>, called once before <span class="tt">start()</span>, whose order numbers the lanes.  <br /></td></tr>
+<tr class="memitem:a5b06ed119443ff7c413110743319e222" id="r_a5b06ed119443ff7c413110743319e222"><td class="memItemLeft">constexpr std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a5b06ed119443ff7c413110743319e222">flow_gap_count</a> = 10</td></tr>
+<tr class="memdesc:a5b06ed119443ff7c413110743319e222"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many <span class="tt"><a class="el" href="#a8b45b57062265d1a82cce790929007f9" title="Why a minute has no flow; NONE when it has one.">FlowGap</a></span> values there are.  <br /></td></tr>
 <tr class="memitem:afc1c52a4ff48a22103c77ab744d53dd0" id="r_afc1c52a4ff48a22103c77ab744d53dd0"><td class="memItemLeft">constexpr std::array&lt; <a class="el" href="#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a>, 2 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#afc1c52a4ff48a22103c77ab744d53dd0">all_countries</a> {Country::KR, Country::US}</td></tr>
 <tr class="memdesc:afc1c52a4ff48a22103c77ab744d53dd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every <span class="tt"><a class="el" href="#a9ac772587aa2f4d74513bfcb82bd6fe9" title="A country (market) the library supports.">Country</a></span>, in declaration order.  <br /></td></tr>
 <tr class="memitem:a2bf2e6f5bea43948325db73914e16bb9" id="r_a2bf2e6f5bea43948325db73914e16bb9"><td class="memItemLeft">constexpr std::array&lt; <a class="el" href="#ac78f755f933a0a9a9f38040d8e56828d">Venue</a>, 4 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2bf2e6f5bea43948325db73914e16bb9">all_venues</a> {Venue::UNSPECIFIED, Venue::KRX, Venue::NXT, Venue::COMBINED}</td></tr>
@@ -628,7 +669,7 @@ template&lt;typename Session&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00148">148</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00152">152</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -858,6 +899,54 @@ template&lt;typename Session&gt; </div>
 
 </div>
 </div>
+<a id="a8b45b57062265d1a82cce790929007f9" name="a8b45b57062265d1a82cce790929007f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b45b57062265d1a82cce790929007f9">&#9670;&#160;</a></span>FlowGap</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a8b45b57062265d1a82cce790929007f9">algotradelib::FlowGap</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Why a minute has no flow; <span class="tt">NONE</span> when it has one. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9ab50339a10e1de285ac99d4c3990b8693" name="a8b45b57062265d1a82cce790929007f9ab50339a10e1de285ac99d4c3990b8693"></a>NONE&#160;</td><td class="fielddoc"><p>The minute has flow. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9a21bbcf3b747cb6ee0337a3b12730634a" name="a8b45b57062265d1a82cce790929007f9a21bbcf3b747cb6ee0337a3b12730634a"></a>NOT_ACKNOWLEDGED&#160;</td><td class="fielddoc"><p>The lane's subscription was never acknowledged (or the lane is not one of the stream's). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9afab151eea5fd4fc8778d47f2b5105b1c" name="a8b45b57062265d1a82cce790929007f9afab151eea5fd4fc8778d47f2b5105b1c"></a>GIVEN_UP&#160;</td><td class="fielddoc"><p>The trades gave up for the run. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9a2b8bf6b908c5cda50c60a9e9bdd9622e" name="a8b45b57062265d1a82cce790929007f9a2b8bf6b908c5cda50c60a9e9bdd9622e"></a>EVICTED&#160;</td><td class="fielddoc"><p>The minute is older than the lane's ring, or of an earlier day. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9af1e623609eb9cdf51d84bc0a9baa6a16" name="a8b45b57062265d1a82cce790929007f9af1e623609eb9cdf51d84bc0a9baa6a16"></a>NOT_CLOSED&#160;</td><td class="fielddoc"><p>No trade after the minute has arrived on an unbroken chain. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9a07a49f55e763970586bbf8f4be8b21be" name="a8b45b57062265d1a82cce790929007f9a07a49f55e763970586bbf8f4be8b21be"></a>AUCTION&#160;</td><td class="fielddoc"><p>The minute holds an auction row. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9ac5edfbb352bbee6c9d1bad1e4ed18d48" name="a8b45b57062265d1a82cce790929007f9ac5edfbb352bbee6c9d1bad1e4ed18d48"></a>DISQUALIFIED&#160;</td><td class="fielddoc"><p>A chain trade's stamp went back a minute today, so the broker's ordering does not hold on this lane. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9a0c5cfe2fb0fcdfbc406958f409f6cf4d" name="a8b45b57062265d1a82cce790929007f9a0c5cfe2fb0fcdfbc406958f409f6cf4d"></a>AMBIGUOUS&#160;</td><td class="fielddoc"><p>A row that may merge several trades could have members in the minute. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9a10c4a304905dd48439743b393540ce88" name="a8b45b57062265d1a82cce790929007f9a10c4a304905dd48439743b393540ce88"></a>BROKEN&#160;</td><td class="fielddoc"><p>The chain broke over the minute: a hole, an overlap, a side total that did not advance, or a loss. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8b45b57062265d1a82cce790929007f9a097b55a6d7b753b53cb2e58ff0b6db97" name="a8b45b57062265d1a82cce790929007f9a097b55a6d7b753b53cb2e58ff0b6db97"></a>VOLUME_MISMATCH&#160;</td><td class="fielddoc"><p>The chain's volume in the minute differs from the REST bar's. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="trade__flow_8hpp_source.html#l00067">67</a> of file <a class="el" href="trade__flow_8hpp_source.html">trade_flow.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a5cdf942d89d3bba3e95b242e4225dbfc" name="a5cdf942d89d3bba3e95b242e4225dbfc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5cdf942d89d3bba3e95b242e4225dbfc">&#9670;&#160;</a></span>InstrumentStatus</h2>
 
@@ -881,6 +970,40 @@ template&lt;typename Session&gt; </div>
 <p>Whether an instrument is listed, awaiting listing, or delisted. </p>
 
 <p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00125">125</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a7c1bb4d7fec192c1fef03b202bf72806" name="a7c1bb4d7fec192c1fef03b202bf72806"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c1bb4d7fec192c1fef03b202bf72806">&#9670;&#160;</a></span>MergeQualification</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a7c1bb4d7fec192c1fef03b202bf72806">algotradelib::MergeQualification</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What a lab qualified about a feed's rows that may merge several exchange trades. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a7c1bb4d7fec192c1fef03b202bf72806ab50339a10e1de285ac99d4c3990b8693" name="a7c1bb4d7fec192c1fef03b202bf72806ab50339a10e1de285ac99d4c3990b8693"></a>NONE&#160;</td><td class="fielddoc"><p>Nothing: the feed must supply single executions, and a merged row disqualifies the lane for the day. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a7c1bb4d7fec192c1fef03b202bf72806aa166bdd9b2c4bb1b79293e59d43bb96b" name="a7c1bb4d7fec192c1fef03b202bf72806aa166bdd9b2c4bb1b79293e59d43bb96b"></a>CONSTITUENTS_ORDERED&#160;</td><td class="fielddoc"><p>Constituent executions obey cumulative ordering across rows: a merged row withholds every minute from its previous row's through its own, and nothing when both are in one minute. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a7c1bb4d7fec192c1fef03b202bf72806aa5b6124e2e4d4305da6a65d20168ec58" name="a7c1bb4d7fec192c1fef03b202bf72806aa5b6124e2e4d4305da6a65d20168ec58"></a>ONE_BOUNDARY&#160;</td><td class="fielddoc"><p>As <span class="tt">CONSTITUENTS_ORDERED</span>, and a row merges across at most one minute boundary. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="trade__flow_8hpp_source.html#l00091">91</a> of file <a class="el" href="trade__flow_8hpp_source.html">trade_flow.hpp</a>.</p>
 
 </div>
 </div>
@@ -1159,6 +1282,40 @@ template&lt;typename Session&gt; </div>
 
 </div>
 </div>
+<a id="a293a281826054d452cf1f17f93fba15e" name="a293a281826054d452cf1f17f93fba15e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a293a281826054d452cf1f17f93fba15e">&#9670;&#160;</a></span>TradeSide</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a293a281826054d452cf1f17f93fba15e">algotradelib::TradeSide</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The side of one trade, as the broker states it; never inferred. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a293a281826054d452cf1f17f93fba15ea696b031073e74bf2cb98e5ef201d4aa3" name="a293a281826054d452cf1f17f93fba15ea696b031073e74bf2cb98e5ef201d4aa3"></a>UNKNOWN&#160;</td><td class="fielddoc"><p>The broker stated no side (an auction print, or a field it left empty). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a293a281826054d452cf1f17f93fba15eac45b496ec0828772c8088e4118f09b33" name="a293a281826054d452cf1f17f93fba15eac45b496ec0828772c8088e4118f09b33"></a>BUY&#160;</td><td class="fielddoc"><p>A trade the buyer initiated. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a293a281826054d452cf1f17f93fba15ea860926e6fc3f191e18ee7a98259164b8" name="a293a281826054d452cf1f17f93fba15ea860926e6fc3f191e18ee7a98259164b8"></a>SELL&#160;</td><td class="fielddoc"><p>A trade the seller initiated. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="trade__flow_8hpp_source.html#l00018">18</a> of file <a class="el" href="trade__flow_8hpp_source.html">trade_flow.hpp</a>.</p>
+
+</div>
+</div>
 <a id="ac78f755f933a0a9a9f38040d8e56828d" name="ac78f755f933a0a9a9f38040d8e56828d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac78f755f933a0a9a9f38040d8e56828d">&#9670;&#160;</a></span>Venue</h2>
 
@@ -1377,7 +1534,7 @@ template&lt;typename Client, typename CompletionToken&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00084">84</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00084">bar_interval_length()</a>, <a class="el" href="event_8hpp_source.html#l00485">algotradelib::strategy::bar_period_start()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00675">algotradelib::alpaca::AlpacaBlockingClient::bars()</a>, <a class="el" href="backtest_2clock_8hpp_source.html#l00030">algotradelib::backtest::interval_duration()</a>, and <a class="el" href="mock_2traits_8hpp_source.html#l00114">algotradelib::BrokerTraits&lt; mock::MockClient &gt;::supports_interval()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00084">bar_interval_length()</a>, <a class="el" href="event_8hpp_source.html#l00490">algotradelib::strategy::bar_period_start()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00675">algotradelib::alpaca::AlpacaBlockingClient::bars()</a>, <a class="el" href="backtest_2clock_8hpp_source.html#l00030">algotradelib::backtest::interval_duration()</a>, and <a class="el" href="mock_2traits_8hpp_source.html#l00114">algotradelib::BrokerTraits&lt; mock::MockClient &gt;::supports_interval()</a>.</p>
 
 </div>
 </div>
@@ -1786,7 +1943,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00760">760</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l00536">algotradelib::runner::ChargedCosts::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00459">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00796">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="types_8hpp_source.html#l00760">decimal_add()</a>, <a class="el" href="ledger_8hpp_source.html#l00619">algotradelib::backtest::ReplayLedger::equity_in()</a>, <a class="el" href="risk_8hpp_source.html#l00337">algotradelib::strategy::RunFees::estimate_commission()</a>, <a class="el" href="risk_8hpp_source.html#l01163">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market__data_8hpp_source.html#l00262">algotradelib::DepthSnapshot::mid()</a>, <a class="el" href="risk_8hpp_source.html#l00619">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, and <a class="el" href="instrument_8hpp_source.html#l00235">algotradelib::PriceRule::round_to_tick()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="loop_8hpp_source.html#l00536">algotradelib::runner::ChargedCosts::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00459">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00796">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="types_8hpp_source.html#l00760">decimal_add()</a>, <a class="el" href="ledger_8hpp_source.html#l00619">algotradelib::backtest::ReplayLedger::equity_in()</a>, <a class="el" href="risk_8hpp_source.html#l00337">algotradelib::strategy::RunFees::estimate_commission()</a>, <a class="el" href="risk_8hpp_source.html#l01163">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market__data_8hpp_source.html#l00262">algotradelib::DepthSnapshot::mid()</a>, <a class="el" href="risk_8hpp_source.html#l00619">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="instrument_8hpp_source.html#l00235">algotradelib::PriceRule::round_to_tick()</a>, and <a class="el" href="trade__flow_8hpp_source.html#l00112">trade_flow_matches()</a>.</p>
 
 </div>
 </div>
@@ -1961,7 +2118,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00926">926</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00459">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="runner_8hpp_source.html#l00952">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::book_run_fill()</a>, <a class="el" href="report_8hpp_source.html#l00650">algotradelib::backtest::chain_results()</a>, <a class="el" href="risk_8hpp_source.html#l00796">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01490">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="fill_8hpp_source.html#l00393">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00926">decimal_less()</a>, <a class="el" href="risk_8hpp_source.html#l00337">algotradelib::strategy::RunFees::estimate_commission()</a>, <a class="el" href="risk_8hpp_source.html#l01163">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="cost_8hpp_source.html#l00046">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="market__data_8hpp_source.html#l00280">order_depth()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00619">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="portfolio_8hpp_source.html#l00222">algotradelib::strategy::Portfolio&lt; Broker &gt;::sellable_reading_for()</a>, <a class="el" href="runner_8hpp_source.html#l00879">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::set_run_opening()</a>, <a class="el" href="instrument_8hpp_source.html#l00191">algotradelib::PriceRule::tick_at()</a>, <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>, and <a class="el" href="fill_8hpp_source.html#l00206">algotradelib::backtest::NextBarFillModel::with_sell_tax()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00459">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="runner_8hpp_source.html#l00952">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::book_run_fill()</a>, <a class="el" href="report_8hpp_source.html#l00650">algotradelib::backtest::chain_results()</a>, <a class="el" href="risk_8hpp_source.html#l00796">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01490">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="fill_8hpp_source.html#l00393">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00926">decimal_less()</a>, <a class="el" href="risk_8hpp_source.html#l00337">algotradelib::strategy::RunFees::estimate_commission()</a>, <a class="el" href="risk_8hpp_source.html#l01163">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="cost_8hpp_source.html#l00046">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="market__data_8hpp_source.html#l00280">order_depth()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00619">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="portfolio_8hpp_source.html#l00222">algotradelib::strategy::Portfolio&lt; Broker &gt;::sellable_reading_for()</a>, <a class="el" href="runner_8hpp_source.html#l00879">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::set_run_opening()</a>, <a class="el" href="instrument_8hpp_source.html#l00191">algotradelib::PriceRule::tick_at()</a>, <a class="el" href="trade__flow_8hpp_source.html#l00112">trade_flow_matches()</a>, <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>, and <a class="el" href="fill_8hpp_source.html#l00206">algotradelib::backtest::NextBarFillModel::with_sell_tax()</a>.</p>
 
 </div>
 </div>
@@ -2085,7 +2242,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00783">783</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00459">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00796">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="fill_8hpp_source.html#l00393">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00783">decimal_subtract()</a>, <a class="el" href="risk_8hpp_source.html#l01163">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market_8hpp_source.html#l00373">algotradelib::mock::Market::holdings()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00240">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::normalize_working_orders()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00619">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="runner_8hpp_source.html#l01570">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, <a class="el" href="instrument_8hpp_source.html#l00235">algotradelib::PriceRule::round_to_tick()</a>, <a class="el" href="loop_8hpp_source.html#l00592">algotradelib::runner::ChargedCosts::since()</a>, and <a class="el" href="market__data_8hpp_source.html#l00246">algotradelib::DepthSnapshot::spread()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00459">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00796">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="fill_8hpp_source.html#l00393">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00783">decimal_subtract()</a>, <a class="el" href="risk_8hpp_source.html#l01163">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market_8hpp_source.html#l00373">algotradelib::mock::Market::holdings()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00240">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::normalize_working_orders()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00619">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="runner_8hpp_source.html#l01570">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, <a class="el" href="instrument_8hpp_source.html#l00235">algotradelib::PriceRule::round_to_tick()</a>, <a class="el" href="loop_8hpp_source.html#l00592">algotradelib::runner::ChargedCosts::since()</a>, and <a class="el" href="market__data_8hpp_source.html#l00246">algotradelib::DepthSnapshot::spread()</a>.</p>
 
 </div>
 </div>
@@ -2123,7 +2280,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00983">983</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00195">algotradelib::runner::broker_rate_limited()</a>, <a class="el" href="types_8hpp_source.html#l00983">error_category_is_rate_limit()</a>, and <a class="el" href="session__source_8hpp_source.html#l00036">algotradelib::live::poll_outcome_of()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00195">algotradelib::runner::broker_rate_limited()</a>, <a class="el" href="types_8hpp_source.html#l00983">error_category_is_rate_limit()</a>, and <a class="el" href="session__source_8hpp_source.html#l00038">algotradelib::live::poll_outcome_of()</a>.</p>
 
 </div>
 </div>
@@ -2984,6 +3141,49 @@ template&lt;typename Broker&gt; </div>
 
 </div>
 </div>
+<a id="a8b4250159702f894c4c7541faac08b45" name="a8b4250159702f894c4c7541faac08b45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b4250159702f894c4c7541faac08b45">&#9670;&#160;</a></span>trade_flow_matches()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::trade_flow_matches </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1TradeFlow.html">TradeFlow</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>flow</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>volume</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tests whether a flow's buy, sell and unknown volume sum to a bar's volume. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">flow</td><td>The flow. </td></tr>
+    <tr><td class="paramname">volume</td><td>The bar's volume. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> when the sum is exact and equal. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="trade__flow_8hpp_source.html#l00112">112</a> of file <a class="el" href="trade__flow_8hpp_source.html">trade_flow.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00332">algotradelib::FlowBuckets::flow()</a>, and <a class="el" href="trade__flow_8hpp_source.html#l00112">trade_flow_matches()</a>.</p>
+
+</div>
+</div>
 <a id="a2f3a0ff1cadb951cb32b04bd03402fe6" name="a2f3a0ff1cadb951cb32b04bd03402fe6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2f3a0ff1cadb951cb32b04bd03402fe6">&#9670;&#160;</a></span>value_named()</h2>
 
@@ -3408,6 +3608,32 @@ template&lt;typename List, typename Visit&gt; </div>
 
 </div>
 </div>
+<a id="a5b06ed119443ff7c413110743319e222" name="a5b06ed119443ff7c413110743319e222"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b06ed119443ff7c413110743319e222">&#9670;&#160;</a></span>flow_gap_count</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t algotradelib::flow_gap_count = 10</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>How many <span class="tt"><a class="el" href="#a8b45b57062265d1a82cce790929007f9" title="Why a minute has no flow; NONE when it has one.">FlowGap</a></span> values there are. </p>
+
+<p class="definition">Definition at line <a class="el" href="trade__flow_8hpp_source.html#l00104">104</a> of file <a class="el" href="trade__flow_8hpp_source.html">trade_flow.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a34fcc9016cdec94ede586049ee65d123" name="a34fcc9016cdec94ede586049ee65d123"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a34fcc9016cdec94ede586049ee65d123">&#9670;&#160;</a></span>is_order_stream</h2>
 
@@ -3438,9 +3664,43 @@ template&lt;typename Stream&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00155">155</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00159">159</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="session__source_8hpp_source.html#l00509">algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;::poll()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="session__source_8hpp_source.html#l00536">algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;::poll()</a>.</p>
+
+</div>
+</div>
+<a id="a21cb3a43b8a386c0ebe3206f3094dadb" name="a21cb3a43b8a386c0ebe3206f3094dadb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21cb3a43b8a386c0ebe3206f3094dadb">&#9670;&#160;</a></span>is_trade_stream</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Stream&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::is_trade_stream = order_stream_detail::CarriesTrades&lt;Stream&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt">true</span> for an order stream that also carries trades: it provides <span class="tt"><a class="el" href="classalgotradelib_1_1FlowBuckets.html" title="Sums each lane&#39;s trades into one-minute flow, and answers a minute only when the trades prove it comp...">FlowBuckets</a>&amp; flow()</span> and <span class="tt">set_trades(const std::vector&lt;<a class="el" href="structalgotradelib_1_1InstrumentId.html" title="Identifies an instrument: its country, venue and symbol.">InstrumentId</a>&gt;&amp;)</span>, called once before <span class="tt">start()</span>, whose order numbers the lanes. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Stream</td><td>The type. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00183">183</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
 </div>
 </div>

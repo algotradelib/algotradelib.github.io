@@ -46,11 +46,12 @@ var searchData=
   ['resumed_5f_43',['resumed_',['../structalgotradelib_1_1runner_1_1RunRecoverySummary.html#a7dd13d612973e3962d31cd94baa6bd34',1,'algotradelib::runner::RunRecoverySummary']]],
   ['retry_5fafter_5f_44',['retry_after_',['../structalgotradelib_1_1BrokerError.html#ad48a7cc106f44c13a9b15cf39b8de523',1,'algotradelib::BrokerError']]],
   ['returns_5f_45',['returns_',['../structalgotradelib_1_1backtest_1_1MeasureInput.html#a7baf65e7877c172b2a7c080b300ddb7e',1,'algotradelib::backtest::MeasureInput']]],
-  ['rows_5f_46',['rows_',['../structalgotradelib_1_1strategy_1_1ReconcileInputs.html#a3e64c9a8e6466e51a96de8f66820785c',1,'algotradelib::strategy::ReconcileInputs']]],
-  ['rule_5f_47',['rule_',['../structalgotradelib_1_1backtest_1_1MarketPriceInput.html#aed154f9a4b0975b70dce81638106f513',1,'algotradelib::backtest::MarketPriceInput']]],
-  ['run_5f_48',['run_',['../structalgotradelib_1_1runner_1_1RunRecord.html#a9d05c73885048992722c2bef84244fd9',1,'algotradelib::runner::RunRecord::run_'],['../structalgotradelib_1_1runner_1_1JournalEntry.html#ad921230c6a3f445a7d8c7e5fdb645720',1,'algotradelib::runner::JournalEntry::run_'],['../structalgotradelib_1_1runner_1_1RecoveryReport.html#a6ac90562e6de15d78726e777963b42c0',1,'algotradelib::runner::RecoveryReport::run_']]],
-  ['run_5fbudget_5f_49',['run_budget_',['../structalgotradelib_1_1strategy_1_1RiskLimits.html#a27555be7ad82a4bf8e25f930d0d11161',1,'algotradelib::strategy::RiskLimits']]],
-  ['run_5fcash_5f_50',['run_cash_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#af3232a9cf705b7ae21156ccf2b5d870b',1,'algotradelib::strategy::GuardInputs']]],
-  ['run_5ffees_5f_51',['run_fees_',['../structalgotradelib_1_1strategy_1_1RiskLimits.html#a6fb5a9ca9d6871ca9b4904d6f86701f4',1,'algotradelib::strategy::RiskLimits']]],
-  ['run_5fholding_5f_52',['run_holding_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#ad9010aa7bee4b4805bf58367c8b72be5',1,'algotradelib::strategy::GuardInputs']]]
+  ['ring_5fminutes_46',['ring_minutes',['../classalgotradelib_1_1FlowBuckets.html#ab0085ec617424c009119990ca005d657',1,'algotradelib::FlowBuckets']]],
+  ['rows_5f_47',['rows_',['../structalgotradelib_1_1strategy_1_1ReconcileInputs.html#a3e64c9a8e6466e51a96de8f66820785c',1,'algotradelib::strategy::ReconcileInputs']]],
+  ['rule_5f_48',['rule_',['../structalgotradelib_1_1backtest_1_1MarketPriceInput.html#aed154f9a4b0975b70dce81638106f513',1,'algotradelib::backtest::MarketPriceInput']]],
+  ['run_5f_49',['run_',['../structalgotradelib_1_1runner_1_1RunRecord.html#a9d05c73885048992722c2bef84244fd9',1,'algotradelib::runner::RunRecord::run_'],['../structalgotradelib_1_1runner_1_1JournalEntry.html#ad921230c6a3f445a7d8c7e5fdb645720',1,'algotradelib::runner::JournalEntry::run_'],['../structalgotradelib_1_1runner_1_1RecoveryReport.html#a6ac90562e6de15d78726e777963b42c0',1,'algotradelib::runner::RecoveryReport::run_']]],
+  ['run_5fbudget_5f_50',['run_budget_',['../structalgotradelib_1_1strategy_1_1RiskLimits.html#a27555be7ad82a4bf8e25f930d0d11161',1,'algotradelib::strategy::RiskLimits']]],
+  ['run_5fcash_5f_51',['run_cash_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#af3232a9cf705b7ae21156ccf2b5d870b',1,'algotradelib::strategy::GuardInputs']]],
+  ['run_5ffees_5f_52',['run_fees_',['../structalgotradelib_1_1strategy_1_1RiskLimits.html#a6fb5a9ca9d6871ca9b4904d6f86701f4',1,'algotradelib::strategy::RiskLimits']]],
+  ['run_5fholding_5f_53',['run_holding_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#ad9010aa7bee4b4805bf58367c8b72be5',1,'algotradelib::strategy::GuardInputs']]]
 ];

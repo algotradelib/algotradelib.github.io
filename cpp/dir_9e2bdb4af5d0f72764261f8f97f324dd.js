@@ -11,5 +11,6 @@ var dir_9e2bdb4af5d0f72764261f8f97f324dd =
     [ "instrument.hpp", "instrument_8hpp_source.html", null ],
     [ "market_data.hpp", "market__data_8hpp_source.html", null ],
     [ "order_stream.hpp", "order__stream_8hpp_source.html", null ],
+    [ "trade_flow.hpp", "trade__flow_8hpp_source.html", null ],
     [ "types.hpp", "types_8hpp_source.html", null ]
 ];

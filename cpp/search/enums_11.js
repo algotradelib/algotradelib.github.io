@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['venue_0',['Venue',['../namespacealgotradelib.html#ac78f755f933a0a9a9f38040d8e56828d',1,'algotradelib']]],
-  ['venuekeykind_1',['VenueKeyKind',['../namespacealgotradelib.html#a29a4ebe76d0ef6a8f4041a623e0e6e91',1,'algotradelib']]]
+  ['timeinforce_0',['TimeInForce',['../namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877',1,'algotradelib']]],
+  ['tossorderscope_1',['TossOrderScope',['../namespacealgotradelib_1_1tossinvest.html#a271a7b506d31b984132d8ae3764aa40e',1,'algotradelib::tossinvest']]],
+  ['tradeside_2',['TradeSide',['../namespacealgotradelib.html#a293a281826054d452cf1f17f93fba15e',1,'algotradelib']]]
 ];

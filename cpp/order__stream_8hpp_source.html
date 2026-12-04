@@ -123,136 +123,160 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('order__stream_
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;mutex&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;string&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;type_traits&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib.html">algotradelib</a> {</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span></div>
-<div class="foldopen" id="foldopen00016" data-start="{" data-end="};">
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html">   16</a></span><span class="keyword">class </span><a class="code hl_class" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> {</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">public</span>:</div>
-<div class="foldopen" id="foldopen00019" data-start="{" data-end="}">
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a71c473b417a44d2bb822f87f5b94211f">   19</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a71c473b417a44d2bb822f87f5b94211f">notice</a>() {</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    pending_ = !given_up_;</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  }</div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;./trade_flow.hpp&quot;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;./types.hpp&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;mutex&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;type_traits&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib.html">algotradelib</a> {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html">   20</a></span><span class="keyword">class </span><a class="code hl_class" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="}">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a71c473b417a44d2bb822f87f5b94211f">   23</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a71c473b417a44d2bb822f87f5b94211f">notice</a>() {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    pending_ = !given_up_;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  }</div>
 </div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
-<div class="foldopen" id="foldopen00025" data-start="{" data-end="}">
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#aa9b769a312166cab5fa3544541f32f06">   25</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#aa9b769a312166cab5fa3544541f32f06">resync</a>() {</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a71c473b417a44d2bb822f87f5b94211f">notice</a>();</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  }</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span></div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="}">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#aa9b769a312166cab5fa3544541f32f06">   29</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#aa9b769a312166cab5fa3544541f32f06">resync</a>() {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a71c473b417a44d2bb822f87f5b94211f">notice</a>();</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  }</div>
 </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
-<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#ace226a7793eeaa648ceb99bf5f7fa24b">   33</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#ace226a7793eeaa648ceb99bf5f7fa24b">ready</a>(<span class="keywordtype">bool</span> confirmed) {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    ready_ = confirmed;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  }</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="foldopen" id="foldopen00037" data-start="{" data-end="}">
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#ace226a7793eeaa648ceb99bf5f7fa24b">   37</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#ace226a7793eeaa648ceb99bf5f7fa24b">ready</a>(<span class="keywordtype">bool</span> confirmed) {</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    ready_ = confirmed;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>  }</div>
 </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
-<div class="foldopen" id="foldopen00043" data-start="{" data-end="}">
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a62b27f10e0168c8f89b4fc6b8ef9be7d">   43</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a62b27f10e0168c8f89b4fc6b8ef9be7d">gave_up</a>(std::string <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">reason</a>) {</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    ready_ = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    pending_ = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordflow">if</span> (!given_up_) {</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>      given_up_ = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>      reason_ = std::move(<a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">reason</a>);</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    }</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  }</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a62b27f10e0168c8f89b4fc6b8ef9be7d">   47</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a62b27f10e0168c8f89b4fc6b8ef9be7d">gave_up</a>(std::string <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">reason</a>) {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    ready_ = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    pending_ = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordflow">if</span> (!given_up_) {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>      given_up_ = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>      reason_ = std::move(<a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">reason</a>);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    }</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  }</div>
 </div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
-<div class="foldopen" id="foldopen00057" data-start="{" data-end="}">
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a2c21209886f5f546d8bb2afcf940ab63">   57</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a2c21209886f5f546d8bb2afcf940ab63">pending</a>()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordflow">return</span> pending_;</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  }</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="foldopen" id="foldopen00061" data-start="{" data-end="}">
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a2c21209886f5f546d8bb2afcf940ab63">   61</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a2c21209886f5f546d8bb2afcf940ab63">pending</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordflow">return</span> pending_;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  }</div>
 </div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
-<div class="foldopen" id="foldopen00066" data-start="{" data-end="}">
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a7cbc12bdb59c13da7d4a7fd7b77a4889">   66</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a7cbc12bdb59c13da7d4a7fd7b77a4889">take</a>() {</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> was = pending_;</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    pending_ = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordflow">return</span> was;</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  }</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="foldopen" id="foldopen00070" data-start="{" data-end="}">
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a7cbc12bdb59c13da7d4a7fd7b77a4889">   70</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a7cbc12bdb59c13da7d4a7fd7b77a4889">take</a>() {</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> was = pending_;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    pending_ = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordflow">return</span> was;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  }</div>
 </div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span></div>
-<div class="foldopen" id="foldopen00077" data-start="{" data-end="}">
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#ae3bc5e73f9faf52e6645cdc7358c11b7">   77</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#ae3bc5e73f9faf52e6645cdc7358c11b7">is_ready</a>()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <span class="keywordflow">return</span> ready_;</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  }</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
+<div class="foldopen" id="foldopen00081" data-start="{" data-end="}">
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#ae3bc5e73f9faf52e6645cdc7358c11b7">   81</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#ae3bc5e73f9faf52e6645cdc7358c11b7">is_ready</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keywordflow">return</span> ready_;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  }</div>
 </div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span></div>
-<div class="foldopen" id="foldopen00086" data-start="{" data-end="}">
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a6351fed3fd32bf6f2e0451cb61b9a33d">   86</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a6351fed3fd32bf6f2e0451cb61b9a33d">given_up</a>()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <span class="keywordflow">return</span> given_up_;</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  }</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span></div>
+<div class="foldopen" id="foldopen00090" data-start="{" data-end="}">
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a6351fed3fd32bf6f2e0451cb61b9a33d">   90</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a6351fed3fd32bf6f2e0451cb61b9a33d">given_up</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <span class="keywordflow">return</span> given_up_;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  }</div>
 </div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span></div>
-<div class="foldopen" id="foldopen00095" data-start="{" data-end="}">
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">   95</a></span>  std::string <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">reason</a>()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <span class="keywordflow">return</span> reason_;</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  }</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span></div>
+<div class="foldopen" id="foldopen00099" data-start="{" data-end="}">
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">   99</a></span>  std::string <a class="code hl_function" href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">reason</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    std::lock_guard&lt;std::mutex&gt; lock(mutex_);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keywordflow">return</span> reason_;</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  }</div>
 </div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  <span class="keyword">mutable</span> std::mutex mutex_;</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  <span class="keywordtype">bool</span> pending_{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  <span class="keywordtype">bool</span> ready_{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  <span class="keywordtype">bool</span> given_up_{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  std::string reason_;</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>};</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  <span class="keyword">mutable</span> std::mutex mutex_;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>  <span class="keywordtype">bool</span> pending_{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>  <span class="keywordtype">bool</span> ready_{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>  <span class="keywordtype">bool</span> given_up_{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>  std::string reason_;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>};</div>
 </div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span></div>
-<div class="foldopen" id="foldopen00113" data-start="{" data-end="};">
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1NoStream.html">  113</a></span><span class="keyword">struct </span><a class="code hl_function" href="structalgotradelib_1_1NoStream.html#a08ed042be1f08fec501fad61f2a39c86">NoStream</a> {</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... Args&gt;</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1NoStream.html#a08ed042be1f08fec501fad61f2a39c86">  119</a></span>  <span class="keyword">explicit</span> <a class="code hl_function" href="structalgotradelib_1_1NoStream.html#a08ed042be1f08fec501fad61f2a39c86">NoStream</a>(<span class="keyword">const</span> Args&amp;...) <span class="keyword">noexcept</span> {}</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>};</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span></div>
+<div class="foldopen" id="foldopen00117" data-start="{" data-end="};">
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1NoStream.html">  117</a></span><span class="keyword">struct </span><a class="code hl_function" href="structalgotradelib_1_1NoStream.html#a08ed042be1f08fec501fad61f2a39c86">NoStream</a> {</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span>... Args&gt;</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1NoStream.html#a08ed042be1f08fec501fad61f2a39c86">  123</a></span>  <span class="keyword">explicit</span> <a class="code hl_function" href="structalgotradelib_1_1NoStream.html#a08ed042be1f08fec501fad61f2a39c86">NoStream</a>(<span class="keyword">const</span> Args&amp;...) <span class="keyword">noexcept</span> {}</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>};</div>
 </div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><span class="keyword">namespace </span>order_stream_detail {</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Session, <span class="keyword">typename</span> = <span class="keywordtype">void</span>&gt;</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="keyword">struct </span>Of {</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  <span class="keyword">using </span>type = NoStream;</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>};</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span> </div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Session&gt;</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="keyword">struct </span>Of&lt;Session, std::void_t&lt;typename Session::Traits::OrderStream&gt;&gt; {</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>  <span class="keyword">using </span>type = <span class="keyword">typename</span> Session::Traits::OrderStream;</div>
-<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>};</div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span> </div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>} <span class="comment">// namespace order_stream_detail</span></div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span></div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Session&gt;</div>
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c">  148</a></span><span class="keyword">using </span><a class="code hl_typedef" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c">order_stream_t</a> = <span class="keyword">typename</span> order_stream_detail::Of&lt;Session&gt;::type;</div>
-<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span></div>
-<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Stream&gt;</div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">  155</a></span><span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a> = !std::is_same_v&lt;Stream, NoStream&gt;;</div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span> </div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>} <span class="comment">// namespace algotradelib</span></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html">algotradelib::OrderNoticeInbox</a></div><div class="ttdoc">What a broker&#39;s order stream tells the live loop: only that it should read the account now.</div><div class="ttdef"><b>Definition</b> <a href="#l00016">order_stream.hpp:16</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a2c21209886f5f546d8bb2afcf940ab63"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a2c21209886f5f546d8bb2afcf940ab63">algotradelib::OrderNoticeInbox::pending</a></div><div class="ttdeci">bool pending() const</div><div class="ttdoc">Returns whether a notice arrived since the last take.</div><div class="ttdef"><b>Definition</b> <a href="#l00057">order_stream.hpp:57</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a5a19b7c5245c76aadb1ca5d076c784aa"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">algotradelib::OrderNoticeInbox::reason</a></div><div class="ttdeci">std::string reason() const</div><div class="ttdoc">Returns the first reason given to gave_up.</div><div class="ttdef"><b>Definition</b> <a href="#l00095">order_stream.hpp:95</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a62b27f10e0168c8f89b4fc6b8ef9be7d"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a62b27f10e0168c8f89b4fc6b8ef9be7d">algotradelib::OrderNoticeInbox::gave_up</a></div><div class="ttdeci">void gave_up(std::string reason)</div><div class="ttdoc">Records that the stream stopped for the rest of the run, dropping any pending notice; polling goes on...</div><div class="ttdef"><b>Definition</b> <a href="#l00043">order_stream.hpp:43</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a6351fed3fd32bf6f2e0451cb61b9a33d"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a6351fed3fd32bf6f2e0451cb61b9a33d">algotradelib::OrderNoticeInbox::given_up</a></div><div class="ttdeci">bool given_up() const</div><div class="ttdoc">Returns whether the stream gave up for the run.</div><div class="ttdef"><b>Definition</b> <a href="#l00086">order_stream.hpp:86</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a71c473b417a44d2bb822f87f5b94211f"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a71c473b417a44d2bb822f87f5b94211f">algotradelib::OrderNoticeInbox::notice</a></div><div class="ttdeci">void notice()</div><div class="ttdoc">Records that an order notice arrived; ignored once the stream gave up.</div><div class="ttdef"><b>Definition</b> <a href="#l00019">order_stream.hpp:19</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a7cbc12bdb59c13da7d4a7fd7b77a4889"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a7cbc12bdb59c13da7d4a7fd7b77a4889">algotradelib::OrderNoticeInbox::take</a></div><div class="ttdeci">bool take()</div><div class="ttdoc">Clears the pending notice.</div><div class="ttdef"><b>Definition</b> <a href="#l00066">order_stream.hpp:66</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_aa9b769a312166cab5fa3544541f32f06"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#aa9b769a312166cab5fa3544541f32f06">algotradelib::OrderNoticeInbox::resync</a></div><div class="ttdeci">void resync()</div><div class="ttdoc">Records a subscription restored after a loss; notices may have been missed, so it counts as one.</div><div class="ttdef"><b>Definition</b> <a href="#l00025">order_stream.hpp:25</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_ace226a7793eeaa648ceb99bf5f7fa24b"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#ace226a7793eeaa648ceb99bf5f7fa24b">algotradelib::OrderNoticeInbox::ready</a></div><div class="ttdeci">void ready(bool confirmed)</div><div class="ttdoc">Records whether the subscription is confirmed now.</div><div class="ttdef"><b>Definition</b> <a href="#l00033">order_stream.hpp:33</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_ae3bc5e73f9faf52e6645cdc7358c11b7"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#ae3bc5e73f9faf52e6645cdc7358c11b7">algotradelib::OrderNoticeInbox::is_ready</a></div><div class="ttdeci">bool is_ready() const</div><div class="ttdoc">Returns whether the subscription is confirmed.</div><div class="ttdef"><b>Definition</b> <a href="#l00077">order_stream.hpp:77</a></div></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="keyword">namespace </span>order_stream_detail {</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Session, <span class="keyword">typename</span> = <span class="keywordtype">void</span>&gt;</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="keyword">struct </span>Of {</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>  <span class="keyword">using </span>type = NoStream;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>};</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span> </div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Session&gt;</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span><span class="keyword">struct </span>Of&lt;Session, std::void_t&lt;typename Session::Traits::OrderStream&gt;&gt; {</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>  <span class="keyword">using </span>type = <span class="keyword">typename</span> Session::Traits::OrderStream;</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>};</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span> </div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>} <span class="comment">// namespace order_stream_detail</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span></div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Session&gt;</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c">  152</a></span><span class="keyword">using </span><a class="code hl_typedef" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c">order_stream_t</a> = <span class="keyword">typename</span> order_stream_detail::Of&lt;Session&gt;::type;</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Stream&gt;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">  159</a></span><span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">is_order_stream</a> = !std::is_same_v&lt;Stream, NoStream&gt;;</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span> </div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span><span class="keyword">namespace </span>order_stream_detail {</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span> </div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Stream, <span class="keyword">typename</span> = <span class="keywordtype">void</span>&gt;</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="keyword">struct </span>CarriesTrades : std::false_type {};</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span> </div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Stream&gt;</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><span class="keyword">struct </span>CarriesTrades&lt;</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>  Stream,</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>  std::void_t&lt;</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    decltype(std::declval&lt;Stream&amp;&gt;().flow()),</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    decltype(std::declval&lt;Stream&amp;&gt;().set_trades(std::declval&lt;const std::vector&lt;InstrumentId&gt;&amp;&gt;()))</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  &gt;</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>&gt; : std::is_same&lt;decltype(std::declval&lt;Stream&amp;&gt;().flow()), FlowBuckets&amp;&gt; {};</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span> </div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>} <span class="comment">// namespace order_stream_detail</span></div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Stream&gt;</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb">  183</a></span><span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb">is_trade_stream</a> = order_stream_detail::CarriesTrades&lt;Stream&gt;::value;</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span> </div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>} <span class="comment">// namespace algotradelib</span></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html">algotradelib::OrderNoticeInbox</a></div><div class="ttdoc">What a broker&#39;s order stream tells the live loop: only that it should read the account now.</div><div class="ttdef"><b>Definition</b> <a href="#l00020">order_stream.hpp:20</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a2c21209886f5f546d8bb2afcf940ab63"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a2c21209886f5f546d8bb2afcf940ab63">algotradelib::OrderNoticeInbox::pending</a></div><div class="ttdeci">bool pending() const</div><div class="ttdoc">Returns whether a notice arrived since the last take.</div><div class="ttdef"><b>Definition</b> <a href="#l00061">order_stream.hpp:61</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a5a19b7c5245c76aadb1ca5d076c784aa"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a5a19b7c5245c76aadb1ca5d076c784aa">algotradelib::OrderNoticeInbox::reason</a></div><div class="ttdeci">std::string reason() const</div><div class="ttdoc">Returns the first reason given to gave_up.</div><div class="ttdef"><b>Definition</b> <a href="#l00099">order_stream.hpp:99</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a62b27f10e0168c8f89b4fc6b8ef9be7d"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a62b27f10e0168c8f89b4fc6b8ef9be7d">algotradelib::OrderNoticeInbox::gave_up</a></div><div class="ttdeci">void gave_up(std::string reason)</div><div class="ttdoc">Records that the stream stopped for the rest of the run, dropping any pending notice; polling goes on...</div><div class="ttdef"><b>Definition</b> <a href="#l00047">order_stream.hpp:47</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a6351fed3fd32bf6f2e0451cb61b9a33d"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a6351fed3fd32bf6f2e0451cb61b9a33d">algotradelib::OrderNoticeInbox::given_up</a></div><div class="ttdeci">bool given_up() const</div><div class="ttdoc">Returns whether the stream gave up for the run.</div><div class="ttdef"><b>Definition</b> <a href="#l00090">order_stream.hpp:90</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a71c473b417a44d2bb822f87f5b94211f"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a71c473b417a44d2bb822f87f5b94211f">algotradelib::OrderNoticeInbox::notice</a></div><div class="ttdeci">void notice()</div><div class="ttdoc">Records that an order notice arrived; ignored once the stream gave up.</div><div class="ttdef"><b>Definition</b> <a href="#l00023">order_stream.hpp:23</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_a7cbc12bdb59c13da7d4a7fd7b77a4889"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#a7cbc12bdb59c13da7d4a7fd7b77a4889">algotradelib::OrderNoticeInbox::take</a></div><div class="ttdeci">bool take()</div><div class="ttdoc">Clears the pending notice.</div><div class="ttdef"><b>Definition</b> <a href="#l00070">order_stream.hpp:70</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_aa9b769a312166cab5fa3544541f32f06"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#aa9b769a312166cab5fa3544541f32f06">algotradelib::OrderNoticeInbox::resync</a></div><div class="ttdeci">void resync()</div><div class="ttdoc">Records a subscription restored after a loss; notices may have been missed, so it counts as one.</div><div class="ttdef"><b>Definition</b> <a href="#l00029">order_stream.hpp:29</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_ace226a7793eeaa648ceb99bf5f7fa24b"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#ace226a7793eeaa648ceb99bf5f7fa24b">algotradelib::OrderNoticeInbox::ready</a></div><div class="ttdeci">void ready(bool confirmed)</div><div class="ttdoc">Records whether the subscription is confirmed now.</div><div class="ttdef"><b>Definition</b> <a href="#l00037">order_stream.hpp:37</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1OrderNoticeInbox_html_ae3bc5e73f9faf52e6645cdc7358c11b7"><div class="ttname"><a href="classalgotradelib_1_1OrderNoticeInbox.html#ae3bc5e73f9faf52e6645cdc7358c11b7">algotradelib::OrderNoticeInbox::is_ready</a></div><div class="ttdeci">bool is_ready() const</div><div class="ttdoc">Returns whether the subscription is confirmed.</div><div class="ttdef"><b>Definition</b> <a href="#l00081">order_stream.hpp:81</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html"><div class="ttname"><a href="namespacealgotradelib.html">algotradelib</a></div><div class="ttdoc">The library: broker-neutral types (core), and the modules below.</div><div class="ttdef"><b>Definition</b> <a href="conversion_8hpp_source.html#l00013">conversion.hpp:13</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a34fcc9016cdec94ede586049ee65d123"><div class="ttname"><a href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">algotradelib::is_order_stream</a></div><div class="ttdeci">constexpr bool is_order_stream</div><div class="ttdoc">true for a stream type, false for NoStream.</div><div class="ttdef"><b>Definition</b> <a href="#l00155">order_stream.hpp:155</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a65c6d56b78f9ed1746fbffe0fa7e767c"><div class="ttname"><a href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c">algotradelib::order_stream_t</a></div><div class="ttdeci">typename order_stream_detail::Of&lt; Session &gt;::type order_stream_t</div><div class="ttdoc">The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...</div><div class="ttdef"><b>Definition</b> <a href="#l00148">order_stream.hpp:148</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1NoStream_html_a08ed042be1f08fec501fad61f2a39c86"><div class="ttname"><a href="structalgotradelib_1_1NoStream.html#a08ed042be1f08fec501fad61f2a39c86">algotradelib::NoStream::NoStream</a></div><div class="ttdeci">NoStream(const Args &amp;...) noexcept</div><div class="ttdoc">Constructs nothing.</div><div class="ttdef"><b>Definition</b> <a href="#l00119">order_stream.hpp:119</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a21cb3a43b8a386c0ebe3206f3094dadb"><div class="ttname"><a href="namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb">algotradelib::is_trade_stream</a></div><div class="ttdeci">constexpr bool is_trade_stream</div><div class="ttdoc">true for an order stream that also carries trades: it provides FlowBuckets&amp; flow() and set_trades(con...</div><div class="ttdef"><b>Definition</b> <a href="#l00183">order_stream.hpp:183</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a34fcc9016cdec94ede586049ee65d123"><div class="ttname"><a href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">algotradelib::is_order_stream</a></div><div class="ttdeci">constexpr bool is_order_stream</div><div class="ttdoc">true for a stream type, false for NoStream.</div><div class="ttdef"><b>Definition</b> <a href="#l00159">order_stream.hpp:159</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a65c6d56b78f9ed1746fbffe0fa7e767c"><div class="ttname"><a href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c">algotradelib::order_stream_t</a></div><div class="ttdeci">typename order_stream_detail::Of&lt; Session &gt;::type order_stream_t</div><div class="ttdoc">The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...</div><div class="ttdef"><b>Definition</b> <a href="#l00152">order_stream.hpp:152</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1NoStream_html_a08ed042be1f08fec501fad61f2a39c86"><div class="ttname"><a href="structalgotradelib_1_1NoStream.html#a08ed042be1f08fec501fad61f2a39c86">algotradelib::NoStream::NoStream</a></div><div class="ttdeci">NoStream(const Args &amp;...) noexcept</div><div class="ttdoc">Constructs nothing.</div><div class="ttdef"><b>Definition</b> <a href="#l00123">order_stream.hpp:123</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

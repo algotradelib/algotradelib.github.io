@@ -18,6 +18,7 @@ var searchData=
   ['intrabar_5frelease_5ffill_5f_15',['intrabar_release_fill_',['../structalgotradelib_1_1backtest_1_1FillDecision.html#ab863c3215f67df06c8ec03ab068257c7',1,'algotradelib::backtest::FillDecision']]],
   ['is_5fdemo_5f_16',['is_demo_',['../structalgotradelib_1_1alpaca_1_1AlpacaConfig.html#aee9a21547fc661f4db86776b9960fea8',1,'algotradelib::alpaca::AlpacaConfig::is_demo_'],['../structalgotradelib_1_1kis_1_1KisConfig.html#a18b4f5e769ff62c8075c0a731e372b92',1,'algotradelib::kis::KisConfig::is_demo_'],['../structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a756f219592fd8c0eb339a6bbfff681f9',1,'algotradelib::kiwoom::KiwoomConfig::is_demo_']]],
   ['is_5forder_5fstream_17',['is_order_stream',['../namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123',1,'algotradelib']]],
-  ['isin_5f_18',['isin_',['../structalgotradelib_1_1Instrument.html#a434110677f47803dc16d521270e9397e',1,'algotradelib::Instrument']]],
-  ['iterations_5f_19',['iterations_',['../structalgotradelib_1_1runner_1_1LoopReport.html#a370b82b43d5359a522b8d0df50b0b38b',1,'algotradelib::runner::LoopReport']]]
+  ['is_5ftrade_5fstream_18',['is_trade_stream',['../namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb',1,'algotradelib']]],
+  ['isin_5f_19',['isin_',['../structalgotradelib_1_1Instrument.html#a434110677f47803dc16d521270e9397e',1,'algotradelib::Instrument']]],
+  ['iterations_5f_20',['iterations_',['../structalgotradelib_1_1runner_1_1LoopReport.html#a370b82b43d5359a522b8d0df50b0b38b',1,'algotradelib::runner::LoopReport']]]
 ];

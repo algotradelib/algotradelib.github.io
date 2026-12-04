@@ -160,6 +160,11 @@ var hierarchy =
     [ "algotradelib::runner::Fill", "structalgotradelib_1_1runner_1_1Fill.html", null ],
     [ "algotradelib::strategy::Fill", "structalgotradelib_1_1strategy_1_1Fill.html", null ],
     [ "algotradelib::backtest::FillDecision", "structalgotradelib_1_1backtest_1_1FillDecision.html", null ],
+    [ "algotradelib::FlowBuckets", "classalgotradelib_1_1FlowBuckets.html", null ],
+    [ "algotradelib::live::session_source_detail::FlowSlot&lt; NoStream &gt;", null, [
+      [ "algotradelib::live::SessionSource< Session, Journal, MarketData, Stream >", "classalgotradelib_1_1live_1_1SessionSource.html", null ]
+    ] ],
+    [ "algotradelib::FlowVerdict", "structalgotradelib_1_1FlowVerdict.html", null ],
     [ "algotradelib::backtest::Fold", "structalgotradelib_1_1backtest_1_1Fold.html", null ],
     [ "algotradelib::backtest::FoldLengths", "structalgotradelib_1_1backtest_1_1FoldLengths.html", null ],
     [ "algotradelib::strategy::GuardDecision", "structalgotradelib_1_1strategy_1_1GuardDecision.html", null ],
@@ -366,7 +371,9 @@ var hierarchy =
     [ "algotradelib::tossinvest::TossAuth", "classalgotradelib_1_1tossinvest_1_1TossAuth.html", null ],
     [ "algotradelib::tossinvest::TossBlockingClient", "classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html", null ],
     [ "algotradelib::tossinvest::TossOrderQuery", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html", null ],
+    [ "algotradelib::TradeFlow", "structalgotradelib_1_1TradeFlow.html", null ],
     [ "algotradelib::TradePrint", "structalgotradelib_1_1TradePrint.html", null ],
+    [ "algotradelib::TradeRow", "structalgotradelib_1_1TradeRow.html", null ],
     [ "algotradelib::strategy::TradeTolerance", "structalgotradelib_1_1strategy_1_1TradeTolerance.html", null ],
     [ "algotradelib::TradingCalendar", "structalgotradelib_1_1TradingCalendar.html", null ],
     [ "algotradelib::TradingDay", "structalgotradelib_1_1TradingDay.html", null ],

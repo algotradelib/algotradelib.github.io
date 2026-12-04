@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['haltreason_0',['HaltReason',['../namespacealgotradelib_1_1strategy.html#aff76e0ec02bd1189fad25036355a2752',1,'algotradelib::strategy']]]
+  ['guardreason_0',['GuardReason',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bad',1,'algotradelib::strategy']]]
 ];

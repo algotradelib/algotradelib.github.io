@@ -145,6 +145,8 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:af03bc137e005425b14046a6ac32b705b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The bar.  <br /></td></tr>
 <tr class="memitem:aa820bb24c14498e7467ccbb11cc9b7f6" id="r_aa820bb24c14498e7467ccbb11cc9b7f6"><td class="memItemLeft">std::chrono::system_clock::time_point&#160;</td><td class="memItemRight"><a class="el" href="#aa820bb24c14498e7467ccbb11cc9b7f6">period_end_</a> {}</td></tr>
 <tr class="memdesc:aa820bb24c14498e7467ccbb11cc9b7f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">When the bar's period ended: the earliest moment the bar could be known.  <br /></td></tr>
+<tr class="memitem:a2fd0e4b0ab9ac36aea86c256e175ebae" id="r_a2fd0e4b0ab9ac36aea86c256e175ebae"><td class="memItemLeft">std::optional&lt; <a class="el" href="structalgotradelib_1_1TradeFlow.html">TradeFlow</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2fd0e4b0ab9ac36aea86c256e175ebae">flow_</a> {}</td></tr>
+<tr class="memdesc:a2fd0e4b0ab9ac36aea86c256e175ebae"><td class="mdescLeft">&#160;</td><td class="mdescRight">The minute's volume by side, from a broker's trade stream; empty unless <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> reads one and the trades proved this one-minute bar complete (<span class="tt"><a class="el" href="classalgotradelib_1_1FlowBuckets.html#ad79e6d6ae467bccd0e5540904c080b70" title="Answers a minute&#39;s flow for the REST bar just read and counts the answer; a flow given is taken,...">FlowBuckets::flow</a></span>). Replays leave it empty.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>One bar, delivered to <span class="tt">on_bar</span>. </p>
@@ -168,6 +170,24 @@ Public Attributes</h2></td></tr>
 <dl class="section note"><dt>Note</dt><dd>Live, <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> holds back a daily or minute bar whose period has not ended, such as the broker's row for the current session. Weekly, monthly and yearly bars stamped at their open are delivered as read and may still be forming. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00411">411</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a2fd0e4b0ab9ac36aea86c256e175ebae" name="a2fd0e4b0ab9ac36aea86c256e175ebae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fd0e4b0ab9ac36aea86c256e175ebae">&#9670;&#160;</a></span>flow_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;<a class="el" href="structalgotradelib_1_1TradeFlow.html">TradeFlow</a>&gt; <a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a2fd0e4b0ab9ac36aea86c256e175ebae">algotradelib::strategy::BarEvent::flow_</a> {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The minute's volume by side, from a broker's trade stream; empty unless <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> reads one and the trades proved this one-minute bar complete (<span class="tt"><a class="el" href="classalgotradelib_1_1FlowBuckets.html#ad79e6d6ae467bccd0e5540904c080b70" title="Answers a minute&#39;s flow for the REST bar just read and counts the answer; a flow given is taken,...">FlowBuckets::flow</a></span>). Replays leave it empty. </p>
+
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00418">418</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
 </div>
 </div>

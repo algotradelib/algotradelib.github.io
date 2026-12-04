@@ -406,452 +406,453 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('event_8hpp_sou
 <div class="line"><a id="l00403" name="l00403"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a7617741f66b40d602cf16d29754d4b8e">  403</a></span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a7617741f66b40d602cf16d29754d4b8e">stamp_</a>{<a class="code hl_enumvalue" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">BarStamp::CLOSE</a>};</div>
 <div class="line"><a id="l00411" name="l00411"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarEvent.html#af03bc137e005425b14046a6ac32b705b">  411</a></span>  <a class="code hl_struct" href="structalgotradelib_1_1Bar.html">Bar</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#af03bc137e005425b14046a6ac32b705b">bar_</a>;</div>
 <div class="line"><a id="l00413" name="l00413"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarEvent.html#aa820bb24c14498e7467ccbb11cc9b7f6">  413</a></span>  std::chrono::system_clock::time_point <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#aa820bb24c14498e7467ccbb11cc9b7f6">period_end_</a>{};</div>
-<div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span>};</div>
+<div class="line"><a id="l00418" name="l00418"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a2fd0e4b0ab9ac36aea86c256e175ebae">  418</a></span>  std::optional&lt;TradeFlow&gt; <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a2fd0e4b0ab9ac36aea86c256e175ebae">flow_</a>{};</div>
+<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>};</div>
 </div>
-<div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span></div>
-<div class="foldopen" id="foldopen00427" data-start="{" data-end="}">
-<div class="line"><a id="l00427" name="l00427"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a">  427</a></span><span class="keyword">inline</span> std::chrono::system_clock::time_point <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a">bar_period_end</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1Bar.html">Bar</a>&amp; bar, <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, <a class="code hl_enumeration" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp) {</div>
-<div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span>  <span class="keywordflow">if</span> (stamp == <a class="code hl_enumvalue" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">BarStamp::CLOSE</a>) {</div>
-<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>    <span class="keywordflow">return</span> bar.timestamp_;</div>
-<div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>  }</div>
-<div class="line"><a id="l00431" name="l00431"></a><span class="lineno">  431</span>  <span class="keywordflow">switch</span> (interval) {</div>
-<div class="line"><a id="l00432" name="l00432"></a><span class="lineno">  432</span>    <span class="keywordflow">case</span> BarInterval::ONE_MINUTE:</div>
-<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::minutes(1);</div>
-<div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a0cf459333080acbf409155b1440745be">BarInterval::FIVE_MINUTES</a>:</div>
-<div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::minutes(5);</div>
-<div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a9a30940ccbf9e813c96bcbd9547ae63e">BarInterval::FIFTEEN_MINUTES</a>:</div>
-<div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::minutes(15);</div>
-<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a87435f46fb04b44a62551b360e799f71">BarInterval::THIRTY_MINUTES</a>:</div>
-<div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::minutes(30);</div>
-<div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4aad5c4a6fa6075f48c570ef94622af14d">BarInterval::ONE_HOUR</a>:</div>
-<div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(1);</div>
-<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span>    <span class="keywordflow">case</span> BarInterval::ONE_DAY:</div>
-<div class="line"><a id="l00443" name="l00443"></a><span class="lineno">  443</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(24);</div>
-<div class="line"><a id="l00444" name="l00444"></a><span class="lineno">  444</span>    <span class="keywordflow">case</span> BarInterval::ONE_WEEK:</div>
-<div class="line"><a id="l00445" name="l00445"></a><span class="lineno">  445</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(24 * 7);</div>
-<div class="line"><a id="l00446" name="l00446"></a><span class="lineno">  446</span>    <span class="keywordflow">case</span> BarInterval::ONE_MONTH:</div>
-<div class="line"><a id="l00447" name="l00447"></a><span class="lineno">  447</span>      <span class="comment">// Nominal: a month has no fixed length. Documented on the function.</span></div>
-<div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(24 * 31);</div>
-<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>    <span class="keywordflow">case</span> BarInterval::ONE_YEAR:</div>
-<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(24 * 366);</div>
-<div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span>  }</div>
-<div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span>  <span class="keywordflow">return</span> bar.timestamp_;</div>
-<div class="line"><a id="l00453" name="l00453"></a><span class="lineno">  453</span>}</div>
+<div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span></div>
+<div class="foldopen" id="foldopen00432" data-start="{" data-end="}">
+<div class="line"><a id="l00432" name="l00432"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a">  432</a></span><span class="keyword">inline</span> std::chrono::system_clock::time_point <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a">bar_period_end</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1Bar.html">Bar</a>&amp; bar, <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, <a class="code hl_enumeration" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp) {</div>
+<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span>  <span class="keywordflow">if</span> (stamp == <a class="code hl_enumvalue" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">BarStamp::CLOSE</a>) {</div>
+<div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>    <span class="keywordflow">return</span> bar.timestamp_;</div>
+<div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>  }</div>
+<div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>  <span class="keywordflow">switch</span> (interval) {</div>
+<div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>    <span class="keywordflow">case</span> BarInterval::ONE_MINUTE:</div>
+<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::minutes(1);</div>
+<div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a0cf459333080acbf409155b1440745be">BarInterval::FIVE_MINUTES</a>:</div>
+<div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::minutes(5);</div>
+<div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a9a30940ccbf9e813c96bcbd9547ae63e">BarInterval::FIFTEEN_MINUTES</a>:</div>
+<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::minutes(15);</div>
+<div class="line"><a id="l00443" name="l00443"></a><span class="lineno">  443</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a87435f46fb04b44a62551b360e799f71">BarInterval::THIRTY_MINUTES</a>:</div>
+<div class="line"><a id="l00444" name="l00444"></a><span class="lineno">  444</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::minutes(30);</div>
+<div class="line"><a id="l00445" name="l00445"></a><span class="lineno">  445</span>    <span class="keywordflow">case</span> <a class="code hl_enumvalue" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4aad5c4a6fa6075f48c570ef94622af14d">BarInterval::ONE_HOUR</a>:</div>
+<div class="line"><a id="l00446" name="l00446"></a><span class="lineno">  446</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(1);</div>
+<div class="line"><a id="l00447" name="l00447"></a><span class="lineno">  447</span>    <span class="keywordflow">case</span> BarInterval::ONE_DAY:</div>
+<div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(24);</div>
+<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>    <span class="keywordflow">case</span> BarInterval::ONE_WEEK:</div>
+<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(24 * 7);</div>
+<div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span>    <span class="keywordflow">case</span> BarInterval::ONE_MONTH:</div>
+<div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span>      <span class="comment">// Nominal: a month has no fixed length. Documented on the function.</span></div>
+<div class="line"><a id="l00453" name="l00453"></a><span class="lineno">  453</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(24 * 31);</div>
+<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>    <span class="keywordflow">case</span> BarInterval::ONE_YEAR:</div>
+<div class="line"><a id="l00455" name="l00455"></a><span class="lineno">  455</span>      <span class="keywordflow">return</span> bar.timestamp_ + std::chrono::hours(24 * 366);</div>
+<div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>  }</div>
+<div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span>  <span class="keywordflow">return</span> bar.timestamp_;</div>
+<div class="line"><a id="l00458" name="l00458"></a><span class="lineno">  458</span>}</div>
 </div>
-<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span></div>
-<div class="foldopen" id="foldopen00464" data-start="{" data-end="}">
-<div class="line"><a id="l00464" name="l00464"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">  464</a></span><span class="keyword">inline</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a> <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">make_bar_event</a>(<a class="code hl_struct" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> instrument, <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, <a class="code hl_enumeration" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp, <a class="code hl_struct" href="structalgotradelib_1_1Bar.html">Bar</a> bar) {</div>
-<div class="line"><a id="l00465" name="l00465"></a><span class="lineno">  465</span>  <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a> event;</div>
-<div class="line"><a id="l00466" name="l00466"></a><span class="lineno">  466</span>  <span class="keyword">event</span>.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#ad53ca5c9a6fee8f2a170f11df4a03435">instrument_</a> = std::move(instrument);</div>
-<div class="line"><a id="l00467" name="l00467"></a><span class="lineno">  467</span>  <span class="keyword">event</span>.interval_ = interval;</div>
-<div class="line"><a id="l00468" name="l00468"></a><span class="lineno">  468</span>  <span class="keyword">event</span>.stamp_ = stamp;</div>
-<div class="line"><a id="l00469" name="l00469"></a><span class="lineno">  469</span>  <span class="keyword">event</span>.period_end_ = <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a">bar_period_end</a>(bar, interval, stamp);</div>
-<div class="line"><a id="l00470" name="l00470"></a><span class="lineno">  470</span>  <span class="keyword">event</span>.bar_ = std::move(bar);</div>
-<div class="line"><a id="l00471" name="l00471"></a><span class="lineno">  471</span>  <span class="keywordflow">return</span> event;</div>
-<div class="line"><a id="l00472" name="l00472"></a><span class="lineno">  472</span>}</div>
+<div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span></div>
+<div class="foldopen" id="foldopen00469" data-start="{" data-end="}">
+<div class="line"><a id="l00469" name="l00469"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">  469</a></span><span class="keyword">inline</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a> <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">make_bar_event</a>(<a class="code hl_struct" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> instrument, <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, <a class="code hl_enumeration" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp, <a class="code hl_struct" href="structalgotradelib_1_1Bar.html">Bar</a> bar) {</div>
+<div class="line"><a id="l00470" name="l00470"></a><span class="lineno">  470</span>  <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a> event;</div>
+<div class="line"><a id="l00471" name="l00471"></a><span class="lineno">  471</span>  <span class="keyword">event</span>.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#ad53ca5c9a6fee8f2a170f11df4a03435">instrument_</a> = std::move(instrument);</div>
+<div class="line"><a id="l00472" name="l00472"></a><span class="lineno">  472</span>  <span class="keyword">event</span>.interval_ = interval;</div>
+<div class="line"><a id="l00473" name="l00473"></a><span class="lineno">  473</span>  <span class="keyword">event</span>.stamp_ = stamp;</div>
+<div class="line"><a id="l00474" name="l00474"></a><span class="lineno">  474</span>  <span class="keyword">event</span>.period_end_ = <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a">bar_period_end</a>(bar, interval, stamp);</div>
+<div class="line"><a id="l00475" name="l00475"></a><span class="lineno">  475</span>  <span class="keyword">event</span>.bar_ = std::move(bar);</div>
+<div class="line"><a id="l00476" name="l00476"></a><span class="lineno">  476</span>  <span class="keywordflow">return</span> event;</div>
+<div class="line"><a id="l00477" name="l00477"></a><span class="lineno">  477</span>}</div>
 </div>
-<div class="line"><a id="l00473" name="l00473"></a><span class="lineno">  473</span></div>
-<div class="foldopen" id="foldopen00485" data-start="{" data-end="}">
-<div class="line"><a id="l00485" name="l00485"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb">  485</a></span><span class="keyword">inline</span> std::optional&lt;std::chrono::system_clock::time_point&gt; <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb">bar_period_start</a>(</div>
-<div class="line"><a id="l00486" name="l00486"></a><span class="lineno">  486</span>  <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>&amp; event, <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a>&amp; session</div>
-<div class="line"><a id="l00487" name="l00487"></a><span class="lineno">  487</span>) {</div>
-<div class="line"><a id="l00488" name="l00488"></a><span class="lineno">  488</span>  <span class="keywordflow">if</span> (event.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a7617741f66b40d602cf16d29754d4b8e">stamp_</a> == <a class="code hl_enumvalue" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bdaa38bd5138bf35514df41a1795ebbf5c3">BarStamp::OPEN</a>) {</div>
-<div class="line"><a id="l00489" name="l00489"></a><span class="lineno">  489</span>    <span class="keywordflow">return</span> <span class="keyword">event</span>.bar_.timestamp_;</div>
-<div class="line"><a id="l00490" name="l00490"></a><span class="lineno">  490</span>  }</div>
-<div class="line"><a id="l00491" name="l00491"></a><span class="lineno">  491</span>  <span class="keywordflow">if</span> (<span class="keyword">const</span> <span class="keyword">auto</span> duration = <a class="code hl_function" href="namespacealgotradelib.html#a17f3163b5d9df8ecc71ea5f3c2ce7d77">bar_interval_length</a>(event.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#afa2d0aab90ed0ee068ebfda0c4023f2d">interval_</a>)) {</div>
-<div class="line"><a id="l00492" name="l00492"></a><span class="lineno">  492</span>    <span class="keywordflow">return</span> <span class="keyword">event</span>.period_end_ - *duration;</div>
-<div class="line"><a id="l00493" name="l00493"></a><span class="lineno">  493</span>  }</div>
-<div class="line"><a id="l00494" name="l00494"></a><span class="lineno">  494</span>  <span class="keywordflow">if</span> (event.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#afa2d0aab90ed0ee068ebfda0c4023f2d">interval_</a> == BarInterval::ONE_DAY) {</div>
-<div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>    <span class="keywordflow">return</span> session.<a class="code hl_function" href="structalgotradelib_1_1strategy_1_1SessionWindow.html#a98cda3c409d2e5373161d5baf30d17c5">opens_at</a>(event.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#aa820bb24c14498e7467ccbb11cc9b7f6">period_end_</a>);</div>
-<div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span>  }</div>
-<div class="line"><a id="l00497" name="l00497"></a><span class="lineno">  497</span>  <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l00498" name="l00498"></a><span class="lineno">  498</span>}</div>
+<div class="line"><a id="l00478" name="l00478"></a><span class="lineno">  478</span></div>
+<div class="foldopen" id="foldopen00490" data-start="{" data-end="}">
+<div class="line"><a id="l00490" name="l00490"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb">  490</a></span><span class="keyword">inline</span> std::optional&lt;std::chrono::system_clock::time_point&gt; <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb">bar_period_start</a>(</div>
+<div class="line"><a id="l00491" name="l00491"></a><span class="lineno">  491</span>  <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>&amp; event, <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a>&amp; session</div>
+<div class="line"><a id="l00492" name="l00492"></a><span class="lineno">  492</span>) {</div>
+<div class="line"><a id="l00493" name="l00493"></a><span class="lineno">  493</span>  <span class="keywordflow">if</span> (event.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a7617741f66b40d602cf16d29754d4b8e">stamp_</a> == <a class="code hl_enumvalue" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bdaa38bd5138bf35514df41a1795ebbf5c3">BarStamp::OPEN</a>) {</div>
+<div class="line"><a id="l00494" name="l00494"></a><span class="lineno">  494</span>    <span class="keywordflow">return</span> <span class="keyword">event</span>.bar_.timestamp_;</div>
+<div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>  }</div>
+<div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span>  <span class="keywordflow">if</span> (<span class="keyword">const</span> <span class="keyword">auto</span> duration = <a class="code hl_function" href="namespacealgotradelib.html#a17f3163b5d9df8ecc71ea5f3c2ce7d77">bar_interval_length</a>(event.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#afa2d0aab90ed0ee068ebfda0c4023f2d">interval_</a>)) {</div>
+<div class="line"><a id="l00497" name="l00497"></a><span class="lineno">  497</span>    <span class="keywordflow">return</span> <span class="keyword">event</span>.period_end_ - *duration;</div>
+<div class="line"><a id="l00498" name="l00498"></a><span class="lineno">  498</span>  }</div>
+<div class="line"><a id="l00499" name="l00499"></a><span class="lineno">  499</span>  <span class="keywordflow">if</span> (event.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#afa2d0aab90ed0ee068ebfda0c4023f2d">interval_</a> == BarInterval::ONE_DAY) {</div>
+<div class="line"><a id="l00500" name="l00500"></a><span class="lineno">  500</span>    <span class="keywordflow">return</span> session.<a class="code hl_function" href="structalgotradelib_1_1strategy_1_1SessionWindow.html#a98cda3c409d2e5373161d5baf30d17c5">opens_at</a>(event.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarEvent.html#aa820bb24c14498e7467ccbb11cc9b7f6">period_end_</a>);</div>
+<div class="line"><a id="l00501" name="l00501"></a><span class="lineno">  501</span>  }</div>
+<div class="line"><a id="l00502" name="l00502"></a><span class="lineno">  502</span>  <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l00503" name="l00503"></a><span class="lineno">  503</span>}</div>
 </div>
-<div class="line"><a id="l00499" name="l00499"></a><span class="lineno">  499</span></div>
-<div class="foldopen" id="foldopen00501" data-start="{" data-end="};">
-<div class="line"><a id="l00501" name="l00501"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1SessionEdge.html">  501</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionEdge.html">SessionEdge</a> {</div>
-<div class="line"><a id="l00506" name="l00506"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#a580164bcbe801f851424702212c19f44">  506</a></span>  <span class="keywordtype">bool</span> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#a580164bcbe801f851424702212c19f44">opens_</a>{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00511" name="l00511"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#ac292c3deeafb764ee6bc29bea1b831be">  511</a></span>  <span class="keywordtype">bool</span> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#ac292c3deeafb764ee6bc29bea1b831be">closes_</a>{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00513" name="l00513"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">  513</a></span>  <span class="keywordtype">bool</span> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">point_</a>{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00514" name="l00514"></a><span class="lineno">  514</span>};</div>
+<div class="line"><a id="l00504" name="l00504"></a><span class="lineno">  504</span></div>
+<div class="foldopen" id="foldopen00506" data-start="{" data-end="};">
+<div class="line"><a id="l00506" name="l00506"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1SessionEdge.html">  506</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionEdge.html">SessionEdge</a> {</div>
+<div class="line"><a id="l00511" name="l00511"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#a580164bcbe801f851424702212c19f44">  511</a></span>  <span class="keywordtype">bool</span> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#a580164bcbe801f851424702212c19f44">opens_</a>{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00516" name="l00516"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#ac292c3deeafb764ee6bc29bea1b831be">  516</a></span>  <span class="keywordtype">bool</span> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#ac292c3deeafb764ee6bc29bea1b831be">closes_</a>{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00518" name="l00518"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">  518</a></span>  <span class="keywordtype">bool</span> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">point_</a>{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00519" name="l00519"></a><span class="lineno">  519</span>};</div>
 </div>
-<div class="line"><a id="l00515" name="l00515"></a><span class="lineno">  515</span></div>
-<div class="foldopen" id="foldopen00534" data-start="{" data-end="};">
-<div class="line"><a id="l00534" name="l00534"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html">  534</a></span><span class="keyword">class </span><a class="code hl_class" href="classalgotradelib_1_1strategy_1_1SessionEdges.html">SessionEdges</a> {</div>
-<div class="line"><a id="l00535" name="l00535"></a><span class="lineno">  535</span><span class="keyword">public</span>:</div>
-<div class="foldopen" id="foldopen00542" data-start="{" data-end="}">
-<div class="line"><a id="l00542" name="l00542"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a287f82e9267ecf59c4bd5883995a0727">  542</a></span>  <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionEdge.html">SessionEdge</a> <a class="code hl_function" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a287f82e9267ecf59c4bd5883995a0727">next</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>&amp; event, <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a>&amp; session) {</div>
-<div class="line"><a id="l00543" name="l00543"></a><span class="lineno">  543</span>    <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionEdge.html">SessionEdge</a> edge;</div>
-<div class="line"><a id="l00544" name="l00544"></a><span class="lineno">  544</span>    <span class="keyword">const</span> <span class="keyword">auto</span> end = <span class="keyword">event</span>.period_end_;</div>
-<div class="line"><a id="l00545" name="l00545"></a><span class="lineno">  545</span>    <span class="keyword">const</span> <span class="keyword">auto</span> start = <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb">bar_period_start</a>(event, session).value_or(end);</div>
-<div class="line"><a id="l00546" name="l00546"></a><span class="lineno">  546</span>    <span class="keyword">const</span> <span class="keyword">auto</span> date = session.<a class="code hl_function" href="structalgotradelib_1_1strategy_1_1SessionWindow.html#abc194e6bc9f52c7396d325326a2022c9">local_date</a>(start);</div>
-<div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>    <span class="keyword">const</span> <span class="keyword">auto</span> open = session.<a class="code hl_function" href="structalgotradelib_1_1strategy_1_1SessionWindow.html#a98cda3c409d2e5373161d5baf30d17c5">opens_at</a>(start);</div>
-<div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>    <span class="keyword">const</span> <span class="keyword">auto</span> close = session.<a class="code hl_function" href="structalgotradelib_1_1strategy_1_1SessionWindow.html#ad9e36e53ce3c471e0b67ae4fab3b118c">closes_at</a>(start);</div>
-<div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>    edge.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">point_</a> = start == end;</div>
-<div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> reaches = start &lt; close &amp;&amp; (open &lt; end || (edge.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">point_</a> &amp;&amp; end == open));</div>
-<div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> holds_close = start &lt;= close &amp;&amp; close &lt;= end;</div>
-<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>    <span class="keywordflow">if</span> (!reaches &amp;&amp; !holds_close) {</div>
-<div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>      <span class="comment">// Before the open or after the close: pre-market or after-hours data, which still enters a strategy&#39;s series.</span></div>
-<div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>      ++outside_count_;</div>
-<div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>    }</div>
-<div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>    <span class="keywordflow">if</span> (reaches &amp;&amp; !(opened_ &amp;&amp; *opened_ == date)) {</div>
-<div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>      edge.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#a580164bcbe801f851424702212c19f44">opens_</a> = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>      opened_ = date;</div>
-<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>      ++opened_count_;</div>
+<div class="line"><a id="l00520" name="l00520"></a><span class="lineno">  520</span></div>
+<div class="foldopen" id="foldopen00539" data-start="{" data-end="};">
+<div class="line"><a id="l00539" name="l00539"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html">  539</a></span><span class="keyword">class </span><a class="code hl_class" href="classalgotradelib_1_1strategy_1_1SessionEdges.html">SessionEdges</a> {</div>
+<div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span><span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00547" data-start="{" data-end="}">
+<div class="line"><a id="l00547" name="l00547"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a287f82e9267ecf59c4bd5883995a0727">  547</a></span>  <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionEdge.html">SessionEdge</a> <a class="code hl_function" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a287f82e9267ecf59c4bd5883995a0727">next</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>&amp; event, <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a>&amp; session) {</div>
+<div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>    <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1SessionEdge.html">SessionEdge</a> edge;</div>
+<div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>    <span class="keyword">const</span> <span class="keyword">auto</span> end = <span class="keyword">event</span>.period_end_;</div>
+<div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>    <span class="keyword">const</span> <span class="keyword">auto</span> start = <a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb">bar_period_start</a>(event, session).value_or(end);</div>
+<div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>    <span class="keyword">const</span> <span class="keyword">auto</span> date = session.<a class="code hl_function" href="structalgotradelib_1_1strategy_1_1SessionWindow.html#abc194e6bc9f52c7396d325326a2022c9">local_date</a>(start);</div>
+<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>    <span class="keyword">const</span> <span class="keyword">auto</span> open = session.<a class="code hl_function" href="structalgotradelib_1_1strategy_1_1SessionWindow.html#a98cda3c409d2e5373161d5baf30d17c5">opens_at</a>(start);</div>
+<div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>    <span class="keyword">const</span> <span class="keyword">auto</span> close = session.<a class="code hl_function" href="structalgotradelib_1_1strategy_1_1SessionWindow.html#ad9e36e53ce3c471e0b67ae4fab3b118c">closes_at</a>(start);</div>
+<div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>    edge.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">point_</a> = start == end;</div>
+<div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> reaches = start &lt; close &amp;&amp; (open &lt; end || (edge.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">point_</a> &amp;&amp; end == open));</div>
+<div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> holds_close = start &lt;= close &amp;&amp; close &lt;= end;</div>
+<div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>    <span class="keywordflow">if</span> (!reaches &amp;&amp; !holds_close) {</div>
+<div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>      <span class="comment">// Before the open or after the close: pre-market or after-hours data, which still enters a strategy&#39;s series.</span></div>
+<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>      ++outside_count_;</div>
 <div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    }</div>
-<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>    <span class="keywordflow">if</span> (holds_close &amp;&amp; !(closed_ &amp;&amp; *closed_ == date)) {</div>
-<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>      edge.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#ac292c3deeafb764ee6bc29bea1b831be">closes_</a> = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>      closed_ = date;</div>
-<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>      ++closed_count_;</div>
+<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>    <span class="keywordflow">if</span> (reaches &amp;&amp; !(opened_ &amp;&amp; *opened_ == date)) {</div>
+<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>      edge.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#a580164bcbe801f851424702212c19f44">opens_</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>      opened_ = date;</div>
+<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>      ++opened_count_;</div>
 <div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>    }</div>
-<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>    <span class="keywordflow">return</span> edge;</div>
-<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>  }</div>
+<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>    <span class="keywordflow">if</span> (holds_close &amp;&amp; !(closed_ &amp;&amp; *closed_ == date)) {</div>
+<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>      edge.<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1SessionEdge.html#ac292c3deeafb764ee6bc29bea1b831be">closes_</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>      closed_ = date;</div>
+<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>      ++closed_count_;</div>
+<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>    }</div>
+<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>    <span class="keywordflow">return</span> edge;</div>
+<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>  }</div>
 </div>
-<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span></div>
-<div class="foldopen" id="foldopen00573" data-start="{" data-end="}">
-<div class="line"><a id="l00573" name="l00573"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a4542e897db23ece5d0d853ee7ba70109">  573</a></span>  std::size_t <a class="code hl_function" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a4542e897db23ece5d0d853ee7ba70109">opened</a>() const noexcept {</div>
-<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>    <span class="keywordflow">return</span> opened_count_;</div>
-<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>  }</div>
+<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span></div>
+<div class="foldopen" id="foldopen00578" data-start="{" data-end="}">
+<div class="line"><a id="l00578" name="l00578"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a4542e897db23ece5d0d853ee7ba70109">  578</a></span>  std::size_t <a class="code hl_function" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a4542e897db23ece5d0d853ee7ba70109">opened</a>() const noexcept {</div>
+<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>    <span class="keywordflow">return</span> opened_count_;</div>
+<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span>  }</div>
 </div>
-<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span></div>
-<div class="foldopen" id="foldopen00581" data-start="{" data-end="}">
-<div class="line"><a id="l00581" name="l00581"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#aebafa15f91a1b853a9cab38c6e495a3f">  581</a></span>  std::size_t <a class="code hl_function" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#aebafa15f91a1b853a9cab38c6e495a3f">closed</a>() const noexcept {</div>
-<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>    <span class="keywordflow">return</span> closed_count_;</div>
-<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>  }</div>
+<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span></div>
+<div class="foldopen" id="foldopen00586" data-start="{" data-end="}">
+<div class="line"><a id="l00586" name="l00586"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#aebafa15f91a1b853a9cab38c6e495a3f">  586</a></span>  std::size_t <a class="code hl_function" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#aebafa15f91a1b853a9cab38c6e495a3f">closed</a>() const noexcept {</div>
+<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>    <span class="keywordflow">return</span> closed_count_;</div>
+<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>  }</div>
 </div>
-<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span></div>
-<div class="foldopen" id="foldopen00589" data-start="{" data-end="}">
-<div class="line"><a id="l00589" name="l00589"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a7a125e7628d04d19aad67e3f79088962">  589</a></span>  std::size_t <a class="code hl_function" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a7a125e7628d04d19aad67e3f79088962">outside</a>() const noexcept {</div>
-<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>    <span class="keywordflow">return</span> outside_count_;</div>
-<div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span>  }</div>
+<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span></div>
+<div class="foldopen" id="foldopen00594" data-start="{" data-end="}">
+<div class="line"><a id="l00594" name="l00594"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a7a125e7628d04d19aad67e3f79088962">  594</a></span>  std::size_t <a class="code hl_function" href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a7a125e7628d04d19aad67e3f79088962">outside</a>() const noexcept {</div>
+<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>    <span class="keywordflow">return</span> outside_count_;</div>
+<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>  }</div>
 </div>
-<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span> </div>
-<div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>  std::optional&lt;Date&gt; opened_;</div>
-<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>  std::optional&lt;Date&gt; closed_;</div>
-<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>  std::size_t opened_count_{0};</div>
-<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span>  std::size_t closed_count_{0};</div>
-<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>  std::size_t outside_count_{0};</div>
-<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>};</div>
+<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span> </div>
+<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>  std::optional&lt;Date&gt; opened_;</div>
+<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span>  std::optional&lt;Date&gt; closed_;</div>
+<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>  std::size_t opened_count_{0};</div>
+<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span>  std::size_t closed_count_{0};</div>
+<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>  std::size_t outside_count_{0};</div>
+<div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>};</div>
 </div>
-<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span> </div>
-<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarSlice.html">BarSlice</a>;</div>
-<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span></div>
-<div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span><span class="keyword">namespace </span>slice_detail {</div>
 <div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span> </div>
-<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span><span class="comment">// Where each bar of a delivered slice is, by instrument, and the bars it was built over (their storage and</span></div>
-<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span><span class="comment">// count). Only the period bucket fills it, on the slice it delivers; **a copy or a move of a slice starts with</span></div>
-<div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span><span class="comment">// none**, so the only slice that can use it is the one the library built and hands on only as a const reference</span></div>
-<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span><span class="comment">// (to a handler, and from `live::SessionSource` to a runner), whose bars nobody changes. A copy, a move, or a slice</span></div>
-<div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span><span class="comment">// built by its holder has no table and is scanned.</span></div>
-<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span><span class="keyword">class </span>SliceIndex {</div>
-<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>  SliceIndex() = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span>  SliceIndex(<span class="keyword">const</span> SliceIndex&amp;) <span class="keyword">noexcept</span> {}</div>
-<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>  SliceIndex(SliceIndex&amp;&amp;) noexcept {}</div>
-<div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span>  SliceIndex&amp; operator=(<span class="keyword">const</span> SliceIndex&amp;) <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>    forget();</div>
-<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
-<div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>  }</div>
-<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>  SliceIndex&amp; operator=(SliceIndex&amp;&amp;) noexcept {</div>
-<div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>    forget();</div>
-<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
-<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span>  }</div>
-<div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span> </div>
-<div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span>  <span class="keyword">friend</span> <span class="keyword">struct </span>strategy::BarSlice;</div>
-<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span>  <span class="keyword">friend</span> <span class="keyword">class </span>Bucket;</div>
-<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span> </div>
-<div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span>  <span class="keywordtype">void</span> forget() noexcept {</div>
-<div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span>    table_.reset();</div>
-<div class="line"><a id="l00631" name="l00631"></a><span class="lineno">  631</span>    built_over_ = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00632" name="l00632"></a><span class="lineno">  632</span>    count_ = 0;</div>
-<div class="line"><a id="l00633" name="l00633"></a><span class="lineno">  633</span>  }</div>
-<div class="line"><a id="l00634" name="l00634"></a><span class="lineno">  634</span> </div>
-<div class="line"><a id="l00635" name="l00635"></a><span class="lineno">  635</span>  id_detail::PositionTable table_;</div>
-<div class="line"><a id="l00636" name="l00636"></a><span class="lineno">  636</span>  <span class="keyword">const</span> <span class="keywordtype">void</span>* built_over_{<span class="keyword">nullptr</span>};</div>
-<div class="line"><a id="l00637" name="l00637"></a><span class="lineno">  637</span>  std::size_t count_{0};</div>
-<div class="line"><a id="l00638" name="l00638"></a><span class="lineno">  638</span>};</div>
+<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarSlice.html">BarSlice</a>;</div>
+<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span></div>
+<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span><span class="keyword">namespace </span>slice_detail {</div>
+<div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span> </div>
+<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span><span class="comment">// Where each bar of a delivered slice is, by instrument, and the bars it was built over (their storage and</span></div>
+<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span><span class="comment">// count). Only the period bucket fills it, on the slice it delivers; **a copy or a move of a slice starts with</span></div>
+<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span><span class="comment">// none**, so the only slice that can use it is the one the library built and hands on only as a const reference</span></div>
+<div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span><span class="comment">// (to a handler, and from `live::SessionSource` to a runner), whose bars nobody changes. A copy, a move, or a slice</span></div>
+<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span><span class="comment">// built by its holder has no table and is scanned.</span></div>
+<div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span><span class="keyword">class </span>SliceIndex {</div>
+<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span>  SliceIndex() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>  SliceIndex(<span class="keyword">const</span> SliceIndex&amp;) <span class="keyword">noexcept</span> {}</div>
+<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>  SliceIndex(SliceIndex&amp;&amp;) noexcept {}</div>
+<div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>  SliceIndex&amp; operator=(<span class="keyword">const</span> SliceIndex&amp;) <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>    forget();</div>
+<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span>  }</div>
+<div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span>  SliceIndex&amp; operator=(SliceIndex&amp;&amp;) noexcept {</div>
+<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span>    forget();</div>
+<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span>  }</div>
+<div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span> </div>
+<div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00631" name="l00631"></a><span class="lineno">  631</span>  <span class="keyword">friend</span> <span class="keyword">struct </span>strategy::BarSlice;</div>
+<div class="line"><a id="l00632" name="l00632"></a><span class="lineno">  632</span>  <span class="keyword">friend</span> <span class="keyword">class </span>Bucket;</div>
+<div class="line"><a id="l00633" name="l00633"></a><span class="lineno">  633</span> </div>
+<div class="line"><a id="l00634" name="l00634"></a><span class="lineno">  634</span>  <span class="keywordtype">void</span> forget() noexcept {</div>
+<div class="line"><a id="l00635" name="l00635"></a><span class="lineno">  635</span>    table_.reset();</div>
+<div class="line"><a id="l00636" name="l00636"></a><span class="lineno">  636</span>    built_over_ = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00637" name="l00637"></a><span class="lineno">  637</span>    count_ = 0;</div>
+<div class="line"><a id="l00638" name="l00638"></a><span class="lineno">  638</span>  }</div>
 <div class="line"><a id="l00639" name="l00639"></a><span class="lineno">  639</span> </div>
-<div class="line"><a id="l00640" name="l00640"></a><span class="lineno">  640</span>} <span class="comment">// namespace slice_detail</span></div>
-<div class="line"><a id="l00642" name="l00642"></a><span class="lineno">  642</span></div>
-<div class="foldopen" id="foldopen00653" data-start="{" data-end="};">
-<div class="line"><a id="l00653" name="l00653"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html">  653</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarSlice.html">BarSlice</a> {</div>
-<div class="line"><a id="l00655" name="l00655"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html#a488487af58dfa58bb304cbb568690018">  655</a></span>  std::chrono::system_clock::time_point <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#a488487af58dfa58bb304cbb568690018">period_end_</a>{};</div>
-<div class="line"><a id="l00657" name="l00657"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html#afa16845f9ec653ffd224d53685d68ffd">  657</a></span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#afa16845f9ec653ffd224d53685d68ffd">interval_</a>{BarInterval::ONE_DAY};</div>
-<div class="line"><a id="l00659" name="l00659"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">  659</a></span>  std::vector&lt;BarEvent&gt; <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>;</div>
-<div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span></div>
-<div class="foldopen" id="foldopen00670" data-start="{" data-end="}">
-<div class="line"><a id="l00670" name="l00670"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html#aed8e11b57e8e17155c6bfa7150eda792">  670</a></span>  <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>* <a class="code hl_function" href="structalgotradelib_1_1strategy_1_1BarSlice.html#aed8e11b57e8e17155c6bfa7150eda792">find</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a>&amp; <span class="keywordtype">id</span>) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00671" name="l00671"></a><span class="lineno">  671</span>    <span class="keywordflow">if</span> (!index_.table_.empty() &amp;&amp; index_.built_over_ == <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>.data() &amp;&amp; index_.count_ == <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>.size()) {</div>
-<div class="line"><a id="l00672" name="l00672"></a><span class="lineno">  672</span>      <span class="keyword">const</span> <span class="keyword">auto</span> at = index_.table_.find(<span class="keywordtype">id</span>, Ids{&amp;<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>});</div>
-<div class="line"><a id="l00673" name="l00673"></a><span class="lineno">  673</span>      <span class="keywordflow">return</span> at ? &amp;<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>[*at] : <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00674" name="l00674"></a><span class="lineno">  674</span>    }</div>
-<div class="line"><a id="l00675" name="l00675"></a><span class="lineno">  675</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; event : <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>) {</div>
-<div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span>      <span class="keywordflow">if</span> (event.instrument_ == <span class="keywordtype">id</span>) {</div>
-<div class="line"><a id="l00677" name="l00677"></a><span class="lineno">  677</span>        <span class="keywordflow">return</span> &amp;event;</div>
-<div class="line"><a id="l00678" name="l00678"></a><span class="lineno">  678</span>      }</div>
+<div class="line"><a id="l00640" name="l00640"></a><span class="lineno">  640</span>  id_detail::PositionTable table_;</div>
+<div class="line"><a id="l00641" name="l00641"></a><span class="lineno">  641</span>  <span class="keyword">const</span> <span class="keywordtype">void</span>* built_over_{<span class="keyword">nullptr</span>};</div>
+<div class="line"><a id="l00642" name="l00642"></a><span class="lineno">  642</span>  std::size_t count_{0};</div>
+<div class="line"><a id="l00643" name="l00643"></a><span class="lineno">  643</span>};</div>
+<div class="line"><a id="l00644" name="l00644"></a><span class="lineno">  644</span> </div>
+<div class="line"><a id="l00645" name="l00645"></a><span class="lineno">  645</span>} <span class="comment">// namespace slice_detail</span></div>
+<div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span></div>
+<div class="foldopen" id="foldopen00658" data-start="{" data-end="};">
+<div class="line"><a id="l00658" name="l00658"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html">  658</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarSlice.html">BarSlice</a> {</div>
+<div class="line"><a id="l00660" name="l00660"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html#a488487af58dfa58bb304cbb568690018">  660</a></span>  std::chrono::system_clock::time_point <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#a488487af58dfa58bb304cbb568690018">period_end_</a>{};</div>
+<div class="line"><a id="l00662" name="l00662"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html#afa16845f9ec653ffd224d53685d68ffd">  662</a></span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#afa16845f9ec653ffd224d53685d68ffd">interval_</a>{BarInterval::ONE_DAY};</div>
+<div class="line"><a id="l00664" name="l00664"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">  664</a></span>  std::vector&lt;BarEvent&gt; <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>;</div>
+<div class="line"><a id="l00665" name="l00665"></a><span class="lineno">  665</span></div>
+<div class="foldopen" id="foldopen00675" data-start="{" data-end="}">
+<div class="line"><a id="l00675" name="l00675"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1BarSlice.html#aed8e11b57e8e17155c6bfa7150eda792">  675</a></span>  <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>* <a class="code hl_function" href="structalgotradelib_1_1strategy_1_1BarSlice.html#aed8e11b57e8e17155c6bfa7150eda792">find</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a>&amp; <span class="keywordtype">id</span>) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span>    <span class="keywordflow">if</span> (!index_.table_.empty() &amp;&amp; index_.built_over_ == <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>.data() &amp;&amp; index_.count_ == <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>.size()) {</div>
+<div class="line"><a id="l00677" name="l00677"></a><span class="lineno">  677</span>      <span class="keyword">const</span> <span class="keyword">auto</span> at = index_.table_.find(<span class="keywordtype">id</span>, Ids{&amp;<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>});</div>
+<div class="line"><a id="l00678" name="l00678"></a><span class="lineno">  678</span>      <span class="keywordflow">return</span> at ? &amp;<a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>[*at] : <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00679" name="l00679"></a><span class="lineno">  679</span>    }</div>
-<div class="line"><a id="l00680" name="l00680"></a><span class="lineno">  680</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00681" name="l00681"></a><span class="lineno">  681</span>  }</div>
+<div class="line"><a id="l00680" name="l00680"></a><span class="lineno">  680</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; event : <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">bars_</a>) {</div>
+<div class="line"><a id="l00681" name="l00681"></a><span class="lineno">  681</span>      <span class="keywordflow">if</span> (event.instrument_ == <span class="keywordtype">id</span>) {</div>
+<div class="line"><a id="l00682" name="l00682"></a><span class="lineno">  682</span>        <span class="keywordflow">return</span> &amp;event;</div>
+<div class="line"><a id="l00683" name="l00683"></a><span class="lineno">  683</span>      }</div>
+<div class="line"><a id="l00684" name="l00684"></a><span class="lineno">  684</span>    }</div>
+<div class="line"><a id="l00685" name="l00685"></a><span class="lineno">  685</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00686" name="l00686"></a><span class="lineno">  686</span>  }</div>
 </div>
-<div class="line"><a id="l00682" name="l00682"></a><span class="lineno">  682</span></div>
-<div class="line"><a id="l00684" name="l00684"></a><span class="lineno">  684</span>  <span class="comment">// The bucket&#39;s table of where each bar is, on the slice it delivers only (`slice_detail::SliceIndex`). The</span></div>
-<div class="line"><a id="l00685" name="l00685"></a><span class="lineno">  685</span>  <span class="comment">// storage and count are checked too, which catches bars reallocated or resized since; it cannot catch bars</span></div>
-<div class="line"><a id="l00686" name="l00686"></a><span class="lineno">  686</span>  <span class="comment">// changed in place, which is why only a slice handed on as const carries the table.</span></div>
-<div class="line"><a id="l00687" name="l00687"></a><span class="lineno">  687</span>  slice_detail::SliceIndex index_;</div>
-<div class="line"><a id="l00688" name="l00688"></a><span class="lineno">  688</span> </div>
-<div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>  <span class="comment">// The instrument at a position of `bars_`, for the table.</span></div>
-<div class="line"><a id="l00690" name="l00690"></a><span class="lineno">  690</span>  <span class="keyword">struct </span>Ids {</div>
-<div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>    <span class="keyword">const</span> std::vector&lt;BarEvent&gt;* bars_;</div>
-<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a>&amp; operator()(std::size_t at) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span>      <span class="keywordflow">return</span> (*bars_)[at].instrument_;</div>
-<div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>    }</div>
-<div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span>  };</div>
-<div class="line"><a id="l00697" name="l00697"></a><span class="lineno">  697</span>};</div>
+<div class="line"><a id="l00687" name="l00687"></a><span class="lineno">  687</span></div>
+<div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>  <span class="comment">// The bucket&#39;s table of where each bar is, on the slice it delivers only (`slice_detail::SliceIndex`). The</span></div>
+<div class="line"><a id="l00690" name="l00690"></a><span class="lineno">  690</span>  <span class="comment">// storage and count are checked too, which catches bars reallocated or resized since; it cannot catch bars</span></div>
+<div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>  <span class="comment">// changed in place, which is why only a slice handed on as const carries the table.</span></div>
+<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>  slice_detail::SliceIndex index_;</div>
+<div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span> </div>
+<div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>  <span class="comment">// The instrument at a position of `bars_`, for the table.</span></div>
+<div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span>  <span class="keyword">struct </span>Ids {</div>
+<div class="line"><a id="l00696" name="l00696"></a><span class="lineno">  696</span>    <span class="keyword">const</span> std::vector&lt;BarEvent&gt;* bars_;</div>
+<div class="line"><a id="l00697" name="l00697"></a><span class="lineno">  697</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a>&amp; operator()(std::size_t at) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00698" name="l00698"></a><span class="lineno">  698</span>      <span class="keywordflow">return</span> (*bars_)[at].instrument_;</div>
+<div class="line"><a id="l00699" name="l00699"></a><span class="lineno">  699</span>    }</div>
+<div class="line"><a id="l00700" name="l00700"></a><span class="lineno">  700</span>  };</div>
+<div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span>};</div>
 </div>
-<div class="line"><a id="l00698" name="l00698"></a><span class="lineno">  698</span></div>
-<div class="line"><a id="l00700" name="l00700"></a><span class="lineno">  700</span><span class="keyword">namespace </span>slice_detail {</div>
-<div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span></div>
-<div class="line"><a id="l00706" name="l00706"></a><span class="lineno">  706</span><span class="keyword">class </span>Bucket {</div>
-<div class="line"><a id="l00707" name="l00707"></a><span class="lineno">  707</span>  <span class="comment">// The id at a position of a slice, for its table.</span></div>
-<div class="line"><a id="l00708" name="l00708"></a><span class="lineno">  708</span>  <span class="keyword">struct </span>SliceIds {</div>
-<div class="line"><a id="l00709" name="l00709"></a><span class="lineno">  709</span>    <span class="keyword">const</span> BarSlice* slice_;</div>
-<div class="line"><a id="l00710" name="l00710"></a><span class="lineno">  710</span>    <span class="keyword">const</span> InstrumentId&amp; operator()(std::size_t at) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>      <span class="keywordflow">return</span> slice_-&gt;bars_[at].instrument_;</div>
-<div class="line"><a id="l00712" name="l00712"></a><span class="lineno">  712</span>    }</div>
-<div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span>  };</div>
-<div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>  <span class="keyword">static</span> SliceIds ids_of(<span class="keyword">const</span> BarSlice&amp; slice) <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00715" name="l00715"></a><span class="lineno">  715</span>    <span class="keywordflow">return</span> SliceIds{&amp;slice};</div>
-<div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span>  }</div>
-<div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span> </div>
-<div class="line"><a id="l00718" name="l00718"></a><span class="lineno">  718</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00719" name="l00719"></a><span class="lineno">  719</span>  Bucket() = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00720" name="l00720"></a><span class="lineno">  720</span>  Bucket(<span class="keyword">const</span> Bucket&amp;) = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00721" name="l00721"></a><span class="lineno">  721</span>  Bucket(Bucket&amp;&amp;) = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00722" name="l00722"></a><span class="lineno">  722</span>  Bucket&amp; operator=(Bucket&amp;&amp;) = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00723" name="l00723"></a><span class="lineno">  723</span></div>
-<div class="line"><a id="l00725" name="l00725"></a><span class="lineno">  725</span>  Bucket&amp; operator=(<span class="keyword">const</span> Bucket&amp; other) {</div>
-<div class="line"><a id="l00726" name="l00726"></a><span class="lineno">  726</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other) {</div>
-<div class="line"><a id="l00727" name="l00727"></a><span class="lineno">  727</span>      Bucket copy(other);</div>
-<div class="line"><a id="l00728" name="l00728"></a><span class="lineno">  728</span>      *<span class="keyword">this</span> = std::move(copy);</div>
-<div class="line"><a id="l00729" name="l00729"></a><span class="lineno">  729</span>    }</div>
-<div class="line"><a id="l00730" name="l00730"></a><span class="lineno">  730</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
-<div class="line"><a id="l00731" name="l00731"></a><span class="lineno">  731</span>  }</div>
-<div class="line"><a id="l00732" name="l00732"></a><span class="lineno">  732</span></div>
-<div class="line"><a id="l00734" name="l00734"></a><span class="lineno">  734</span>  <span class="keywordtype">bool</span> empty() const noexcept {</div>
-<div class="line"><a id="l00735" name="l00735"></a><span class="lineno">  735</span>    <span class="keywordflow">return</span> slices_.empty();</div>
+<div class="line"><a id="l00703" name="l00703"></a><span class="lineno">  703</span></div>
+<div class="line"><a id="l00705" name="l00705"></a><span class="lineno">  705</span><span class="keyword">namespace </span>slice_detail {</div>
+<div class="line"><a id="l00706" name="l00706"></a><span class="lineno">  706</span></div>
+<div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span><span class="keyword">class </span>Bucket {</div>
+<div class="line"><a id="l00712" name="l00712"></a><span class="lineno">  712</span>  <span class="comment">// The id at a position of a slice, for its table.</span></div>
+<div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span>  <span class="keyword">struct </span>SliceIds {</div>
+<div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>    <span class="keyword">const</span> BarSlice* slice_;</div>
+<div class="line"><a id="l00715" name="l00715"></a><span class="lineno">  715</span>    <span class="keyword">const</span> InstrumentId&amp; operator()(std::size_t at) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span>      <span class="keywordflow">return</span> slice_-&gt;bars_[at].instrument_;</div>
+<div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span>    }</div>
+<div class="line"><a id="l00718" name="l00718"></a><span class="lineno">  718</span>  };</div>
+<div class="line"><a id="l00719" name="l00719"></a><span class="lineno">  719</span>  <span class="keyword">static</span> SliceIds ids_of(<span class="keyword">const</span> BarSlice&amp; slice) <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00720" name="l00720"></a><span class="lineno">  720</span>    <span class="keywordflow">return</span> SliceIds{&amp;slice};</div>
+<div class="line"><a id="l00721" name="l00721"></a><span class="lineno">  721</span>  }</div>
+<div class="line"><a id="l00722" name="l00722"></a><span class="lineno">  722</span> </div>
+<div class="line"><a id="l00723" name="l00723"></a><span class="lineno">  723</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00724" name="l00724"></a><span class="lineno">  724</span>  Bucket() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00725" name="l00725"></a><span class="lineno">  725</span>  Bucket(<span class="keyword">const</span> Bucket&amp;) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00726" name="l00726"></a><span class="lineno">  726</span>  Bucket(Bucket&amp;&amp;) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00727" name="l00727"></a><span class="lineno">  727</span>  Bucket&amp; operator=(Bucket&amp;&amp;) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00728" name="l00728"></a><span class="lineno">  728</span></div>
+<div class="line"><a id="l00730" name="l00730"></a><span class="lineno">  730</span>  Bucket&amp; operator=(<span class="keyword">const</span> Bucket&amp; other) {</div>
+<div class="line"><a id="l00731" name="l00731"></a><span class="lineno">  731</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other) {</div>
+<div class="line"><a id="l00732" name="l00732"></a><span class="lineno">  732</span>      Bucket copy(other);</div>
+<div class="line"><a id="l00733" name="l00733"></a><span class="lineno">  733</span>      *<span class="keyword">this</span> = std::move(copy);</div>
+<div class="line"><a id="l00734" name="l00734"></a><span class="lineno">  734</span>    }</div>
+<div class="line"><a id="l00735" name="l00735"></a><span class="lineno">  735</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
 <div class="line"><a id="l00736" name="l00736"></a><span class="lineno">  736</span>  }</div>
 <div class="line"><a id="l00737" name="l00737"></a><span class="lineno">  737</span></div>
-<div class="line"><a id="l00739" name="l00739"></a><span class="lineno">  739</span>  std::chrono::system_clock::time_point period_end() const noexcept {</div>
-<div class="line"><a id="l00740" name="l00740"></a><span class="lineno">  740</span>    <span class="keywordflow">return</span> period_end_;</div>
+<div class="line"><a id="l00739" name="l00739"></a><span class="lineno">  739</span>  <span class="keywordtype">bool</span> empty() const noexcept {</div>
+<div class="line"><a id="l00740" name="l00740"></a><span class="lineno">  740</span>    <span class="keywordflow">return</span> slices_.empty();</div>
 <div class="line"><a id="l00741" name="l00741"></a><span class="lineno">  741</span>  }</div>
 <div class="line"><a id="l00742" name="l00742"></a><span class="lineno">  742</span></div>
-<div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>  <span class="keywordtype">bool</span> holds(<span class="keyword">const</span> BarEvent&amp; event) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; slice : slices_) {</div>
-<div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span>      <span class="keywordflow">if</span> (slice.interval_ == event.interval_) {</div>
-<div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span>        <span class="keywordflow">if</span> (slice.bars_.size() &gt; id_detail::scan_limit) {</div>
-<div class="line"><a id="l00748" name="l00748"></a><span class="lineno">  748</span>          <span class="keywordflow">if</span> (<span class="keyword">const</span> <span class="keyword">auto</span>* entry = wide(event.interval_)) {</div>
-<div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span>            <span class="keywordflow">return</span> entry-&gt;table_.find(event.instrument_, ids_of(slice)).has_value();</div>
-<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>          }</div>
-<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span>        }</div>
-<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>        <span class="keywordflow">return</span> slice.find(event.instrument_) != <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>      }</div>
-<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>    }</div>
-<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>  }</div>
-<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span></div>
-<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>  <span class="keywordtype">void</span> add_checked(<span class="keyword">const</span> BarEvent&amp; event) {</div>
-<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>    <span class="keywordflow">if</span> (slices_.empty()) {</div>
-<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>      period_end_ = <span class="keyword">event</span>.period_end_;</div>
-<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>    }</div>
-<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; slice : slices_) {</div>
-<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>      <span class="keywordflow">if</span> (slice.interval_ == event.interval_) {</div>
-<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>        slice.bars_.push_back(event);</div>
-<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>      }</div>
-<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>    }</div>
-<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>    BarSlice slice;</div>
-<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>    slice.period_end_ = <span class="keyword">event</span>.period_end_;</div>
-<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>    slice.interval_ = <span class="keyword">event</span>.interval_;</div>
-<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>    slice.bars_.push_back(event);</div>
-<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>    slices_.push_back(std::move(slice));</div>
-<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>  }</div>
-<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span></div>
-<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>  <span class="keywordtype">void</span> add(<span class="keyword">const</span> BarEvent&amp; event) {</div>
-<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>    <span class="keywordflow">if</span> (slices_.empty()) {</div>
-<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span>      period_end_ = <span class="keyword">event</span>.period_end_;</div>
-<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span>    }</div>
-<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; slice : slices_) {</div>
-<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span>      <span class="keywordflow">if</span> (slice.interval_ == event.interval_) {</div>
-<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span>        slice.bars_.push_back(event);</div>
-<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>        <span class="comment">// If the table cannot grow, the bar comes out again, so the two never disagree.</span></div>
-<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>        <span class="keywordflow">try</span> {</div>
-<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span>          <span class="keywordflow">if</span> (slice.bars_.size() == id_detail::scan_limit + 1) {</div>
-<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>            widen(slice);</div>
-<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span>          } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (slice.bars_.size() &gt; id_detail::scan_limit) {</div>
-<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>            <span class="keywordflow">if</span> (<span class="keyword">auto</span>* entry = wide(slice.interval_)) {</div>
-<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>              entry-&gt;table_.insert(event.instrument_, slice.bars_.size() - 1, ids_of(slice));</div>
-<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>              entry-&gt;count_ = slice.bars_.size();</div>
-<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span>            }</div>
-<div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>          }</div>
-<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span>        } <span class="keywordflow">catch</span> (...) {</div>
-<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>          slice.bars_.pop_back();</div>
-<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>          <span class="keywordflow">throw</span>;</div>
-<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>        }</div>
-<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>      }</div>
-<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>    }</div>
-<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>    BarSlice slice;</div>
-<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>    slice.period_end_ = <span class="keyword">event</span>.period_end_;</div>
-<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>    slice.interval_ = <span class="keyword">event</span>.interval_;</div>
-<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>    slice.bars_.push_back(event);</div>
-<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>    slices_.push_back(std::move(slice));</div>
-<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>  }</div>
-<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span></div>
-<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>  BarSlice take_first() {</div>
-<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>    <span class="comment">// Moved out first, since a move does not carry the table (`SliceIndex`); the bars keep their storage.</span></div>
-<div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>    BarSlice slice = std::move(slices_.front());</div>
-<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span>    hand_index_to(slice);</div>
-<div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>    slices_.erase(slices_.begin());</div>
-<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span>    <span class="keywordflow">return</span> slice;</div>
-<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>  }</div>
-<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span></div>
-<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>  std::vector&lt;BarSlice&gt; take() {</div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; slice : slices_) {</div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>      hand_index_to(slice);</div>
-<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>    }</div>
-<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span>    std::vector&lt;BarSlice&gt; slices = std::move(slices_);</div>
-<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>    slices_.clear();</div>
-<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>    <span class="keywordflow">return</span> slices;</div>
-<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>  }</div>
-<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span></div>
-<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>  <span class="keywordtype">void</span> clear() noexcept {</div>
-<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>    slices_.clear();</div>
+<div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>  std::chrono::system_clock::time_point period_end() const noexcept {</div>
+<div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span>    <span class="keywordflow">return</span> period_end_;</div>
+<div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span>  }</div>
+<div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span></div>
+<div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span>  <span class="keywordtype">bool</span> holds(<span class="keyword">const</span> BarEvent&amp; event) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; slice : slices_) {</div>
+<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span>      <span class="keywordflow">if</span> (slice.interval_ == event.interval_) {</div>
+<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>        <span class="keywordflow">if</span> (slice.bars_.size() &gt; id_detail::scan_limit) {</div>
+<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>          <span class="keywordflow">if</span> (<span class="keyword">const</span> <span class="keyword">auto</span>* entry = wide(event.interval_)) {</div>
+<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>            <span class="keywordflow">return</span> entry-&gt;table_.find(event.instrument_, ids_of(slice)).has_value();</div>
+<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>          }</div>
+<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>        }</div>
+<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>        <span class="keywordflow">return</span> slice.find(event.instrument_) != <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>      }</div>
+<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>    }</div>
+<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>  }</div>
+<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span></div>
+<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>  <span class="keywordtype">void</span> add_checked(<span class="keyword">const</span> BarEvent&amp; event) {</div>
+<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>    <span class="keywordflow">if</span> (slices_.empty()) {</div>
+<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>      period_end_ = <span class="keyword">event</span>.period_end_;</div>
+<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>    }</div>
+<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; slice : slices_) {</div>
+<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>      <span class="keywordflow">if</span> (slice.interval_ == event.interval_) {</div>
+<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>        slice.bars_.push_back(event);</div>
+<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>      }</div>
+<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>    }</div>
+<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>    BarSlice slice;</div>
+<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>    slice.period_end_ = <span class="keyword">event</span>.period_end_;</div>
+<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>    slice.interval_ = <span class="keyword">event</span>.interval_;</div>
+<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>    slice.bars_.push_back(event);</div>
+<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>    slices_.push_back(std::move(slice));</div>
+<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span>  }</div>
+<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span></div>
+<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span>  <span class="keywordtype">void</span> add(<span class="keyword">const</span> BarEvent&amp; event) {</div>
+<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span>    <span class="keywordflow">if</span> (slices_.empty()) {</div>
+<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>      period_end_ = <span class="keyword">event</span>.period_end_;</div>
+<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>    }</div>
+<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; slice : slices_) {</div>
+<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>      <span class="keywordflow">if</span> (slice.interval_ == event.interval_) {</div>
+<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span>        slice.bars_.push_back(event);</div>
+<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>        <span class="comment">// If the table cannot grow, the bar comes out again, so the two never disagree.</span></div>
+<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>          <span class="keywordflow">if</span> (slice.bars_.size() == id_detail::scan_limit + 1) {</div>
+<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span>            widen(slice);</div>
+<div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>          } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (slice.bars_.size() &gt; id_detail::scan_limit) {</div>
+<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span>            <span class="keywordflow">if</span> (<span class="keyword">auto</span>* entry = wide(slice.interval_)) {</div>
+<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>              entry-&gt;table_.insert(event.instrument_, slice.bars_.size() - 1, ids_of(slice));</div>
+<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>              entry-&gt;count_ = slice.bars_.size();</div>
+<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>            }</div>
+<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>          }</div>
+<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>        } <span class="keywordflow">catch</span> (...) {</div>
+<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>          slice.bars_.pop_back();</div>
+<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>          <span class="keywordflow">throw</span>;</div>
+<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>        }</div>
+<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>      }</div>
+<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>    }</div>
+<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>    BarSlice slice;</div>
+<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>    slice.period_end_ = <span class="keyword">event</span>.period_end_;</div>
+<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span>    slice.interval_ = <span class="keyword">event</span>.interval_;</div>
+<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>    slice.bars_.push_back(event);</div>
+<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>    slices_.push_back(std::move(slice));</div>
+<div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>  }</div>
+<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span></div>
+<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span>  BarSlice take_first() {</div>
+<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>    <span class="comment">// Moved out first, since a move does not carry the table (`SliceIndex`); the bars keep their storage.</span></div>
+<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>    BarSlice slice = std::move(slices_.front());</div>
+<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>    hand_index_to(slice);</div>
+<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>    slices_.erase(slices_.begin());</div>
+<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>    <span class="keywordflow">return</span> slice;</div>
+<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>  }</div>
+<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span></div>
+<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>  std::vector&lt;BarSlice&gt; take() {</div>
+<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; slice : slices_) {</div>
+<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>      hand_index_to(slice);</div>
+<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span>    }</div>
+<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>    std::vector&lt;BarSlice&gt; slices = std::move(slices_);</div>
+<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span>    slices_.clear();</div>
+<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>    <span class="keywordflow">return</span> slices;</div>
 <div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>  }</div>
-<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span> </div>
-<div class="line"><a id="l00837" name="l00837"></a><span class="lineno">  837</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span>  <span class="comment">// An interval&#39;s table, which describes that interval&#39;s slice only while the slice holds more than</span></div>
-<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span>  <span class="comment">// `id_detail::scan_limit` bars: `widen` refills it when a slice passes that size and `add` extends it after,</span></div>
-<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span>  <span class="comment">// and nothing reads it while the slice is narrower. It outlives the slice, so the next wide slice of the</span></div>
-<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span>  <span class="comment">// interval reuses its storage; a bucket that never holds a wide slice has none.</span></div>
-<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span>  <span class="keyword">struct </span>Wide {</div>
-<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span>    <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval_;</div>
-<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span>    id_detail::PositionTable table_;</div>
-<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span>    <span class="comment">// How many of the slice&#39;s bars the table holds: all of them after `add` or `widen`, fewer after</span></div>
-<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span>    <span class="comment">// `add_checked`.</span></div>
-<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span>    std::size_t count_{0};</div>
-<div class="line"><a id="l00848" name="l00848"></a><span class="lineno">  848</span>  };</div>
-<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span> </div>
-<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span>  <span class="keyword">const</span> Wide* wide(BarInterval interval) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; entry : wide_) {</div>
-<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span>      <span class="keywordflow">if</span> (entry.interval_ == interval) {</div>
-<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span>        <span class="keywordflow">return</span> &amp;entry;</div>
-<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>      }</div>
-<div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>    }</div>
-<div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span>  }</div>
-<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span> </div>
-<div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span>  Wide* wide(BarInterval interval) <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; entry : wide_) {</div>
-<div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>      <span class="keywordflow">if</span> (entry.interval_ == interval) {</div>
-<div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span>        <span class="keywordflow">return</span> &amp;entry;</div>
-<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span>      }</div>
-<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>    }</div>
-<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span>  }</div>
-<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span> </div>
-<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>  <span class="comment">// Moves the table of a wide slice into it, with the bars it describes, so `BarSlice::find` can use it after</span></div>
-<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span>  <span class="comment">// the slice is delivered. Moving a slice keeps its bars&#39; storage, so the table stays valid for it; the bucket&#39;s</span></div>
-<div class="line"><a id="l00870" name="l00870"></a><span class="lineno">  870</span>  <span class="comment">// own table is rebuilt (`widen`) when a later period&#39;s slice grows wide again.</span></div>
-<div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span>  <span class="keywordtype">void</span> hand_index_to(BarSlice&amp; slice) <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span>    <span class="keywordflow">if</span> (slice.bars_.size() &lt;= id_detail::scan_limit) {</div>
-<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00874" name="l00874"></a><span class="lineno">  874</span>    }</div>
-<div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span>    <span class="comment">// Built now if `add_checked` left it unbuilt (or behind); a failed allocation only leaves the slice scanned.</span></div>
-<div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span>    <span class="keyword">const</span> <span class="keyword">auto</span>* built = wide(slice.interval_);</div>
-<div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span>    <span class="keywordflow">if</span> (built == <span class="keyword">nullptr</span> || built-&gt;count_ != slice.bars_.size() || built-&gt;table_.empty()) {</div>
-<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>      <span class="keywordflow">try</span> {</div>
-<div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span>        widen(slice);</div>
-<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span>      } <span class="keywordflow">catch</span> (...) {</div>
-<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span>      }</div>
-<div class="line"><a id="l00883" name="l00883"></a><span class="lineno">  883</span>    }</div>
-<div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span>    <span class="keywordflow">if</span> (<span class="keyword">auto</span>* entry = wide(slice.interval_)) {</div>
-<div class="line"><a id="l00885" name="l00885"></a><span class="lineno">  885</span>      slice.index_.table_ = std::move(entry-&gt;table_);</div>
-<div class="line"><a id="l00886" name="l00886"></a><span class="lineno">  886</span>      entry-&gt;table_.reset();</div>
-<div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span>      entry-&gt;count_ = 0;</div>
-<div class="line"><a id="l00888" name="l00888"></a><span class="lineno">  888</span>      slice.index_.built_over_ = slice.bars_.data();</div>
-<div class="line"><a id="l00889" name="l00889"></a><span class="lineno">  889</span>      slice.index_.count_ = slice.bars_.size();</div>
-<div class="line"><a id="l00890" name="l00890"></a><span class="lineno">  890</span>    }</div>
-<div class="line"><a id="l00891" name="l00891"></a><span class="lineno">  891</span>  }</div>
-<div class="line"><a id="l00892" name="l00892"></a><span class="lineno">  892</span> </div>
-<div class="line"><a id="l00893" name="l00893"></a><span class="lineno">  893</span>  <span class="comment">// Refills the interval&#39;s table from its slice, which has just passed `id_detail::scan_limit` bars (or is being</span></div>
-<div class="line"><a id="l00894" name="l00894"></a><span class="lineno">  894</span>  <span class="comment">// delivered). On a failure the table is left empty, and the caller takes the bar back out or scans, so nothing</span></div>
-<div class="line"><a id="l00895" name="l00895"></a><span class="lineno">  895</span>  <span class="comment">// reads it.</span></div>
-<div class="line"><a id="l00896" name="l00896"></a><span class="lineno">  896</span>  <span class="keywordtype">void</span> widen(<span class="keyword">const</span> BarSlice&amp; slice) {</div>
-<div class="line"><a id="l00897" name="l00897"></a><span class="lineno">  897</span>    Wide* entry = wide(slice.interval_);</div>
-<div class="line"><a id="l00898" name="l00898"></a><span class="lineno">  898</span>    <span class="keywordflow">if</span> (entry == <span class="keyword">nullptr</span>) {</div>
-<div class="line"><a id="l00899" name="l00899"></a><span class="lineno">  899</span>      wide_.push_back(Wide{slice.interval_, {}});</div>
-<div class="line"><a id="l00900" name="l00900"></a><span class="lineno">  900</span>      entry = &amp;wide_.back();</div>
-<div class="line"><a id="l00901" name="l00901"></a><span class="lineno">  901</span>    }</div>
-<div class="line"><a id="l00902" name="l00902"></a><span class="lineno">  902</span>    entry-&gt;table_.reset();</div>
-<div class="line"><a id="l00903" name="l00903"></a><span class="lineno">  903</span>    entry-&gt;count_ = 0;</div>
-<div class="line"><a id="l00904" name="l00904"></a><span class="lineno">  904</span>    <span class="keywordflow">try</span> {</div>
-<div class="line"><a id="l00905" name="l00905"></a><span class="lineno">  905</span>      <span class="keywordflow">for</span> (std::size_t at = 0; at &lt; slice.bars_.size(); ++at) {</div>
-<div class="line"><a id="l00906" name="l00906"></a><span class="lineno">  906</span>        entry-&gt;table_.insert(slice.bars_[at].instrument_, at, ids_of(slice));</div>
-<div class="line"><a id="l00907" name="l00907"></a><span class="lineno">  907</span>      }</div>
-<div class="line"><a id="l00908" name="l00908"></a><span class="lineno">  908</span>    } <span class="keywordflow">catch</span> (...) {</div>
-<div class="line"><a id="l00909" name="l00909"></a><span class="lineno">  909</span>      entry-&gt;table_.reset();</div>
-<div class="line"><a id="l00910" name="l00910"></a><span class="lineno">  910</span>      <span class="keywordflow">throw</span>;</div>
-<div class="line"><a id="l00911" name="l00911"></a><span class="lineno">  911</span>    }</div>
-<div class="line"><a id="l00912" name="l00912"></a><span class="lineno">  912</span>    entry-&gt;count_ = slice.bars_.size();</div>
-<div class="line"><a id="l00913" name="l00913"></a><span class="lineno">  913</span>  }</div>
-<div class="line"><a id="l00914" name="l00914"></a><span class="lineno">  914</span> </div>
-<div class="line"><a id="l00915" name="l00915"></a><span class="lineno">  915</span>  std::chrono::system_clock::time_point period_end_{};</div>
-<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span>  std::vector&lt;BarSlice&gt; slices_;</div>
-<div class="line"><a id="l00917" name="l00917"></a><span class="lineno">  917</span>  <span class="comment">// At most one entry per interval that has had a wide slice.</span></div>
-<div class="line"><a id="l00918" name="l00918"></a><span class="lineno">  918</span>  std::vector&lt;Wide&gt; wide_;</div>
-<div class="line"><a id="l00919" name="l00919"></a><span class="lineno">  919</span>};</div>
-<div class="line"><a id="l00920" name="l00920"></a><span class="lineno">  920</span> </div>
-<div class="line"><a id="l00921" name="l00921"></a><span class="lineno">  921</span>} <span class="comment">// namespace slice_detail</span></div>
-<div class="line"><a id="l00923" name="l00923"></a><span class="lineno">  923</span></div>
-<div class="foldopen" id="foldopen00925" data-start="{" data-end="};">
-<div class="line"><a id="l00925" name="l00925"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1QuoteEvent.html">  925</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1QuoteEvent.html">QuoteEvent</a> {</div>
-<div class="line"><a id="l00927" name="l00927"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1QuoteEvent.html#accd0796287706f49da967282a1d2bd70">  927</a></span>  <a class="code hl_struct" href="structalgotradelib_1_1QuoteSnapshot.html">QuoteSnapshot</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1QuoteEvent.html#accd0796287706f49da967282a1d2bd70">quote_</a>;</div>
-<div class="line"><a id="l00928" name="l00928"></a><span class="lineno">  928</span>};</div>
+<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span></div>
+<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span>  <span class="keywordtype">void</span> clear() noexcept {</div>
+<div class="line"><a id="l00839" name="l00839"></a><span class="lineno">  839</span>    slices_.clear();</div>
+<div class="line"><a id="l00840" name="l00840"></a><span class="lineno">  840</span>  }</div>
+<div class="line"><a id="l00841" name="l00841"></a><span class="lineno">  841</span> </div>
+<div class="line"><a id="l00842" name="l00842"></a><span class="lineno">  842</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00843" name="l00843"></a><span class="lineno">  843</span>  <span class="comment">// An interval&#39;s table, which describes that interval&#39;s slice only while the slice holds more than</span></div>
+<div class="line"><a id="l00844" name="l00844"></a><span class="lineno">  844</span>  <span class="comment">// `id_detail::scan_limit` bars: `widen` refills it when a slice passes that size and `add` extends it after,</span></div>
+<div class="line"><a id="l00845" name="l00845"></a><span class="lineno">  845</span>  <span class="comment">// and nothing reads it while the slice is narrower. It outlives the slice, so the next wide slice of the</span></div>
+<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span>  <span class="comment">// interval reuses its storage; a bucket that never holds a wide slice has none.</span></div>
+<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span>  <span class="keyword">struct </span>Wide {</div>
+<div class="line"><a id="l00848" name="l00848"></a><span class="lineno">  848</span>    <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval_;</div>
+<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span>    id_detail::PositionTable table_;</div>
+<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span>    <span class="comment">// How many of the slice&#39;s bars the table holds: all of them after `add` or `widen`, fewer after</span></div>
+<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>    <span class="comment">// `add_checked`.</span></div>
+<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span>    std::size_t count_{0};</div>
+<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span>  };</div>
+<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span> </div>
+<div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>  <span class="keyword">const</span> Wide* wide(BarInterval interval) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; entry : wide_) {</div>
+<div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span>      <span class="keywordflow">if</span> (entry.interval_ == interval) {</div>
+<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span>        <span class="keywordflow">return</span> &amp;entry;</div>
+<div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span>      }</div>
+<div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span>    }</div>
+<div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span>  }</div>
+<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span> </div>
+<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>  Wide* wide(BarInterval interval) <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; entry : wide_) {</div>
+<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span>      <span class="keywordflow">if</span> (entry.interval_ == interval) {</div>
+<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span>        <span class="keywordflow">return</span> &amp;entry;</div>
+<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>      }</div>
+<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span>    }</div>
+<div class="line"><a id="l00870" name="l00870"></a><span class="lineno">  870</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span>  }</div>
+<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span> </div>
+<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span>  <span class="comment">// Moves the table of a wide slice into it, with the bars it describes, so `BarSlice::find` can use it after</span></div>
+<div class="line"><a id="l00874" name="l00874"></a><span class="lineno">  874</span>  <span class="comment">// the slice is delivered. Moving a slice keeps its bars&#39; storage, so the table stays valid for it; the bucket&#39;s</span></div>
+<div class="line"><a id="l00875" name="l00875"></a><span class="lineno">  875</span>  <span class="comment">// own table is rebuilt (`widen`) when a later period&#39;s slice grows wide again.</span></div>
+<div class="line"><a id="l00876" name="l00876"></a><span class="lineno">  876</span>  <span class="keywordtype">void</span> hand_index_to(BarSlice&amp; slice) <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00877" name="l00877"></a><span class="lineno">  877</span>    <span class="keywordflow">if</span> (slice.bars_.size() &lt;= id_detail::scan_limit) {</div>
+<div class="line"><a id="l00878" name="l00878"></a><span class="lineno">  878</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00879" name="l00879"></a><span class="lineno">  879</span>    }</div>
+<div class="line"><a id="l00880" name="l00880"></a><span class="lineno">  880</span>    <span class="comment">// Built now if `add_checked` left it unbuilt (or behind); a failed allocation only leaves the slice scanned.</span></div>
+<div class="line"><a id="l00881" name="l00881"></a><span class="lineno">  881</span>    <span class="keyword">const</span> <span class="keyword">auto</span>* built = wide(slice.interval_);</div>
+<div class="line"><a id="l00882" name="l00882"></a><span class="lineno">  882</span>    <span class="keywordflow">if</span> (built == <span class="keyword">nullptr</span> || built-&gt;count_ != slice.bars_.size() || built-&gt;table_.empty()) {</div>
+<div class="line"><a id="l00883" name="l00883"></a><span class="lineno">  883</span>      <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00884" name="l00884"></a><span class="lineno">  884</span>        widen(slice);</div>
+<div class="line"><a id="l00885" name="l00885"></a><span class="lineno">  885</span>      } <span class="keywordflow">catch</span> (...) {</div>
+<div class="line"><a id="l00886" name="l00886"></a><span class="lineno">  886</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00887" name="l00887"></a><span class="lineno">  887</span>      }</div>
+<div class="line"><a id="l00888" name="l00888"></a><span class="lineno">  888</span>    }</div>
+<div class="line"><a id="l00889" name="l00889"></a><span class="lineno">  889</span>    <span class="keywordflow">if</span> (<span class="keyword">auto</span>* entry = wide(slice.interval_)) {</div>
+<div class="line"><a id="l00890" name="l00890"></a><span class="lineno">  890</span>      slice.index_.table_ = std::move(entry-&gt;table_);</div>
+<div class="line"><a id="l00891" name="l00891"></a><span class="lineno">  891</span>      entry-&gt;table_.reset();</div>
+<div class="line"><a id="l00892" name="l00892"></a><span class="lineno">  892</span>      entry-&gt;count_ = 0;</div>
+<div class="line"><a id="l00893" name="l00893"></a><span class="lineno">  893</span>      slice.index_.built_over_ = slice.bars_.data();</div>
+<div class="line"><a id="l00894" name="l00894"></a><span class="lineno">  894</span>      slice.index_.count_ = slice.bars_.size();</div>
+<div class="line"><a id="l00895" name="l00895"></a><span class="lineno">  895</span>    }</div>
+<div class="line"><a id="l00896" name="l00896"></a><span class="lineno">  896</span>  }</div>
+<div class="line"><a id="l00897" name="l00897"></a><span class="lineno">  897</span> </div>
+<div class="line"><a id="l00898" name="l00898"></a><span class="lineno">  898</span>  <span class="comment">// Refills the interval&#39;s table from its slice, which has just passed `id_detail::scan_limit` bars (or is being</span></div>
+<div class="line"><a id="l00899" name="l00899"></a><span class="lineno">  899</span>  <span class="comment">// delivered). On a failure the table is left empty, and the caller takes the bar back out or scans, so nothing</span></div>
+<div class="line"><a id="l00900" name="l00900"></a><span class="lineno">  900</span>  <span class="comment">// reads it.</span></div>
+<div class="line"><a id="l00901" name="l00901"></a><span class="lineno">  901</span>  <span class="keywordtype">void</span> widen(<span class="keyword">const</span> BarSlice&amp; slice) {</div>
+<div class="line"><a id="l00902" name="l00902"></a><span class="lineno">  902</span>    Wide* entry = wide(slice.interval_);</div>
+<div class="line"><a id="l00903" name="l00903"></a><span class="lineno">  903</span>    <span class="keywordflow">if</span> (entry == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><a id="l00904" name="l00904"></a><span class="lineno">  904</span>      wide_.push_back(Wide{slice.interval_, {}});</div>
+<div class="line"><a id="l00905" name="l00905"></a><span class="lineno">  905</span>      entry = &amp;wide_.back();</div>
+<div class="line"><a id="l00906" name="l00906"></a><span class="lineno">  906</span>    }</div>
+<div class="line"><a id="l00907" name="l00907"></a><span class="lineno">  907</span>    entry-&gt;table_.reset();</div>
+<div class="line"><a id="l00908" name="l00908"></a><span class="lineno">  908</span>    entry-&gt;count_ = 0;</div>
+<div class="line"><a id="l00909" name="l00909"></a><span class="lineno">  909</span>    <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00910" name="l00910"></a><span class="lineno">  910</span>      <span class="keywordflow">for</span> (std::size_t at = 0; at &lt; slice.bars_.size(); ++at) {</div>
+<div class="line"><a id="l00911" name="l00911"></a><span class="lineno">  911</span>        entry-&gt;table_.insert(slice.bars_[at].instrument_, at, ids_of(slice));</div>
+<div class="line"><a id="l00912" name="l00912"></a><span class="lineno">  912</span>      }</div>
+<div class="line"><a id="l00913" name="l00913"></a><span class="lineno">  913</span>    } <span class="keywordflow">catch</span> (...) {</div>
+<div class="line"><a id="l00914" name="l00914"></a><span class="lineno">  914</span>      entry-&gt;table_.reset();</div>
+<div class="line"><a id="l00915" name="l00915"></a><span class="lineno">  915</span>      <span class="keywordflow">throw</span>;</div>
+<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span>    }</div>
+<div class="line"><a id="l00917" name="l00917"></a><span class="lineno">  917</span>    entry-&gt;count_ = slice.bars_.size();</div>
+<div class="line"><a id="l00918" name="l00918"></a><span class="lineno">  918</span>  }</div>
+<div class="line"><a id="l00919" name="l00919"></a><span class="lineno">  919</span> </div>
+<div class="line"><a id="l00920" name="l00920"></a><span class="lineno">  920</span>  std::chrono::system_clock::time_point period_end_{};</div>
+<div class="line"><a id="l00921" name="l00921"></a><span class="lineno">  921</span>  std::vector&lt;BarSlice&gt; slices_;</div>
+<div class="line"><a id="l00922" name="l00922"></a><span class="lineno">  922</span>  <span class="comment">// At most one entry per interval that has had a wide slice.</span></div>
+<div class="line"><a id="l00923" name="l00923"></a><span class="lineno">  923</span>  std::vector&lt;Wide&gt; wide_;</div>
+<div class="line"><a id="l00924" name="l00924"></a><span class="lineno">  924</span>};</div>
+<div class="line"><a id="l00925" name="l00925"></a><span class="lineno">  925</span> </div>
+<div class="line"><a id="l00926" name="l00926"></a><span class="lineno">  926</span>} <span class="comment">// namespace slice_detail</span></div>
+<div class="line"><a id="l00928" name="l00928"></a><span class="lineno">  928</span></div>
+<div class="foldopen" id="foldopen00930" data-start="{" data-end="};">
+<div class="line"><a id="l00930" name="l00930"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1QuoteEvent.html">  930</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1QuoteEvent.html">QuoteEvent</a> {</div>
+<div class="line"><a id="l00932" name="l00932"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1QuoteEvent.html#accd0796287706f49da967282a1d2bd70">  932</a></span>  <a class="code hl_struct" href="structalgotradelib_1_1QuoteSnapshot.html">QuoteSnapshot</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1QuoteEvent.html#accd0796287706f49da967282a1d2bd70">quote_</a>;</div>
+<div class="line"><a id="l00933" name="l00933"></a><span class="lineno">  933</span>};</div>
 </div>
-<div class="line"><a id="l00929" name="l00929"></a><span class="lineno">  929</span></div>
-<div class="line"><a id="l00939" name="l00939"></a><span class="lineno">  939</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="foldopen" id="foldopen00940" data-start="{" data-end="};">
-<div class="line"><a id="l00940" name="l00940"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1DataEvent.html">  940</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1DataEvent.html">DataEvent</a> {</div>
-<div class="line"><a id="l00948" name="l00948"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c">  948</a></span>  std::chrono::system_clock::time_point <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c">known_at_</a>{};</div>
-<div class="line"><a id="l00950" name="l00950"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1DataEvent.html#a4d185f8d056116a9db306987e9341c78">  950</a></span>  T <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1DataEvent.html#a4d185f8d056116a9db306987e9341c78">record_</a>;</div>
-<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>};</div>
+<div class="line"><a id="l00934" name="l00934"></a><span class="lineno">  934</span></div>
+<div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="foldopen" id="foldopen00945" data-start="{" data-end="};">
+<div class="line"><a id="l00945" name="l00945"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1DataEvent.html">  945</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1DataEvent.html">DataEvent</a> {</div>
+<div class="line"><a id="l00953" name="l00953"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c">  953</a></span>  std::chrono::system_clock::time_point <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c">known_at_</a>{};</div>
+<div class="line"><a id="l00955" name="l00955"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1DataEvent.html#a4d185f8d056116a9db306987e9341c78">  955</a></span>  T <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1DataEvent.html#a4d185f8d056116a9db306987e9341c78">record_</a>;</div>
+<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>};</div>
 </div>
-<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span></div>
-<div class="foldopen" id="foldopen00970" data-start="{" data-end="};">
-<div class="line"><a id="l00970" name="l00970"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1Fill.html">  970</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1Fill.html">Fill</a> {</div>
-<div class="line"><a id="l00972" name="l00972"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a95292fea2cc9b48513b5a27a8ed4080f">  972</a></span>  std::string <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a95292fea2cc9b48513b5a27a8ed4080f">order_id_</a>;</div>
-<div class="line"><a id="l00974" name="l00974"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a2c0787bcd3c5e2f511fc21b0f2ba00ae">  974</a></span>  <a class="code hl_struct" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a2c0787bcd3c5e2f511fc21b0f2ba00ae">instrument_</a>;</div>
-<div class="line"><a id="l00976" name="l00976"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a5d3f2ddd7dd4bf08c6e8802c9a8c3245">  976</a></span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#ae2d6f37a7311b1956dac26c57b416067">OrderSide</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a5d3f2ddd7dd4bf08c6e8802c9a8c3245">side_</a>{OrderSide::BUY};</div>
-<div class="line"><a id="l00978" name="l00978"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#afd28d452792c8916d71cfe404760ea17">  978</a></span>  <a class="code hl_class" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#afd28d452792c8916d71cfe404760ea17">quantity_</a>;</div>
-<div class="line"><a id="l00980" name="l00980"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#aba3407ee8c836f611184b2b46ca0f5a3">  980</a></span>  <a class="code hl_class" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#aba3407ee8c836f611184b2b46ca0f5a3">price_</a>;</div>
-<div class="line"><a id="l00982" name="l00982"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a4604c0b692bf24afd834da9cf3f9e111">  982</a></span>  std::string <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a4604c0b692bf24afd834da9cf3f9e111">tag_</a>;</div>
-<div class="line"><a id="l00984" name="l00984"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a0874318925b56cbc41cc43b1e5f01c45">  984</a></span>  std::chrono::system_clock::time_point <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a0874318925b56cbc41cc43b1e5f01c45">at_</a>{};</div>
-<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>};</div>
+<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span></div>
+<div class="foldopen" id="foldopen00975" data-start="{" data-end="};">
+<div class="line"><a id="l00975" name="l00975"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1Fill.html">  975</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1strategy_1_1Fill.html">Fill</a> {</div>
+<div class="line"><a id="l00977" name="l00977"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a95292fea2cc9b48513b5a27a8ed4080f">  977</a></span>  std::string <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a95292fea2cc9b48513b5a27a8ed4080f">order_id_</a>;</div>
+<div class="line"><a id="l00979" name="l00979"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a2c0787bcd3c5e2f511fc21b0f2ba00ae">  979</a></span>  <a class="code hl_struct" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a2c0787bcd3c5e2f511fc21b0f2ba00ae">instrument_</a>;</div>
+<div class="line"><a id="l00981" name="l00981"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a5d3f2ddd7dd4bf08c6e8802c9a8c3245">  981</a></span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#ae2d6f37a7311b1956dac26c57b416067">OrderSide</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a5d3f2ddd7dd4bf08c6e8802c9a8c3245">side_</a>{OrderSide::BUY};</div>
+<div class="line"><a id="l00983" name="l00983"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#afd28d452792c8916d71cfe404760ea17">  983</a></span>  <a class="code hl_class" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#afd28d452792c8916d71cfe404760ea17">quantity_</a>;</div>
+<div class="line"><a id="l00985" name="l00985"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#aba3407ee8c836f611184b2b46ca0f5a3">  985</a></span>  <a class="code hl_class" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#aba3407ee8c836f611184b2b46ca0f5a3">price_</a>;</div>
+<div class="line"><a id="l00987" name="l00987"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a4604c0b692bf24afd834da9cf3f9e111">  987</a></span>  std::string <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a4604c0b692bf24afd834da9cf3f9e111">tag_</a>;</div>
+<div class="line"><a id="l00989" name="l00989"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1strategy_1_1Fill.html#a0874318925b56cbc41cc43b1e5f01c45">  989</a></span>  std::chrono::system_clock::time_point <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1Fill.html#a0874318925b56cbc41cc43b1e5f01c45">at_</a>{};</div>
+<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>};</div>
 </div>
-<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span> </div>
-<div class="line"><a id="l00987" name="l00987"></a><span class="lineno">  987</span>} <span class="comment">// namespace strategy</span></div>
-<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>} <span class="comment">// namespace algotradelib</span></div>
+<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span> </div>
+<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>} <span class="comment">// namespace strategy</span></div>
+<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span>} <span class="comment">// namespace algotradelib</span></div>
 <div class="ttc" id="aclassalgotradelib_1_1Decimal64_html"><div class="ttname"><a href="classalgotradelib_1_1Decimal64.html">algotradelib::Decimal64</a></div><div class="ttdoc">An exact signed decimal: an int64 coefficient times 10^-scale.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00443">types.hpp:443</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html">algotradelib::strategy::SessionEdges</a></div><div class="ttdoc">Follows a strategy&#39;s bars and says which bar opens its session and which closes it,...</div><div class="ttdef"><b>Definition</b> <a href="#l00534">event.hpp:534</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html_a287f82e9267ecf59c4bd5883995a0727"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a287f82e9267ecf59c4bd5883995a0727">algotradelib::strategy::SessionEdges::next</a></div><div class="ttdeci">SessionEdge next(const BarEvent &amp;event, const SessionWindow &amp;session)</div><div class="ttdoc">Decides whether the next bar opens or closes its session.</div><div class="ttdef"><b>Definition</b> <a href="#l00542">event.hpp:542</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html_a4542e897db23ece5d0d853ee7ba70109"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a4542e897db23ece5d0d853ee7ba70109">algotradelib::strategy::SessionEdges::opened</a></div><div class="ttdeci">std::size_t opened() const noexcept</div><div class="ttdoc">Returns how many sessions a bar has opened so far.</div><div class="ttdef"><b>Definition</b> <a href="#l00573">event.hpp:573</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html_a7a125e7628d04d19aad67e3f79088962"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a7a125e7628d04d19aad67e3f79088962">algotradelib::strategy::SessionEdges::outside</a></div><div class="ttdeci">std::size_t outside() const noexcept</div><div class="ttdoc">Returns how many bars lay wholly outside their session (before its open or after its close).</div><div class="ttdef"><b>Definition</b> <a href="#l00589">event.hpp:589</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html_aebafa15f91a1b853a9cab38c6e495a3f"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html#aebafa15f91a1b853a9cab38c6e495a3f">algotradelib::strategy::SessionEdges::closed</a></div><div class="ttdeci">std::size_t closed() const noexcept</div><div class="ttdoc">Returns how many sessions a bar has closed so far.</div><div class="ttdef"><b>Definition</b> <a href="#l00581">event.hpp:581</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html">algotradelib::strategy::SessionEdges</a></div><div class="ttdoc">Follows a strategy&#39;s bars and says which bar opens its session and which closes it,...</div><div class="ttdef"><b>Definition</b> <a href="#l00539">event.hpp:539</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html_a287f82e9267ecf59c4bd5883995a0727"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a287f82e9267ecf59c4bd5883995a0727">algotradelib::strategy::SessionEdges::next</a></div><div class="ttdeci">SessionEdge next(const BarEvent &amp;event, const SessionWindow &amp;session)</div><div class="ttdoc">Decides whether the next bar opens or closes its session.</div><div class="ttdef"><b>Definition</b> <a href="#l00547">event.hpp:547</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html_a4542e897db23ece5d0d853ee7ba70109"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a4542e897db23ece5d0d853ee7ba70109">algotradelib::strategy::SessionEdges::opened</a></div><div class="ttdeci">std::size_t opened() const noexcept</div><div class="ttdoc">Returns how many sessions a bar has opened so far.</div><div class="ttdef"><b>Definition</b> <a href="#l00578">event.hpp:578</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html_a7a125e7628d04d19aad67e3f79088962"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html#a7a125e7628d04d19aad67e3f79088962">algotradelib::strategy::SessionEdges::outside</a></div><div class="ttdeci">std::size_t outside() const noexcept</div><div class="ttdoc">Returns how many bars lay wholly outside their session (before its open or after its close).</div><div class="ttdef"><b>Definition</b> <a href="#l00594">event.hpp:594</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1strategy_1_1SessionEdges_html_aebafa15f91a1b853a9cab38c6e495a3f"><div class="ttname"><a href="classalgotradelib_1_1strategy_1_1SessionEdges.html#aebafa15f91a1b853a9cab38c6e495a3f">algotradelib::strategy::SessionEdges::closed</a></div><div class="ttdeci">std::size_t closed() const noexcept</div><div class="ttdoc">Returns how many sessions a bar has closed so far.</div><div class="ttdef"><b>Definition</b> <a href="#l00586">event.hpp:586</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html">algotradelib::strategy</a></div><div class="ttdoc">What a strategy sees and emits: events, intents, the portfolio, reconciliation and risk limits.</div><div class="ttdef"><b>Definition</b> <a href="concept_8hpp_source.html#l00016">concept.hpp:16</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a260ce20a00a13c5a743bd4c749e54d19"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">algotradelib::strategy::make_bar_event</a></div><div class="ttdeci">BarEvent make_bar_event(InstrumentId instrument, BarInterval interval, BarStamp stamp, Bar bar)</div><div class="ttdoc">Makes a bar event, computing its period_end_ with bar_period_end.</div><div class="ttdef"><b>Definition</b> <a href="#l00464">event.hpp:464</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a260ce20a00a13c5a743bd4c749e54d19"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">algotradelib::strategy::make_bar_event</a></div><div class="ttdeci">BarEvent make_bar_event(InstrumentId instrument, BarInterval interval, BarStamp stamp, Bar bar)</div><div class="ttdoc">Makes a bar event, computing its period_end_ with bar_period_end.</div><div class="ttdef"><b>Definition</b> <a href="#l00469">event.hpp:469</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a268f818d283919cc59717ac4ea8fe18f"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18f">algotradelib::strategy::MarketPhase</a></div><div class="ttdeci">MarketPhase</div><div class="ttdoc">Where the clock stands relative to the trading session.</div><div class="ttdef"><b>Definition</b> <a href="#l00033">event.hpp:33</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a268f818d283919cc59717ac4ea8fe18fa110ccf2f5d2ff4eda1fd1a494293467d"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18fa110ccf2f5d2ff4eda1fd1a494293467d">algotradelib::strategy::MarketPhase::CLOSED</a></div><div class="ttdeci">@ CLOSED</div><div class="ttdoc">A date the market does not trade.</div><div class="ttdef"><b>Definition</b> <a href="#l00040">event.hpp:40</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a268f818d283919cc59717ac4ea8fe18fa25e019a90065951a0c1a32d81716d6c2"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18fa25e019a90065951a0c1a32d81716d6c2">algotradelib::strategy::MarketPhase::PRE_OPEN</a></div><div class="ttdeci">@ PRE_OPEN</div><div class="ttdoc">A trading day, before the session opens; under filled session hours, the day&#39;s earlier stated session...</div><div class="ttdef"><b>Definition</b> <a href="#l00044">event.hpp:44</a></div></div>
@@ -861,9 +862,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('event_8hpp_sou
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a335cd32ad059a2a7f8805e4e45940995"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a335cd32ad059a2a7f8805e4e45940995">algotradelib::strategy::window_market_session</a></div><div class="ttdeci">MarketSession window_market_session(const SessionWindow &amp;window, const TradingCalendar &amp;calendar, std::chrono::system_clock::time_point now)</div><div class="ttdoc">Returns the session an instant belongs to, from a session window and the calendar&#39;s trading days.</div><div class="ttdef"><b>Definition</b> <a href="#l00381">event.hpp:381</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a372aca5260b4331d2ee74dc5d335fb03"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a372aca5260b4331d2ee74dc5d335fb03">algotradelib::strategy::all_market_phases</a></div><div class="ttdeci">constexpr std::array&lt; MarketPhase, 5 &gt; all_market_phases</div><div class="ttdoc">Every MarketPhase, in declaration order.</div><div class="ttdef"><b>Definition</b> <a href="#l00055">event.hpp:55</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a5e4df3e7b24619eacad1c8ca26b67b77"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a5e4df3e7b24619eacad1c8ca26b67b77">algotradelib::strategy::market_phase_name</a></div><div class="ttdeci">constexpr std::string_view market_phase_name(MarketPhase phase) noexcept</div><div class="ttdoc">Returns a lowercase name for a phase, such as &quot;pre_open&quot;, for logs and display.</div><div class="ttdef"><b>Definition</b> <a href="#l00068">event.hpp:68</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a6038c598825a5d7af21cae316410b12a"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a">algotradelib::strategy::bar_period_end</a></div><div class="ttdeci">std::chrono::system_clock::time_point bar_period_end(const Bar &amp;bar, BarInterval interval, BarStamp stamp)</div><div class="ttdoc">Computes the instant a bar&#39;s period ended.</div><div class="ttdef"><b>Definition</b> <a href="#l00427">event.hpp:427</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a6038c598825a5d7af21cae316410b12a"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a">algotradelib::strategy::bar_period_end</a></div><div class="ttdeci">std::chrono::system_clock::time_point bar_period_end(const Bar &amp;bar, BarInterval interval, BarStamp stamp)</div><div class="ttdoc">Computes the instant a bar&#39;s period ended.</div><div class="ttdef"><b>Definition</b> <a href="#l00432">event.hpp:432</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_aab148d4132b0eb543fba8d22e27042a9"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#aab148d4132b0eb543fba8d22e27042a9">algotradelib::strategy::market_phase_session_ended</a></div><div class="ttdeci">constexpr bool market_phase_session_ended(MarketPhase phase) noexcept</div><div class="ttdoc">Tests whether a phase means the day&#39;s session is over (or never opened), so a day order no longer wor...</div><div class="ttdef"><b>Definition</b> <a href="#l00090">event.hpp:90</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_aacbcb4a7d302ea03146ce04a7803cfcb"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb">algotradelib::strategy::bar_period_start</a></div><div class="ttdeci">std::optional&lt; std::chrono::system_clock::time_point &gt; bar_period_start(const BarEvent &amp;event, const SessionWindow &amp;session)</div><div class="ttdoc">Returns when a bar&#39;s period began, where the bar says so.</div><div class="ttdef"><b>Definition</b> <a href="#l00485">event.hpp:485</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_aacbcb4a7d302ea03146ce04a7803cfcb"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb">algotradelib::strategy::bar_period_start</a></div><div class="ttdeci">std::optional&lt; std::chrono::system_clock::time_point &gt; bar_period_start(const BarEvent &amp;event, const SessionWindow &amp;session)</div><div class="ttdoc">Returns when a bar&#39;s period began, where the bar says so.</div><div class="ttdef"><b>Definition</b> <a href="#l00490">event.hpp:490</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_aad4773a1426ae7cc79cda2881cc6e9eb"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#aad4773a1426ae7cc79cda2881cc6e9eb">algotradelib::strategy::stated_market_session</a></div><div class="ttdeci">MarketSession stated_market_session(const TradingCalendar &amp;calendar, std::chrono::system_clock::time_point now)</div><div class="ttdoc">Returns the session an instant belongs to, from the session hours filled in a calendar.</div><div class="ttdef"><b>Definition</b> <a href="#l00355">event.hpp:355</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_adb977b741123488d38dadb8abec86447"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#adb977b741123488d38dadb8abec86447">algotradelib::strategy::operator!=</a></div><div class="ttdeci">bool operator!=(const MarketSession &amp;a, const MarketSession &amp;b)</div><div class="ttdoc">Compares two sessions.</div><div class="ttdef"><b>Definition</b> <a href="#l00345">event.hpp:345</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_aef96e6043f3632b1bcacbdaad6c0fcd3"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#aef96e6043f3632b1bcacbdaad6c0fcd3">algotradelib::strategy::stated_session_phase</a></div><div class="ttdeci">MarketPhase stated_session_phase(const TradingCalendar &amp;calendar, std::chrono::system_clock::time_point now)</div><div class="ttdoc">Returns the market phase at an instant from the session hours filled in a calendar.</div><div class="ttdef"><b>Definition</b> <a href="#l00258">event.hpp:258</a></div></div>
@@ -892,37 +893,38 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('event_8hpp_sou
 <div class="ttc" id="astructalgotradelib_1_1TradingDay_html"><div class="ttname"><a href="structalgotradelib_1_1TradingDay.html">algotradelib::TradingDay</a></div><div class="ttdoc">One calendar date and whether the market opens on it.</div><div class="ttdef"><b>Definition</b> <a href="calendar_8hpp_source.html#l00031">calendar.hpp:31</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1TradingDay_html_a81736247abd721fd6cbe32d0e46bd593"><div class="ttname"><a href="structalgotradelib_1_1TradingDay.html#a81736247abd721fd6cbe32d0e46bd593">algotradelib::TradingDay::date_</a></div><div class="ttdeci">Date date_</div><div class="ttdoc">The market&#39;s local calendar date, as the broker reports it.</div><div class="ttdef"><b>Definition</b> <a href="calendar_8hpp_source.html#l00038">calendar.hpp:38</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarEvent_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarEvent.html">algotradelib::strategy::BarEvent</a></div><div class="ttdoc">One bar, delivered to on_bar.</div><div class="ttdef"><b>Definition</b> <a href="#l00397">event.hpp:397</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarEvent_html_a2fd0e4b0ab9ac36aea86c256e175ebae"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarEvent.html#a2fd0e4b0ab9ac36aea86c256e175ebae">algotradelib::strategy::BarEvent::flow_</a></div><div class="ttdeci">std::optional&lt; TradeFlow &gt; flow_</div><div class="ttdoc">The minute&#39;s volume by side, from a broker&#39;s trade stream; empty unless live::SessionSource reads one...</div><div class="ttdef"><b>Definition</b> <a href="#l00418">event.hpp:418</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarEvent_html_a7617741f66b40d602cf16d29754d4b8e"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarEvent.html#a7617741f66b40d602cf16d29754d4b8e">algotradelib::strategy::BarEvent::stamp_</a></div><div class="ttdeci">BarStamp stamp_</div><div class="ttdoc">Whether bar_.timestamp_ marks the period&#39;s open or close.</div><div class="ttdef"><b>Definition</b> <a href="#l00403">event.hpp:403</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarEvent_html_aa820bb24c14498e7467ccbb11cc9b7f6"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarEvent.html#aa820bb24c14498e7467ccbb11cc9b7f6">algotradelib::strategy::BarEvent::period_end_</a></div><div class="ttdeci">std::chrono::system_clock::time_point period_end_</div><div class="ttdoc">When the bar&#39;s period ended: the earliest moment the bar could be known.</div><div class="ttdef"><b>Definition</b> <a href="#l00413">event.hpp:413</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarEvent_html_ad53ca5c9a6fee8f2a170f11df4a03435"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarEvent.html#ad53ca5c9a6fee8f2a170f11df4a03435">algotradelib::strategy::BarEvent::instrument_</a></div><div class="ttdeci">InstrumentId instrument_</div><div class="ttdoc">The instrument the bar is for.</div><div class="ttdef"><b>Definition</b> <a href="#l00399">event.hpp:399</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarEvent_html_af03bc137e005425b14046a6ac32b705b"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarEvent.html#af03bc137e005425b14046a6ac32b705b">algotradelib::strategy::BarEvent::bar_</a></div><div class="ttdeci">Bar bar_</div><div class="ttdoc">The bar.</div><div class="ttdef"><b>Definition</b> <a href="#l00411">event.hpp:411</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarEvent_html_afa2d0aab90ed0ee068ebfda0c4023f2d"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarEvent.html#afa2d0aab90ed0ee068ebfda0c4023f2d">algotradelib::strategy::BarEvent::interval_</a></div><div class="ttdeci">BarInterval interval_</div><div class="ttdoc">The period length the bar covers.</div><div class="ttdef"><b>Definition</b> <a href="#l00401">event.hpp:401</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html">algotradelib::strategy::BarSlice</a></div><div class="ttdoc">Every instrument&#39;s bar of one interval for one period end, delivered to on_bars.</div><div class="ttdef"><b>Definition</b> <a href="#l00653">event.hpp:653</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html_a488487af58dfa58bb304cbb568690018"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html#a488487af58dfa58bb304cbb568690018">algotradelib::strategy::BarSlice::period_end_</a></div><div class="ttdeci">std::chrono::system_clock::time_point period_end_</div><div class="ttdoc">When the period ended, shared by every bar in bars_.</div><div class="ttdef"><b>Definition</b> <a href="#l00655">event.hpp:655</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html_aed8e11b57e8e17155c6bfa7150eda792"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html#aed8e11b57e8e17155c6bfa7150eda792">algotradelib::strategy::BarSlice::find</a></div><div class="ttdeci">const BarEvent * find(const InstrumentId &amp;id) const noexcept</div><div class="ttdoc">Finds an instrument&#39;s bar.</div><div class="ttdef"><b>Definition</b> <a href="#l00670">event.hpp:670</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html_af52e079b4ec9a59de14c12d1e26ff8fd"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">algotradelib::strategy::BarSlice::bars_</a></div><div class="ttdeci">std::vector&lt; BarEvent &gt; bars_</div><div class="ttdoc">The bars, one per instrument, in the order they were fed.</div><div class="ttdef"><b>Definition</b> <a href="#l00659">event.hpp:659</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html_afa16845f9ec653ffd224d53685d68ffd"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html#afa16845f9ec653ffd224d53685d68ffd">algotradelib::strategy::BarSlice::interval_</a></div><div class="ttdeci">BarInterval interval_</div><div class="ttdoc">The period length every bar in bars_ covers.</div><div class="ttdef"><b>Definition</b> <a href="#l00657">event.hpp:657</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1DataEvent_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1DataEvent.html">algotradelib::strategy::DataEvent</a></div><div class="ttdoc">A record of data from outside the broker, delivered to on_data.</div><div class="ttdef"><b>Definition</b> <a href="#l00940">event.hpp:940</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1DataEvent_html_a26eaef161160e35ba670fcbf1bd8188c"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c">algotradelib::strategy::DataEvent::known_at_</a></div><div class="ttdeci">std::chrono::system_clock::time_point known_at_</div><div class="ttdoc">When the record became known: the earliest moment a strategy may see it, as BarEvent::period_end_ is ...</div><div class="ttdef"><b>Definition</b> <a href="#l00948">event.hpp:948</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1DataEvent_html_a4d185f8d056116a9db306987e9341c78"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1DataEvent.html#a4d185f8d056116a9db306987e9341c78">algotradelib::strategy::DataEvent::record_</a></div><div class="ttdeci">T record_</div><div class="ttdoc">The record.</div><div class="ttdef"><b>Definition</b> <a href="#l00950">event.hpp:950</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html">algotradelib::strategy::Fill</a></div><div class="ttdoc">One execution of an order the strategy placed, delivered to on_fill.</div><div class="ttdef"><b>Definition</b> <a href="#l00970">event.hpp:970</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a0874318925b56cbc41cc43b1e5f01c45"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a0874318925b56cbc41cc43b1e5f01c45">algotradelib::strategy::Fill::at_</a></div><div class="ttdeci">std::chrono::system_clock::time_point at_</div><div class="ttdoc">When the execution happened.</div><div class="ttdef"><b>Definition</b> <a href="#l00984">event.hpp:984</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a2c0787bcd3c5e2f511fc21b0f2ba00ae"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a2c0787bcd3c5e2f511fc21b0f2ba00ae">algotradelib::strategy::Fill::instrument_</a></div><div class="ttdeci">InstrumentId instrument_</div><div class="ttdoc">The instrument traded.</div><div class="ttdef"><b>Definition</b> <a href="#l00974">event.hpp:974</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a4604c0b692bf24afd834da9cf3f9e111"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a4604c0b692bf24afd834da9cf3f9e111">algotradelib::strategy::Fill::tag_</a></div><div class="ttdeci">std::string tag_</div><div class="ttdoc">The tag of the intent that produced the order.</div><div class="ttdef"><b>Definition</b> <a href="#l00982">event.hpp:982</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a5d3f2ddd7dd4bf08c6e8802c9a8c3245"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a5d3f2ddd7dd4bf08c6e8802c9a8c3245">algotradelib::strategy::Fill::side_</a></div><div class="ttdeci">OrderSide side_</div><div class="ttdoc">The side of the order.</div><div class="ttdef"><b>Definition</b> <a href="#l00976">event.hpp:976</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a95292fea2cc9b48513b5a27a8ed4080f"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a95292fea2cc9b48513b5a27a8ed4080f">algotradelib::strategy::Fill::order_id_</a></div><div class="ttdeci">std::string order_id_</div><div class="ttdoc">The id of the order that traded: the broker&#39;s, or in a backtest the replay&#39;s.</div><div class="ttdef"><b>Definition</b> <a href="#l00972">event.hpp:972</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_aba3407ee8c836f611184b2b46ca0f5a3"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#aba3407ee8c836f611184b2b46ca0f5a3">algotradelib::strategy::Fill::price_</a></div><div class="ttdeci">Decimal64 price_</div><div class="ttdoc">The execution price.</div><div class="ttdef"><b>Definition</b> <a href="#l00980">event.hpp:980</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_afd28d452792c8916d71cfe404760ea17"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#afd28d452792c8916d71cfe404760ea17">algotradelib::strategy::Fill::quantity_</a></div><div class="ttdeci">Decimal64 quantity_</div><div class="ttdoc">The quantity of this execution, not the order&#39;s running total.</div><div class="ttdef"><b>Definition</b> <a href="#l00978">event.hpp:978</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html">algotradelib::strategy::BarSlice</a></div><div class="ttdoc">Every instrument&#39;s bar of one interval for one period end, delivered to on_bars.</div><div class="ttdef"><b>Definition</b> <a href="#l00658">event.hpp:658</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html_a488487af58dfa58bb304cbb568690018"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html#a488487af58dfa58bb304cbb568690018">algotradelib::strategy::BarSlice::period_end_</a></div><div class="ttdeci">std::chrono::system_clock::time_point period_end_</div><div class="ttdoc">When the period ended, shared by every bar in bars_.</div><div class="ttdef"><b>Definition</b> <a href="#l00660">event.hpp:660</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html_aed8e11b57e8e17155c6bfa7150eda792"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html#aed8e11b57e8e17155c6bfa7150eda792">algotradelib::strategy::BarSlice::find</a></div><div class="ttdeci">const BarEvent * find(const InstrumentId &amp;id) const noexcept</div><div class="ttdoc">Finds an instrument&#39;s bar.</div><div class="ttdef"><b>Definition</b> <a href="#l00675">event.hpp:675</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html_af52e079b4ec9a59de14c12d1e26ff8fd"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html#af52e079b4ec9a59de14c12d1e26ff8fd">algotradelib::strategy::BarSlice::bars_</a></div><div class="ttdeci">std::vector&lt; BarEvent &gt; bars_</div><div class="ttdoc">The bars, one per instrument, in the order they were fed.</div><div class="ttdef"><b>Definition</b> <a href="#l00664">event.hpp:664</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1BarSlice_html_afa16845f9ec653ffd224d53685d68ffd"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1BarSlice.html#afa16845f9ec653ffd224d53685d68ffd">algotradelib::strategy::BarSlice::interval_</a></div><div class="ttdeci">BarInterval interval_</div><div class="ttdoc">The period length every bar in bars_ covers.</div><div class="ttdef"><b>Definition</b> <a href="#l00662">event.hpp:662</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1DataEvent_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1DataEvent.html">algotradelib::strategy::DataEvent</a></div><div class="ttdoc">A record of data from outside the broker, delivered to on_data.</div><div class="ttdef"><b>Definition</b> <a href="#l00945">event.hpp:945</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1DataEvent_html_a26eaef161160e35ba670fcbf1bd8188c"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c">algotradelib::strategy::DataEvent::known_at_</a></div><div class="ttdeci">std::chrono::system_clock::time_point known_at_</div><div class="ttdoc">When the record became known: the earliest moment a strategy may see it, as BarEvent::period_end_ is ...</div><div class="ttdef"><b>Definition</b> <a href="#l00953">event.hpp:953</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1DataEvent_html_a4d185f8d056116a9db306987e9341c78"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1DataEvent.html#a4d185f8d056116a9db306987e9341c78">algotradelib::strategy::DataEvent::record_</a></div><div class="ttdeci">T record_</div><div class="ttdoc">The record.</div><div class="ttdef"><b>Definition</b> <a href="#l00955">event.hpp:955</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html">algotradelib::strategy::Fill</a></div><div class="ttdoc">One execution of an order the strategy placed, delivered to on_fill.</div><div class="ttdef"><b>Definition</b> <a href="#l00975">event.hpp:975</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a0874318925b56cbc41cc43b1e5f01c45"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a0874318925b56cbc41cc43b1e5f01c45">algotradelib::strategy::Fill::at_</a></div><div class="ttdeci">std::chrono::system_clock::time_point at_</div><div class="ttdoc">When the execution happened.</div><div class="ttdef"><b>Definition</b> <a href="#l00989">event.hpp:989</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a2c0787bcd3c5e2f511fc21b0f2ba00ae"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a2c0787bcd3c5e2f511fc21b0f2ba00ae">algotradelib::strategy::Fill::instrument_</a></div><div class="ttdeci">InstrumentId instrument_</div><div class="ttdoc">The instrument traded.</div><div class="ttdef"><b>Definition</b> <a href="#l00979">event.hpp:979</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a4604c0b692bf24afd834da9cf3f9e111"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a4604c0b692bf24afd834da9cf3f9e111">algotradelib::strategy::Fill::tag_</a></div><div class="ttdeci">std::string tag_</div><div class="ttdoc">The tag of the intent that produced the order.</div><div class="ttdef"><b>Definition</b> <a href="#l00987">event.hpp:987</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a5d3f2ddd7dd4bf08c6e8802c9a8c3245"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a5d3f2ddd7dd4bf08c6e8802c9a8c3245">algotradelib::strategy::Fill::side_</a></div><div class="ttdeci">OrderSide side_</div><div class="ttdoc">The side of the order.</div><div class="ttdef"><b>Definition</b> <a href="#l00981">event.hpp:981</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_a95292fea2cc9b48513b5a27a8ed4080f"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#a95292fea2cc9b48513b5a27a8ed4080f">algotradelib::strategy::Fill::order_id_</a></div><div class="ttdeci">std::string order_id_</div><div class="ttdoc">The id of the order that traded: the broker&#39;s, or in a backtest the replay&#39;s.</div><div class="ttdef"><b>Definition</b> <a href="#l00977">event.hpp:977</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_aba3407ee8c836f611184b2b46ca0f5a3"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#aba3407ee8c836f611184b2b46ca0f5a3">algotradelib::strategy::Fill::price_</a></div><div class="ttdeci">Decimal64 price_</div><div class="ttdoc">The execution price.</div><div class="ttdef"><b>Definition</b> <a href="#l00985">event.hpp:985</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1Fill_html_afd28d452792c8916d71cfe404760ea17"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1Fill.html#afd28d452792c8916d71cfe404760ea17">algotradelib::strategy::Fill::quantity_</a></div><div class="ttdeci">Decimal64 quantity_</div><div class="ttdoc">The quantity of this execution, not the order&#39;s running total.</div><div class="ttdef"><b>Definition</b> <a href="#l00983">event.hpp:983</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1MarketSession_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1MarketSession.html">algotradelib::strategy::MarketSession</a></div><div class="ttdoc">Which market session an instant belongs to: its phase, its market date and, under stated session hour...</div><div class="ttdef"><b>Definition</b> <a href="#l00320">event.hpp:320</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1MarketSession_html_a35a5f7a5eb0987e6dfc2b18a2df576d1"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1MarketSession.html#a35a5f7a5eb0987e6dfc2b18a2df576d1">algotradelib::strategy::MarketSession::date_</a></div><div class="ttdeci">std::optional&lt; Date &gt; date_</div><div class="ttdoc">The market date, or nothing when it is not known.</div><div class="ttdef"><b>Definition</b> <a href="#l00324">event.hpp:324</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1MarketSession_html_aca7d9f64a3eb2467da8edb9c717c63a6"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1MarketSession.html#aca7d9f64a3eb2467da8edb9c717c63a6">algotradelib::strategy::MarketSession::between_spans_</a></div><div class="ttdeci">bool between_spans_</div><div class="ttdoc">Under stated hours: after the dated day&#39;s span and before the next day&#39;s.</div><div class="ttdef"><b>Definition</b> <a href="#l00326">event.hpp:326</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1MarketSession_html_acaed858ff88a1515666a121c244d32f3"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1MarketSession.html#acaed858ff88a1515666a121c244d32f3">algotradelib::strategy::MarketSession::phase_</a></div><div class="ttdeci">MarketPhase phase_</div><div class="ttdoc">The phase.</div><div class="ttdef"><b>Definition</b> <a href="#l00322">event.hpp:322</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1QuoteEvent_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1QuoteEvent.html">algotradelib::strategy::QuoteEvent</a></div><div class="ttdoc">A quote the runner has just read, delivered to on_quote.</div><div class="ttdef"><b>Definition</b> <a href="#l00925">event.hpp:925</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1QuoteEvent_html_accd0796287706f49da967282a1d2bd70"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1QuoteEvent.html#accd0796287706f49da967282a1d2bd70">algotradelib::strategy::QuoteEvent::quote_</a></div><div class="ttdeci">QuoteSnapshot quote_</div><div class="ttdoc">The quote, as the broker reported it.</div><div class="ttdef"><b>Definition</b> <a href="#l00927">event.hpp:927</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionEdge_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionEdge.html">algotradelib::strategy::SessionEdge</a></div><div class="ttdoc">Whether a bar opens or closes its session, as SessionEdges::next decided it.</div><div class="ttdef"><b>Definition</b> <a href="#l00501">event.hpp:501</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionEdge_html_a580164bcbe801f851424702212c19f44"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionEdge.html#a580164bcbe801f851424702212c19f44">algotradelib::strategy::SessionEdge::opens_</a></div><div class="ttdeci">bool opens_</div><div class="ttdoc">The bar opens its session: the first bar of its market-local date that reaches into the session,...</div><div class="ttdef"><b>Definition</b> <a href="#l00506">event.hpp:506</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionEdge_html_ac292c3deeafb764ee6bc29bea1b831be"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionEdge.html#ac292c3deeafb764ee6bc29bea1b831be">algotradelib::strategy::SessionEdge::closes_</a></div><div class="ttdeci">bool closes_</div><div class="ttdoc">The bar closes its session: the first bar of its date whose period holds the close,...</div><div class="ttdef"><b>Definition</b> <a href="#l00511">event.hpp:511</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionEdge_html_afa368547d592a5cb9d889dd83af9ea3b"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">algotradelib::strategy::SessionEdge::point_</a></div><div class="ttdeci">bool point_</div><div class="ttdoc">The bar&#39;s period is empty: it is one price at one instant, such as a daily bar stamped at the open.</div><div class="ttdef"><b>Definition</b> <a href="#l00513">event.hpp:513</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1QuoteEvent_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1QuoteEvent.html">algotradelib::strategy::QuoteEvent</a></div><div class="ttdoc">A quote the runner has just read, delivered to on_quote.</div><div class="ttdef"><b>Definition</b> <a href="#l00930">event.hpp:930</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1QuoteEvent_html_accd0796287706f49da967282a1d2bd70"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1QuoteEvent.html#accd0796287706f49da967282a1d2bd70">algotradelib::strategy::QuoteEvent::quote_</a></div><div class="ttdeci">QuoteSnapshot quote_</div><div class="ttdoc">The quote, as the broker reported it.</div><div class="ttdef"><b>Definition</b> <a href="#l00932">event.hpp:932</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionEdge_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionEdge.html">algotradelib::strategy::SessionEdge</a></div><div class="ttdoc">Whether a bar opens or closes its session, as SessionEdges::next decided it.</div><div class="ttdef"><b>Definition</b> <a href="#l00506">event.hpp:506</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionEdge_html_a580164bcbe801f851424702212c19f44"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionEdge.html#a580164bcbe801f851424702212c19f44">algotradelib::strategy::SessionEdge::opens_</a></div><div class="ttdeci">bool opens_</div><div class="ttdoc">The bar opens its session: the first bar of its market-local date that reaches into the session,...</div><div class="ttdef"><b>Definition</b> <a href="#l00511">event.hpp:511</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionEdge_html_ac292c3deeafb764ee6bc29bea1b831be"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionEdge.html#ac292c3deeafb764ee6bc29bea1b831be">algotradelib::strategy::SessionEdge::closes_</a></div><div class="ttdeci">bool closes_</div><div class="ttdoc">The bar closes its session: the first bar of its date whose period holds the close,...</div><div class="ttdef"><b>Definition</b> <a href="#l00516">event.hpp:516</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionEdge_html_afa368547d592a5cb9d889dd83af9ea3b"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionEdge.html#afa368547d592a5cb9d889dd83af9ea3b">algotradelib::strategy::SessionEdge::point_</a></div><div class="ttdeci">bool point_</div><div class="ttdoc">The bar&#39;s period is empty: it is one price at one instant, such as a daily bar stamped at the open.</div><div class="ttdef"><b>Definition</b> <a href="#l00518">event.hpp:518</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionWindow_html"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionWindow.html">algotradelib::strategy::SessionWindow</a></div><div class="ttdoc">The intraday session of a market, as the operator states it.</div><div class="ttdef"><b>Definition</b> <a href="#l00122">event.hpp:122</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionWindow_html_a03f4f7620321c94d1417dfcaa9cd6196"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionWindow.html#a03f4f7620321c94d1417dfcaa9cd6196">algotradelib::strategy::SessionWindow::open_</a></div><div class="ttdeci">std::chrono::minutes open_</div><div class="ttdoc">The session open, in minutes from local midnight.</div><div class="ttdef"><b>Definition</b> <a href="#l00124">event.hpp:124</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1strategy_1_1SessionWindow_html_a2a3da81b833f118f86874ff61603052b"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1SessionWindow.html#a2a3da81b833f118f86874ff61603052b">algotradelib::strategy::SessionWindow::source_</a></div><div class="ttdeci">std::string source_</div><div class="ttdoc">A description of where the window came from, for reports.</div><div class="ttdef"><b>Definition</b> <a href="#l00130">event.hpp:130</a></div></div>

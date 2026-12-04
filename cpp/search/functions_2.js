@@ -74,7 +74,8 @@ var searchData=
   ['contiguous_71',['contiguous',['../classalgotradelib_1_1backtest_1_1ReplayClock.html#a047a55c4cc97bf067f7f1df8d31012a7',1,'algotradelib::backtest::ReplayClock::contiguous(const strategy::BarEvent &amp;previous, const strategy::BarEvent &amp;event)'],['../classalgotradelib_1_1backtest_1_1ReplayClock.html#a7c7ff1f337171934fb22489d0a85e32a',1,'algotradelib::backtest::ReplayClock::contiguous(BarInterval previous_interval, std::chrono::system_clock::time_point previous_end, const strategy::BarEvent &amp;event)']]],
   ['contradicted_5frows_72',['contradicted_rows',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html#a14d19202da89d2de30d18c147db54c84',1,'algotradelib::runner::OrderUpdateWatch']]],
   ['cool_5fdown_73',['cool_down',['../classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a683652f09cfa7122e15228fab4fdd9ce',1,'algotradelib::network::BasicRateLimitBucket']]],
-  ['covered_74',['covered',['../structalgotradelib_1_1TradingCalendar.html#afde8fa6b25876de7bbc549c5e77d9269',1,'algotradelib::TradingCalendar']]],
-  ['currency_75',['Currency',['../classalgotradelib_1_1Currency.html#a7307177d8174102cfeaf15f23e7b17db',1,'algotradelib::Currency::Currency()'],['../classalgotradelib_1_1Currency.html#afa7a9daaf60b9cd522324cd028024c0e',1,'algotradelib::Currency::Currency(std::string_view code)']]],
-  ['currency_76',['currency',['../classalgotradelib_1_1runner_1_1RunLedger.html#a9a3876c69184d3c84c126cb8c3fa9735',1,'algotradelib::runner::RunLedger']]]
+  ['count_74',['count',['../classalgotradelib_1_1FlowBuckets.html#a0b66619688c52ca6e72c18e2563442c1',1,'algotradelib::FlowBuckets']]],
+  ['covered_75',['covered',['../structalgotradelib_1_1TradingCalendar.html#afde8fa6b25876de7bbc549c5e77d9269',1,'algotradelib::TradingCalendar']]],
+  ['currency_76',['Currency',['../classalgotradelib_1_1Currency.html#a7307177d8174102cfeaf15f23e7b17db',1,'algotradelib::Currency::Currency()'],['../classalgotradelib_1_1Currency.html#afa7a9daaf60b9cd522324cd028024c0e',1,'algotradelib::Currency::Currency(std::string_view code)']]],
+  ['currency_77',['currency',['../classalgotradelib_1_1runner_1_1RunLedger.html#a9a3876c69184d3c84c126cb8c3fa9735',1,'algotradelib::runner::RunLedger']]]
 ];

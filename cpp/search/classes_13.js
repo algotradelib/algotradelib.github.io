@@ -13,11 +13,13 @@ var searchData=
   ['tossconfig_10',['TossConfig',['../structalgotradelib_1_1tossinvest_1_1TossConfig.html',1,'algotradelib::tossinvest']]],
   ['tossorderquery_11',['TossOrderQuery',['../structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html',1,'algotradelib::tossinvest']]],
   ['tossrest_12',['TossRest',['../structalgotradelib_1_1tossinvest_1_1TossRest.html',1,'algotradelib::tossinvest']]],
-  ['tradeprint_13',['TradePrint',['../structalgotradelib_1_1TradePrint.html',1,'algotradelib']]],
-  ['tradetolerance_14',['TradeTolerance',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html',1,'algotradelib::strategy']]],
-  ['tradingcalendar_15',['TradingCalendar',['../structalgotradelib_1_1TradingCalendar.html',1,'algotradelib']]],
-  ['tradingday_16',['TradingDay',['../structalgotradelib_1_1TradingDay.html',1,'algotradelib']]],
-  ['type_5flist_17',['type_list',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
-  ['type_5flist_3c_20kis_3a_3akisblockingclient_2c_20kiwoom_3a_3akiwoomblockingclient_2c_20tossinvest_3a_3atossblockingclient_2c_20alpaca_3a_3aalpacablockingclient_20_3e_18',['type_list&lt; kis::KisBlockingClient, kiwoom::KiwoomBlockingClient, tossinvest::TossBlockingClient, alpaca::AlpacaBlockingClient &gt;',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
-  ['type_5ftag_19',['type_tag',['../structalgotradelib_1_1type__tag.html',1,'algotradelib']]]
+  ['tradeflow_13',['TradeFlow',['../structalgotradelib_1_1TradeFlow.html',1,'algotradelib']]],
+  ['tradeprint_14',['TradePrint',['../structalgotradelib_1_1TradePrint.html',1,'algotradelib']]],
+  ['traderow_15',['TradeRow',['../structalgotradelib_1_1TradeRow.html',1,'algotradelib']]],
+  ['tradetolerance_16',['TradeTolerance',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html',1,'algotradelib::strategy']]],
+  ['tradingcalendar_17',['TradingCalendar',['../structalgotradelib_1_1TradingCalendar.html',1,'algotradelib']]],
+  ['tradingday_18',['TradingDay',['../structalgotradelib_1_1TradingDay.html',1,'algotradelib']]],
+  ['type_5flist_19',['type_list',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
+  ['type_5flist_3c_20kis_3a_3akisblockingclient_2c_20kiwoom_3a_3akiwoomblockingclient_2c_20tossinvest_3a_3atossblockingclient_2c_20alpaca_3a_3aalpacablockingclient_20_3e_20',['type_list&lt; kis::KisBlockingClient, kiwoom::KiwoomBlockingClient, tossinvest::TossBlockingClient, alpaca::AlpacaBlockingClient &gt;',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
+  ['type_5ftag_21',['type_tag',['../structalgotradelib_1_1type__tag.html',1,'algotradelib']]]
 ];

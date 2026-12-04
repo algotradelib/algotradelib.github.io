@@ -31,6 +31,7 @@ var searchData=
   ['view_28',['view',['../classalgotradelib_1_1Code.html#aed1d56891d887e4b4adba0aa9984528c',1,'algotradelib::Code']]],
   ['visits_20bar_20ends_20only_29',['A replay&apos;s clock visits bar ends only',['../reading-a-backtest.html#autotoc_md73',1,'']]],
   ['volume_30',['volume',['../classalgotradelib_1_1analytics_1_1SeriesFrame.html#a681fcd1f57c242a0a2af36d541f05ff9',1,'algotradelib::analytics::SeriesFrame']]],
-  ['volume_5f_31',['volume_',['../structalgotradelib_1_1Bar.html#a26b7321beb6b0d0b2e2f16e9abb30e1c',1,'algotradelib::Bar::volume_'],['../structalgotradelib_1_1QuoteSnapshot.html#aeb285dd6830b02a746a95d2d755e19a4',1,'algotradelib::QuoteSnapshot::volume_']]],
-  ['volume_5fignored_32',['volume_ignored',['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#a09682608a3cddb7725b00df585cc2471',1,'algotradelib::backtest::ReportCaveats']]]
+  ['volume_5f_31',['volume_',['../structalgotradelib_1_1Bar.html#a26b7321beb6b0d0b2e2f16e9abb30e1c',1,'algotradelib::Bar::volume_'],['../structalgotradelib_1_1TradeRow.html#ac40c15bf53652b68aec74a57cb68de3e',1,'algotradelib::TradeRow::volume_'],['../structalgotradelib_1_1QuoteSnapshot.html#aeb285dd6830b02a746a95d2d755e19a4',1,'algotradelib::QuoteSnapshot::volume_']]],
+  ['volume_5fignored_32',['volume_ignored',['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#a09682608a3cddb7725b00df585cc2471',1,'algotradelib::backtest::ReportCaveats']]],
+  ['volume_5fmismatch_33',['VOLUME_MISMATCH',['../namespacealgotradelib.html#a8b45b57062265d1a82cce790929007f9a097b55a6d7b753b53cb2e58ff0b6db97',1,'algotradelib']]]
 ];

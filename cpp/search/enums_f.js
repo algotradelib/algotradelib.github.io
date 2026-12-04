@@ -1,11 +1,10 @@
 var searchData=
 [
-  ['securitytype_0',['SecurityType',['../namespacealgotradelib.html#a1caf6f2514c249110053aeed85321c26',1,'algotradelib']]],
-  ['sellableconvention_1',['SellableConvention',['../namespacealgotradelib_1_1strategy.html#a19c42b8aaf6ae900f613a2aef0e1bae7',1,'algotradelib::strategy']]],
-  ['sellablesource_2',['SellableSource',['../namespacealgotradelib.html#a240f592350113b90da1d86d8957b7624',1,'algotradelib']]],
-  ['sendoutcome_3',['SendOutcome',['../namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc',1,'algotradelib::runner']]],
-  ['sizekind_4',['SizeKind',['../namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10b',1,'algotradelib::strategy']]],
-  ['state_5',['State',['../classalgotradelib_1_1StatedDate.html#a0dfab292f116b371859c2abc62d7d614',1,'algotradelib::StatedDate']]],
-  ['stopintent_6',['StopIntent',['../namespacealgotradelib_1_1runner.html#a9e46bc656c462267adcfa957a041d677',1,'algotradelib::runner']]],
-  ['streamframe_7',['StreamFrame',['../namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212',1,'algotradelib::kiwoom']]]
+  ['rateapplicability_0',['RateApplicability',['../namespacealgotradelib.html#a52d41eac5139822823392c23fa87c514',1,'algotradelib']]],
+  ['ratelimitgroup_1',['RateLimitGroup',['../namespacealgotradelib_1_1network.html#a083ad43ca671110d78741e3c5b113940',1,'algotradelib::network']]],
+  ['rejectreason_2',['RejectReason',['../namespacealgotradelib_1_1strategy.html#aae377ebdae21b45a09b6e1132773163f',1,'algotradelib::strategy']]],
+  ['restingtreatment_3',['RestingTreatment',['../structalgotradelib_1_1SellableBasis.html#ad1c1c9552a211c457b821eb57cb6deae',1,'algotradelib::SellableBasis']]],
+  ['runplacementstate_4',['RunPlacementState',['../namespacealgotradelib_1_1runner.html#a419b183b8f5900f594e920578d739f62',1,'algotradelib::runner']]],
+  ['runrecordkind_5',['RunRecordKind',['../namespacealgotradelib_1_1runner.html#a7aaaf7b65a610f68d21db0a2b63a984a',1,'algotradelib::runner']]],
+  ['runrefusal_6',['RunRefusal',['../namespacealgotradelib_1_1runner.html#a824e41a11c66034219e50b452735541a',1,'algotradelib::runner']]]
 ];

@@ -29,6 +29,7 @@ var searchData=
   ['lock_26',['lock',['../classalgotradelib_1_1network_1_1FileTokenStore.html#ab8e2d7513fd6381842254845461fe939',1,'algotradelib::network::FileTokenStore::lock()'],['../classalgotradelib_1_1network_1_1TokenStore.html#a71cab5498a638e9148f843e06c6ec932',1,'algotradelib::network::TokenStore::lock()']]],
   ['log_27',['log',['../classalgotradelib_1_1runner_1_1Context.html#a409ea09c485666df3f5b01b56b44a59d',1,'algotradelib::runner::Context::log()'],['../classalgotradelib_1_1strategy_1_1ProbeContextT.html#a824760971b89b5d9927a147ad5d8b743',1,'algotradelib::strategy::ProbeContextT::log()']]],
   ['lose_5fnext_5freply_28',['lose_next_reply',['../classalgotradelib_1_1mock_1_1MockClient.html#a58d9eee8998098a21216269bc98419de',1,'algotradelib::mock::MockClient']]],
-  ['lot_5fof_29',['lot_of',['../classalgotradelib_1_1backtest_1_1ReplayLedger.html#a76b2cddc4a38cdec340a3080a00a37b6',1,'algotradelib::backtest::ReplayLedger']]],
-  ['low_30',['low',['../classalgotradelib_1_1analytics_1_1SeriesFrame.html#ad47bed820d7d200292473b59dfbec7b4',1,'algotradelib::analytics::SeriesFrame']]]
+  ['lost_29',['lost',['../classalgotradelib_1_1FlowBuckets.html#a827738e35fd20a4d64e39e4dafe91452',1,'algotradelib::FlowBuckets::lost()'],['../classalgotradelib_1_1FlowBuckets.html#a35cb100d24ce755b9a02df0c525f9121',1,'algotradelib::FlowBuckets::lost(std::size_t lane)']]],
+  ['lot_5fof_30',['lot_of',['../classalgotradelib_1_1backtest_1_1ReplayLedger.html#a76b2cddc4a38cdec340a3080a00a37b6',1,'algotradelib::backtest::ReplayLedger']]],
+  ['low_31',['low',['../classalgotradelib_1_1analytics_1_1SeriesFrame.html#ad47bed820d7d200292473b59dfbec7b4',1,'algotradelib::analytics::SeriesFrame']]]
 ];

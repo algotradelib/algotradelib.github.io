@@ -6,6 +6,6 @@ var searchData=
   ['verdict_5f_3',['verdict_',['../structalgotradelib_1_1runner_1_1OrderMatch.html#abda225801bd0a14ad4ac5871a0e6e1c5',1,'algotradelib::runner::OrderMatch']]],
   ['verified_5f_4',['verified_',['../structalgotradelib_1_1SellableBasis.html#a1eebdd723787e9de1835fff7d2542b32',1,'algotradelib::SellableBasis']]],
   ['version_5f_5',['version_',['../structalgotradelib_1_1network_1_1HttpRequest.html#adbbffb465d88db77776808c4f797e513',1,'algotradelib::network::HttpRequest']]],
-  ['volume_5f_6',['volume_',['../structalgotradelib_1_1Bar.html#a26b7321beb6b0d0b2e2f16e9abb30e1c',1,'algotradelib::Bar::volume_'],['../structalgotradelib_1_1QuoteSnapshot.html#aeb285dd6830b02a746a95d2d755e19a4',1,'algotradelib::QuoteSnapshot::volume_']]],
+  ['volume_5f_6',['volume_',['../structalgotradelib_1_1Bar.html#a26b7321beb6b0d0b2e2f16e9abb30e1c',1,'algotradelib::Bar::volume_'],['../structalgotradelib_1_1TradeRow.html#ac40c15bf53652b68aec74a57cb68de3e',1,'algotradelib::TradeRow::volume_'],['../structalgotradelib_1_1QuoteSnapshot.html#aeb285dd6830b02a746a95d2d755e19a4',1,'algotradelib::QuoteSnapshot::volume_']]],
   ['volume_5fignored_7',['volume_ignored',['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#a09682608a3cddb7725b00df585cc2471',1,'algotradelib::backtest::ReportCaveats']]]
 ];
