@@ -92,6 +92,7 @@ var namespacealgotradelib =
     [ "builtin_brokers", "namespacealgotradelib.html#aed383668aabfd0ef30517b9b0a34f79c", null ],
     [ "order_stream_t", "namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c", null ],
     [ "tcp", "namespacealgotradelib.html#ad4cc4cfbaae4e7d14288fd523c8a73e3", null ],
+    [ "trade_stream_t", "namespacealgotradelib.html#af7945ff0ae9c8653807bcd8680f85275", null ],
     [ "BarInterval", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4", [
       [ "FIVE_MINUTES", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a0cf459333080acbf409155b1440745be", null ],
       [ "FIFTEEN_MINUTES", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a9a30940ccbf9e813c96bcbd9547ae63e", null ],

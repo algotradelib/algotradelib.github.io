@@ -33,5 +33,6 @@ var searchData=
   ['kiwoomorderref_30',['KiwoomOrderRef',['../structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef.html',1,'algotradelib::kiwoom']]],
   ['kiwoomordershaperow_31',['KiwoomOrderShapeRow',['../structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html',1,'algotradelib::kiwoom']]],
   ['kiwoomorderstream_32',['KiwoomOrderStream',['../classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html',1,'algotradelib::kiwoom']]],
-  ['kiwoomrest_33',['KiwoomRest',['../structalgotradelib_1_1kiwoom_1_1KiwoomRest.html',1,'algotradelib::kiwoom']]]
+  ['kiwoomrest_33',['KiwoomRest',['../structalgotradelib_1_1kiwoom_1_1KiwoomRest.html',1,'algotradelib::kiwoom']]],
+  ['kiwoomtradestream_34',['KiwoomTradeStream',['../classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html',1,'algotradelib::kiwoom']]]
 ];

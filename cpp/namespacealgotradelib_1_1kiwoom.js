@@ -19,6 +19,7 @@ var namespacealgotradelib_1_1kiwoom =
     [ "KiwoomOrderShapeRow", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow" ],
     [ "KiwoomOrderStream", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream" ],
     [ "KiwoomRest", "structalgotradelib_1_1kiwoom_1_1KiwoomRest.html", "structalgotradelib_1_1kiwoom_1_1KiwoomRest" ],
+    [ "KiwoomTradeStream", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream" ],
     [ "KiwoomHttpClient", "namespacealgotradelib_1_1kiwoom.html#afca2eac78dbc8fa664dcb64590294cfd", null ],
     [ "KiwoomOrderOperation", "namespacealgotradelib_1_1kiwoom.html#a81273452c1c3893362d6cac26cc0c6da", [
       [ "UNCLASSIFIED", "namespacealgotradelib_1_1kiwoom.html#a81273452c1c3893362d6cac26cc0c6daa6c92f88fdbcbe02e285a58ccee2068a6", null ],
@@ -57,6 +58,7 @@ var namespacealgotradelib_1_1kiwoom =
     [ "chart_api_id", "namespacealgotradelib_1_1kiwoom.html#accb85f5f6ae37d637cf9af638f1fcfa9", null ],
     [ "chart_rows_field", "namespacealgotradelib_1_1kiwoom.html#a4d35449100bce7688f23435faaf5aeb6", null ],
     [ "classify_stream_frame", "namespacealgotradelib_1_1kiwoom.html#a85a74b5aa1ad0198097abf56795803c2", null ],
+    [ "classify_stream_value", "namespacealgotradelib_1_1kiwoom.html#ae99c02ec5dbc168498cbdfa075955740", null ],
     [ "exchange_code", "namespacealgotradelib_1_1kiwoom.html#a03a30d37584a6c2b117404083eca4d41", null ],
     [ "invalid_trigger", "namespacealgotradelib_1_1kiwoom.html#a8eb1ba4f3663475806ef5525223f76c0", null ],
     [ "kiwoom_declared_error", "namespacealgotradelib_1_1kiwoom.html#a31eb55a25e793175c968e6fc670420b5", null ],

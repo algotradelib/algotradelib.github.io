@@ -106,7 +106,8 @@ var annotated_dup =
         [ "KiwoomOrderRef", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef" ],
         [ "KiwoomOrderShapeRow", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow" ],
         [ "KiwoomOrderStream", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream" ],
-        [ "KiwoomRest", "structalgotradelib_1_1kiwoom_1_1KiwoomRest.html", "structalgotradelib_1_1kiwoom_1_1KiwoomRest" ]
+        [ "KiwoomRest", "structalgotradelib_1_1kiwoom_1_1KiwoomRest.html", "structalgotradelib_1_1kiwoom_1_1KiwoomRest" ],
+        [ "KiwoomTradeStream", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream" ]
       ] ],
       [ "live", "namespacealgotradelib_1_1live.html", [
         [ "SessionExecutor", "classalgotradelib_1_1live_1_1SessionExecutor.html", "classalgotradelib_1_1live_1_1SessionExecutor" ],

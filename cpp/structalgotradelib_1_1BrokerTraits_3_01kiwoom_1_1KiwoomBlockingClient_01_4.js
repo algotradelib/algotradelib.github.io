@@ -9,6 +9,7 @@ var structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4 =
     [ "HistoryQuery", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a63580213bb19c655c0af8b208fb09788", null ],
     [ "OrderStream", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a429695f17d63c3a9687893af9fc00762", null ],
     [ "PlaceAck", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a87c8979289dacf3d49873091a075eace", null ],
+    [ "TradeStream", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a84f8f3f9c66f61fb7f5a247ee9977cc9", null ],
     [ "WorkingOrdersResult", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a5a81ba902b43829410a1ba0ed5fb18c0", null ],
     [ "accounts", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#ae55fc27664ead6462ef261451b85be94", null ],
     [ "bars", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a676dead8e056f79e3466bd6617ed24e7", null ],
@@ -27,5 +28,7 @@ var structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4 =
     [ "trades", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a9344f6410d602aad51d0654e28e5cf16", null ],
     [ "working_orders", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#ab92294f64cd7991fe0f13bf7a89a457e", null ],
     [ "blocking", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a2eaf720585ecfcd3afe382090aaf4683", null ],
-    [ "name", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a301ed933bb91986572fc5d7ade970fae", null ]
+    [ "name", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#a301ed933bb91986572fc5d7ade970fae", null ],
+    [ "trade_flow_enabled", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#acf4ee2d28e57899f02fdef24f58b6b90", null ],
+    [ "trade_merges", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#abbd941eb59816bc681dca0bab0e3d4bb", null ]
 ];

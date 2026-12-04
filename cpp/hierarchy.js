@@ -212,7 +212,9 @@ var hierarchy =
     [ "algotradelib::kiwoom::KiwoomOrderAck", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderAck.html", null ],
     [ "algotradelib::kiwoom::KiwoomOrderRef", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderRef.html", null ],
     [ "algotradelib::kiwoom::KiwoomOrderShapeRow", "structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html", null ],
-    [ "algotradelib::kiwoom::KiwoomOrderStream", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html", null ],
+    [ "algotradelib::kiwoom::KiwoomOrderStream", "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html", [
+      [ "algotradelib::kiwoom::KiwoomTradeStream", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html", null ]
+    ] ],
     [ "algotradelib::backtest::Levels", "structalgotradelib_1_1backtest_1_1Levels.html", null ],
     [ "algotradelib::network::TokenStore::Lock", "classalgotradelib_1_1network_1_1TokenStore_1_1Lock.html", null ],
     [ "algotradelib::runner::Context&lt; BrokerTag, CapsType &gt;::Log", "classalgotradelib_1_1runner_1_1Context_1_1Log.html", null ],

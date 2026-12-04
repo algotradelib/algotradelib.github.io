@@ -67,13 +67,14 @@ var searchData=
   ['kiwoomratelimitlayer_64',['KiwoomRateLimitLayer',['../namespacealgotradelib_1_1kiwoom.html#a3245c956be782384ff1486f70c3b9618',1,'algotradelib::kiwoom']]],
   ['kiwoomrest_65',['KiwoomRest',['../structalgotradelib_1_1kiwoom_1_1KiwoomRest.html',1,'algotradelib::kiwoom']]],
   ['kiwoomsellablescope_66',['KiwoomSellableScope',['../namespacealgotradelib_1_1kiwoom.html#a1b123ea5ef2e77e179ee2d47034acbee',1,'algotradelib::kiwoom']]],
-  ['know_20it_67',['The market phase, and what the loop needs to know it',['../running-a-strategy-live.html#autotoc_md99',1,'']]],
-  ['knowing_68',['knowing',['../market-data.html#autotoc_md63',1,'Two broker-specific behaviours worth knowing'],['../binding-a-broker.html#autotoc_md34',1,'Two rules worth knowing']]],
-  ['known_69',['Known',['../structalgotradelib_1_1MarketSegment.html#ad12faa6d16cfe217a6ca1f56d94fa751',1,'algotradelib::MarketSegment']]],
-  ['known_5f_70',['known_',['../structalgotradelib_1_1MarketSegment.html#a8a7104bf7e8209fbe924cf4bad697667',1,'algotradelib::MarketSegment']]],
-  ['known_5fat_5f_71',['known_at_',['../structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c',1,'algotradelib::strategy::DataEvent::known_at_'],['../structalgotradelib_1_1runner_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c',1,'algotradelib::runner::DataEvent::known_at_']]],
-  ['kordershapes_72',['kOrderShapes',['../namespacealgotradelib_1_1kiwoom.html#a89a03664e3d28e1daba51d074d68a258',1,'algotradelib::kiwoom']]],
-  ['krw_73',['krw',['../classalgotradelib_1_1Currency.html#ab039d37b0dcdd3a33cc621b86fe98600',1,'algotradelib::Currency']]],
-  ['krx_74',['KRX',['../namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289a97473ff9c0026db14da7c5377c92ae0a',1,'algotradelib::kis::KRX'],['../namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1a97473ff9c0026db14da7c5377c92ae0a',1,'algotradelib::kiwoom::KRX']]],
-  ['krx_75',['krx',['../structalgotradelib_1_1strategy_1_1SessionWindow.html#ac609cf8f0342b83d410c80f8140f42d2',1,'algotradelib::strategy::SessionWindow::krx()'],['../structalgotradelib_1_1runner_1_1SessionWindow.html#ac609cf8f0342b83d410c80f8140f42d2',1,'algotradelib::runner::SessionWindow::krx()']]]
+  ['kiwoomtradestream_67',['KiwoomTradeStream',['../classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html',1,'algotradelib::kiwoom::KiwoomTradeStream'],['../classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html#a1011a8b1434fb1273d9253e2e45a6bb2',1,'algotradelib::kiwoom::KiwoomTradeStream::KiwoomTradeStream()']]],
+  ['know_20it_68',['The market phase, and what the loop needs to know it',['../running-a-strategy-live.html#autotoc_md99',1,'']]],
+  ['knowing_69',['knowing',['../market-data.html#autotoc_md63',1,'Two broker-specific behaviours worth knowing'],['../binding-a-broker.html#autotoc_md34',1,'Two rules worth knowing']]],
+  ['known_70',['Known',['../structalgotradelib_1_1MarketSegment.html#ad12faa6d16cfe217a6ca1f56d94fa751',1,'algotradelib::MarketSegment']]],
+  ['known_5f_71',['known_',['../structalgotradelib_1_1MarketSegment.html#a8a7104bf7e8209fbe924cf4bad697667',1,'algotradelib::MarketSegment']]],
+  ['known_5fat_5f_72',['known_at_',['../structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c',1,'algotradelib::strategy::DataEvent::known_at_'],['../structalgotradelib_1_1runner_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c',1,'algotradelib::runner::DataEvent::known_at_']]],
+  ['kordershapes_73',['kOrderShapes',['../namespacealgotradelib_1_1kiwoom.html#a89a03664e3d28e1daba51d074d68a258',1,'algotradelib::kiwoom']]],
+  ['krw_74',['krw',['../classalgotradelib_1_1Currency.html#ab039d37b0dcdd3a33cc621b86fe98600',1,'algotradelib::Currency']]],
+  ['krx_75',['KRX',['../namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289a97473ff9c0026db14da7c5377c92ae0a',1,'algotradelib::kis::KRX'],['../namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1a97473ff9c0026db14da7c5377c92ae0a',1,'algotradelib::kiwoom::KRX']]],
+  ['krx_76',['krx',['../structalgotradelib_1_1strategy_1_1SessionWindow.html#ac609cf8f0342b83d410c80f8140f42d2',1,'algotradelib::strategy::SessionWindow::krx()'],['../structalgotradelib_1_1runner_1_1SessionWindow.html#ac609cf8f0342b83d410c80f8140f42d2',1,'algotradelib::runner::SessionWindow::krx()']]]
 ];

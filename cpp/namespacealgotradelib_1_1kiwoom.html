@@ -165,6 +165,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Kiwoom's order stream (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient.html" title="A blocking Kiwoom client: each call runs a KiwoomClient request on a private event loop and returns i...">KiwoomBlockingClient</a>&gt;::OrderStream</span>): a <span class="tt">00</span> 주문체결 notice on <span class="tt">wss://api.kiwoom.com:10000/api/websocket</span> (demo <span class="tt">mockapi.kiwoom.com</span>) tells the live loop to read now.  <a href="classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html#details">More...</a><br /></td></tr>
 <tr class="memitem:KiwoomRest" id="r_KiwoomRest"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1kiwoom_1_1KiwoomRest.html">KiwoomRest</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A Kiwoom REST access token (<span class="tt">au10001</span>'s <span class="tt">token</span>) and its expiry (<span class="tt">expires_dt</span>).  <a href="structalgotradelib_1_1kiwoom_1_1KiwoomRest.html#details">More...</a><br /></td></tr>
+<tr class="memitem:KiwoomTradeStream" id="r_KiwoomTradeStream"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html">KiwoomTradeStream</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Kiwoom's order stream with trades (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient.html" title="A blocking Kiwoom client: each call runs a KiwoomClient request on a private event loop and returns i...">KiwoomBlockingClient</a>&gt;::TradeStream</span>): after the <span class="tt">00</span> registration, <span class="tt">0B</span> 주식체결 for each lane's plain code (the KRX tape) on the same connection, read into <span class="tt"><a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html#a46916b4e6c0787775b049b65d9873417" title="Returns the trades&#39; buckets.">flow()</a></span> (see <span class="tt">stream_detail::TradeTape</span> for the rows and <span class="tt">stream_detail::NoticeSession</span> for the registrations).  <a href="classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
@@ -263,6 +265,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ac60dd41661922d530d5c6df0409a89d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the code inside an order refusal's <span class="tt">return_msg</span>, which Kiwoom writes as <span class="tt">[2000](CODE:text)</span> under the generic <span class="tt">return_code</span> 20.  <br /></td></tr>
 <tr class="memitem:af6d1d92495bcad9b3eb0ab2f0041dc4a" id="r_af6d1d92495bcad9b3eb0ab2f0041dc4a"><td class="memItemLeft">std::optional&lt; <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af6d1d92495bcad9b3eb0ab2f0041dc4a">kiwoom_recognized_refusal</a> (int http_status, const boost::json::object &amp;document, <a class="el" href="#a81273452c1c3893362d6cac26cc0c6da">KiwoomOrderOperation</a> operation, bool demo)</td></tr>
 <tr class="memdesc:af6d1d92495bcad9b3eb0ab2f0041dc4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the refusal a cash-order reply states, for the replies this client recognizes as one.  <br /></td></tr>
+<tr class="memitem:ae99c02ec5dbc168498cbdfa075955740" id="r_ae99c02ec5dbc168498cbdfa075955740"><td class="memItemLeft"><a class="el" href="#af02da89a2bded2916a143c3d2cf01212">StreamFrame</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae99c02ec5dbc168498cbdfa075955740">classify_stream_value</a> (const boost::json::value &amp;value)</td></tr>
+<tr class="memdesc:ae99c02ec5dbc168498cbdfa075955740"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classifies a parsed frame from Kiwoom's WebSocket, as <span class="tt"><a class="el" href="#a85a74b5aa1ad0198097abf56795803c2" title="Classifies a frame from Kiwoom&#39;s WebSocket by trnm, return_code (a number or a string of digits) and ...">classify_stream_frame</a></span> does.  <br /></td></tr>
 <tr class="memitem:a85a74b5aa1ad0198097abf56795803c2" id="r_a85a74b5aa1ad0198097abf56795803c2"><td class="memItemLeft"><a class="el" href="#af02da89a2bded2916a143c3d2cf01212">StreamFrame</a>&#160;</td><td class="memItemRight"><a class="el" href="#a85a74b5aa1ad0198097abf56795803c2">classify_stream_frame</a> (std::string_view frame)</td></tr>
 <tr class="memdesc:a85a74b5aa1ad0198097abf56795803c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classifies a frame from Kiwoom's WebSocket by <span class="tt">trnm</span>, <span class="tt">return_code</span> (a number or a string of digits) and the <span class="tt">type</span> of each <span class="tt">REAL</span> row; nothing else is read.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -358,7 +362,7 @@ Variables</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00103">103</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00102">102</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -426,7 +430,7 @@ Variables</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00139">139</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00138">138</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -461,7 +465,7 @@ Variables</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00034">34</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00033">33</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
 
 </div>
 </div>
@@ -503,7 +507,7 @@ Variables</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00024">24</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00027">27</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -616,9 +620,47 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>What it means; <span class="tt">OTHER</span> for anything else, a <span class="tt">LOGIN</span> or <span class="tt">REG</span> without a readable <span class="tt">return_code</span> included. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00047">47</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00099">99</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l00047">classify_stream_frame()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l00099">classify_stream_frame()</a>.</p>
+
+</div>
+</div>
+<a id="ae99c02ec5dbc168498cbdfa075955740" name="ae99c02ec5dbc168498cbdfa075955740"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae99c02ec5dbc168498cbdfa075955740">&#9670;&#160;</a></span>classify_stream_value()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#af02da89a2bded2916a143c3d2cf01212">StreamFrame</a> algotradelib::kiwoom::classify_stream_value </td>
+          <td>(</td>
+          <td class="paramtype">const boost::json::value &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Classifies a parsed frame from Kiwoom's WebSocket, as <span class="tt"><a class="el" href="#a85a74b5aa1ad0198097abf56795803c2" title="Classifies a frame from Kiwoom&#39;s WebSocket by trnm, return_code (a number or a string of digits) and ...">classify_stream_frame</a></span> does. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">value</td><td>The parsed frame. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>What it means. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00049">49</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l00099">classify_stream_frame()</a>, and <a class="el" href="kiwoom_2stream_8hpp_source.html#l00049">classify_stream_value()</a>.</p>
 
 </div>
 </div>
@@ -776,7 +818,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l00656">656</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2client_8hpp_source.html#l00656">kiwoom_effective_route()</a>, and <a class="el" href="kiwoom_2traits_8hpp_source.html#l00567">algotradelib::kiwoom_route()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2client_8hpp_source.html#l00656">kiwoom_effective_route()</a>, and <a class="el" href="kiwoom_2traits_8hpp_source.html#l00569">algotradelib::kiwoom_route()</a>.</p>
 
 </div>
 </div>
@@ -858,9 +900,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> for <span class="tt">UNSPECIFIED</span>; <span class="tt">true</span> for <span class="tt">VALUATION_ONLY</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00125">125</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00124">124</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00965">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::holdings()</a>, <a class="el" href="kiwoom_2traits_8hpp_source.html#l00743">algotradelib::BrokerTraits&lt; kiwoom::KiwoomClient &gt;::holdings()</a>, and <a class="el" href="kiwoom_2config_8hpp_source.html#l00125">kiwoom_position_scope_asserted()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00982">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::holdings()</a>, <a class="el" href="kiwoom_2traits_8hpp_source.html#l00745">algotradelib::BrokerTraits&lt; kiwoom::KiwoomClient &gt;::holdings()</a>, and <a class="el" href="kiwoom_2config_8hpp_source.html#l00124">kiwoom_position_scope_asserted()</a>.</p>
 
 </div>
 </div>
@@ -1243,9 +1285,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instant, or the epoch if the text is not fourteen digits (out-of-range fields are not checked: they normalize into some instant). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00066">66</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00065">65</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2config_8hpp_source.html#l00400">algotradelib::kiwoom::KiwoomRest::from_json_impl()</a>, and <a class="el" href="kiwoom_2config_8hpp_source.html#l00066">parse_compact_expiry()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2config_8hpp_source.html#l00361">algotradelib::kiwoom::KiwoomRest::from_json_impl()</a>, and <a class="el" href="kiwoom_2config_8hpp_source.html#l00065">parse_compact_expiry()</a>.</p>
 
 </div>
 </div>
@@ -1357,9 +1399,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">""</span> for KRX, <span class="tt">"_NX"</span> or <span class="tt">"_AL"</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00048">48</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2config_8hpp_source.html#l00047">47</a> of file <a class="el" href="kiwoom_2config_8hpp_source.html">config.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2config_8hpp_source.html#l00048">tape_suffix()</a>, and <a class="el" href="kiwoom_2config_8hpp_source.html#l00377">algotradelib::kiwoom::KiwoomConfig::tape_symbol()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2config_8hpp_source.html#l00047">tape_suffix()</a>, and <a class="el" href="kiwoom_2config_8hpp_source.html#l00338">algotradelib::kiwoom::KiwoomConfig::tape_symbol()</a>.</p>
 
 </div>
 </div>

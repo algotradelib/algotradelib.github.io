@@ -25,6 +25,7 @@ var searchData=
   ['kiwoomblockingclient_22',['KiwoomBlockingClient',['../classalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient.html#a8752618d230cac6a6636cefbfc83e094',1,'algotradelib::kiwoom::KiwoomBlockingClient']]],
   ['kiwoomclient_23',['KiwoomClient',['../classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#ae181a62bf65e937ea88755bad29ffea6',1,'algotradelib::kiwoom::KiwoomClient']]],
   ['kiwoomorderstream_24',['KiwoomOrderStream',['../classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html#add118ced79c6ec77931e5bb6b4c58edc',1,'algotradelib::kiwoom::KiwoomOrderStream']]],
-  ['krw_25',['krw',['../classalgotradelib_1_1Currency.html#ab039d37b0dcdd3a33cc621b86fe98600',1,'algotradelib::Currency']]],
-  ['krx_26',['krx',['../structalgotradelib_1_1strategy_1_1SessionWindow.html#ac609cf8f0342b83d410c80f8140f42d2',1,'algotradelib::strategy::SessionWindow::krx()'],['../structalgotradelib_1_1runner_1_1SessionWindow.html#ac609cf8f0342b83d410c80f8140f42d2',1,'algotradelib::runner::SessionWindow::krx()']]]
+  ['kiwoomtradestream_25',['KiwoomTradeStream',['../classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html#a1011a8b1434fb1273d9253e2e45a6bb2',1,'algotradelib::kiwoom::KiwoomTradeStream']]],
+  ['krw_26',['krw',['../classalgotradelib_1_1Currency.html#ab039d37b0dcdd3a33cc621b86fe98600',1,'algotradelib::Currency']]],
+  ['krx_27',['krx',['../structalgotradelib_1_1strategy_1_1SessionWindow.html#ac609cf8f0342b83d410c80f8140f42d2',1,'algotradelib::strategy::SessionWindow::krx()'],['../structalgotradelib_1_1runner_1_1SessionWindow.html#ac609cf8f0342b83d410c80f8140f42d2',1,'algotradelib::runner::SessionWindow::krx()']]]
 ];
