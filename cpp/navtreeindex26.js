@@ -1,5 +1,11 @@
 var NAVTREEINDEX26 =
 {
+"structalgotradelib_1_1runner_1_1source__names__buying__power__currencies_3_01Source_00_01std_1_1d0c4c80a9aa54d63fa8edb994aeb33ee.html":[2,0,0,11,61],
+"structalgotradelib_1_1runner_1_1source__provides__working__orders.html":[1,0,0,12,62],
+"structalgotradelib_1_1runner_1_1source__provides__working__orders.html":[2,0,0,11,62],
+"structalgotradelib_1_1runner_1_1source__provides__working__orders_3_01Source_00_01std_1_1void__t562c699d9cec6741d83998265efb1a47.html":[1,0,0,12,63],
+"structalgotradelib_1_1runner_1_1source__provides__working__orders_3_01Source_00_01std_1_1void__t562c699d9cec6741d83998265efb1a47.html":[2,0,0,11,63],
+"structalgotradelib_1_1runner_1_1source__reports__buying__power.html":[1,0,0,12,64],
 "structalgotradelib_1_1runner_1_1source__reports__buying__power.html":[2,0,0,11,64],
 "structalgotradelib_1_1runner_1_1source__reports__buying__power_3_01Source_00_01std_1_1void__t_3_92db6da9b3ec39970741f2475c559258.html":[1,0,0,12,65],
 "structalgotradelib_1_1runner_1_1source__reports__buying__power_3_01Source_00_01std_1_1void__t_3_92db6da9b3ec39970741f2475c559258.html":[2,0,0,11,65],
@@ -243,11 +249,5 @@ var NAVTREEINDEX26 =
 "structalgotradelib_1_1strategy_1_1Plan.html#a97637836a5932d3a074219d0a2e52ad3":[2,0,0,12,13,2],
 "structalgotradelib_1_1strategy_1_1Plan.html#ae852a1b239008f7749ceda2ace6a066f":[1,0,0,13,14,3],
 "structalgotradelib_1_1strategy_1_1Plan.html#ae852a1b239008f7749ceda2ace6a066f":[2,0,0,12,13,3],
-"structalgotradelib_1_1strategy_1_1Plan.html#afe09049ec4f2d942c4ee12c979ebec16":[1,0,0,13,14,1],
-"structalgotradelib_1_1strategy_1_1Plan.html#afe09049ec4f2d942c4ee12c979ebec16":[2,0,0,12,13,1],
-"structalgotradelib_1_1strategy_1_1PlannedOrder.html":[1,0,0,13,15],
-"structalgotradelib_1_1strategy_1_1PlannedOrder.html":[2,0,0,12,14],
-"structalgotradelib_1_1strategy_1_1PlannedOrder.html#a155f9589082dded6f523d5a891b8a132":[1,0,0,13,15,11],
-"structalgotradelib_1_1strategy_1_1PlannedOrder.html#a155f9589082dded6f523d5a891b8a132":[2,0,0,12,14,11],
-"structalgotradelib_1_1strategy_1_1PlannedOrder.html#a3c898038e90fa8ff737b9221ad894c51":[1,0,0,13,15,9]
+"structalgotradelib_1_1strategy_1_1Plan.html#afe09049ec4f2d942c4ee12c979ebec16":[1,0,0,13,14,1]
 };

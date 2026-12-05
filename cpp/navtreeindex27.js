@@ -1,5 +1,11 @@
 var NAVTREEINDEX27 =
 {
+"structalgotradelib_1_1strategy_1_1Plan.html#afe09049ec4f2d942c4ee12c979ebec16":[2,0,0,12,13,1],
+"structalgotradelib_1_1strategy_1_1PlannedOrder.html":[1,0,0,13,15],
+"structalgotradelib_1_1strategy_1_1PlannedOrder.html":[2,0,0,12,14],
+"structalgotradelib_1_1strategy_1_1PlannedOrder.html#a155f9589082dded6f523d5a891b8a132":[1,0,0,13,15,11],
+"structalgotradelib_1_1strategy_1_1PlannedOrder.html#a155f9589082dded6f523d5a891b8a132":[2,0,0,12,14,11],
+"structalgotradelib_1_1strategy_1_1PlannedOrder.html#a3c898038e90fa8ff737b9221ad894c51":[1,0,0,13,15,9],
 "structalgotradelib_1_1strategy_1_1PlannedOrder.html#a3c898038e90fa8ff737b9221ad894c51":[2,0,0,12,14,9],
 "structalgotradelib_1_1strategy_1_1PlannedOrder.html#a4c334d270a0005148a84533f8c73ff9f":[1,0,0,13,15,3],
 "structalgotradelib_1_1strategy_1_1PlannedOrder.html#a4c334d270a0005148a84533f8c73ff9f":[2,0,0,12,14,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX27 =
 "structalgotradelib_1_1tossinvest_1_1TossConfig.html#a262fb98a11a0f28ec0bb82464cb7fc1b":[2,0,0,13,6,4],
 "structalgotradelib_1_1tossinvest_1_1TossConfig.html#a2dd37d5980164aed6135b3cb8b64df1b":[1,0,0,14,6,1],
 "structalgotradelib_1_1tossinvest_1_1TossConfig.html#a2dd37d5980164aed6135b3cb8b64df1b":[2,0,0,13,6,1],
-"structalgotradelib_1_1tossinvest_1_1TossConfig.html#a5131cbfc8688880a272c2b3936580c64":[1,0,0,14,6,0],
-"structalgotradelib_1_1tossinvest_1_1TossConfig.html#a5131cbfc8688880a272c2b3936580c64":[2,0,0,13,6,0],
-"structalgotradelib_1_1tossinvest_1_1TossConfig.html#aa1c2b9ebf494ceaffc4a438d08bbaef5":[1,0,0,14,6,3],
-"structalgotradelib_1_1tossinvest_1_1TossConfig.html#aa1c2b9ebf494ceaffc4a438d08bbaef5":[2,0,0,13,6,3],
-"structalgotradelib_1_1tossinvest_1_1TossConfig.html#add57792b9dc1895b3c32c3052eb8f14e":[1,0,0,14,6,2],
-"structalgotradelib_1_1tossinvest_1_1TossConfig.html#add57792b9dc1895b3c32c3052eb8f14e":[2,0,0,13,6,2],
-"structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html":[1,0,0,14,7]
+"structalgotradelib_1_1tossinvest_1_1TossConfig.html#a5131cbfc8688880a272c2b3936580c64":[1,0,0,14,6,0]
 };

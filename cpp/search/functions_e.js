@@ -14,7 +14,7 @@ var searchData=
   ['observed_11',['observed',['../namespacealgotradelib_1_1math.html#a19fc7f3d86cafd06105c227a9caed294',1,'algotradelib::math::observed()'],['../namespacealgotradelib_1_1analytics.html#a19fc7f3d86cafd06105c227a9caed294',1,'algotradelib::analytics::observed()']]],
   ['observed_5fat_12',['observed_at',['../classalgotradelib_1_1runner_1_1Runner.html#a40ca4c772ed8908a1a0242571598caac',1,'algotradelib::runner::Runner']]],
   ['observed_5fparts_13',['observed_parts',['../namespacealgotradelib_1_1math.html#a010e581485da026600475308d51288eb',1,'algotradelib::math']]],
-  ['of_14',['of',['../structalgotradelib_1_1backtest_1_1CommissionModel.html#a76c1d5e3741099e3992306d938151c62',1,'algotradelib::backtest::CommissionModel::of()'],['../classalgotradelib_1_1strategy_1_1PortfolioRows.html#aa79d490c3af7c42f56c02dcbb72bf319',1,'algotradelib::strategy::PortfolioRows::of()']]],
+  ['of_14',['of',['../structalgotradelib_1_1backtest_1_1CommissionModel.html#a7e3b1390701bf33a4111891c464c0ad1',1,'algotradelib::backtest::CommissionModel::of()'],['../classalgotradelib_1_1strategy_1_1PortfolioRows.html#aa79d490c3af7c42f56c02dcbb72bf319',1,'algotradelib::strategy::PortfolioRows::of()']]],
   ['of_5fbasis_5fpoints_15',['of_basis_points',['../structalgotradelib_1_1backtest_1_1SlippageModel.html#a145aca616b3594db2c110d356179ca55',1,'algotradelib::backtest::SlippageModel']]],
   ['of_5fticks_16',['of_ticks',['../structalgotradelib_1_1backtest_1_1SlippageModel.html#a24a326cd5da59881cb31c46634e0bb92',1,'algotradelib::backtest::SlippageModel']]],
   ['on_17',['on',['../structalgotradelib_1_1backtest_1_1CommissionModel.html#a06db164e50a2bd2e4c224bb87d80c182',1,'algotradelib::backtest::CommissionModel']]],

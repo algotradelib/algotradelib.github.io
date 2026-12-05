@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structalgotrad
 </div><!--header-->
 <div class="contents">
 
-<p>A flat commission: a rate on traded value, with an optional per-execution minimum.  
+<p>A flat commission: a rate on traded value, truncated to a multiple of <span class="tt"><a class="el" href="#a45e508863cd690e3638b5f0946ac62fe" title="The increment a commission is truncated to (1, whole currency units, by default; 0....">quantum_</a></span>, with an optional per-execution minimum.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="cost_8hpp_source.html">algotradelib/src/backtest/cost.hpp</a>&gt;</code></p>
@@ -130,7 +130,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structalgotrad
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
 <div id="dynsection-0-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structalgotradelib_1_1backtest_1_1CommissionModel__coll__graph.svg" width="188" height="179"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structalgotradelib_1_1backtest_1_1CommissionModel__coll__graph.svg" width="188" height="202"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -142,8 +142,8 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:af2a9af98356e8c0ffce9da7dcf1db832" id="r_af2a9af98356e8c0ffce9da7dcf1db832"><td class="memItemLeft">static <a class="el" href="structalgotradelib_1_1backtest_1_1CommissionModel.html">CommissionModel</a>&#160;</td><td class="memItemRight"><a class="el" href="#af2a9af98356e8c0ffce9da7dcf1db832">none</a> ()</td></tr>
 <tr class="memdesc:af2a9af98356e8c0ffce9da7dcf1db832"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> a model that charges nothing (the report says so).  <br /></td></tr>
-<tr class="memitem:a76c1d5e3741099e3992306d938151c62" id="r_a76c1d5e3741099e3992306d938151c62"><td class="memItemLeft">static <a class="el" href="structalgotradelib_1_1backtest_1_1CommissionModel.html">CommissionModel</a>&#160;</td><td class="memItemRight"><a class="el" href="#a76c1d5e3741099e3992306d938151c62">of</a> (<a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> rate, <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> minimum=<a class="el" href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">Decimal64::parse</a>(&quot;0&quot;))</td></tr>
-<tr class="memdesc:a76c1d5e3741099e3992306d938151c62"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> a rate-based model.  <br /></td></tr>
+<tr class="memitem:a7e3b1390701bf33a4111891c464c0ad1" id="r_a7e3b1390701bf33a4111891c464c0ad1"><td class="memItemLeft">static <a class="el" href="structalgotradelib_1_1backtest_1_1CommissionModel.html">CommissionModel</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7e3b1390701bf33a4111891c464c0ad1">of</a> (<a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> rate, <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> minimum=<a class="el" href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">Decimal64::parse</a>(&quot;0&quot;), const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;quantum=<a class="el" href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">Decimal64::parse</a>(&quot;1&quot;))</td></tr>
+<tr class="memdesc:a7e3b1390701bf33a4111891c464c0ad1"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> a rate-based model.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -153,12 +153,14 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:aa3864713685cdc4472dd42c1b9b8c7e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The smallest commission on any execution.  <br /></td></tr>
 <tr class="memitem:aea5851cf26ceaaf0ffc82f1b6a83e449" id="r_aea5851cf26ceaaf0ffc82f1b6a83e449"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aea5851cf26ceaaf0ffc82f1b6a83e449">from_broker_</a> {false}</td></tr>
 <tr class="memdesc:aea5851cf26ceaaf0ffc82f1b6a83e449"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the rate came from a broker's published schedule; <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a163a37b1cd1c3f7fbc9f2e50d654e5ab" title="Builds a flat commission model from a schedule&#39;s rate for a market on a date.">commission_model_from</a></span> sets it from the schedule's <span class="tt">origin_</span>.  <br /></td></tr>
+<tr class="memitem:a45e508863cd690e3638b5f0946ac62fe" id="r_a45e508863cd690e3638b5f0946ac62fe"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a>&#160;</td><td class="memItemRight"><a class="el" href="#a45e508863cd690e3638b5f0946ac62fe">quantum_</a> {<a class="el" href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">Decimal64::parse</a>(&quot;1&quot;)}</td></tr>
+<tr class="memdesc:a45e508863cd690e3638b5f0946ac62fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">The increment a commission is truncated to (<span class="tt">1</span>, whole currency units, by default; <span class="tt">0.01</span> for cents); read in its canonical form, so <span class="tt">1.00</span> is <span class="tt">1</span>. Must be positive.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>A flat commission: a rate on traded value, with an optional per-execution minimum. </p>
-<p>Charged on buys and sells alike; it carries no tax (see <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html#a45e7927a04aa1f3d339af0535f0074bd" title="Returns a copy of this model that charges a tax on sales.">NextBarFillModel::with_sell_tax</a></span>). </p>
+<div class="textblock"><p>A flat commission: a rate on traded value, truncated to a multiple of <span class="tt"><a class="el" href="#a45e508863cd690e3638b5f0946ac62fe" title="The increment a commission is truncated to (1, whole currency units, by default; 0....">quantum_</a></span>, with an optional per-execution minimum. </p>
+<p>Charged on buys and sells alike; it carries no tax (see <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html#a45e7927a04aa1f3d339af0535f0074bd" title="Returns a copy of this model that charges a tax on sales.">NextBarFillModel::with_sell_tax</a></span>). The quantum is whole currency units by default; a market charged in cents takes <span class="tt">0.01</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00028">28</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00031">31</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="af2a9af98356e8c0ffce9da7dcf1db832" name="af2a9af98356e8c0ffce9da7dcf1db832"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af2a9af98356e8c0ffce9da7dcf1db832">&#9670;&#160;</a></span>none()</h2>
@@ -186,14 +188,14 @@ Public Attributes</h2></td></tr>
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> a model that charges nothing (the report says so). </p>
 <dl class="section return"><dt>Returns</dt><dd>The model. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00067">67</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00083">83</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="fill_8hpp_source.html#l00150">algotradelib::backtest::NextBarFillModel::NextBarFillModel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="fill_8hpp_source.html#l00155">algotradelib::backtest::NextBarFillModel::NextBarFillModel()</a>.</p>
 
 </div>
 </div>
-<a id="a76c1d5e3741099e3992306d938151c62" name="a76c1d5e3741099e3992306d938151c62"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a76c1d5e3741099e3992306d938151c62">&#9670;&#160;</a></span>of()</h2>
+<a id="a7e3b1390701bf33a4111891c464c0ad1" name="a7e3b1390701bf33a4111891c464c0ad1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e3b1390701bf33a4111891c464c0ad1">&#9670;&#160;</a></span>of()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -209,7 +211,12 @@ Public Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a></td>          <td class="paramname"><span class="paramname"><em>minimum</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">Decimal64::parse</a>(&quot;0&quot;)</span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a></td>          <td class="paramname"><span class="paramname"><em>minimum</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">Decimal64::parse</a>(&quot;0&quot;)</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>quantum</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">Decimal64::parse</a>(&quot;1&quot;)</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -223,15 +230,22 @@ Public Attributes</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">rate</td><td>The fraction of traded value charged. </td></tr>
-    <tr><td class="paramname">minimum</td><td>The smallest commission per execution. </td></tr>
+    <tr><td class="paramname">minimum</td><td>The smallest commission per execution, charged as stated. </td></tr>
+    <tr><td class="paramname">quantum</td><td>The increment each commission is truncated to: <span class="tt">1</span> (whole units) by default, <span class="tt">0.01</span> for cents. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The model. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>if <span class="tt">quantum</span> is not positive. </td></tr>
+  </table>
+  </dd>
+</dl>
 
-<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00077">77</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00095">95</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00096">algotradelib::backtest::commission_model_from()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00125">algotradelib::backtest::commission_model_from()</a>.</p>
 
 </div>
 </div>
@@ -270,9 +284,9 @@ Public Attributes</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd><span class="tt">quantity * price * <a class="el" href="#a35f4c9ae03bcda5863dcecfa61090bd0" title="The fraction of traded value charged per execution (0.00015, not 0.015).">rate_</a></span> truncated to whole currency units, or <span class="tt"><a class="el" href="#aa3864713685cdc4472dd42c1b9b8c7e7" title="The smallest commission on any execution.">minimum_</a></span> if that is larger; <span class="tt">std::nullopt</span> if the arithmetic does not fit. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">quantity * price * <a class="el" href="#a35f4c9ae03bcda5863dcecfa61090bd0" title="The fraction of traded value charged per execution (0.00015, not 0.015).">rate_</a></span> truncated toward zero to a multiple of <span class="tt"><a class="el" href="#a45e508863cd690e3638b5f0946ac62fe" title="The increment a commission is truncated to (1, whole currency units, by default; 0....">quantum_</a></span>, or <span class="tt"><a class="el" href="#aa3864713685cdc4472dd42c1b9b8c7e7" title="The smallest commission on any execution.">minimum_</a></span> if that is larger; <span class="tt">std::nullopt</span> if <span class="tt"><a class="el" href="#a45e508863cd690e3638b5f0946ac62fe" title="The increment a commission is truncated to (1, whole currency units, by default; 0....">quantum_</a></span> is not positive or the arithmetic does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00046">46</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00054">54</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
 
 </div>
 </div>
@@ -291,7 +305,7 @@ Public Attributes</h2></td></tr>
 
 <p>Whether the rate came from a broker's published schedule; <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a163a37b1cd1c3f7fbc9f2e50d654e5ab" title="Builds a flat commission model from a schedule&#39;s rate for a market on a date.">commission_model_from</a></span> sets it from the schedule's <span class="tt">origin_</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00037">37</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00040">40</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
 
 </div>
 </div>
@@ -309,9 +323,29 @@ Public Attributes</h2></td></tr>
 
 <p>The smallest commission on any execution. </p>
 
-<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00032">32</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00035">35</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00046">on()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00054">on()</a>.</p>
+
+</div>
+</div>
+<a id="a45e508863cd690e3638b5f0946ac62fe" name="a45e508863cd690e3638b5f0946ac62fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45e508863cd690e3638b5f0946ac62fe">&#9670;&#160;</a></span>quantum_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> algotradelib::backtest::CommissionModel::quantum_ {<a class="el" href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">Decimal64::parse</a>(&quot;1&quot;)}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The increment a commission is truncated to (<span class="tt">1</span>, whole currency units, by default; <span class="tt">0.01</span> for cents); read in its canonical form, so <span class="tt">1.00</span> is <span class="tt">1</span>. Must be positive. </p>
+
+<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00045">45</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00095">of()</a>, and <a class="el" href="cost_8hpp_source.html#l00054">on()</a>.</p>
 
 </div>
 </div>
@@ -329,9 +363,9 @@ Public Attributes</h2></td></tr>
 
 <p>The fraction of traded value charged per execution (<span class="tt">0.00015</span>, not <span class="tt">0.015</span>). </p>
 
-<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00030">30</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cost_8hpp_source.html#l00033">33</a> of file <a class="el" href="cost_8hpp_source.html">cost.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00046">on()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00054">on()</a>.</p>
 
 </div>
 </div>

@@ -21,7 +21,7 @@ var searchData=
   ['observedfigure_18',['ObservedFigure',['../structalgotradelib_1_1live_1_1SessionSource_1_1ObservedFigure.html',1,'algotradelib::live::SessionSource']]],
   ['observing_20against_20a_20live_20session_19',['Observing against a live session',['../binding-a-broker.html#autotoc_md42',1,'']]],
   ['observingrunner_20',['ObservingRunner',['../namespacealgotradelib_1_1live.html#aa65a45f1be7c7de25e2c730873c987c0',1,'algotradelib::live']]],
-  ['of_21',['of',['../structalgotradelib_1_1backtest_1_1CommissionModel.html#a76c1d5e3741099e3992306d938151c62',1,'algotradelib::backtest::CommissionModel::of()'],['../classalgotradelib_1_1strategy_1_1PortfolioRows.html#aa79d490c3af7c42f56c02dcbb72bf319',1,'algotradelib::strategy::PortfolioRows::of()']]],
+  ['of_21',['of',['../structalgotradelib_1_1backtest_1_1CommissionModel.html#a7e3b1390701bf33a4111891c464c0ad1',1,'algotradelib::backtest::CommissionModel::of()'],['../classalgotradelib_1_1strategy_1_1PortfolioRows.html#aa79d490c3af7c42f56c02dcbb72bf319',1,'algotradelib::strategy::PortfolioRows::of()']]],
   ['of_20absence_20and_20every_20reduction_20masks_20both_22',['Convention 2: two kinds of absence, and every reduction masks both',['../analytics-conventions.html#autotoc_md15',1,'']]],
   ['of_20external_20data_23',['Records of external data',['../reading-a-backtest.html#autotoc_md71',1,'']]],
   ['of_20operations_24',['Order of operations',['../binding-a-broker.html#autotoc_md41',1,'']]],

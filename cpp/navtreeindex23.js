@@ -1,5 +1,11 @@
 var NAVTREEINDEX23 =
 {
+"structalgotradelib_1_1network_1_1HttpClientOptions.html":[2,0,0,10,9],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a0904c7210dc2a1b643aa5bc57d3c4ceb":[1,0,0,11,9,3],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a0904c7210dc2a1b643aa5bc57d3c4ceb":[2,0,0,10,9,3],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a3d18dba7ebb53627fa910510786a01b3":[1,0,0,11,9,4],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a3d18dba7ebb53627fa910510786a01b3":[2,0,0,10,9,4],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a92a48072c23fdd1328ce9d97d1f62627":[1,0,0,11,9,5],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#a92a48072c23fdd1328ce9d97d1f62627":[2,0,0,10,9,5],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#a97d55457b780be1f80cf1c3cd129aeb3":[1,0,0,11,9,0],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#a97d55457b780be1f80cf1c3cd129aeb3":[2,0,0,10,9,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX23 =
 "structalgotradelib_1_1runner_1_1IterationReport.html#a491131388590a598f8ae38fed4b06020":[2,0,0,11,14,3],
 "structalgotradelib_1_1runner_1_1IterationReport.html#aae8fe19fff6920f161cdea64a7c55402":[1,0,0,12,14,2],
 "structalgotradelib_1_1runner_1_1IterationReport.html#aae8fe19fff6920f161cdea64a7c55402":[2,0,0,11,14,2],
-"structalgotradelib_1_1runner_1_1IterationReport.html#ad7e40b1a68a48210d8d993af465045f6":[1,0,0,12,14,6],
-"structalgotradelib_1_1runner_1_1IterationReport.html#ad7e40b1a68a48210d8d993af465045f6":[2,0,0,11,14,6],
-"structalgotradelib_1_1runner_1_1IterationReport.html#af4cc0e75ada51c1c46ba24d1c8e09e5d":[1,0,0,12,14,1],
-"structalgotradelib_1_1runner_1_1IterationReport.html#af4cc0e75ada51c1c46ba24d1c8e09e5d":[2,0,0,11,14,1],
-"structalgotradelib_1_1runner_1_1JournalBytes.html":[1,0,0,12,15],
-"structalgotradelib_1_1runner_1_1JournalBytes.html":[2,0,0,11,15],
-"structalgotradelib_1_1runner_1_1JournalBytes.html#a2067224d5c4c25453f156aae423b50cc":[1,0,0,12,15,1]
+"structalgotradelib_1_1runner_1_1IterationReport.html#ad7e40b1a68a48210d8d993af465045f6":[1,0,0,12,14,6]
 };

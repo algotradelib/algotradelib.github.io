@@ -1,5 +1,11 @@
 var NAVTREEINDEX25 =
 {
+"structalgotradelib_1_1runner_1_1PollSchedule.html#a9f6e565645309dcdf9ad661fd5ab9615":[2,0,0,11,30,9],
+"structalgotradelib_1_1runner_1_1PollSchedule.html#abec4fcad39cd2951ea451918587ba8f3":[1,0,0,12,30,2],
+"structalgotradelib_1_1runner_1_1PollSchedule.html#abec4fcad39cd2951ea451918587ba8f3":[2,0,0,11,30,2],
+"structalgotradelib_1_1runner_1_1PollSchedule.html#abf5e3a840532ee6ebbea569a72baeb31":[1,0,0,12,30,7],
+"structalgotradelib_1_1runner_1_1PollSchedule.html#abf5e3a840532ee6ebbea569a72baeb31":[2,0,0,11,30,7],
+"structalgotradelib_1_1runner_1_1Portfolio.html":[1,0,0,12,31],
 "structalgotradelib_1_1runner_1_1Portfolio.html":[2,0,0,11,31],
 "structalgotradelib_1_1runner_1_1Portfolio.html#a1c36c7bd2f875d05393065fde7471f57":[1,0,0,12,31,15],
 "structalgotradelib_1_1runner_1_1Portfolio.html#a1c36c7bd2f875d05393065fde7471f57":[2,0,0,11,31,15],
@@ -243,11 +249,5 @@ var NAVTREEINDEX25 =
 "structalgotradelib_1_1runner_1_1runner__reports__intraday__live_3_01Runner_00_01std_1_1void__t_3def3017de65d278f5ba4bf73e0a412c2.html":[2,0,0,11,51],
 "structalgotradelib_1_1runner_1_1source__names__buying__power__currencies.html":[1,0,0,12,60],
 "structalgotradelib_1_1runner_1_1source__names__buying__power__currencies.html":[2,0,0,11,60],
-"structalgotradelib_1_1runner_1_1source__names__buying__power__currencies_3_01Source_00_01std_1_1d0c4c80a9aa54d63fa8edb994aeb33ee.html":[1,0,0,12,61],
-"structalgotradelib_1_1runner_1_1source__names__buying__power__currencies_3_01Source_00_01std_1_1d0c4c80a9aa54d63fa8edb994aeb33ee.html":[2,0,0,11,61],
-"structalgotradelib_1_1runner_1_1source__provides__working__orders.html":[1,0,0,12,62],
-"structalgotradelib_1_1runner_1_1source__provides__working__orders.html":[2,0,0,11,62],
-"structalgotradelib_1_1runner_1_1source__provides__working__orders_3_01Source_00_01std_1_1void__t562c699d9cec6741d83998265efb1a47.html":[1,0,0,12,63],
-"structalgotradelib_1_1runner_1_1source__provides__working__orders_3_01Source_00_01std_1_1void__t562c699d9cec6741d83998265efb1a47.html":[2,0,0,11,63],
-"structalgotradelib_1_1runner_1_1source__reports__buying__power.html":[1,0,0,12,64]
+"structalgotradelib_1_1runner_1_1source__names__buying__power__currencies_3_01Source_00_01std_1_1d0c4c80a9aa54d63fa8edb994aeb33ee.html":[1,0,0,12,61]
 };
