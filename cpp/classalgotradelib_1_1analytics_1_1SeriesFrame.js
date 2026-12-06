@@ -13,6 +13,6 @@ var classalgotradelib_1_1analytics_1_1SeriesFrame =
     [ "rows", "classalgotradelib_1_1analytics_1_1SeriesFrame.html#a95567078c1cf69e9e867998192640cfc", null ],
     [ "set", "classalgotradelib_1_1analytics_1_1SeriesFrame.html#a7df360f59244d83d8834f685bf12d6d1", null ],
     [ "time", "classalgotradelib_1_1analytics_1_1SeriesFrame.html#a0619fa93405879542cb4415d087eefc0", null ],
-    [ "values", "classalgotradelib_1_1analytics_1_1SeriesFrame.html#a9d9c2347b4a872e30b396c3e5c41b605", null ],
+    [ "values", "classalgotradelib_1_1analytics_1_1SeriesFrame.html#a32d0cad5c26de8ef40f2a2e3a8e0dafa", null ],
     [ "volume", "classalgotradelib_1_1analytics_1_1SeriesFrame.html#a681fcd1f57c242a0a2af36d541f05ff9", null ]
 ];

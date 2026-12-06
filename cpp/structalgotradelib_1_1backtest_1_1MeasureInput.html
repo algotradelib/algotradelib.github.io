@@ -139,9 +139,9 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a3d6640396f43702cc29943492cf922fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">The replay: its curve (each point's time in <span class="tt">equity_[i].at_</span>), its executions and its counts.  <br /></td></tr>
 <tr class="memitem:aff661e17dc50814181b0b0f20e4e7ce2" id="r_aff661e17dc50814181b0b0f20e4e7ce2"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html">Report</a>&#160;</td><td class="memItemRight"><a class="el" href="#aff661e17dc50814181b0b0f20e4e7ce2">report_</a></td></tr>
 <tr class="memdesc:aff661e17dc50814181b0b0f20e4e7ce2"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span> of the replay, with every built-in figure, <span class="tt">halted_</span> and the caveats.  <br /></td></tr>
-<tr class="memitem:a1f2452331bcb8da6b515e6683c08549b" id="r_a1f2452331bcb8da6b515e6683c08549b"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1math.html#aabc11d522f83cde7f94a27adc0ddfb1f">math::Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1f2452331bcb8da6b515e6683c08549b">levels_</a></td></tr>
+<tr class="memitem:a1f2452331bcb8da6b515e6683c08549b" id="r_a1f2452331bcb8da6b515e6683c08549b"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1math.html#adf118231b3ea80c2ed968d2e848516f3">math::Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1f2452331bcb8da6b515e6683c08549b">levels_</a></td></tr>
 <tr class="memdesc:a1f2452331bcb8da6b515e6683c08549b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Each curve point's equity, in order.  <br /></td></tr>
-<tr class="memitem:a7baf65e7877c172b2a7c080b300ddb7e" id="r_a7baf65e7877c172b2a7c080b300ddb7e"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1math.html#aabc11d522f83cde7f94a27adc0ddfb1f">math::Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7baf65e7877c172b2a7c080b300ddb7e">returns_</a></td></tr>
+<tr class="memitem:a7baf65e7877c172b2a7c080b300ddb7e" id="r_a7baf65e7877c172b2a7c080b300ddb7e"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1math.html#adf118231b3ea80c2ed968d2e848516f3">math::Vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7baf65e7877c172b2a7c080b300ddb7e">returns_</a></td></tr>
 <tr class="memdesc:a7baf65e7877c172b2a7c080b300ddb7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Each curve point's period return, in order; <span class="tt">missing()</span> where the curve leaves it undefined (see <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1EquityPoint.html#a62543c716537a993a57eb1ada4b2c5fb" title="The return since the previous point; missing() on the first point, after an unvalued bar,...">EquityPoint::period_return_</a></span>), which every analytics reduction skips.  <br /></td></tr>
 <tr class="memitem:aae3734b6cf231dd8936f266eff0c6298" id="r_aae3734b6cf231dd8936f266eff0c6298"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a>&#160;</td><td class="memItemRight"><a class="el" href="#aae3734b6cf231dd8936f266eff0c6298">periods_per_year_</a></td></tr>
 <tr class="memdesc:aae3734b6cf231dd8936f266eff0c6298"><td class="mdescLeft">&#160;</td><td class="mdescRight">The periods per year given to <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#ab165bc645628780e297ea4d3e0173ebb" title="Builds the input a measure reads from a finished replay, calling summarize once.">measure_input</a></span>, or <span class="tt">missing()</span> when none was given.  <br /></td></tr>
@@ -151,7 +151,7 @@ Public Attributes</h2></td></tr>
 <p>Built by <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#ab165bc645628780e297ea4d3e0173ebb" title="Builds the input a measure reads from a finished replay, calling summarize once.">measure_input</a></span> after the replay, never during it. It borrows the replay: <span class="tt"><a class="el" href="#a3d6640396f43702cc29943492cf922fe" title="The replay: its curve (each point&#39;s time in equity_[i].at_), its executions and its counts.">result_</a></span> refers to the <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html" title="Everything a replay produced; summarize turns it into a Report.">ReplayResult</a></span> it was built from, so it must not outlive that result (for <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1Backtester.html#a5550e986a83ad759063d2e969e2404f5" title="Returns what the replay has produced so far.">Backtester::result()</a></span>, the engine). Nothing checks this. The deleted overload refuses only a temporary <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html" title="Everything a replay produced; summarize turns it into a Report.">ReplayResult</a></span> itself; an input built from <span class="tt">make_engine().result()</span>, or returned past its result, still dangles.</p>
 <p>The levels and returns are copies, because the curve keeps each equity as an exact decimal inside a point. </p>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00580">580</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00578">578</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a1f2452331bcb8da6b515e6683c08549b" name="a1f2452331bcb8da6b515e6683c08549b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1f2452331bcb8da6b515e6683c08549b">&#9670;&#160;</a></span>levels_</h2>
@@ -160,14 +160,14 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacealgotradelib_1_1math.html#aabc11d522f83cde7f94a27adc0ddfb1f">math::Vector</a> algotradelib::backtest::MeasureInput::levels_</td>
+          <td class="memname"><a class="el" href="namespacealgotradelib_1_1math.html#adf118231b3ea80c2ed968d2e848516f3">math::Vector</a> algotradelib::backtest::MeasureInput::levels_</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Each curve point's equity, in order. </p>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00586">586</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00584">584</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
 </div>
 </div>
@@ -185,7 +185,7 @@ Public Attributes</h2></td></tr>
 
 <p>The periods per year given to <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#ab165bc645628780e297ea4d3e0173ebb" title="Builds the input a measure reads from a finished replay, calling summarize once.">measure_input</a></span>, or <span class="tt">missing()</span> when none was given. </p>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00593">593</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00591">591</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
 </div>
 </div>
@@ -203,7 +203,7 @@ Public Attributes</h2></td></tr>
 
 <p><span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span> of the replay, with every built-in figure, <span class="tt">halted_</span> and the caveats. </p>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00584">584</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00582">582</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
 </div>
 </div>
@@ -221,7 +221,7 @@ Public Attributes</h2></td></tr>
 
 <p>The replay: its curve (each point's time in <span class="tt">equity_[i].at_</span>), its executions and its counts. </p>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00582">582</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00580">580</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
 </div>
 </div>
@@ -232,14 +232,14 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacealgotradelib_1_1math.html#aabc11d522f83cde7f94a27adc0ddfb1f">math::Vector</a> algotradelib::backtest::MeasureInput::returns_</td>
+          <td class="memname"><a class="el" href="namespacealgotradelib_1_1math.html#adf118231b3ea80c2ed968d2e848516f3">math::Vector</a> algotradelib::backtest::MeasureInput::returns_</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Each curve point's period return, in order; <span class="tt">missing()</span> where the curve leaves it undefined (see <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1EquityPoint.html#a62543c716537a993a57eb1ada4b2c5fb" title="The return since the previous point; missing() on the first point, after an unvalued bar,...">EquityPoint::period_return_</a></span>), which every analytics reduction skips. </p>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00591">591</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00589">589</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
 </div>
 </div>

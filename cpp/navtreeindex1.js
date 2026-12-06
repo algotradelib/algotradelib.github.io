@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"classalgotradelib_1_1Currency.html#af2e89299a0d1696eb2c98d8035ef22f4":[2,0,0,36,5],
 "classalgotradelib_1_1Currency.html#afa7a9daaf60b9cd522324cd028024c0e":[1,0,0,38,1],
 "classalgotradelib_1_1Currency.html#afa7a9daaf60b9cd522324cd028024c0e":[2,0,0,36,1],
 "classalgotradelib_1_1Currency.html#afab24f3d69a51a09b7b73f5093b9b2b3":[1,0,0,38,3],
@@ -206,8 +207,8 @@ var NAVTREEINDEX1 =
 "classalgotradelib_1_1analytics_1_1Panel.html#a7d4a43cfca0486cbd05191e2fc864098":[2,0,0,1,1,6],
 "classalgotradelib_1_1analytics_1_1Panel.html#a9a330596c579f50849b3a56a75126d13":[1,0,0,1,1,7],
 "classalgotradelib_1_1analytics_1_1Panel.html#a9a330596c579f50849b3a56a75126d13":[2,0,0,1,1,7],
-"classalgotradelib_1_1analytics_1_1Panel.html#a9fe1785e372a8eb512c871ba162e2360":[1,0,0,1,1,11],
-"classalgotradelib_1_1analytics_1_1Panel.html#a9fe1785e372a8eb512c871ba162e2360":[2,0,0,1,1,11],
+"classalgotradelib_1_1analytics_1_1Panel.html#aa60383265f5de4362e8ff2348a18c39b":[1,0,0,1,1,11],
+"classalgotradelib_1_1analytics_1_1Panel.html#aa60383265f5de4362e8ff2348a18c39b":[2,0,0,1,1,11],
 "classalgotradelib_1_1analytics_1_1Panel.html#ae14c8db8d0ed69f82ab514b47f50fb8d":[1,0,0,1,1,1],
 "classalgotradelib_1_1analytics_1_1Panel.html#ae14c8db8d0ed69f82ab514b47f50fb8d":[2,0,0,1,1,1],
 "classalgotradelib_1_1analytics_1_1Panel.html#ae587c491ac0ddb2cd53e2ba87ea56a5c":[1,0,0,1,1,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "classalgotradelib_1_1analytics_1_1SeriesBuffer.html#a85a63fdd597aa2a1f9032936ebf3ebc7":[2,0,0,1,2,3],
 "classalgotradelib_1_1analytics_1_1SeriesBuffer.html#aa624163d3254be7fb8987662387ef5e6":[1,0,0,1,2,13],
 "classalgotradelib_1_1analytics_1_1SeriesBuffer.html#aa624163d3254be7fb8987662387ef5e6":[2,0,0,1,2,13],
-"classalgotradelib_1_1analytics_1_1SeriesBuffer.html#aad46376269fe170603c024c8940f58a0":[1,0,0,1,2,2],
-"classalgotradelib_1_1analytics_1_1SeriesBuffer.html#aad46376269fe170603c024c8940f58a0":[2,0,0,1,2,2]
+"classalgotradelib_1_1analytics_1_1SeriesBuffer.html#aad46376269fe170603c024c8940f58a0":[1,0,0,1,2,2]
 };

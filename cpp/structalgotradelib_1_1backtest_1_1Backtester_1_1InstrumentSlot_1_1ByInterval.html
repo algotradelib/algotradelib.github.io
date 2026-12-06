@@ -126,6 +126,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structalgotrad
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="engine_8hpp_source.html">algotradelib/src/backtest/engine.hpp</a>&gt;</code></p>
+<div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for algotradelib::backtest::Backtester&lt; Strategy, CapsType &gt;::InstrumentSlot::ByInterval:</div>
+<div id="dynsection-0-summary" class="dynsummary">
+</div>
+<div id="dynsection-0-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval__coll__graph.svg" width="218" height="207"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -133,6 +139,10 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a79896688b900f219069d118f5d0dc284"><td class="mdescLeft">&#160;</td><td class="mdescRight">The interval.  <br /></td></tr>
 <tr class="memitem:a9396a551b49bf6db1db4803a2aae544c" id="r_a9396a551b49bf6db1db4803a2aae544c"><td class="memItemLeft">std::optional&lt; std::chrono::system_clock::time_point &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9396a551b49bf6db1db4803a2aae544c">pending_</a></td></tr>
 <tr class="memdesc:a9396a551b49bf6db1db4803a2aae544c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The period end of its bar in the period being collected, if it has one there.  <br /></td></tr>
+<tr class="memitem:a80830a3e77a29a5f09692960840b99a2" id="r_a80830a3e77a29a5f09692960840b99a2"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1analytics_1_1SeriesBuffer.html">analytics::SeriesBuffer</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a80830a3e77a29a5f09692960840b99a2">series_</a> {nullptr}</td></tr>
+<tr class="memdesc:a80830a3e77a29a5f09692960840b99a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">The context's series of it, once found.  <br /></td></tr>
+<tr class="memitem:a694293f270c8b84f21a892c4fce456a5" id="r_a694293f270c8b84f21a892c4fce456a5"><td class="memItemLeft">std::optional&lt; std::chrono::system_clock::time_point &gt; *&#160;</td><td class="memItemRight"><a class="el" href="#a694293f270c8b84f21a892c4fce456a5">bar_time_</a> {nullptr}</td></tr>
+<tr class="memdesc:a694293f270c8b84f21a892c4fce456a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">With no bar history kept, the context's newest bar time of it instead, once found.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename Strategy, typename CapsType = strategy::NoCaps&gt;<br />
@@ -140,6 +150,26 @@ struct algotradelib::backtest::Backtester&lt; Strategy, CapsType &gt;::Instrumen
 
 <p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01372">1372</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a694293f270c8b84f21a892c4fce456a5" name="a694293f270c8b84f21a892c4fce456a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a694293f270c8b84f21a892c4fce456a5">&#9670;&#160;</a></span>bar_time_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Strategy, typename CapsType = strategy::NoCaps&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;std::chrono::system_clock::time_point&gt;* <a class="el" href="classalgotradelib_1_1backtest_1_1Backtester.html">algotradelib::backtest::Backtester</a>&lt; Strategy, CapsType &gt;::InstrumentSlot::ByInterval::bar_time_ {nullptr}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>With no bar history kept, the context's newest bar time of it instead, once found. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01380">1380</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a79896688b900f219069d118f5d0dc284" name="a79896688b900f219069d118f5d0dc284"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a79896688b900f219069d118f5d0dc284">&#9670;&#160;</a></span>interval_</h2>
 
@@ -177,6 +207,26 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps&gt; </div>
 <p>The period end of its bar in the period being collected, if it has one there. </p>
 
 <p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01376">1376</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a80830a3e77a29a5f09692960840b99a2" name="a80830a3e77a29a5f09692960840b99a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80830a3e77a29a5f09692960840b99a2">&#9670;&#160;</a></span>series_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Strategy, typename CapsType = strategy::NoCaps&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classalgotradelib_1_1analytics_1_1SeriesBuffer.html">analytics::SeriesBuffer</a>* <a class="el" href="classalgotradelib_1_1backtest_1_1Backtester.html">algotradelib::backtest::Backtester</a>&lt; Strategy, CapsType &gt;::InstrumentSlot::ByInterval::series_ {nullptr}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The context's series of it, once found. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01378">1378</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>

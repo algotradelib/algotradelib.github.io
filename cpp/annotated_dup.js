@@ -114,7 +114,8 @@ var annotated_dup =
         [ "SessionSource", "classalgotradelib_1_1live_1_1SessionSource.html", "classalgotradelib_1_1live_1_1SessionSource" ]
       ] ],
       [ "math", "namespacealgotradelib_1_1math.html", [
-        [ "Observed", "structalgotradelib_1_1math_1_1Observed.html", "structalgotradelib_1_1math_1_1Observed" ]
+        [ "ColMajorMatrix", "classalgotradelib_1_1math_1_1ColMajorMatrix.html", "classalgotradelib_1_1math_1_1ColMajorMatrix" ],
+        [ "SeriesView", "classalgotradelib_1_1math_1_1SeriesView.html", "classalgotradelib_1_1math_1_1SeriesView" ]
       ] ],
       [ "mock", "namespacealgotradelib_1_1mock.html", [
         [ "Broker", "structalgotradelib_1_1mock_1_1Broker.html", "structalgotradelib_1_1mock_1_1Broker" ],

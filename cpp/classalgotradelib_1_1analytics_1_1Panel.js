@@ -11,5 +11,5 @@ var classalgotradelib_1_1analytics_1_1Panel =
     [ "instruments", "classalgotradelib_1_1analytics_1_1Panel.html#ae587c491ac0ddb2cd53e2ba87ea56a5c", null ],
     [ "rows", "classalgotradelib_1_1analytics_1_1Panel.html#afd55210e7979a2f4729739818bf092fb", null ],
     [ "time", "classalgotradelib_1_1analytics_1_1Panel.html#a633c84d244515417a0b63c6d777bf7cc", null ],
-    [ "values", "classalgotradelib_1_1analytics_1_1Panel.html#a9fe1785e372a8eb512c871ba162e2360", null ]
+    [ "values", "classalgotradelib_1_1analytics_1_1Panel.html#aa60383265f5de4362e8ff2348a18c39b", null ]
 ];

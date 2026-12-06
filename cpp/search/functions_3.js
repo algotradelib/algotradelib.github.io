@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['data_0',['data',['../namespacealgotradelib_1_1strategy_1_1dispatch.html#ac1f044e30d523b99301c2d76ba9787b5',1,'algotradelib::strategy::dispatch']]],
+  ['data_0',['data',['../classalgotradelib_1_1math_1_1SeriesView.html#a14e0a6c01b46b44731b8699793888134',1,'algotradelib::math::SeriesView::data()'],['../classalgotradelib_1_1math_1_1ColMajorMatrix.html#a0008f8e36b0873bde4966bc83a06371b',1,'algotradelib::math::ColMajorMatrix::data() noexcept'],['../classalgotradelib_1_1math_1_1ColMajorMatrix.html#a73be2942c1cbbb61d683d37725ad8cd0',1,'algotradelib::math::ColMajorMatrix::data() const noexcept'],['../namespacealgotradelib_1_1strategy_1_1dispatch.html#ac1f044e30d523b99301c2d76ba9787b5',1,'algotradelib::strategy::dispatch::data()']]],
   ['data_5fhost_1',['data_host',['../structalgotradelib_1_1alpaca_1_1AlpacaConfig.html#a259db047461bc753d709116da88c1dd2',1,'algotradelib::alpaca::AlpacaConfig']]],
   ['datafeed_2',['DataFeed',['../classalgotradelib_1_1mock_1_1DataFeed.html#a8047606066a78bba9160a5919953135f',1,'algotradelib::mock::DataFeed']]],
   ['date_3',['date',['../classalgotradelib_1_1StatedDate.html#a6f82be7c7100bac200399aff354861f8',1,'algotradelib::StatedDate']]],
