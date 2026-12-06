@@ -1,5 +1,6 @@
 var NAVTREEINDEX13 =
 {
+"namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56eab33343cae11179cc3df2575f7f6ddc33":[1,0,0,12,82,6],
 "namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56eac69f06e1a9b016d133907b4e5f5864d2":[1,0,0,12,82,0],
 "namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56eae11c6364ef1be6b5ec2b5e507c7d0910":[1,0,0,12,82,7],
 "namespacealgotradelib_1_1runner.html#a9d22db34a115b553255f3b52d574d92e":[1,0,0,12,184],
@@ -248,6 +249,5 @@ var NAVTREEINDEX13 =
 "reading-a-backtest.html#autotoc_md70":[0,17,3],
 "reading-a-backtest.html#autotoc_md71":[0,17,4],
 "reading-a-backtest.html#autotoc_md72":[0,17,5],
-"reading-a-backtest.html#autotoc_md73":[0,17,6],
-"reading-a-backtest.html#autotoc_md74":[0,17,7]
+"reading-a-backtest.html#autotoc_md73":[0,17,6]
 };

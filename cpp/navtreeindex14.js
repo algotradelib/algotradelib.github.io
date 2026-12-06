@@ -1,5 +1,6 @@
 var NAVTREEINDEX14 =
 {
+"reading-a-backtest.html#autotoc_md74":[0,17,7],
 "reading-a-backtest.html#autotoc_md75":[0,17,8],
 "reading-a-backtest.html#autotoc_md76":[0,17,9],
 "reading-a-backtest.html#autotoc_md77":[0,17,10],
@@ -19,6 +20,7 @@ var NAVTREEINDEX14 =
 "recovering-after-a-crash.html#autotoc_md87":[0,19,4],
 "recovering-after-a-crash.html#autotoc_md88":[0,19,5],
 "recovering-after-a-crash.html#autotoc_md89":[0,19,6],
+"reduce_8hpp_source.html":[3,0,0,0,5,3],
 "report_8hpp.html":[3,0,0,0,1,7],
 "report_8hpp_source.html":[3,0,0,0,1,7],
 "resample_8hpp.html":[3,0,0,0,0,5],
@@ -48,7 +50,7 @@ var NAVTREEINDEX14 =
 "running-a-strategy-live.html#autotoc_md97":[0,18,7],
 "running-a-strategy-live.html#autotoc_md98":[0,18,7,0],
 "running-a-strategy-live.html#autotoc_md99":[0,18,8],
-"scalar_8hpp_source.html":[3,0,0,0,5,2],
+"scalar_8hpp_source.html":[3,0,0,0,5,4],
 "sellable__convention_8hpp_source.html":[3,0,0,0,8,6],
 "series__buffer_8hpp_source.html":[3,0,0,0,0,6],
 "session__executor_8hpp_source.html":[3,0,0,0,4,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX14 =
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a619bcdf962b93b7fd809d945803be4b6":[2,0,0,24,62],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a61ef698abd3a88abb44b9a4279323a3a":[1,0,0,26,44],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a61ef698abd3a88abb44b9a4279323a3a":[2,0,0,24,44],
-"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a65c7f064a78121a1deca9e110e83ce7d":[1,0,0,26,34],
-"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a65c7f064a78121a1deca9e110e83ce7d":[2,0,0,24,34],
-"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a67606f199b7ac1872ca848a16678ff1d":[1,0,0,26,17]
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a65c7f064a78121a1deca9e110e83ce7d":[1,0,0,26,34]
 };

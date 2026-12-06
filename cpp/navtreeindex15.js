@@ -1,5 +1,7 @@
 var NAVTREEINDEX15 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a65c7f064a78121a1deca9e110e83ce7d":[2,0,0,24,34],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a67606f199b7ac1872ca848a16678ff1d":[1,0,0,26,17],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a67606f199b7ac1872ca848a16678ff1d":[2,0,0,24,17],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a67bd8747f3427ad7a7b7e88c9757ad25":[1,0,0,26,61],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a67bd8747f3427ad7a7b7e88c9757ad25":[2,0,0,24,61],
@@ -247,7 +249,5 @@ var NAVTREEINDEX15 =
 "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#aa189a08f618f7056e302aae21a22614e":[2,0,0,27,23],
 "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#ab0af4b866a1cdaff4effddf4cfe3002f":[1,0,0,29,24],
 "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#ab0af4b866a1cdaff4effddf4cfe3002f":[2,0,0,27,24],
-"structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#ab92294f64cd7991fe0f13bf7a89a457e":[1,0,0,29,26],
-"structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#ab92294f64cd7991fe0f13bf7a89a457e":[2,0,0,27,26],
-"structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#abbd941eb59816bc681dca0bab0e3d4bb":[1,0,0,29,30]
+"structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html#ab92294f64cd7991fe0f13bf7a89a457e":[1,0,0,29,26]
 };

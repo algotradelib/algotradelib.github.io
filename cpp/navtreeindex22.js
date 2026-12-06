@@ -1,5 +1,7 @@
 var NAVTREEINDEX22 =
 {
+"structalgotradelib_1_1kis_1_1KisOrderRef.html#a46139e7f3c153a942babc9d165c83bdc":[2,0,0,5,12,1],
+"structalgotradelib_1_1kis_1_1KisOrderRef.html#a9a2725e16c20a0eeab541a38d5e821f2":[1,0,0,5,12,0],
 "structalgotradelib_1_1kis_1_1KisOrderRef.html#a9a2725e16c20a0eeab541a38d5e821f2":[2,0,0,5,12,0],
 "structalgotradelib_1_1kis_1_1KisRest.html":[1,0,0,5,14],
 "structalgotradelib_1_1kis_1_1KisRest.html":[2,0,0,5,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "structalgotradelib_1_1network_1_1ClientStores.html":[2,0,0,10,5],
 "structalgotradelib_1_1network_1_1ClientStores.html#a0f53eb8f2b7fab352b2f19bd4d1ac289":[1,0,0,11,5,0],
 "structalgotradelib_1_1network_1_1ClientStores.html#a0f53eb8f2b7fab352b2f19bd4d1ac289":[2,0,0,10,5,0],
-"structalgotradelib_1_1network_1_1ClientStores.html#adea48af31502c16b93ada109ea7c9469":[1,0,0,11,5,1],
-"structalgotradelib_1_1network_1_1ClientStores.html#adea48af31502c16b93ada109ea7c9469":[2,0,0,10,5,1],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html":[1,0,0,11,9]
+"structalgotradelib_1_1network_1_1ClientStores.html#adea48af31502c16b93ada109ea7c9469":[1,0,0,11,5,1]
 };

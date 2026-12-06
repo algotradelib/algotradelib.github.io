@@ -1,5 +1,6 @@
 var NAVTREEINDEX11 =
 {
+"ledger_8hpp_source.html":[3,0,0,0,1,6],
 "live__program_8hpp.html":[3,0,1,27],
 "live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea020841f2cca51afef94f14aa07e6ec8d":[3,0,1,27,1,2],
 "live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea08e9e99d525ccf84cb8315a14e786892":[3,0,1,27,1,5],
@@ -22,8 +23,8 @@ var NAVTREEINDEX11 =
 "market-data.html#autotoc_md66":[0,15,6],
 "market_8hpp_source.html":[3,0,0,0,2,4,4],
 "market__data_8hpp_source.html":[3,0,0,0,3,9],
-"matrix_8hpp.html":[3,0,0,0,5,1],
-"matrix_8hpp_source.html":[3,0,0,0,5,1],
+"matrix_8hpp.html":[3,0,0,0,5,2],
+"matrix_8hpp_source.html":[3,0,0,0,5,2],
 "metrics_8hpp.html":[3,0,0,0,0,2],
 "metrics_8hpp_source.html":[3,0,0,0,0,2],
 "mock_2client_8hpp_source.html":[3,0,0,0,2,4,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX11 =
 "namespacealgotradelib_1_1kis.html#a2cea30e9e574dc7877db08751a1beca5acfcf27190d11db9b157d1081b03a6659":[1,0,0,5,18,2],
 "namespacealgotradelib_1_1kis.html#a3602c755430f920929fda291e0de616c":[1,0,0,5,22],
 "namespacealgotradelib_1_1kis.html#a5c90cfb2f24dad0c5714798d2873bac1":[1,0,0,5,20],
-"namespacealgotradelib_1_1kis.html#aa2a1a824e5366578d9a76540c6af5f7f":[1,0,0,5,26],
-"namespacealgotradelib_1_1kis.html#aadb73f63f2e4069de47d2ce799929fdb":[1,0,0,5,21]
+"namespacealgotradelib_1_1kis.html#aa2a1a824e5366578d9a76540c6af5f7f":[1,0,0,5,26]
 };

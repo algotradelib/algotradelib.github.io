@@ -1,5 +1,7 @@
 var NAVTREEINDEX28 =
 {
+"structalgotradelib_1_1tossinvest_1_1TossConfig.html#a2dd37d5980164aed6135b3cb8b64df1b":[2,0,0,13,6,1],
+"structalgotradelib_1_1tossinvest_1_1TossConfig.html#a5131cbfc8688880a272c2b3936580c64":[1,0,0,14,6,0],
 "structalgotradelib_1_1tossinvest_1_1TossConfig.html#a5131cbfc8688880a272c2b3936580c64":[2,0,0,13,6,0],
 "structalgotradelib_1_1tossinvest_1_1TossConfig.html#aa1c2b9ebf494ceaffc4a438d08bbaef5":[1,0,0,14,6,3],
 "structalgotradelib_1_1tossinvest_1_1TossConfig.html#aa1c2b9ebf494ceaffc4a438d08bbaef5":[2,0,0,13,6,3],
