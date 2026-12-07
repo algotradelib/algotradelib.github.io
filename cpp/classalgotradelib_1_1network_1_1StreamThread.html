@@ -147,6 +147,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:afeabaf0caf00210424c0b8c71ca41371" id="r_afeabaf0caf00210424c0b8c71ca41371"><td class="memTemplParams" colspan="2">template&lt;typename Client, typename Setup&gt; </td></tr>
 <tr class="memitem:afeabaf0caf00210424c0b8c71ca41371 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afeabaf0caf00210424c0b8c71ca41371">start</a> (const Client &amp;client, <a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;inbox, <a class="el" href="classalgotradelib_1_1FlowBuckets.html">FlowBuckets</a> *trades, Setup &amp;&amp;setup)</td></tr>
 <tr class="memdesc:afeabaf0caf00210424c0b8c71ca41371"><td class="mdescLeft">&#160;</td><td class="mdescRight">As <span class="tt"><a class="el" href="#ae4d047797d473abc8ead2a6873bf5f5d" title="Runs setup on the calling thread (create the session, connect()), then starts the thread,...">start</a></span> above, for a stream that also carries trades: it starts while the notices or the trades are live, and a refusal or failure is reported to both (to <span class="tt">trades</span> with a fixed reason).  <br /></td></tr>
+<tr class="memitem:a8d2484aba90df8efffd15bdf88e42ae1" id="r_a8d2484aba90df8efffd15bdf88e42ae1"><td class="memTemplParams" colspan="2">template&lt;typename Client, typename Setup&gt; </td></tr>
+<tr class="memitem:a8d2484aba90df8efffd15bdf88e42ae1 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8d2484aba90df8efffd15bdf88e42ae1">start</a> (const Client &amp;client, <a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;inbox, <a class="el" href="classalgotradelib_1_1FlowBuckets.html">FlowBuckets</a> *trades, <a class="el" href="classalgotradelib_1_1BookSlots.html">BookSlots</a> *books, Setup &amp;&amp;setup)</td></tr>
+<tr class="memdesc:a8d2484aba90df8efffd15bdf88e42ae1"><td class="mdescLeft">&#160;</td><td class="mdescRight">As <span class="tt"><a class="el" href="#ae4d047797d473abc8ead2a6873bf5f5d" title="Runs setup on the calling thread (create the session, connect()), then starts the thread,...">start</a></span> above, for a stream that also carries trades, books or both: it starts while the notices or any non-null part is live, and a refusal or failure is reported to each.  <br /></td></tr>
 <tr class="memitem:a9d46cb316fd2899730abc73f48ac4ce3" id="r_a9d46cb316fd2899730abc73f48ac4ce3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9d46cb316fd2899730abc73f48ac4ce3">closed</a> ()</td></tr>
 <tr class="memdesc:a9d46cb316fd2899730abc73f48ac4ce3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Says the session has closed; call it from the session's <span class="tt">on_closed</span>, on the stream's thread.  <br /></td></tr>
 <tr class="memitem:a031e1863543b730deabe6acdbb9ed256" id="r_a031e1863543b730deabe6acdbb9ed256"><td class="memTemplParams" colspan="2">template&lt;typename Close&gt; </td></tr>
@@ -155,7 +158,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The thread a broker's order stream runs its <span class="tt">io_context</span> on. </p>
-<p>Hold it as the stream's last member, so it stops and is destroyed before anything its handlers use; the inbox given to <span class="tt"><a class="el" href="#ae4d047797d473abc8ead2a6873bf5f5d" title="Runs setup on the calling thread (create the session, connect()), then starts the thread,...">start</a></span> must outlive it. The stream's own <span class="tt"><a class="el" href="#a031e1863543b730deabe6acdbb9ed256" title="Calls close (which asks the session to close), waits at most 2 s for closed(), then stops the context...">stop()</a></span> drops its session after this <span class="tt"><a class="el" href="#a031e1863543b730deabe6acdbb9ed256" title="Calls close (which asks the session to close), waits at most 2 s for closed(), then stops the context...">stop</a></span>, so the session is not destroyed after the context. Its destructor stops it without waiting for a close. </p>
+<p>Hold it as the stream's last member, so it stops and is destroyed before anything its handlers use; the inbox, and the trades and books if any, given to <span class="tt"><a class="el" href="#ae4d047797d473abc8ead2a6873bf5f5d" title="Runs setup on the calling thread (create the session, connect()), then starts the thread,...">start</a></span> must outlive it. The stream's own <span class="tt"><a class="el" href="#a031e1863543b730deabe6acdbb9ed256" title="Calls close (which asks the session to close), waits at most 2 s for closed(), then stops the context...">stop()</a></span> drops its session after this <span class="tt"><a class="el" href="#a031e1863543b730deabe6acdbb9ed256" title="Calls close (which asks the session to close), waits at most 2 s for closed(), then stops the context...">stop</a></span>, so the session is not destroyed after the context. Its destructor stops it without waiting for a close. </p>
 
 <p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00026">26</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -243,7 +246,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Says the session has closed; call it from the session's <span class="tt">on_closed</span>, on the stream's thread. </p>
 
-<p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00129">129</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00164">164</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
 
 </div>
 </div>
@@ -305,12 +308,81 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00050">50</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00086">start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00106">start()</a>.</p>
+
+</div>
+</div>
+<a id="a8d2484aba90df8efffd15bdf88e42ae1" name="a8d2484aba90df8efffd15bdf88e42ae1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d2484aba90df8efffd15bdf88e42ae1">&#9670;&#160;</a></span>start() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Client, typename Setup&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::network::StreamThread::start </td>
+          <td>(</td>
+          <td class="paramtype">const Client &amp;</td>          <td class="paramname"><span class="paramname"><em>client</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>inbox</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1FlowBuckets.html">FlowBuckets</a> *</td>          <td class="paramname"><span class="paramname"><em>trades</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1BookSlots.html">BookSlots</a> *</td>          <td class="paramname"><span class="paramname"><em>books</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Setup &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>setup</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>As <span class="tt"><a class="el" href="#ae4d047797d473abc8ead2a6873bf5f5d" title="Runs setup on the calling thread (create the session, connect()), then starts the thread,...">start</a></span> above, for a stream that also carries trades, books or both: it starts while the notices or any non-null part is live, and a refusal or failure is reported to each. </p>
+<p>A client without a rate-limit budget gives the inbox and the books that reason, and the trades the fixed one. An exception from <span class="tt">setup</span>, the launch or a handler gives the inbox its message, and the trades and the books a fixed reason.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Client</td><td>The broker client. </td></tr>
+    <tr><td class="paramname">Setup</td><td>A callable taking nothing. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">client</td><td>The trading client the stream is bound to. </td></tr>
+    <tr><td class="paramname">inbox</td><td>The stream's inbox; may have given up already when a part is live. </td></tr>
+    <tr><td class="paramname">trades</td><td>The stream's trade buckets, or null for none; must outlive the thread. </td></tr>
+    <tr><td class="paramname">books</td><td>The stream's books, or null for none; must outlive the thread. </td></tr>
+    <tr><td class="paramname">setup</td><td>What to do before the thread starts. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether the thread runs. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00106">106</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
 
 </div>
 </div>
 <a id="afeabaf0caf00210424c0b8c71ca41371" name="afeabaf0caf00210424c0b8c71ca41371"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afeabaf0caf00210424c0b8c71ca41371">&#9670;&#160;</a></span>start() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afeabaf0caf00210424c0b8c71ca41371">&#9670;&#160;</a></span>start() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -372,7 +444,7 @@ template&lt;typename Client, typename Setup&gt; </div>
 </div>
 </div>
 <a id="ae4d047797d473abc8ead2a6873bf5f5d" name="ae4d047797d473abc8ead2a6873bf5f5d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae4d047797d473abc8ead2a6873bf5f5d">&#9670;&#160;</a></span>start() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4d047797d473abc8ead2a6873bf5f5d">&#9670;&#160;</a></span>start() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -426,7 +498,7 @@ template&lt;typename Client, typename Setup&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00069">69</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00069">start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00086">start()</a>, and <a class="el" href="order__stream__base_8hpp_source.html#l00069">start()</a>.</p>
 
 </div>
 </div>
@@ -470,7 +542,7 @@ template&lt;typename Close&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00148">148</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00183">183</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
 
 </div>
 </div>

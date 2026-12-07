@@ -5,7 +5,7 @@ var searchData=
   ['fee_5f_2',['fee_',['../structalgotradelib_1_1runner_1_1RunRecord.html#a199ada472c4085a49f020cf5e6485f77',1,'algotradelib::runner::RunRecord']]],
   ['fee_5festimated_5f_3',['fee_estimated_',['../structalgotradelib_1_1runner_1_1RunRecord.html#a44ac1c57f893b7fb5b9a5b36cb16b702',1,'algotradelib::runner::RunRecord']]],
   ['fill_5f_4',['fill_',['../structalgotradelib_1_1backtest_1_1Execution.html#a8dd786114c2897d7aa2b7d6095be4cb9',1,'algotradelib::backtest::Execution']]],
-  ['filled_5f_5',['filled_',['../structalgotradelib_1_1runner_1_1RunRecord.html#a6ab54659e3ea9a3ed3356b65e2ee6b74',1,'algotradelib::runner::RunRecord']]],
+  ['filled_5f_5',['filled_',['../structalgotradelib_1_1backtest_1_1QueuedOrder.html#a115cdd0c5a69e00b3d1c28a0e8a472a6',1,'algotradelib::backtest::QueuedOrder::filled_'],['../structalgotradelib_1_1runner_1_1RunRecord.html#a6ab54659e3ea9a3ed3356b65e2ee6b74',1,'algotradelib::runner::RunRecord::filled_']]],
   ['filled_5famount_5f_6',['filled_amount_',['../structalgotradelib_1_1OrderExecution.html#a4011f1fbfa43c3836df0be5a843baca1',1,'algotradelib::OrderExecution']]],
   ['filled_5fat_5f_7',['filled_at_',['../structalgotradelib_1_1OrderExecution.html#a12d5805340d79699bb0ee2d384e42191',1,'algotradelib::OrderExecution']]],
   ['filled_5fquantity_5f_8',['filled_quantity_',['../structalgotradelib_1_1OrderExecution.html#a100fdef8584c517c0eb7bbb638b1fdb1',1,'algotradelib::OrderExecution']]],

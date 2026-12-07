@@ -178,7 +178,7 @@ Friends</h2></td></tr>
 <p>With a token store, clients on one app key and environment share one token, in this process or others (<span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html" title="Where blocking broker clients on one key share its access token, across threads and processes.">network::TokenStore</a></span>): KIS issues one token per key per minute (<span class="tt">EGW00133</span>). Every token is then requested under the store's lock before a call, and none during it: a call whose token stops being usable while it runs returns <span class="tt">token_unusable</span> (<span class="tt">AUTHENTICATION</span>, not sent), and the next call prepares one. A request authorized just before another program replaced the token can still be refused; it is not sent again. A program stopped after KIS issued a token and before it was stored leaves the old one stored until KIS refuses it.</p>
 <p>With a calendar cache, clients share KIS's trading calendar for the day, in this process or others (<span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1CalendarCache.html" title="Where blocking broker clients share a market&#39;s trading calendar, across threads and processes.">network::CalendarCache</a></span>, see <span class="tt"><a class="el" href="#a0c1ae50a9fc933f056a98c442c88be55" title="Returns the trading calendar from a date on; see KisClient::async_calendar (cached).">calendar</a></span>): KIS asks that its holiday inquiry be made at most once a day. </p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04254">4254</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04276">4276</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a1f61f159b42d73c1b028dc3bd4072407" name="a1f61f159b42d73c1b028dc3bd4072407"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1f61f159b42d73c1b028dc3bd4072407">&#9670;&#160;</a></span>KisBlockingClient()</h2>
@@ -234,7 +234,7 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04264">4264</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04286">4286</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -271,7 +271,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> if the token is empty or expires within five minutes. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04543">4543</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04565">4565</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -307,9 +307,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The bars or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04395">4395</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04417">4417</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00758">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::bars()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00761">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::bars()</a>.</p>
 
 </div>
 </div>
@@ -350,9 +350,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The buying power or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04424">4424</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04446">4446</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00789">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::buying_power()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00792">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::buying_power()</a>.</p>
 
 </div>
 </div>
@@ -394,9 +394,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The calendar or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04316">4316</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04338">4338</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00717">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::calendar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00720">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::calendar()</a>.</p>
 
 </div>
 </div>
@@ -437,9 +437,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04475">4475</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04497">4497</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00822">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::cancel_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00825">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::cancel_order()</a>.</p>
 
 </div>
 </div>
@@ -469,9 +469,9 @@ Friends</h2></td></tr>
 <p>Returns the credentials and environment the client was built with. </p>
 <dl class="section return"><dt>Returns</dt><dd>The config; it holds the app secret, so do not log it. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04526">4526</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04548">4548</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l04264">KisBlockingClient()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l04286">KisBlockingClient()</a>.</p>
 
 </div>
 </div>
@@ -507,9 +507,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The book or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04381">4381</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04403">4403</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00748">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::depth()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00751">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::depth()</a>.</p>
 
 </div>
 </div>
@@ -545,9 +545,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The holdings or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04409">4409</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04431">4431</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00778">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::holdings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00781">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::holdings()</a>.</p>
 
 </div>
 </div>
@@ -583,9 +583,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The data or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04294">4294</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04316">4316</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l04381">depth()</a>, <a class="el" href="kis_2traits_8hpp_source.html#l00707">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::instrument()</a>, <a class="el" href="kis_2client_8hpp_source.html#l04352">price_limits()</a>, <a class="el" href="kis_2client_8hpp_source.html#l04280">quote()</a>, and <a class="el" href="kis_2client_8hpp_source.html#l04367">trades()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l04403">depth()</a>, <a class="el" href="kis_2traits_8hpp_source.html#l00710">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::instrument()</a>, <a class="el" href="kis_2client_8hpp_source.html#l04374">price_limits()</a>, <a class="el" href="kis_2client_8hpp_source.html#l04302">quote()</a>, and <a class="el" href="kis_2client_8hpp_source.html#l04389">trades()</a>.</p>
 
 </div>
 </div>
@@ -621,9 +621,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The orders or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04490">4490</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04512">4512</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00832">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::working_orders()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00835">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::working_orders()</a>.</p>
 
 </div>
 </div>
@@ -664,9 +664,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The orders or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04505">4505</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04527">4527</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00843">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::order_history()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00846">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::order_history()</a>.</p>
 
 </div>
 </div>
@@ -708,9 +708,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04443">4443</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04465">4465</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00800">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::place_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00803">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::place_order()</a>.</p>
 
 </div>
 </div>
@@ -746,9 +746,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The band or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04352">4352</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04374">4374</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00727">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::price_limits()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00730">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::price_limits()</a>.</p>
 
 </div>
 </div>
@@ -784,9 +784,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The quote or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04280">4280</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04302">4302</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00768">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00771">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::quote()</a>.</p>
 
 </div>
 </div>
@@ -816,9 +816,9 @@ Friends</h2></td></tr>
 <p>Returns the rate limiter's statistics (safe to read between calls). </p>
 <dl class="section return"><dt>Returns</dt><dd>The statistics, or null if the client has no rate-limit budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04518">4518</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04540">4540</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00697">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::rate_limit_stats()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00700">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::rate_limit_stats()</a>.</p>
 
 </div>
 </div>
@@ -859,9 +859,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04459">4459</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04481">4481</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00811">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::replace_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00814">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::replace_order()</a>.</p>
 
 </div>
 </div>
@@ -891,9 +891,9 @@ Friends</h2></td></tr>
 <p>Returns the access token; see <span class="tt"><a class="el" href="classalgotradelib_1_1kis_1_1KisClient.html#a31e4eb0c948bdc20e51e0d724fc3a794" title="Returns the access token the client holds, to reuse in a later process (adopt_token).">KisClient::token</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The token, empty until a request has obtained one. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04534">4534</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04556">4556</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l04543">adopt_token()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l04565">adopt_token()</a>.</p>
 
 </div>
 </div>
@@ -934,9 +934,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The trades or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04367">4367</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04389">4389</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00738">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::trades()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00741">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::trades()</a>.</p>
 
 </div>
 </div>
@@ -961,7 +961,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04548">4548</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2client_8hpp_source.html#l04570">4570</a> of file <a class="el" href="kis_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>

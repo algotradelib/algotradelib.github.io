@@ -130,13 +130,19 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
 <div id="dynsection-0-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1kis_1_1KisOrderStream__inherit__graph.svg" width="286" height="191"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1kis_1_1KisOrderStream__inherit__graph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
+<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for algotradelib::kis::KisOrderStream&lt; Client &gt;:</div>
+<div id="dynsection-1-summary" class="dynsummary">
+</div>
+<div id="dynsection-1-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1kis_1_1KisOrderStream__coll__graph.svg" width="214" height="174"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ae27280f75850b2fa0c066d748a66da5a" id="r_ae27280f75850b2fa0c066d748a66da5a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae27280f75850b2fa0c066d748a66da5a">KisOrderStream</a> (ssl::context &amp;tls, std::shared_ptr&lt; Client &gt; client, const <a class="el" href="structalgotradelib_1_1kis_1_1KisAccount.html">KisAccount</a> &amp;account)</td></tr>
-<tr class="memdesc:ae27280f75850b2fa0c066d748a66da5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs the stream; nothing starts until <span class="tt"><a class="el" href="#a99441cb56ab476fcb1385be19bf0e4d4" title="Starts the thread over a paced client with an HTS ID; it connects once prepare() has a key.">start()</a></span>.  <br /></td></tr>
+<tr class="memdesc:ae27280f75850b2fa0c066d748a66da5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs the stream; nothing starts until <span class="tt"><a class="el" href="#a99441cb56ab476fcb1385be19bf0e4d4" title="Starts the thread over a paced client with an HTS ID, or without one while books are live; it connect...">start()</a></span>.  <br /></td></tr>
 <tr class="memitem:a2e8d145e8dd0bcbd77f25418916453d1" id="r_a2e8d145e8dd0bcbd77f25418916453d1"><td class="memItemLeft"><a id="a2e8d145e8dd0bcbd77f25418916453d1" name="a2e8d145e8dd0bcbd77f25418916453d1"></a>
 &#160;</td><td class="memItemRight"><b>KisOrderStream</b> (const KisOrderStream &amp;)=delete</td></tr>
 <tr class="memitem:aae6e34a393257a94de748efd07b7a373" id="r_aae6e34a393257a94de748efd07b7a373"><td class="memItemLeft"><a id="aae6e34a393257a94de748efd07b7a373" name="aae6e34a393257a94de748efd07b7a373"></a>
@@ -144,7 +150,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:abd47346b9221e484cbc8d2f0589838c1" id="r_abd47346b9221e484cbc8d2f0589838c1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abd47346b9221e484cbc8d2f0589838c1">~KisOrderStream</a> ()</td></tr>
 <tr class="memdesc:abd47346b9221e484cbc8d2f0589838c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the stream.  <br /></td></tr>
 <tr class="memitem:a99441cb56ab476fcb1385be19bf0e4d4" id="r_a99441cb56ab476fcb1385be19bf0e4d4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a99441cb56ab476fcb1385be19bf0e4d4">start</a> ()</td></tr>
-<tr class="memdesc:a99441cb56ab476fcb1385be19bf0e4d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the thread over a paced client with an HTS ID; it connects once <span class="tt"><a class="el" href="#a7df7d89e87889139182ffc909ee979d2" title="On the loop&#39;s thread, without waiting: starts an approval-key request on the stream&#39;s thread when the...">prepare()</a></span> has a key.  <br /></td></tr>
+<tr class="memdesc:a99441cb56ab476fcb1385be19bf0e4d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the thread over a paced client with an HTS ID, or without one while books are live; it connects once <span class="tt"><a class="el" href="#a7df7d89e87889139182ffc909ee979d2" title="On the loop&#39;s thread, without waiting: starts an approval-key request on the stream&#39;s thread when the...">prepare()</a></span> has a key.  <br /></td></tr>
 <tr class="memitem:a7df7d89e87889139182ffc909ee979d2" id="r_a7df7d89e87889139182ffc909ee979d2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7df7d89e87889139182ffc909ee979d2">prepare</a> ()</td></tr>
 <tr class="memdesc:a7df7d89e87889139182ffc909ee979d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">On the loop's thread, without waiting: starts an approval-key request on the stream's thread when the running stream has no key, or one a day old, and none is in flight.  <br /></td></tr>
 <tr class="memitem:a1bb0a4f3e45fa5f027bf6c81c8258d2b" id="r_a1bb0a4f3e45fa5f027bf6c81c8258d2b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1bb0a4f3e45fa5f027bf6c81c8258d2b">stop</a> ()</td></tr>
@@ -156,11 +162,16 @@ Public Member Functions</h2></td></tr>
 Static Public Attributes</h2></td></tr>
 <tr class="memitem:af8d805ccfe094af99955ca554f248623" id="r_af8d805ccfe094af99955ca554f248623"><td class="memItemLeft">static constexpr std::chrono::seconds&#160;</td><td class="memItemRight"><a class="el" href="#af8d805ccfe094af99955ca554f248623">settle</a> {1}</td></tr>
 <tr class="memdesc:af8d805ccfe094af99955ca554f248623"><td class="mdescLeft">&#160;</td><td class="mdescRight">How long after a notice the REST reads are expected to show it.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected Attributes</h2></td></tr>
+<tr class="memitem:a764fc4a122f1c360f84f887e2bf518be" id="r_a764fc4a122f1c360f84f887e2bf518be"><td class="memItemLeft">stream_detail::KisBookTape *&#160;</td><td class="memItemRight"><a class="el" href="#a764fc4a122f1c360f84f887e2bf518be">tape_</a> {nullptr}</td></tr>
+<tr class="memdesc:a764fc4a122f1c360f84f887e2bf518be"><td class="mdescLeft">&#160;</td><td class="mdescRight">The books the session subscribes after the notices; null for an order stream.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename Client&gt;<br />
 class algotradelib::kis::KisOrderStream&lt; Client &gt;</div><p>KIS's order-notice stream (<span class="tt">H0STCNI0</span>, demo <span class="tt">H0STCNI9</span>) for <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span>: a notice makes the loop read the account soon; nothing in it is read or kept. </p>
-<p>Inert without an HTS ID (<span class="tt"><a class="el" href="structalgotradelib_1_1kis_1_1KisConfig.html#a89ab0ef548a8d50c26c50d9fe1334e64" title="The HTS ID, which KIS&#39;s order-notice stream subscribes with (KisOrderStream); empty for none,...">KisConfig::hts_id_</a></span>): <span class="tt"><a class="el" href="#a99441cb56ab476fcb1385be19bf0e4d4" title="Starts the thread over a paced client with an HTS ID; it connects once prepare() has a key.">start()</a></span> gives up at once, with no thread and no request. The first <span class="tt"><a class="el" href="#a7df7d89e87889139182ffc909ee979d2" title="On the loop&#39;s thread, without waiting: starts an approval-key request on the stream&#39;s thread when the...">prepare()</a></span> starts the approval-key request on the stream's thread and returns; the key is requested again only once it is a day old, and a failed request gives up. It is outside the client's pacing, one per key. Every reconnect subscribes with the key. KIS keeps one notice connection per app key, so a second program streaming on the same key is refused and this stream gives up.</p>
+<p>Inert without an HTS ID (<span class="tt"><a class="el" href="structalgotradelib_1_1kis_1_1KisConfig.html#a89ab0ef548a8d50c26c50d9fe1334e64" title="The HTS ID, which KIS&#39;s order-notice stream subscribes with (KisOrderStream); empty for none,...">KisConfig::hts_id_</a></span>): <span class="tt"><a class="el" href="#a99441cb56ab476fcb1385be19bf0e4d4" title="Starts the thread over a paced client with an HTS ID, or without one while books are live; it connect...">start()</a></span> gives up at once, with no thread and no request. The first <span class="tt"><a class="el" href="#a7df7d89e87889139182ffc909ee979d2" title="On the loop&#39;s thread, without waiting: starts an approval-key request on the stream&#39;s thread when the...">prepare()</a></span> starts the approval-key request on the stream's thread and returns; the key is requested again only once it is a day old, and a failed request gives up. It is outside the client's pacing, one per key. Every reconnect subscribes with the key. KIS keeps one notice connection per app key, so a second program streaming on the same key is refused and this stream gives up.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Client</td><td>The blocking KIS client (it provides <span class="tt">config()</span> and <span class="tt">rate_limit_stats()</span>). </td></tr>
@@ -168,7 +179,7 @@ class algotradelib::kis::KisOrderStream&lt; Client &gt;</div><p>KIS's order-noti
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00294">294</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00797">797</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ae27280f75850b2fa0c066d748a66da5a" name="ae27280f75850b2fa0c066d748a66da5a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae27280f75850b2fa0c066d748a66da5a">&#9670;&#160;</a></span>KisOrderStream()</h2>
@@ -204,7 +215,7 @@ template&lt;typename Client&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Constructs the stream; nothing starts until <span class="tt"><a class="el" href="#a99441cb56ab476fcb1385be19bf0e4d4" title="Starts the thread over a paced client with an HTS ID; it connects once prepare() has a key.">start()</a></span>. </p>
+<p>Constructs the stream; nothing starts until <span class="tt"><a class="el" href="#a99441cb56ab476fcb1385be19bf0e4d4" title="Starts the thread over a paced client with an HTS ID, or without one while books are live; it connect...">start()</a></span>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">tls</td><td>The TLS context for the approval request; borrowed, and must outlive the stream. </td></tr>
@@ -214,7 +225,7 @@ template&lt;typename Client&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00305">305</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00808">808</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -245,7 +256,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Stops the stream. </p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00314">314</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00817">817</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -278,7 +289,7 @@ template&lt;typename Client&gt; </div>
 <p>Returns the stream's inbox. </p>
 <dl class="section return"><dt>Returns</dt><dd>The inbox. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00379">379</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00887">887</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -309,7 +320,7 @@ template&lt;typename Client&gt; </div>
 
 <p>On the loop's thread, without waiting: starts an approval-key request on the stream's thread when the running stream has no key, or one a day old, and none is in flight. </p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00337">337</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00845">845</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -338,9 +349,9 @@ template&lt;typename Client&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Starts the thread over a paced client with an HTS ID; it connects once <span class="tt"><a class="el" href="#a7df7d89e87889139182ffc909ee979d2" title="On the loop&#39;s thread, without waiting: starts an approval-key request on the stream&#39;s thread when the...">prepare()</a></span> has a key. </p>
+<p>Starts the thread over a paced client with an HTS ID, or without one while books are live; it connects once <span class="tt"><a class="el" href="#a7df7d89e87889139182ffc909ee979d2" title="On the loop&#39;s thread, without waiting: starts an approval-key request on the stream&#39;s thread when the...">prepare()</a></span> has a key. </p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00319">319</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00825">825</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -371,7 +382,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Closes the connection (waiting at most 2 s) and joins the thread. </p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00365">365</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00873">873</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -400,7 +411,35 @@ template&lt;typename Client&gt; </div>
 
 <p>How long after a notice the REST reads are expected to show it. </p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00297">297</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00800">800</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a764fc4a122f1c360f84f887e2bf518be" name="a764fc4a122f1c360f84f887e2bf518be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a764fc4a122f1c360f84f887e2bf518be">&#9670;&#160;</a></span>tape_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Client&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">stream_detail::KisBookTape* <a class="el" href="classalgotradelib_1_1kis_1_1KisOrderStream.html">algotradelib::kis::KisOrderStream</a>&lt; Client &gt;::tape_ {nullptr}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The books the session subscribes after the notices; null for an order stream. </p>
+
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00893">893</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>

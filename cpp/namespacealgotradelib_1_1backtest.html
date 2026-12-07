@@ -133,6 +133,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replays bars (and quotes) through one strategy, with a ledger and a fill model.  <a href="classalgotradelib_1_1backtest_1_1Backtester.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BacktestTag" id="r_BacktestTag"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1BacktestTag.html">BacktestTag</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The broker tag of a replay's order references (they reach no broker).  <a href="structalgotradelib_1_1backtest_1_1BacktestTag.html#details">More...</a><br /></td></tr>
+<tr class="memitem:BookFillModel" id="r_BookFillModel"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html">BookFillModel</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The book fill model: an order arrives a stated latency after its decision, takes from the levels of the first matchable book after that, and rests behind the size shown at its price, filled by later trades from the other side.  <a href="classalgotradelib_1_1backtest_1_1BookFillModel.html#details">More...</a><br /></td></tr>
 <tr class="memitem:CommissionCharge" id="r_CommissionCharge"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1CommissionCharge.html">CommissionCharge</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What one execution was charged: the broker's commission and the institution fee.  <a href="structalgotradelib_1_1backtest_1_1CommissionCharge.html#details">More...</a><br /></td></tr>
 <tr class="memitem:CommissionModel" id="r_CommissionModel"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1CommissionModel.html">CommissionModel</a></td></tr>
@@ -155,6 +157,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The lengths of a fold, in positions.  <a href="structalgotradelib_1_1backtest_1_1FoldLengths.html#details">More...</a><br /></td></tr>
 <tr class="memitem:IndexRange" id="r_IndexRange"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1IndexRange.html">IndexRange</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A half-open range of positions, <span class="tt">[<a class="el" href="structalgotradelib_1_1backtest_1_1IndexRange.html#a9040961cc4a2b89639dea67471d92a61" title="The first position.">begin_</a>, <a class="el" href="structalgotradelib_1_1backtest_1_1IndexRange.html#aa4816b912d4dcbff10ef3bcd29d5937c" title="One past the last position.">end_</a>)</span>.  <a href="structalgotradelib_1_1backtest_1_1IndexRange.html#details">More...</a><br /></td></tr>
+<tr class="memitem:is_5Fbook_5Ffill_5Fmodel" id="r_is_5Fbook_5Ffill_5Fmodel"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1is__book__fill__model.html">is_book_fill_model</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells a book fill model from the bar model.  <a href="structalgotradelib_1_1backtest_1_1is__book__fill__model.html#details">More...</a><br /></td></tr>
+<tr class="memitem:is_5Fbook_5Ffill_5Fmodel_3C_20BookFillModel_20_3E" id="r_is_5Fbook_5Ffill_5Fmodel_3C_20BookFillModel_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html">is_book_fill_model&lt; BookFillModel &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> is a book fill model.  <a href="structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html#details">More...</a><br /></td></tr>
 <tr class="memitem:is_5Fprice_5Fjoin" id="r_is_5Fprice_5Fjoin"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1is__price__join.html">is_price_join</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether <span class="tt">Join</span> can join drawn blocks: <span class="tt">true</span> when a <span class="tt">const Join</span> has a member <span class="tt">join(double, double, double)</span> returning something convertible to <span class="tt">double</span>.  <a href="structalgotradelib_1_1backtest_1_1is__price__join.html#details">More...</a><br /></td></tr>
 <tr class="memitem:is_5Fprice_5Fjoin_3C_20Join_2C_20std_3A_3Aenable_5Fif_5Ft_3C_20std_3A_3Ais_5Fconvertible_5Fv_3C_20decltype_28std_3A_3Adeclval_3C_20const_20Join_20_26_20_3E_28_29_2Ejoin_28double_7B_7D_2C_20double_7B_7D_2C_20double_7B_7D_29_29_2C_20double_20_3E_20_3E_20_3E" id="r_is_5Fprice_5Fjoin_3C_20Join_2C_20std_3A_3Aenable_5Fif_5Ft_3C_20std_3A_3Ais_5Fconvertible_5Fv_3C_20decltype_28std_3A_3Adeclval_3C_20const_20Join_20_26_20_3E_28_29_2Ejoin_28double_7B_7D_2C_20double_7B_7D_2C_20double_7B_7D_29_29_2C_20double_20_3E_20_3E_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html">is_price_join&lt; Join, std::enable_if_t&lt; std::is_convertible_v&lt; decltype(std::declval&lt; const Join &amp; &gt;().join(double{}, double{}, double{})), double &gt; &gt; &gt;</a></td></tr>
@@ -175,6 +181,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One order a replay accepted and has not yet filled or withdrawn.  <a href="structalgotradelib_1_1backtest_1_1QueuedOrder.html#details">More...</a><br /></td></tr>
 <tr class="memitem:QueueingExecutor" id="r_QueueingExecutor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1backtest_1_1QueueingExecutor.html">QueueingExecutor</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The replay's executor: accepts orders and holds them until they fill or are withdrawn.  <a href="classalgotradelib_1_1backtest_1_1QueueingExecutor.html#details">More...</a><br /></td></tr>
+<tr class="memitem:RecordedBook" id="r_RecordedBook"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1RecordedBook.html">RecordedBook</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One recorded book, with the importer's statement of whether it belongs to continuous trading.  <a href="structalgotradelib_1_1backtest_1_1RecordedBook.html#details">More...</a><br /></td></tr>
+<tr class="memitem:RecordedTrade" id="r_RecordedTrade"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1RecordedTrade.html">RecordedTrade</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One recorded trade from one venue's tape, with the importer's statement of whether it belongs to continuous trading.  <a href="structalgotradelib_1_1backtest_1_1RecordedTrade.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ReplayClock" id="r_ReplayClock"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1backtest_1_1ReplayClock.html">ReplayClock</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A backtest's clock: the current instant and market phase, moved by the replayed events.  <a href="classalgotradelib_1_1backtest_1_1ReplayClock.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ReplayConfig" id="r_ReplayConfig"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html">ReplayConfig</a></td></tr>
@@ -224,6 +234,8 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a26a82ab26e900bd8fb880c4a18dcdd99" id="r_a26a82ab26e900bd8fb880c4a18dcdd99"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a26a82ab26e900bd8fb880c4a18dcdd99">book_quantity_held</a> (const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;quantity) noexcept</td></tr>
+<tr class="memdesc:a26a82ab26e900bd8fb880c4a18dcdd99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a quantity is one a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> holds: positive, at most <span class="tt"><a class="el" href="#a1a0a9c4e339a413f693b3dab8a245722" title="The most fractional digits a quantity has under a BookFillModel: recorded sizes, trade quantities and...">book_quantity_scale</a></span> fractional digits, and below 10^<span class="tt"><a class="el" href="#a25c2b4420a402bfcae66a03942970897" title="The most integer digits a quantity has under a BookFillModel; see book_quantity_scale.">book_quantity_digits</a></span>.  <br /></td></tr>
 <tr class="memitem:a2038a200fcb928e99b28b5be34d3b09c" id="r_a2038a200fcb928e99b28b5be34d3b09c"><td class="memTemplParams" colspan="2">template&lt;typename Join = Returns&gt; </td></tr>
 <tr class="memitem:a2038a200fcb928e99b28b5be34d3b09c template"><td class="memItemLeft">std::vector&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2038a200fcb928e99b28b5be34d3b09c">resample_closes</a> (const std::vector&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt; &amp;closes, const <a class="el" href="structalgotradelib_1_1PriceRule.html">PriceRule</a> &amp;rule, const std::vector&lt; std::size_t &gt; &amp;indices, const Join &amp;join=Join{})</td></tr>
 <tr class="memdesc:a2038a200fcb928e99b28b5be34d3b09c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rebuilds one instrument's closes along a bootstrap path (<span class="tt"><a class="el" href="namespacealgotradelib_1_1analytics.html#a28c4fee1287618a2be87d940fd74bc75" title="Draws the steps of one bootstrap path: entry k names the step from close j to close j + 1,...">analytics::bootstrap_indices</a></span>), joining the drawn blocks by <span class="tt">Join</span>, and rounds each to its nearest grid price, a tie going up.  <br /></td></tr>
@@ -243,12 +255,28 @@ Functions</h2></td></tr>
 <tr class="memdesc:adfbdbe9d4f52afbb81f7f25b68b672a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lists the folds over a time index of <span class="tt">count</span> positions.  <br /></td></tr>
 <tr class="memitem:a59999d704779dfc064e43ddab62a7762" id="r_a59999d704779dfc064e43ddab62a7762"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html">Report</a>&#160;</td><td class="memItemRight"><a class="el" href="#a59999d704779dfc064e43ddab62a7762">summarize</a> (const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;result, const <a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html">NextBarFillModel</a> &amp;fills, std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt; periods_per_year=std::nullopt, <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> risk_free=<a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a>{0})</td></tr>
 <tr class="memdesc:a59999d704779dfc064e43ddab62a7762"><td class="mdescLeft">&#160;</td><td class="mdescRight">Summarizes a replay into a <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html" title="The summary of a replay; read halted_ and caveats_ before the figures.">Report</a></span>.  <br /></td></tr>
+<tr class="memitem:a00a7a86a47eb1a834fa6a5af9ec75334" id="r_a00a7a86a47eb1a834fa6a5af9ec75334"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html">Report</a>&#160;</td><td class="memItemRight"><a class="el" href="#a00a7a86a47eb1a834fa6a5af9ec75334">summarize</a> (const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;result, const <a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html">BookFillModel</a> &amp;fills, std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt; periods_per_year=std::nullopt, <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> risk_free=<a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a>{0})</td></tr>
+<tr class="memdesc:a00a7a86a47eb1a834fa6a5af9ec75334"><td class="mdescLeft">&#160;</td><td class="mdescRight">Summarizes a replay made with a book fill model into a <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html" title="The summary of a replay; read halted_ and caveats_ before the figures.">Report</a></span>.  <br /></td></tr>
 <tr class="memitem:ab165bc645628780e297ea4d3e0173ebb" id="r_ab165bc645628780e297ea4d3e0173ebb"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1MeasureInput.html">MeasureInput</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab165bc645628780e297ea4d3e0173ebb">measure_input</a> (const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;result, const <a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html">NextBarFillModel</a> &amp;fills, std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt; periods_per_year=std::nullopt)</td></tr>
 <tr class="memdesc:ab165bc645628780e297ea4d3e0173ebb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the input a measure reads from a finished replay, calling <span class="tt"><a class="el" href="#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span> once.  <br /></td></tr>
 <tr class="memitem:aabbec86d47fb7a8752b3cf08ee5bf8ec" id="r_aabbec86d47fb7a8752b3cf08ee5bf8ec"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1MeasureInput.html">MeasureInput</a>&#160;</td><td class="memItemRight"><a class="el" href="#aabbec86d47fb7a8752b3cf08ee5bf8ec">measure_input</a> (const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;&amp;, const <a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html">NextBarFillModel</a> &amp;, std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt;=std::nullopt)=delete</td></tr>
 <tr class="memdesc:aabbec86d47fb7a8752b3cf08ee5bf8ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refused: the input would refer to a temporary result that is gone before the input is read.  <br /></td></tr>
+<tr class="memitem:a10d635f7687ddf7aac992332014e4529" id="r_a10d635f7687ddf7aac992332014e4529"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1MeasureInput.html">MeasureInput</a>&#160;</td><td class="memItemRight"><a class="el" href="#a10d635f7687ddf7aac992332014e4529">measure_input</a> (const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;result, const <a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html">BookFillModel</a> &amp;fills, std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt; periods_per_year=std::nullopt)</td></tr>
+<tr class="memdesc:a10d635f7687ddf7aac992332014e4529"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the input a measure reads from a finished replay made with a book fill model; see <span class="tt"><a class="el" href="#ab165bc645628780e297ea4d3e0173ebb" title="Builds the input a measure reads from a finished replay, calling summarize once.">measure_input</a>(const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html" title="Everything a replay produced; summarize turns it into a Report.">ReplayResult</a>&amp;, const <a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html" title="The fill model: market orders at the next bar&#39;s open, limit orders when the next bar&#39;s range reaches ...">NextBarFillModel</a>&amp;, std::optional&lt;<a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e" title="The floating-point type the analytics and math layers compute in (double).">math::Scalar</a>&gt;)</span>.  <br /></td></tr>
+<tr class="memitem:ab1b8f692a8465d983da3f37ae7b47ef4" id="r_ab1b8f692a8465d983da3f37ae7b47ef4"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1MeasureInput.html">MeasureInput</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab1b8f692a8465d983da3f37ae7b47ef4">measure_input</a> (const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;&amp;, const <a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html">BookFillModel</a> &amp;, std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt;=std::nullopt)=delete</td></tr>
+<tr class="memdesc:ab1b8f692a8465d983da3f37ae7b47ef4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refused: the input would refer to a temporary result that is gone before the input is read.  <br /></td></tr>
 <tr class="memitem:ad9703600deeb9a37a7aa0e8edaf3b673" id="r_ad9703600deeb9a37a7aa0e8edaf3b673"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad9703600deeb9a37a7aa0e8edaf3b673">chain_results</a> (const std::vector&lt; const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> * &gt; &amp;results)</td></tr>
 <tr class="memdesc:ad9703600deeb9a37a7aa0e8edaf3b673"><td class="mdescLeft">&#160;</td><td class="mdescRight">Chains test replays into one result, so <span class="tt"><a class="el" href="#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span> and <span class="tt"><a class="el" href="#ab165bc645628780e297ea4d3e0173ebb" title="Builds the input a measure reads from a finished replay, calling summarize once.">measure_input</a></span> give the chain's figures.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a1a0a9c4e339a413f693b3dab8a245722" id="r_a1a0a9c4e339a413f693b3dab8a245722"><td class="memItemLeft">constexpr std::uint8_t&#160;</td><td class="memItemRight"><a class="el" href="#a1a0a9c4e339a413f693b3dab8a245722">book_quantity_scale</a> = 8</td></tr>
+<tr class="memdesc:a1a0a9c4e339a413f693b3dab8a245722"><td class="mdescLeft">&#160;</td><td class="mdescRight">The most fractional digits a quantity has under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span>: recorded sizes, trade quantities and order quantities.  <br /></td></tr>
+<tr class="memitem:a25c2b4420a402bfcae66a03942970897" id="r_a25c2b4420a402bfcae66a03942970897"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a25c2b4420a402bfcae66a03942970897">book_quantity_digits</a> = 10</td></tr>
+<tr class="memdesc:a25c2b4420a402bfcae66a03942970897"><td class="mdescLeft">&#160;</td><td class="mdescRight">The most integer digits a quantity has under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span>; see <span class="tt"><a class="el" href="#a1a0a9c4e339a413f693b3dab8a245722" title="The most fractional digits a quantity has under a BookFillModel: recorded sizes, trade quantities and...">book_quantity_scale</a></span>.  <br /></td></tr>
+<tr class="memitem:a2294fd19f8af490473e3e7a2bbb4f2e1" id="r_a2294fd19f8af490473e3e7a2bbb4f2e1"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a2294fd19f8af490473e3e7a2bbb4f2e1 template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a2294fd19f8af490473e3e7a2bbb4f2e1">is_book_fill_model_v</a> = <a class="el" href="structalgotradelib_1_1backtest_1_1is__book__fill__model.html">is_book_fill_model</a>&lt;T&gt;::value</td></tr>
+<tr class="memdesc:a2294fd19f8af490473e3e7a2bbb4f2e1"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1is__book__fill__model.html" title="Tells a book fill model from the bar model.">is_book_fill_model</a>&lt;T&gt;::value</span>.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Replays a strategy over stored bars: fill and cost models, the replay ledger, and the report. </p>
@@ -268,7 +296,7 @@ Functions</h2></td></tr>
 <p>A market-price rule: the price a market order trades at against <span class="tt">next_</span>, before slippage, or nothing when it does not trade against that bar. </p>
 <p>Nothing checks the price against <span class="tt">next_</span>'s range: a rule may name any price (the decision bar's close lies outside the next bar's range after a gap). The report names the rule and counts the fills it priced. </p>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00087">87</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00088">88</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
@@ -304,7 +332,7 @@ Functions</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l00637">637</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l00750">750</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -409,11 +437,49 @@ Functions</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00090">90</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00091">91</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a26a82ab26e900bd8fb880c4a18dcdd99" name="a26a82ab26e900bd8fb880c4a18dcdd99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26a82ab26e900bd8fb880c4a18dcdd99">&#9670;&#160;</a></span>book_quantity_held()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::backtest::book_quantity_held </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>quantity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether a quantity is one a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> holds: positive, at most <span class="tt"><a class="el" href="#a1a0a9c4e339a413f693b3dab8a245722" title="The most fractional digits a quantity has under a BookFillModel: recorded sizes, trade quantities and...">book_quantity_scale</a></span> fractional digits, and below 10^<span class="tt"><a class="el" href="#a25c2b4420a402bfcae66a03942970897" title="The most integer digits a quantity has under a BookFillModel; see book_quantity_scale.">book_quantity_digits</a></span>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">quantity</td><td>The quantity. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether it is held. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="book__fill_8hpp_source.html#l00096">96</a> of file <a class="el" href="book__fill_8hpp_source.html">book_fill.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="book__fill_8hpp_source.html#l00096">book_quantity_held()</a>, and <a class="el" href="engine_8hpp_source.html#l00203">algotradelib::backtest::QueueingExecutor&lt; Tag &gt;::place()</a>.</p>
+
+</div>
+</div>
 <a id="ad9703600deeb9a37a7aa0e8edaf3b673" name="ad9703600deeb9a37a7aa0e8edaf3b673"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad9703600deeb9a37a7aa0e8edaf3b673">&#9670;&#160;</a></span>chain_results()</h2>
 
@@ -438,7 +504,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Chains test replays into one result, so <span class="tt"><a class="el" href="#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span> and <span class="tt"><a class="el" href="#ab165bc645628780e297ea4d3e0173ebb" title="Builds the input a measure reads from a finished replay, calling summarize once.">measure_input</a></span> give the chain's figures. </p>
-<p>The chain is a synthetic account reset to the previous fold's close at each boundary, not a continuously held portfolio. Each later fold's curve is scaled so its first point is the close so far, each point a decimal of fifteen significant digits (a relative error near 1e-15 at each boundary, compounding over the folds) where a decimal's 255 places hold them; a level nearer the 255th place keeps fewer digits and can be far less accurate, but a nonzero level is never rounded to zero. <a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> are kept as recorded, and a fold's first point carries none. Executions, rejections and refusals are concatenated and counts summed; each <span class="tt">first_*</span> instant and the market-price rule come from the first fold that has one, and <span class="tt">lowest_cash_</span> is the lowest over the folds, each in its own capital. <span class="tt"><a class="el" href="#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span> measures turnover against fold 0's opening equity. The folds should share one fill model and one <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html" title="A replay&#39;s settings, besides the strategy and the bars.">ReplayConfig</a></span> but for <span class="tt">trade_from_</span>; this is not checked.</p>
+<p>The chain is a synthetic account reset to the previous fold's close at each boundary, not a continuously held portfolio. Each later fold's curve is scaled so its first point is the close so far, each point a decimal of fifteen significant digits (a relative error near 1e-15 at each boundary, compounding over the folds) where a decimal's 255 places hold them; a level nearer the 255th place keeps fewer digits and can be far less accurate, but a nonzero level is never rounded to zero. <a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> are kept as recorded, and a fold's first point carries none. Executions, rejections and refusals are concatenated and counts summed; each <span class="tt">first_*</span> instant and the market-price rule come from the first fold that has one, and <span class="tt">lowest_cash_</span> is the lowest over the folds, each in its own capital. <span class="tt"><a class="el" href="#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span> measures turnover against fold 0's opening equity. The folds should share one fill model and one <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html" title="A replay&#39;s settings, besides the strategy and the bars.">ReplayConfig</a></span> but for <span class="tt">trade_from_</span>; this is not checked, except that folds made with a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> must share its latency and route.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">results</td><td>The test replays, in order. </td></tr>
@@ -448,14 +514,14 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>The chained result. </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>if <span class="tt">results</span> is empty or holds a null pointer, a halted result, one with no curve point or one in another currency; if a fold does not start after the previous one ends, its first equity or the close it follows is not positive, or a scaled equity does not fit a decimal (too large, or nonzero and zero once rounded to 255 places). </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>if <span class="tt">results</span> is empty or holds a null pointer, a halted result, one with no curve point or one in another currency, or one whose book latency or route differs from the first fold's; if a fold does not start after the previous one ends, its first equity or the close it follows is not positive, or a scaled equity does not fit a decimal (too large, or nonzero and zero once rounded to 255 places). </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00648">648</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00756">756</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00648">chain_results()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00756">chain_results()</a>.</p>
 
 </div>
 </div>
@@ -641,8 +707,45 @@ template&lt;typename Scheme = Rolling&gt; </div>
 
 </div>
 </div>
+<a id="ab1b8f692a8465d983da3f37ae7b47ef4" name="ab1b8f692a8465d983da3f37ae7b47ef4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1b8f692a8465d983da3f37ae7b47ef4">&#9670;&#160;</a></span>measure_input() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1backtest_1_1MeasureInput.html">MeasureInput</a> algotradelib::backtest::measure_input </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html">BookFillModel</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span><span class="paramdefsep"> = </span><span class="paramdefval">std::nullopt</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Refused: the input would refer to a temporary result that is gone before the input is read. </p>
+<dl class="section return"><dt>Returns</dt><dd>Nothing; it does not compile. </dd></dl>
+
+</div>
+</div>
 <a id="aabbec86d47fb7a8752b3cf08ee5bf8ec" name="aabbec86d47fb7a8752b3cf08ee5bf8ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aabbec86d47fb7a8752b3cf08ee5bf8ec">&#9670;&#160;</a></span>measure_input() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aabbec86d47fb7a8752b3cf08ee5bf8ec">&#9670;&#160;</a></span>measure_input() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -678,8 +781,61 @@ template&lt;typename Scheme = Rolling&gt; </div>
 
 </div>
 </div>
+<a id="a10d635f7687ddf7aac992332014e4529" name="a10d635f7687ddf7aac992332014e4529"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10d635f7687ddf7aac992332014e4529">&#9670;&#160;</a></span>measure_input() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1backtest_1_1MeasureInput.html">MeasureInput</a> algotradelib::backtest::measure_input </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>result</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html">BookFillModel</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fills</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>periods_per_year</em></span><span class="paramdefsep"> = </span><span class="paramdefval">std::nullopt</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Builds the input a measure reads from a finished replay made with a book fill model; see <span class="tt"><a class="el" href="#ab165bc645628780e297ea4d3e0173ebb" title="Builds the input a measure reads from a finished replay, calling summarize once.">measure_input</a>(const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html" title="Everything a replay produced; summarize turns it into a Report.">ReplayResult</a>&amp;, const <a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html" title="The fill model: market orders at the next bar&#39;s open, limit orders when the next bar&#39;s range reaches ...">NextBarFillModel</a>&amp;, std::optional&lt;<a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e" title="The floating-point type the analytics and math layers compute in (double).">math::Scalar</a>&gt;)</span>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">result</td><td>The replay's result; it must outlive the input (see <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1MeasureInput.html" title="What a measure of a finished replay reads: the replay, its report, and its equity curve&#39;s levels and ...">MeasureInput</a></span>). </td></tr>
+    <tr><td class="paramname">fills</td><td>The book fill model the replay used. </td></tr>
+    <tr><td class="paramname">periods_per_year</td><td>Periods in a year, as for <span class="tt"><a class="el" href="#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The input, whose report reads <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReportCaveats.html#ae2f120ecc120fac9aeb5dcd04558414a" title="Which price a filled limit order was credited.">ReportCaveats::limit_fill_</a></span> as <span class="tt">AT_LIMIT</span>. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>if <span class="tt"><a class="el" href="#a7f25da0c437c8ae30b84192f617a2077" title="Returns how many bars of an interval a year contains, for analytics::annualize_ratio.">periods_per_year</a></span> is given, not positive, and the equity curve is not empty. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00718">718</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+
+</div>
+</div>
 <a id="ab165bc645628780e297ea4d3e0173ebb" name="ab165bc645628780e297ea4d3e0173ebb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab165bc645628780e297ea4d3e0173ebb">&#9670;&#160;</a></span>measure_input() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab165bc645628780e297ea4d3e0173ebb">&#9670;&#160;</a></span>measure_input() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -728,9 +884,9 @@ template&lt;typename Scheme = Rolling&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00608">608</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00688">688</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#aabbec86d47fb7a8752b3cf08ee5bf8ec">measure_input()</a>, and <a class="el" href="report_8hpp_source.html#l00608">measure_input()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ab1b8f692a8465d983da3f37ae7b47ef4">measure_input()</a>, <a class="el" href="#aabbec86d47fb7a8752b3cf08ee5bf8ec">measure_input()</a>, <a class="el" href="report_8hpp_source.html#l00718">measure_input()</a>, and <a class="el" href="report_8hpp_source.html#l00688">measure_input()</a>.</p>
 
 </div>
 </div>
@@ -780,7 +936,7 @@ template&lt;typename Scheme = Rolling&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="backtest_2clock_8hpp_source.html#l00047">47</a> of file <a class="el" href="backtest_2clock_8hpp_source.html">clock.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00608">measure_input()</a>, <a class="el" href="backtest_2clock_8hpp_source.html#l00047">periods_per_year()</a>, and <a class="el" href="report_8hpp_source.html#l00558">summarize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00718">measure_input()</a>, <a class="el" href="report_8hpp_source.html#l00688">measure_input()</a>, <a class="el" href="backtest_2clock_8hpp_source.html#l00047">periods_per_year()</a>, <a class="el" href="report_8hpp_source.html#l00638">summarize()</a>, and <a class="el" href="report_8hpp_source.html#l00615">summarize()</a>.</p>
 
 </div>
 </div>
@@ -910,8 +1066,68 @@ template&lt;typename Join = Returns&gt; </div>
 
 </div>
 </div>
+<a id="a00a7a86a47eb1a834fa6a5af9ec75334" name="a00a7a86a47eb1a834fa6a5af9ec75334"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00a7a86a47eb1a834fa6a5af9ec75334">&#9670;&#160;</a></span>summarize() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html">Report</a> algotradelib::backtest::summarize </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>result</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html">BookFillModel</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fills</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>periods_per_year</em></span><span class="paramdefsep"> = </span><span class="paramdefval">std::nullopt</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a></td>          <td class="paramname"><span class="paramname"><em>risk_free</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a>{0}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Summarizes a replay made with a book fill model into a <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html" title="The summary of a replay; read halted_ and caveats_ before the figures.">Report</a></span>. </p>
+<p>As <span class="tt"><a class="el" href="#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a>(const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html" title="Everything a replay produced; summarize turns it into a Report.">ReplayResult</a>&amp;, const <a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html" title="The fill model: market orders at the next bar&#39;s open, limit orders when the next bar&#39;s range reaches ...">NextBarFillModel</a>&amp;, ...)</span>, with the costs of <span class="tt">fills.costs()</span>; <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReportCaveats.html#ae2f120ecc120fac9aeb5dcd04558414a" title="Which price a filled limit order was credited.">ReportCaveats::limit_fill_</a></span> reads <span class="tt">AT_LIMIT</span>, since takers trade at the levels' prices and resting orders at their limits.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">result</td><td>The replay's result. </td></tr>
+    <tr><td class="paramname">fills</td><td>The book fill model the replay used. </td></tr>
+    <tr><td class="paramname">periods_per_year</td><td>Periods in a year, for the annualized Sharpe ratio; absent leaves it <span class="tt">missing()</span>. </td></tr>
+    <tr><td class="paramname">risk_free</td><td>The risk-free rate per period, in the units of the returns. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The report. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>if <span class="tt"><a class="el" href="#a7f25da0c437c8ae30b84192f617a2077" title="Returns how many bars of an interval a year contains, for analytics::annualize_ratio.">periods_per_year</a></span> is given, not positive, and the equity curve is not empty. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00638">638</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a59999d704779dfc064e43ddab62a7762" name="a59999d704779dfc064e43ddab62a7762"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a59999d704779dfc064e43ddab62a7762">&#9670;&#160;</a></span>summarize()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a59999d704779dfc064e43ddab62a7762">&#9670;&#160;</a></span>summarize() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -965,9 +1181,95 @@ template&lt;typename Join = Returns&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00558">558</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00615">615</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00558">summarize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00638">summarize()</a>, and <a class="el" href="report_8hpp_source.html#l00615">summarize()</a>.</p>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="a25c2b4420a402bfcae66a03942970897" name="a25c2b4420a402bfcae66a03942970897"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25c2b4420a402bfcae66a03942970897">&#9670;&#160;</a></span>book_quantity_digits</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int algotradelib::backtest::book_quantity_digits = 10</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The most integer digits a quantity has under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span>; see <span class="tt"><a class="el" href="#a1a0a9c4e339a413f693b3dab8a245722" title="The most fractional digits a quantity has under a BookFillModel: recorded sizes, trade quantities and...">book_quantity_scale</a></span>. </p>
+
+<p class="definition">Definition at line <a class="el" href="book__fill_8hpp_source.html#l00088">88</a> of file <a class="el" href="book__fill_8hpp_source.html">book_fill.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="book__fill_8hpp_source.html#l00096">book_quantity_held()</a>.</p>
+
+</div>
+</div>
+<a id="a1a0a9c4e339a413f693b3dab8a245722" name="a1a0a9c4e339a413f693b3dab8a245722"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a0a9c4e339a413f693b3dab8a245722">&#9670;&#160;</a></span>book_quantity_scale</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint8_t algotradelib::backtest::book_quantity_scale = 8</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The most fractional digits a quantity has under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span>: recorded sizes, trade quantities and order quantities. </p>
+<p>A quantity the replay holds is positive, has at most this many fractional digits as stored (<span class="tt"><a class="el" href="classalgotradelib_1_1Decimal64.html#a0ebe9176b2a54f9802a455ed444778f8" title="Returns the scale.">Decimal64::scale</a></span>), and is below 10^<span class="tt"><a class="el" href="#a25c2b4420a402bfcae66a03942970897" title="The most integer digits a quantity has under a BookFillModel; see book_quantity_scale.">book_quantity_digits</a></span>. Its coefficient at this scale is then below 10^18, and the sum or difference of two such quantities below 2 x 10^18, inside <span class="tt"><a class="el" href="classalgotradelib_1_1Decimal64.html" title="An exact signed decimal: an int64 coefficient times 10^-scale.">Decimal64</a></span>'s 64-bit coefficient (about 9.2 x 10^18): every walk, queue, fill and remainder the model computes is exact. Eight places reach the finest unit in common use (10^-8, a bitcoin's satoshi); a finer quantity is refused where it enters, not halted on mid-replay. </p>
+
+<p class="definition">Definition at line <a class="el" href="book__fill_8hpp_source.html#l00085">85</a> of file <a class="el" href="book__fill_8hpp_source.html">book_fill.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="book__fill_8hpp_source.html#l00096">book_quantity_held()</a>.</p>
+
+</div>
+</div>
+<a id="a2294fd19f8af490473e3e7a2bbb4f2e1" name="a2294fd19f8af490473e3e7a2bbb4f2e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2294fd19f8af490473e3e7a2bbb4f2e1">&#9670;&#160;</a></span>is_book_fill_model_v</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::backtest::is_book_fill_model_v = <a class="el" href="structalgotradelib_1_1backtest_1_1is__book__fill__model.html">is_book_fill_model</a>&lt;T&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1is__book__fill__model.html" title="Tells a book fill model from the bar model.">is_book_fill_model</a>&lt;T&gt;::value</span>. </p>
+
+<p class="definition">Definition at line <a class="el" href="book__fill_8hpp_source.html#l00183">183</a> of file <a class="el" href="book__fill_8hpp_source.html">book_fill.hpp</a>.</p>
 
 </div>
 </div>

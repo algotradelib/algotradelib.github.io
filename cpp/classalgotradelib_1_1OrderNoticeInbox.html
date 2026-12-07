@@ -152,7 +152,7 @@ Public Member Functions</h2></td></tr>
 <div class="textblock"><p>What a broker's order stream tells the live loop: only that it should read the account now. </p>
 <p>A notice carries nothing else. The stream's thread calls <span class="tt"><a class="el" href="#a71c473b417a44d2bb822f87f5b94211f" title="Records that an order notice arrived; ignored once the stream gave up.">notice</a></span>, <span class="tt"><a class="el" href="#aa9b769a312166cab5fa3544541f32f06" title="Records a subscription restored after a loss; notices may have been missed, so it counts as one.">resync</a></span>, <span class="tt"><a class="el" href="#ace226a7793eeaa648ceb99bf5f7fa24b" title="Records whether the subscription is confirmed now.">ready</a></span> and <span class="tt"><a class="el" href="#a62b27f10e0168c8f89b4fc6b8ef9be7d" title="Records that the stream stopped for the rest of the run, dropping any pending notice; polling goes on...">gave_up</a></span>; the loop's thread calls <span class="tt"><a class="el" href="#a2c21209886f5f546d8bb2afcf940ab63" title="Returns whether a notice arrived since the last take.">pending</a></span> and <span class="tt"><a class="el" href="#a7cbc12bdb59c13da7d4a7fd7b77a4889" title="Clears the pending notice.">take</a></span>. Every call is thread-safe. </p>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00020">20</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00021">21</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a62b27f10e0168c8f89b4fc6b8ef9be7d" name="a62b27f10e0168c8f89b4fc6b8ef9be7d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a62b27f10e0168c8f89b4fc6b8ef9be7d">&#9670;&#160;</a></span>gave_up()</h2>
@@ -185,9 +185,9 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00047">47</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00048">48</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00086">algotradelib::network::StreamThread::start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00106">algotradelib::network::StreamThread::start()</a>.</p>
 
 </div>
 </div>
@@ -217,9 +217,9 @@ Public Member Functions</h2></td></tr>
 <p>Returns whether the stream gave up for the run. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> once <span class="tt"><a class="el" href="#a62b27f10e0168c8f89b4fc6b8ef9be7d" title="Records that the stream stopped for the rest of the run, dropping any pending notice; polling goes on...">gave_up</a></span> was called. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00090">90</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00091">91</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00086">algotradelib::network::StreamThread::start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00106">algotradelib::network::StreamThread::start()</a>.</p>
 
 </div>
 </div>
@@ -249,7 +249,7 @@ Public Member Functions</h2></td></tr>
 <p>Returns whether the subscription is confirmed. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> while confirmed. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00081">81</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00082">82</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -278,9 +278,9 @@ Public Member Functions</h2></td></tr>
 
 <p>Records that an order notice arrived; ignored once the stream gave up. </p>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00023">23</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00024">24</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="order__stream_8hpp_source.html#l00029">resync()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="order__stream_8hpp_source.html#l00030">resync()</a>.</p>
 
 </div>
 </div>
@@ -310,7 +310,7 @@ Public Member Functions</h2></td></tr>
 <p>Returns whether a notice arrived since the last <span class="tt"><a class="el" href="#a7cbc12bdb59c13da7d4a7fd7b77a4889" title="Clears the pending notice.">take</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if one did. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00061">61</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00062">62</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -345,7 +345,7 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00037">37</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00038">38</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -375,9 +375,9 @@ Public Member Functions</h2></td></tr>
 <p>Returns the first reason given to <span class="tt"><a class="el" href="#a62b27f10e0168c8f89b4fc6b8ef9be7d" title="Records that the stream stopped for the rest of the run, dropping any pending notice; polling goes on...">gave_up</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The reason, or empty. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00099">99</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00100">100</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="order__stream_8hpp_source.html#l00047">gave_up()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="order__stream_8hpp_source.html#l00048">gave_up()</a>.</p>
 
 </div>
 </div>
@@ -406,7 +406,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Records a subscription restored after a loss; notices may have been missed, so it counts as one. </p>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00029">29</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00030">30</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -436,7 +436,7 @@ Public Member Functions</h2></td></tr>
 <p>Clears the pending notice. </p>
 <dl class="section return"><dt>Returns</dt><dd>Whether one was pending. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00070">70</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream_8hpp_source.html#l00071">71</a> of file <a class="el" href="order__stream_8hpp_source.html">order_stream.hpp</a>.</p>
 
 </div>
 </div>

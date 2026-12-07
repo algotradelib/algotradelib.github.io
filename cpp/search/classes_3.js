@@ -5,9 +5,10 @@ var searchData=
   ['dataonlytraits_2',['DataOnlyTraits',['../structalgotradelib_1_1DataOnlyTraits.html',1,'algotradelib']]],
   ['date_3',['Date',['../structalgotradelib_1_1Date.html',1,'algotradelib']]],
   ['decimal64_4',['Decimal64',['../classalgotradelib_1_1Decimal64.html',1,'algotradelib']]],
-  ['depthlevel_5',['DepthLevel',['../structalgotradelib_1_1DepthLevel.html',1,'algotradelib']]],
-  ['depthsnapshot_6',['DepthSnapshot',['../structalgotradelib_1_1DepthSnapshot.html',1,'algotradelib']]],
-  ['differences_7',['Differences',['../structalgotradelib_1_1backtest_1_1Differences.html',1,'algotradelib::backtest']]],
-  ['dryrunreport_8',['DryRunReport',['../structalgotradelib_1_1runner_1_1DryRunReport.html',1,'algotradelib::runner']]],
-  ['drytag_9',['DryTag',['../structalgotradelib_1_1runner_1_1DryTag.html',1,'algotradelib::runner']]]
+  ['depthevent_5',['DepthEvent',['../structalgotradelib_1_1runner_1_1DepthEvent.html',1,'algotradelib::runner::DepthEvent'],['../structalgotradelib_1_1strategy_1_1DepthEvent.html',1,'algotradelib::strategy::DepthEvent']]],
+  ['depthlevel_6',['DepthLevel',['../structalgotradelib_1_1DepthLevel.html',1,'algotradelib']]],
+  ['depthsnapshot_7',['DepthSnapshot',['../structalgotradelib_1_1DepthSnapshot.html',1,'algotradelib']]],
+  ['differences_8',['Differences',['../structalgotradelib_1_1backtest_1_1Differences.html',1,'algotradelib::backtest']]],
+  ['dryrunreport_9',['DryRunReport',['../structalgotradelib_1_1runner_1_1DryRunReport.html',1,'algotradelib::runner']]],
+  ['drytag_10',['DryTag',['../structalgotradelib_1_1runner_1_1DryTag.html',1,'algotradelib::runner']]]
 ];

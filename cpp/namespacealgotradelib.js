@@ -10,6 +10,8 @@ var namespacealgotradelib =
     [ "krx", "namespacealgotradelib_1_1krx.html", [
       [ "equity_price_rule", "namespacealgotradelib_1_1krx.html#acba6ce332b84338604c007dc68033c12", null ],
       [ "fund_price_rule", "namespacealgotradelib_1_1krx.html#ab4deaa6f17b8d801761be2c48cecd1cd", null ],
+      [ "in_auction_window", "namespacealgotradelib_1_1krx.html#aa8d586a915f08ce6ccc9727739403cf6", null ],
+      [ "next_auction_start", "namespacealgotradelib_1_1krx.html#a4f957275fec6d3334df029a7060e8619", null ],
       [ "price_rule_for", "namespacealgotradelib_1_1krx.html#a22f73dc909f7696fbf753e596c27d25f", null ]
     ] ],
     [ "live", "namespacealgotradelib_1_1live.html", "namespacealgotradelib_1_1live" ],
@@ -28,6 +30,7 @@ var namespacealgotradelib =
     [ "BarQuery", "structalgotradelib_1_1BarQuery.html", "structalgotradelib_1_1BarQuery" ],
     [ "BarSeries", "structalgotradelib_1_1BarSeries.html", "structalgotradelib_1_1BarSeries" ],
     [ "BlockingSession", "classalgotradelib_1_1BlockingSession.html", "classalgotradelib_1_1BlockingSession" ],
+    [ "BookSlots", "classalgotradelib_1_1BookSlots.html", "classalgotradelib_1_1BookSlots" ],
     [ "BrokerCaps", "structalgotradelib_1_1BrokerCaps.html", "structalgotradelib_1_1BrokerCaps" ],
     [ "BrokerError", "structalgotradelib_1_1BrokerError.html", "structalgotradelib_1_1BrokerError" ],
     [ "BrokerSession", "classalgotradelib_1_1BrokerSession.html", "classalgotradelib_1_1BrokerSession" ],
@@ -77,6 +80,8 @@ var namespacealgotradelib =
     [ "SellableBasis", "structalgotradelib_1_1SellableBasis.html", "structalgotradelib_1_1SellableBasis" ],
     [ "SessionHours", "structalgotradelib_1_1SessionHours.html", "structalgotradelib_1_1SessionHours" ],
     [ "StatedDate", "classalgotradelib_1_1StatedDate.html", "classalgotradelib_1_1StatedDate" ],
+    [ "stream_order_notices", "structalgotradelib_1_1stream__order__notices.html", null ],
+    [ "stream_order_notices&lt; tossinvest::TossDepthStream &gt;", "structalgotradelib_1_1stream__order__notices_3_01tossinvest_1_1TossDepthStream_01_4.html", null ],
     [ "TickBand", "structalgotradelib_1_1TickBand.html", "structalgotradelib_1_1TickBand" ],
     [ "TopOfBook", "structalgotradelib_1_1TopOfBook.html", "structalgotradelib_1_1TopOfBook" ],
     [ "TradeFlow", "structalgotradelib_1_1TradeFlow.html", "structalgotradelib_1_1TradeFlow" ],
@@ -90,6 +95,7 @@ var namespacealgotradelib =
     [ "WorkingOrder", "structalgotradelib_1_1WorkingOrder.html", "structalgotradelib_1_1WorkingOrder" ],
     [ "WorkingOrders", "structalgotradelib_1_1WorkingOrders.html", "structalgotradelib_1_1WorkingOrders" ],
     [ "builtin_brokers", "namespacealgotradelib.html#aed383668aabfd0ef30517b9b0a34f79c", null ],
+    [ "depth_stream_t", "namespacealgotradelib.html#a18057e82d7e8fddb52587035b5aa7191", null ],
     [ "order_stream_t", "namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c", null ],
     [ "tcp", "namespacealgotradelib.html#ad4cc4cfbaae4e7d14288fd523c8a73e3", null ],
     [ "trade_stream_t", "namespacealgotradelib.html#af7945ff0ae9c8653807bcd8680f85275", null ],
@@ -244,6 +250,8 @@ var namespacealgotradelib =
     [ "all_times_in_force", "namespacealgotradelib.html#ac93e69b5506de70260d7db470aec4210", null ],
     [ "all_venues", "namespacealgotradelib.html#a2bf2e6f5bea43948325db73914e16bb9", null ],
     [ "flow_gap_count", "namespacealgotradelib.html#a5b06ed119443ff7c413110743319e222", null ],
+    [ "is_depth_stream", "namespacealgotradelib.html#ad23ae884f360a751298b8460bebb64ca", null ],
+    [ "is_notice_stream", "namespacealgotradelib.html#a1dd725ec0b70f45a92e755cb1a9b6d8d", null ],
     [ "is_order_stream", "namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123", null ],
     [ "is_trade_stream", "namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb", null ]
 ];

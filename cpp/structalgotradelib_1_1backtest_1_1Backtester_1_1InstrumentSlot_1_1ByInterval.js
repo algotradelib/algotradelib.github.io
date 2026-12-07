@@ -1,7 +1,7 @@
 var structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval =
 [
-    [ "bar_time_", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#a694293f270c8b84f21a892c4fce456a5", null ],
-    [ "interval_", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#a79896688b900f219069d118f5d0dc284", null ],
-    [ "pending_", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#a9396a551b49bf6db1db4803a2aae544c", null ],
-    [ "series_", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#a80830a3e77a29a5f09692960840b99a2", null ]
+    [ "bar_time_", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#ade4e1708f77f8a6461958bb41d3d6ba0", null ],
+    [ "interval_", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#a2acc47b073c131ce00ae39e604636315", null ],
+    [ "pending_", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#ae55f5bdc06f370048f5d9fb2af0ad271", null ],
+    [ "series_", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#a557fa1b17478615398fc38df9d5552c8", null ]
 ];

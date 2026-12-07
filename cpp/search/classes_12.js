@@ -38,5 +38,7 @@ var searchData=
   ['stopsource_35',['StopSource',['../classalgotradelib_1_1runner_1_1StopSource.html',1,'algotradelib::runner']]],
   ['storedtoken_36',['StoredToken',['../structalgotradelib_1_1network_1_1StoredToken.html',1,'algotradelib::network']]],
   ['strategyconformance_37',['StrategyConformance',['../structalgotradelib_1_1strategy_1_1StrategyConformance.html',1,'algotradelib::strategy']]],
-  ['streamthread_38',['StreamThread',['../classalgotradelib_1_1network_1_1StreamThread.html',1,'algotradelib::network']]]
+  ['stream_5forder_5fnotices_38',['stream_order_notices',['../structalgotradelib_1_1stream__order__notices.html',1,'algotradelib']]],
+  ['stream_5forder_5fnotices_3c_20tossinvest_3a_3atossdepthstream_20_3e_39',['stream_order_notices&lt; tossinvest::TossDepthStream &gt;',['../structalgotradelib_1_1stream__order__notices_3_01tossinvest_1_1TossDepthStream_01_4.html',1,'algotradelib']]],
+  ['streamthread_40',['StreamThread',['../classalgotradelib_1_1network_1_1StreamThread.html',1,'algotradelib::network']]]
 ];

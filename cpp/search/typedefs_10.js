@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['tag_0',['Tag',['../classalgotradelib_1_1backtest_1_1Backtester.html#afb00af4a116816e6fa52e13107d7ff60',1,'algotradelib::backtest::Backtester::Tag'],['../classalgotradelib_1_1runner_1_1Runner.html#a81b2c78d9771047b462b832fe1c92762',1,'algotradelib::runner::Runner::Tag']]],
+  ['tag_0',['Tag',['../classalgotradelib_1_1backtest_1_1Backtester.html#a8aed1487895ceb015117c7eaff33593c',1,'algotradelib::backtest::Backtester::Tag'],['../classalgotradelib_1_1runner_1_1Runner.html#a81b2c78d9771047b462b832fe1c92762',1,'algotradelib::runner::Runner::Tag']]],
   ['tcp_1',['tcp',['../namespacealgotradelib.html#ad4cc4cfbaae4e7d14288fd523c8a73e3',1,'algotradelib']]],
   ['timepoint_2',['TimePoint',['../classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a719f87b690ccb4bbdc9bb482162d697f',1,'algotradelib::network::BasicRateLimitBucket']]],
   ['tokenhandler_3',['TokenHandler',['../classalgotradelib_1_1kis_1_1KisClient.html#a1d2f4d00d8a8254811b666aa7e5a1ba1',1,'algotradelib::kis::KisClient::TokenHandler'],['../classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a75e0b0e51f00583f5881d36b31b504d8',1,'algotradelib::kiwoom::KiwoomClient::TokenHandler'],['../classalgotradelib_1_1tossinvest_1_1TossClient.html#a0de998e666b5d977def25144b43d7c59',1,'algotradelib::tossinvest::TossClient::TokenHandler']]],

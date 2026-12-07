@@ -142,6 +142,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a0e3967a002298d5207ee304df5bd0e63" id="r_a0e3967a002298d5207ee304df5bd0e63"><td class="memTemplParams" colspan="2">template&lt;typename S, typename Ctx&gt; </td></tr>
 <tr class="memitem:a0e3967a002298d5207ee304df5bd0e63 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0e3967a002298d5207ee304df5bd0e63">quote</a> (S &amp;strategy, Ctx &amp;context, const <a class="el" href="structalgotradelib_1_1strategy_1_1QuoteEvent.html">QuoteEvent</a> &amp;event)</td></tr>
 <tr class="memdesc:a0e3967a002298d5207ee304df5bd0e63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <span class="tt">strategy.on_quote(context, event)</span> if the strategy declares <span class="tt">on_quote</span>; otherwise does nothing.  <br /></td></tr>
+<tr class="memitem:a5798f582f3ceee244fdbc014a9199610" id="r_a5798f582f3ceee244fdbc014a9199610"><td class="memTemplParams" colspan="2">template&lt;typename S, typename Ctx&gt; </td></tr>
+<tr class="memitem:a5798f582f3ceee244fdbc014a9199610 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5798f582f3ceee244fdbc014a9199610">depth</a> (S &amp;strategy, Ctx &amp;context, const <a class="el" href="structalgotradelib_1_1strategy_1_1DepthEvent.html">DepthEvent</a> &amp;event)</td></tr>
+<tr class="memdesc:a5798f582f3ceee244fdbc014a9199610"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <span class="tt">strategy.on_depth(context, event)</span> if the strategy declares <span class="tt">on_depth</span>; otherwise does nothing.  <br /></td></tr>
 <tr class="memitem:a3cddb75a61a8dbcff13d06badba54d2e" id="r_a3cddb75a61a8dbcff13d06badba54d2e"><td class="memTemplParams" colspan="2">template&lt;typename S, typename Ctx&gt; </td></tr>
 <tr class="memitem:a3cddb75a61a8dbcff13d06badba54d2e template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3cddb75a61a8dbcff13d06badba54d2e">fill</a> (S &amp;strategy, Ctx &amp;context, const <a class="el" href="structalgotradelib_1_1strategy_1_1Fill.html">Fill</a> &amp;event)</td></tr>
 <tr class="memdesc:a3cddb75a61a8dbcff13d06badba54d2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <span class="tt">strategy.on_fill(context, event)</span> if the strategy declares <span class="tt">on_fill</span>; otherwise does nothing.  <br /></td></tr>
@@ -203,9 +206,9 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00283">283</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00285">285</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00283">bar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00285">bar()</a>.</p>
 
 </div>
 </div>
@@ -252,9 +255,9 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00310">310</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00312">312</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00310">bars()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00312">bars()</a>.</p>
 
 </div>
 </div>
@@ -301,9 +304,58 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00417">417</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00440">440</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00417">data()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00440">data()</a>.</p>
+
+</div>
+</div>
+<a id="a5798f582f3ceee244fdbc014a9199610" name="a5798f582f3ceee244fdbc014a9199610"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5798f582f3ceee244fdbc014a9199610">&#9670;&#160;</a></span>depth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename S, typename Ctx&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void algotradelib::strategy::dispatch::depth </td>
+          <td>(</td>
+          <td class="paramtype">S &amp;</td>          <td class="paramname"><span class="paramname"><em>strategy</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Ctx &amp;</td>          <td class="paramname"><span class="paramname"><em>context</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1DepthEvent.html">DepthEvent</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>event</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calls <span class="tt">strategy.on_depth(context, event)</span> if the strategy declares <span class="tt">on_depth</span>; otherwise does nothing. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">S</td><td>The strategy type; a class that is not <span class="tt">final</span>. </td></tr>
+    <tr><td class="paramname">Ctx</td><td>The context type. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">strategy</td><td>The strategy. </td></tr>
+    <tr><td class="paramname">context</td><td>The context passed to the handler. </td></tr>
+    <tr><td class="paramname">event</td><td>The event passed to the handler. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00355">355</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00355">depth()</a>.</p>
 
 </div>
 </div>
@@ -350,9 +402,9 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00353">353</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00376">376</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00353">fill()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00376">fill()</a>.</p>
 
 </div>
 </div>
@@ -399,9 +451,9 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00374">374</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00397">397</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00374">order_update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00397">order_update()</a>.</p>
 
 </div>
 </div>
@@ -448,9 +500,9 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00396">396</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00419">419</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00396">phase()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00419">phase()</a>.</p>
 
 </div>
 </div>
@@ -497,9 +549,9 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00332">332</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00334">334</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00332">quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00334">quote()</a>.</p>
 
 </div>
 </div>
@@ -540,9 +592,9 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00241">241</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00243">243</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00241">start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00243">start()</a>.</p>
 
 </div>
 </div>
@@ -583,9 +635,9 @@ template&lt;typename S, typename Ctx&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00260">260</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00262">262</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00260">stop()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="concept_8hpp_source.html#l00262">stop()</a>.</p>
 
 </div>
 </div>

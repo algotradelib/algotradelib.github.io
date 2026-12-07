@@ -7,6 +7,7 @@ var namespacealgotradelib_1_1tossinvest =
     [ "TossBlockingClient", "classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html", "classalgotradelib_1_1tossinvest_1_1TossBlockingClient" ],
     [ "TossClient", "classalgotradelib_1_1tossinvest_1_1TossClient.html", "classalgotradelib_1_1tossinvest_1_1TossClient" ],
     [ "TossConfig", "structalgotradelib_1_1tossinvest_1_1TossConfig.html", "structalgotradelib_1_1tossinvest_1_1TossConfig" ],
+    [ "TossDepthStream", "classalgotradelib_1_1tossinvest_1_1TossDepthStream.html", "classalgotradelib_1_1tossinvest_1_1TossDepthStream" ],
     [ "TossOrderQuery", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery" ],
     [ "TossRest", "structalgotradelib_1_1tossinvest_1_1TossRest.html", "structalgotradelib_1_1tossinvest_1_1TossRest" ],
     [ "TossHttpClient", "namespacealgotradelib_1_1tossinvest.html#ad93650bcad1075b88b9a772083e69722", null ],

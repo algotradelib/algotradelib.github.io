@@ -4,6 +4,7 @@ var classalgotradelib_1_1backtest_1_1NextBarFillModel =
     [ "NextBarFillModel", "classalgotradelib_1_1backtest_1_1NextBarFillModel.html#a0c9faa8705e420f14bf2471ded2a396e", null ],
     [ "commission", "classalgotradelib_1_1backtest_1_1NextBarFillModel.html#a09410f6da32b620fac7857bc8fb37d0d", null ],
     [ "decide", "classalgotradelib_1_1backtest_1_1NextBarFillModel.html#ab46397d4b6f87a986430bd9746aea189", null ],
+    [ "execute", "classalgotradelib_1_1backtest_1_1NextBarFillModel.html#a8760951db8bbaca603c61e419e8d4637", null ],
     [ "has_market_price_rule", "classalgotradelib_1_1backtest_1_1NextBarFillModel.html#a3355a92bbf8d9389ac4f4eca7cdc3626", null ],
     [ "library_market_price", "classalgotradelib_1_1backtest_1_1NextBarFillModel.html#a393b996b119a627d0e68606a31224cf8", null ],
     [ "limit_price", "classalgotradelib_1_1backtest_1_1NextBarFillModel.html#aeb771c4675fcfdbf9175ecd96874e452", null ],

@@ -8,6 +8,8 @@ var structalgotradelib_1_1DepthSnapshot =
     [ "bids_", "structalgotradelib_1_1DepthSnapshot.html#ac71be635433c85f29a0f6b1188f6a726", null ],
     [ "currency_", "structalgotradelib_1_1DepthSnapshot.html#a4559fbd4761e072b7ee8e173b7543e13", null ],
     [ "exchange_time_", "structalgotradelib_1_1DepthSnapshot.html#ad5048dc3f597d284d1f39d377c78a524", null ],
+    [ "indicative_", "structalgotradelib_1_1DepthSnapshot.html#a0b51258bb86760bc8226f6d0136e1bcd", null ],
     [ "instrument_", "structalgotradelib_1_1DepthSnapshot.html#a5a4ca92595c0a8b6dd479f327aa73119", null ],
-    [ "received_at_", "structalgotradelib_1_1DepthSnapshot.html#a4c86db6bc52cd67106769a65a31d2d64", null ]
+    [ "received_at_", "structalgotradelib_1_1DepthSnapshot.html#a4c86db6bc52cd67106769a65a31d2d64", null ],
+    [ "sequence_", "structalgotradelib_1_1DepthSnapshot.html#aa92cfd2420032b755a7873aa53b56488", null ]
 ];

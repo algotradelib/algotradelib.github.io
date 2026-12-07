@@ -155,7 +155,7 @@ Public Attributes</h2></td></tr>
 <p>Each execution is its own event, so a partial fill arrives as several; <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1Fill.html#afd28d452792c8916d71cfe404760ea17" title="The quantity of this execution, not the order&#39;s running total.">quantity_</a></span> is this execution's quantity, and the order's running total is in the portfolio. <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1Fill.html#a95292fea2cc9b48513b5a27a8ed4080f" title="The id of the order that traded: the broker&#39;s, or in a backtest the replay&#39;s.">order_id_</a></span> names the order that traded: by the broker's id where the source states one, and in a <span class="tt">Backtester</span> by the id the replay issued the order, the one its <span class="tt">on_order_update</span> events carry. A replay's fill can come with no update at all (an order placed and filled between two observations), so the id joins a fill to its order, not necessarily to an update. A replay's ids are its own: another replay restarts them, so a chained result (<span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#ad9703600deeb9a37a7aa0e8edaf3b673" title="Chains test replays into one result, so summarize and measure_input give the chain&#39;s figures.">backtest::chain_results</a></span>) can repeat one across folds. A fill from <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html#ab46397d4b6f87a986430bd9746aea189" title="Decides whether an order trades against a bar, and at what price and cost.">backtest::NextBarFillModel::decide</a></span> called directly has none, and live, <span class="tt">on_fill</span> does not fire (<span class="tt">Runner::on_fill_never_fires</span>). Look orders up in <span class="tt">ctx.portfolio()</span>.</p>
 <dl class="section warning"><dt>Warning</dt><dd>A backtest delivers fills, but the shipped live loop never does: no broker inquiry produces a <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1Fill.html" title="One execution of an order the strategy placed, delivered to on_fill.">Fill</a></span>. A strategy that reacts to fills in <span class="tt">on_fill</span> (for example, to set a stop) does nothing live. Live, executions show up through <span class="tt">on_order_update</span> and the portfolio. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00978">978</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00986">986</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a0874318925b56cbc41cc43b1e5f01c45" name="a0874318925b56cbc41cc43b1e5f01c45"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0874318925b56cbc41cc43b1e5f01c45">&#9670;&#160;</a></span>at_</h2>
@@ -171,7 +171,7 @@ Public Attributes</h2></td></tr>
 
 <p>When the execution happened. </p>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00992">992</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l01000">1000</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
 </div>
 </div>
@@ -189,7 +189,7 @@ Public Attributes</h2></td></tr>
 
 <p>The instrument traded. </p>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00982">982</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00990">990</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
 </div>
 </div>
@@ -207,7 +207,7 @@ Public Attributes</h2></td></tr>
 
 <p>The id of the order that traded: the broker's, or in a backtest the replay's. </p>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00980">980</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00988">988</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
 </div>
 </div>
@@ -225,7 +225,7 @@ Public Attributes</h2></td></tr>
 
 <p>The execution price. </p>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00988">988</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00996">996</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
 </div>
 </div>
@@ -243,7 +243,7 @@ Public Attributes</h2></td></tr>
 
 <p>The quantity of this execution, not the order's running total. </p>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00986">986</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00994">994</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
 </div>
 </div>
@@ -261,7 +261,7 @@ Public Attributes</h2></td></tr>
 
 <p>The side of the order. </p>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00984">984</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00992">992</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
 </div>
 </div>
@@ -279,7 +279,7 @@ Public Attributes</h2></td></tr>
 
 <p>The tag of the intent that produced the order. </p>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00990">990</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00998">998</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
 </div>
 </div>

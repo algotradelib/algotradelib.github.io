@@ -1,5 +1,6 @@
 var dir_9e2bdb4af5d0f72764261f8f97f324dd =
 [
+    [ "book_slots.hpp", "book__slots_8hpp_source.html", null ],
     [ "broker_caps.hpp", "broker__caps_8hpp_source.html", null ],
     [ "broker_list.hpp", "broker__list_8hpp_source.html", null ],
     [ "broker_session.hpp", "broker__session_8hpp_source.html", null ],

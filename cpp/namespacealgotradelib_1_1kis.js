@@ -7,6 +7,7 @@ var namespacealgotradelib_1_1kis =
     [ "KisBlockingClient", "classalgotradelib_1_1kis_1_1KisBlockingClient.html", "classalgotradelib_1_1kis_1_1KisBlockingClient" ],
     [ "KisClient", "classalgotradelib_1_1kis_1_1KisClient.html", "classalgotradelib_1_1kis_1_1KisClient" ],
     [ "KisConfig", "structalgotradelib_1_1kis_1_1KisConfig.html", "structalgotradelib_1_1kis_1_1KisConfig" ],
+    [ "KisDepthStream", "classalgotradelib_1_1kis_1_1KisDepthStream.html", "classalgotradelib_1_1kis_1_1KisDepthStream" ],
     [ "KisHistoryRange", "structalgotradelib_1_1kis_1_1KisHistoryRange.html", "structalgotradelib_1_1kis_1_1KisHistoryRange" ],
     [ "KisNoticeSession", "classalgotradelib_1_1kis_1_1KisNoticeSession.html", "classalgotradelib_1_1kis_1_1KisNoticeSession" ],
     [ "KisOpenOrder", "structalgotradelib_1_1kis_1_1KisOpenOrder.html", "structalgotradelib_1_1kis_1_1KisOpenOrder" ],
@@ -14,6 +15,7 @@ var namespacealgotradelib_1_1kis =
     [ "KisOrderAck", "structalgotradelib_1_1kis_1_1KisOrderAck.html", "structalgotradelib_1_1kis_1_1KisOrderAck" ],
     [ "KisOrderRef", "structalgotradelib_1_1kis_1_1KisOrderRef.html", "structalgotradelib_1_1kis_1_1KisOrderRef" ],
     [ "KisOrderStream", "classalgotradelib_1_1kis_1_1KisOrderStream.html", "classalgotradelib_1_1kis_1_1KisOrderStream" ],
+    [ "KisReply", "structalgotradelib_1_1kis_1_1KisReply.html", "structalgotradelib_1_1kis_1_1KisReply" ],
     [ "KisRest", "structalgotradelib_1_1kis_1_1KisRest.html", "structalgotradelib_1_1kis_1_1KisRest" ],
     [ "KisWebsocket", "structalgotradelib_1_1kis_1_1KisWebsocket.html", "structalgotradelib_1_1kis_1_1KisWebsocket" ],
     [ "KisHttpClient", "namespacealgotradelib_1_1kis.html#a0e6cc53237bc836abf072a4f3fa7b26a", null ],
@@ -42,7 +44,10 @@ var namespacealgotradelib_1_1kis =
     [ "market_division_code", "namespacealgotradelib_1_1kis.html#a04043cfb30f3863c3d3919c1497da4a5", null ],
     [ "parse_expiry", "namespacealgotradelib_1_1kis.html#ab729dc7da383bb9479c5502db156b61b", null ],
     [ "publishes_bar_interval", "namespacealgotradelib_1_1kis.html#af8d51718dea257229dd217e26efc8ee0", null ],
+    [ "read_books", "namespacealgotradelib_1_1kis.html#a729a2e70b9fea0e673d33e90b036d755", null ],
+    [ "read_reply", "namespacealgotradelib_1_1kis.html#a5dbf03b49f7da2b853bedcf9a020ed6f", null ],
     [ "today_in_seoul", "namespacealgotradelib_1_1kis.html#aa2a1a824e5366578d9a76540c6af5f7f", null ],
     [ "unsupported_bar_interval", "namespacealgotradelib_1_1kis.html#af9a1a2d31a08d6ad90defd63e0e37276", null ],
-    [ "unsupported_client_order_id", "namespacealgotradelib_1_1kis.html#adbe7479366fa26fdf6012f5392893712", null ]
+    [ "unsupported_client_order_id", "namespacealgotradelib_1_1kis.html#adbe7479366fa26fdf6012f5392893712", null ],
+    [ "book_tr_id", "namespacealgotradelib_1_1kis.html#aa198b18ff6b578c81fbcd8060edf69b3", null ]
 ];

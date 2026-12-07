@@ -31,6 +31,7 @@ var classalgotradelib_1_1runner_1_1Runner =
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#abc0af9ff0a1cef64a704ba1e61d77807", null ],
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#af685b9d228bae5f176d7fa17be696f44", null ],
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#ab1cec485fef1a9948bd2494ca71e30c4", null ],
+    [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#ab5e3bc4773def2b9a3bc6363f0b3285c", null ],
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#a87270879d6602ab315c5b76768f2d85d", null ],
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#a4cba5f39b55c063155c50a2dc3da74a6", null ],
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#aab86a48e1cfb1cd72e328942967c716d", null ],

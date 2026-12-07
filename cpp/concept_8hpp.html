@@ -203,6 +203,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a0e3967a002298d5207ee304df5bd0e63" id="r_a0e3967a002298d5207ee304df5bd0e63"><td class="memTemplParams" colspan="2">template&lt;typename S, typename Ctx&gt; </td></tr>
 <tr class="memitem:a0e3967a002298d5207ee304df5bd0e63 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1strategy_1_1dispatch.html#a0e3967a002298d5207ee304df5bd0e63">algotradelib::strategy::dispatch::quote</a> (S &amp;strategy, Ctx &amp;context, const <a class="el" href="structalgotradelib_1_1strategy_1_1QuoteEvent.html">QuoteEvent</a> &amp;event)</td></tr>
 <tr class="memdesc:a0e3967a002298d5207ee304df5bd0e63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <span class="tt">strategy.on_quote(context, event)</span> if the strategy declares <span class="tt">on_quote</span>; otherwise does nothing.  <br /></td></tr>
+<tr class="memitem:a5798f582f3ceee244fdbc014a9199610" id="r_a5798f582f3ceee244fdbc014a9199610"><td class="memTemplParams" colspan="2">template&lt;typename S, typename Ctx&gt; </td></tr>
+<tr class="memitem:a5798f582f3ceee244fdbc014a9199610 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1strategy_1_1dispatch.html#a5798f582f3ceee244fdbc014a9199610">algotradelib::strategy::dispatch::depth</a> (S &amp;strategy, Ctx &amp;context, const <a class="el" href="structalgotradelib_1_1strategy_1_1DepthEvent.html">DepthEvent</a> &amp;event)</td></tr>
+<tr class="memdesc:a5798f582f3ceee244fdbc014a9199610"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <span class="tt">strategy.on_depth(context, event)</span> if the strategy declares <span class="tt">on_depth</span>; otherwise does nothing.  <br /></td></tr>
 <tr class="memitem:a3cddb75a61a8dbcff13d06badba54d2e" id="r_a3cddb75a61a8dbcff13d06badba54d2e"><td class="memTemplParams" colspan="2">template&lt;typename S, typename Ctx&gt; </td></tr>
 <tr class="memitem:a3cddb75a61a8dbcff13d06badba54d2e template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1strategy_1_1dispatch.html#a3cddb75a61a8dbcff13d06badba54d2e">algotradelib::strategy::dispatch::fill</a> (S &amp;strategy, Ctx &amp;context, const <a class="el" href="structalgotradelib_1_1strategy_1_1Fill.html">Fill</a> &amp;event)</td></tr>
 <tr class="memdesc:a3cddb75a61a8dbcff13d06badba54d2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls <span class="tt">strategy.on_fill(context, event)</span> if the strategy declares <span class="tt">on_fill</span>; otherwise does nothing.  <br /></td></tr>
@@ -226,6 +229,7 @@ Functions</h2></td></tr>
 <div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> Ctx&gt; <span class="keywordtype">void</span> on_start(Ctx&amp; ctx);</div>
 <div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> Ctx&gt; <span class="keywordtype">void</span> on_bar(Ctx&amp; ctx, <span class="keyword">const</span> BarEvent&amp; bar); <span class="comment">// or on_bars, not both</span></div>
 <div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> Ctx&gt; <span class="keywordtype">void</span> on_quote(Ctx&amp; ctx, <span class="keyword">const</span> QuoteEvent&amp; quote);</div>
+<div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> Ctx&gt; <span class="keywordtype">void</span> on_depth(Ctx&amp; ctx, <span class="keyword">const</span> DepthEvent&amp; book);</div>
 <div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> Ctx&gt; <span class="keywordtype">void</span> on_fill(Ctx&amp; ctx, <span class="keyword">const</span> Fill&amp; fill);</div>
 <div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> Ctx&gt; <span class="keywordtype">void</span> on_order_update(Ctx&amp; ctx, <span class="keyword">const</span> OrderSnapshot&amp; order);</div>
 <div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> Ctx&gt; <span class="keywordtype">void</span> on_phase(Ctx&amp; ctx, <span class="keyword">const</span> MarketPhase&amp; phase);</div>
@@ -261,7 +265,7 @@ Functions</h2></td></tr>
 <div class="line">  <a class="code hl_variable" href="structalgotradelib_1_1strategy_1_1StrategyConformance.html#af9667ad84c53a6e75cae670c6f384e8f">::algotradelib::strategy::StrategyConformance&lt;S, Ctx&gt;::value</a>, \</div>
 <div class="line">  <span class="stringliteral">&quot;Strategy does not satisfy the algotradelib strategy surface; see the messages above&quot;</span> \</div>
 <div class="line">)</div>
-<div class="ttc" id="astructalgotradelib_1_1strategy_1_1StrategyConformance_html_af9667ad84c53a6e75cae670c6f384e8f"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1StrategyConformance.html#af9667ad84c53a6e75cae670c6f384e8f">algotradelib::strategy::StrategyConformance::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdoc">Always true; reading it compiles every handler call the runner makes with Ctx.</div><div class="ttdef"><b>Definition</b> <a href="concept_8hpp_source.html#l00846">concept.hpp:846</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1strategy_1_1StrategyConformance_html_af9667ad84c53a6e75cae670c6f384e8f"><div class="ttname"><a href="structalgotradelib_1_1strategy_1_1StrategyConformance.html#af9667ad84c53a6e75cae670c6f384e8f">algotradelib::strategy::StrategyConformance::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdoc">Always true; reading it compiles every handler call the runner makes with Ctx.</div><div class="ttdef"><b>Definition</b> <a href="concept_8hpp_source.html#l00887">concept.hpp:887</a></div></div>
 </div><!-- fragment -->
 <p>Asserts at compile time that <span class="tt">S</span> is a strategy a runner with context <span class="tt">Ctx</span> can drive. </p>
 <p>Checks that:</p><ul>
@@ -280,7 +284,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>Not detected: a handler that takes by value a copyable base class of the context. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00867">867</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00908">908</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -314,7 +318,7 @@ Functions</h2></td></tr>
 <p>Handlers are optional, so something has to decide whether to call one, and this is it: a declared name is called, and a call that does not compile is the compiler's error at the call (see <span class="tt">dispatch</span>). The name is what the author wrote; asking instead whether a particular call compiles would read a handler with a wrong parameter as absent and skip it in silence. Looking NAME up in a class that derives from <span class="tt">S</span> and from one declaring <span class="tt">int NAME</span> is ambiguous exactly when <span class="tt">S</span> declares it, which works for a member template, where <span class="tt">&amp;S::NAME</span> cannot name one.</p>
 <p><b>A <span class="tt">final</span> class cannot be derived from</b>, and a non-class type has no members, so neither can be looked into; <span class="tt">dispatch</span> and <span class="tt">StrategyConformance</span> refuse both rather than read them as declaring nothing. </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00077">77</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00078">78</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>

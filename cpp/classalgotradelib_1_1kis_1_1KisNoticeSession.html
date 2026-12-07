@@ -141,8 +141,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ae918d80d6cf817f4c91a7e3045165d2e" id="r_ae918d80d6cf817f4c91a7e3045165d2e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae918d80d6cf817f4c91a7e3045165d2e">KisNoticeSession</a> (net::io_context &amp;ioc, std::string host, std::string port, std::string tr_id, std::string hts_id, <a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;inbox, <a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html">network::StreamThread</a> &amp;thread)</td></tr>
-<tr class="memdesc:ae918d80d6cf817f4c91a7e3045165d2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs the session; nothing connects until <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ac98af983bc232c02a44cda30ffa853dd">connect()</a></span>.  <br /></td></tr>
+<tr class="memitem:a8f10211f1f12e66979d2f2f0c6e0c0c1" id="r_a8f10211f1f12e66979d2f2f0c6e0c0c1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8f10211f1f12e66979d2f2f0c6e0c0c1">KisNoticeSession</a> (net::io_context &amp;ioc, std::string host, std::string port, std::string tr_id, std::string hts_id, <a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;inbox, <a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html">network::StreamThread</a> &amp;thread, stream_detail::KisBookTape *books=nullptr)</td></tr>
+<tr class="memdesc:a8f10211f1f12e66979d2f2f0c6e0c0c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs the session; nothing connects until <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ac98af983bc232c02a44cda30ffa853dd">connect()</a></span>.  <br /></td></tr>
 <tr class="memitem:a0408b52ed2cde06620ea01beeff8bb2a" id="r_a0408b52ed2cde06620ea01beeff8bb2a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0408b52ed2cde06620ea01beeff8bb2a">open_with</a> (std::string key)</td></tr>
 <tr class="memdesc:a0408b52ed2cde06620ea01beeff8bb2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the approval key and connects, unless <span class="tt"><a class="el" href="#ad69e4cfea62e7e7f2279d54216bf224e" title="Closes for good: a later open_with connects nothing; from any thread.">shut()</a></span> came first; from any thread.  <br /></td></tr>
 <tr class="memitem:ac185943396c40d61ed350a039e37cb2e" id="r_ac185943396c40d61ed350a039e37cb2e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac185943396c40d61ed350a039e37cb2e">use_key</a> (std::string key)</td></tr>
@@ -165,17 +165,17 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a4ab88e5d9dab6a2e93cd20f3836436f8" id="r_a4ab88e5d9dab6a2e93cd20f3836436f8"><td class="memItemLeft">static <a class="el" href="structalgotradelib_1_1network_1_1WebSocketSessionOptions.html">network::WebSocketSessionOptions</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4ab88e5d9dab6a2e93cd20f3836436f8">options</a> ()</td></tr>
-<tr class="memdesc:a4ab88e5d9dab6a2e93cd20f3836436f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the transport options: path <span class="tt">/tryitout</span>, reconnects 2-30 s and at most 5 in a row, a 15 s subscription deadline, 64 KiB frames, 4 queued writes, cleared on disconnect.  <br /></td></tr>
+<tr class="memitem:aa93ca45823f57dc3391087731cc0d04f" id="r_aa93ca45823f57dc3391087731cc0d04f"><td class="memItemLeft">static <a class="el" href="structalgotradelib_1_1network_1_1WebSocketSessionOptions.html">network::WebSocketSessionOptions</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa93ca45823f57dc3391087731cc0d04f">options</a> (bool books=false)</td></tr>
+<tr class="memdesc:aa93ca45823f57dc3391087731cc0d04f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the transport options: path <span class="tt">/tryitout</span>, reconnects 2-30 s and at most 5 in a row, a 15 s subscription deadline, 64 KiB frames (1 MiB with books), 4 queued writes, cleared on disconnect.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:ad33f80db351f15588df99d31be0492c3" id="r_ad33f80db351f15588df99d31be0492c3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad33f80db351f15588df99d31be0492c3">on_open</a> () override</td></tr>
-<tr class="memdesc:ad33f80db351f15588df99d31be0492c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subscribes the notices with the HTS ID.  <br /></td></tr>
+<tr class="memdesc:ad33f80db351f15588df99d31be0492c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subscribes the notices with the HTS ID, or with books and the notices given up, the first book.  <br /></td></tr>
 <tr class="memitem:acaadd79e17c6e05150e58ac94b59babe" id="r_acaadd79e17c6e05150e58ac94b59babe"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acaadd79e17c6e05150e58ac94b59babe">on_message</a> (std::string_view message) override</td></tr>
 <tr class="memdesc:acaadd79e17c6e05150e58ac94b59babe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Raises a notice, echoes a heartbeat, confirms or refuses the subscription.  <br /></td></tr>
 <tr class="memitem:a50644d0b96362a64dac63531dbbd88c7" id="r_a50644d0b96362a64dac63531dbbd88c7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a50644d0b96362a64dac63531dbbd88c7">on_error</a> (std::string_view stage, beast::error_code error) override</td></tr>
-<tr class="memdesc:a50644d0b96362a64dac63531dbbd88c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the subscription lost.  <br /></td></tr>
+<tr class="memdesc:a50644d0b96362a64dac63531dbbd88c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the subscription lost; with books, a refused send (<span class="tt">"<a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a93c8e100f653fbc0a6f1221ffa72a457">send</a>"</span>) tears nothing down and changes nothing.  <br /></td></tr>
 <tr class="memitem:a7de5f178792243269d5f05ee79d18e66" id="r_a7de5f178792243269d5f05ee79d18e66"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7de5f178792243269d5f05ee79d18e66">on_closed</a> () override</td></tr>
 <tr class="memdesc:a7de5f178792243269d5f05ee79d18e66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the subscription lost and tells the host.  <br /></td></tr>
 <tr class="memitem:a9c48792a86052952370d5c1ba6d9cf4f" id="r_a9c48792a86052952370d5c1ba6d9cf4f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9c48792a86052952370d5c1ba6d9cf4f">on_gave_up</a> () override</td></tr>
@@ -235,12 +235,13 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>KIS's order-notice connection: subscribes with the HTS ID on every connect and tells the inbox only that an order notice arrived. </p>
-<p>Runs on a <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html" title="The thread a broker&#39;s order stream runs its io_context on.">network::StreamThread</a></span>; <span class="tt"><a class="el" href="#a0408b52ed2cde06620ea01beeff8bb2a" title="Sets the approval key and connects, unless shut() came first; from any thread.">open_with</a></span> connects with the first approval key, <span class="tt"><a class="el" href="#ac185943396c40d61ed350a039e37cb2e" title="Sets the approval key the next subscription uses; from any thread.">use_key</a></span> sets a later one. <span class="tt">OPSP0017</span> and <span class="tt">OPSP8996</span> give up for the run; any other refusal, and a subscription unacknowledged for 15 s, reconnect (2-30 s, at most 5 in a row). A restored subscription counts as a notice (<span class="tt">resync</span>). </p>
+<p>Runs on a <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html" title="The thread a broker&#39;s order stream runs its io_context on.">network::StreamThread</a></span>; <span class="tt"><a class="el" href="#a0408b52ed2cde06620ea01beeff8bb2a" title="Sets the approval key and connects, unless shut() came first; from any thread.">open_with</a></span> connects with the first approval key, <span class="tt"><a class="el" href="#ac185943396c40d61ed350a039e37cb2e" title="Sets the approval key the next subscription uses; from any thread.">use_key</a></span> sets a later one. <span class="tt">OPSP0017</span> and <span class="tt">OPSP8996</span> give up for the run; any other refusal, and a subscription unacknowledged for 15 s, reconnect (2-30 s, at most 5 in a row). A restored subscription counts as a notice (<span class="tt">resync</span>).</p>
+<p>With a <span class="tt">KisBookTape</span>, each connection subscribes one request at a time, the next on the previous one's acknowledgement: the notices while they are live, then each book symbol (<span class="tt">H0STASP0</span>). The connection's first request has the 15 s subscription deadline above; each later book request has <span class="tt">KisBookTape::deadline_</span>. A refused or unanswered book gives up the books alone: the connection stays for live notices, and closes for good when nothing else is live. <span class="tt">OPSP0017</span> gives up the notices and, with books live, reconnects for them; <span class="tt">OPSP8996</span> gives up both. Notice frames reach the inbox and book frames the tape whatever else has given up. A disconnect reconnects and subscribes every live part again. </p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00121">121</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00446">446</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="ae918d80d6cf817f4c91a7e3045165d2e" name="ae918d80d6cf817f4c91a7e3045165d2e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae918d80d6cf817f4c91a7e3045165d2e">&#9670;&#160;</a></span>KisNoticeSession()</h2>
+<a id="a8f10211f1f12e66979d2f2f0c6e0c0c1" name="a8f10211f1f12e66979d2f2f0c6e0c0c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f10211f1f12e66979d2f2f0c6e0c0c1">&#9670;&#160;</a></span>KisNoticeSession()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -281,7 +282,12 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html">network::StreamThread</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>thread</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html">network::StreamThread</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>thread</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">stream_detail::KisBookTape *</td>          <td class="paramname"><span class="paramname"><em>books</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -301,11 +307,12 @@ Additional Inherited Members</h2></td></tr>
     <tr><td class="paramname">hts_id</td><td>The HTS ID (<span class="tt">tr_key</span>). </td></tr>
     <tr><td class="paramname">inbox</td><td>Where notices go; must outlive the session's handlers. </td></tr>
     <tr><td class="paramname">thread</td><td>The host told when the session has closed; must outlive the session's handlers. </td></tr>
+    <tr><td class="paramname">books</td><td>The books to subscribe after the notices, or null for none; must outlive the session's handlers. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00133">133</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00459">459</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -337,7 +344,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a1ab8d5372a6114321fe220597d2e8ded">algotradelib::network::WebSocketSessionBase&lt; WsSession, websocket::stream&lt; beast::tcp_stream &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00249">249</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00595">595</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -368,7 +375,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Marks the subscription lost. </p>
+<p>Marks the subscription lost; with books, a refused send (<span class="tt">"<a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a93c8e100f653fbc0a6f1221ffa72a457">send</a>"</span>) tears nothing down and changes nothing. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">stage</td><td>The stage. </td></tr>
@@ -379,7 +386,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#aea5aeb7fe3eb26b045e69101ba5a6fed">algotradelib::network::WebSocketSessionBase&lt; WsSession, websocket::stream&lt; beast::tcp_stream &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00243">243</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00583">583</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -410,7 +417,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a3df7f40148dc59bdb2049ff062ada5c6">algotradelib::network::WebSocketSessionBase&lt; WsSession, websocket::stream&lt; beast::tcp_stream &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00255">255</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00604">604</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -447,7 +454,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ad22a974affb6fc2af4d3ba3a8878da6e">algotradelib::network::WebSocketSessionBase&lt; WsSession, websocket::stream&lt; beast::tcp_stream &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00208">208</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00544">544</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -474,11 +481,11 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Subscribes the notices with the HTS ID. </p>
+<p>Subscribes the notices with the HTS ID, or with books and the notices given up, the first book. </p>
 
 <p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a1cd3bbec0e26c9ced8a6d5ae0a3a1b39">algotradelib::network::WebSocketSessionBase&lt; WsSession, websocket::stream&lt; beast::tcp_stream &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00196">196</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00528">528</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -513,12 +520,12 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00147">147</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00475">475</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a4ab88e5d9dab6a2e93cd20f3836436f8" name="a4ab88e5d9dab6a2e93cd20f3836436f8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4ab88e5d9dab6a2e93cd20f3836436f8">&#9670;&#160;</a></span>options()</h2>
+<a id="aa93ca45823f57dc3391087731cc0d04f" name="aa93ca45823f57dc3391087731cc0d04f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa93ca45823f57dc3391087731cc0d04f">&#9670;&#160;</a></span>options()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -529,7 +536,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="structalgotradelib_1_1network_1_1WebSocketSessionOptions.html">network::WebSocketSessionOptions</a> algotradelib::kis::KisNoticeSession::options </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>books</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -540,12 +547,18 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Returns the transport options: path <span class="tt">/tryitout</span>, reconnects 2-30 s and at most 5 in a row, a 15 s subscription deadline, 64 KiB frames, 4 queued writes, cleared on disconnect. </p>
+<p>Returns the transport options: path <span class="tt">/tryitout</span>, reconnects 2-30 s and at most 5 in a row, a 15 s subscription deadline, 64 KiB frames (1 MiB with books), 4 queued writes, cleared on disconnect. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">books</td><td>Whether the session carries books. </td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="section return"><dt>Returns</dt><dd>The options. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00180">180</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00512">512</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2stream_8hpp_source.html#l00133">KisNoticeSession()</a>, and <a class="el" href="kis_2stream_8hpp_source.html#l00180">options()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2stream_8hpp_source.html#l00459">KisNoticeSession()</a>, and <a class="el" href="kis_2stream_8hpp_source.html#l00512">options()</a>.</p>
 
 </div>
 </div>
@@ -574,7 +587,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Closes for good: a later <span class="tt"><a class="el" href="#a0408b52ed2cde06620ea01beeff8bb2a" title="Sets the approval key and connects, unless shut() came first; from any thread.">open_with</a></span> connects nothing; from any thread. </p>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00168">168</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00496">496</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -609,7 +622,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00161">161</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2stream_8hpp_source.html#l00489">489</a> of file <a class="el" href="kis_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>

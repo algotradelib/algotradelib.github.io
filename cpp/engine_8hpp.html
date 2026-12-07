@@ -124,7 +124,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('engine_8hpp.ht
 
 <p>The backtest engine: <span class="tt">Backtester</span> replays bars (and quotes) through the same <span class="tt">Runner</span> a live session uses.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="backtest_2clock_8hpp_source.html">./clock.hpp</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="book__fill_8hpp_source.html">./book_fill.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="backtest_2clock_8hpp_source.html">./clock.hpp</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="fill_8hpp_source.html">./fill.hpp</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="ledger_8hpp_source.html">./ledger.hpp</a>&quot;</code><br />
 <code>#include &quot;../runner/order_updates.hpp&quot;</code><br />
@@ -136,6 +137,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('engine_8hpp.ht
 <code>#include &lt;cstddef&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;iterator&gt;</code><br />
+<code>#include &lt;map&gt;</code><br />
 <code>#include &lt;optional&gt;</code><br />
 <code>#include &lt;stdexcept&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
@@ -174,9 +176,9 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Everything a replay produced; <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span> turns it into a <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html" title="The summary of a replay; read halted_ and caveats_ before the figures.">Report</a></span>.  <a href="structalgotradelib_1_1backtest_1_1ReplayResult.html#details">More...</a><br /></td></tr>
 <tr class="memitem:algotradelib_3A_3Abacktest_3A_3AReplayConfig" id="r_algotradelib_3A_3Abacktest_3A_3AReplayConfig"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html">algotradelib::backtest::ReplayConfig</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A replay's settings, besides the strategy and the bars.  <a href="structalgotradelib_1_1backtest_1_1ReplayConfig.html#details">More...</a><br /></td></tr>
-<tr class="memitem:algotradelib_3A_3Abacktest_3A_3ABacktester_3C_20Strategy_2C_20CapsType_20_3E" id="r_algotradelib_3A_3Abacktest_3A_3ABacktester_3C_20Strategy_2C_20CapsType_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1backtest_1_1Backtester.html">algotradelib::backtest::Backtester&lt; Strategy, CapsType &gt;</a></td></tr>
+<tr class="memitem:algotradelib_3A_3Abacktest_3A_3ABacktester_3C_20Strategy_2C_20CapsType_2C_20Fills_20_3E" id="r_algotradelib_3A_3Abacktest_3A_3ABacktester_3C_20Strategy_2C_20CapsType_2C_20Fills_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1backtest_1_1Backtester.html">algotradelib::backtest::Backtester&lt; Strategy, CapsType, Fills &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replays bars (and quotes) through one strategy, with a ledger and a fill model.  <a href="classalgotradelib_1_1backtest_1_1Backtester.html#details">More...</a><br /></td></tr>
-<tr class="memitem:algotradelib_3A_3Abacktest_3A_3ABacktester_3C_20Strategy_2C_20CapsType_20_3E_3A_3AInstrumentSlot_3A_3AByInterval" id="r_algotradelib_3A_3Abacktest_3A_3ABacktester_3C_20Strategy_2C_20CapsType_20_3E_3A_3AInstrumentSlot_3A_3AByInterval"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html">algotradelib::backtest::Backtester&lt; Strategy, CapsType &gt;::InstrumentSlot::ByInterval</a></td></tr>
+<tr class="memitem:algotradelib_3A_3Abacktest_3A_3ABacktester_3C_20Strategy_2C_20CapsType_2C_20Fills_20_3E_3A_3AInstrumentSlot_3A_3AByInterval" id="r_algotradelib_3A_3Abacktest_3A_3ABacktester_3C_20Strategy_2C_20CapsType_2C_20Fills_20_3E_3A_3AInstrumentSlot_3A_3AByInterval"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html">algotradelib::backtest::Backtester&lt; Strategy, CapsType, Fills &gt;::InstrumentSlot::ByInterval</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What is kept per interval of the instrument.  <a href="structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>

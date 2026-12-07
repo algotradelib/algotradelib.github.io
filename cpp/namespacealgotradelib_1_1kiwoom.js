@@ -9,6 +9,7 @@ var namespacealgotradelib_1_1kiwoom =
     [ "KiwoomClient", "classalgotradelib_1_1kiwoom_1_1KiwoomClient.html", "classalgotradelib_1_1kiwoom_1_1KiwoomClient" ],
     [ "KiwoomConfig", "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html", "structalgotradelib_1_1kiwoom_1_1KiwoomConfig" ],
     [ "KiwoomDeposit", "structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html", "structalgotradelib_1_1kiwoom_1_1KiwoomDeposit" ],
+    [ "KiwoomDepthStream", "classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream" ],
     [ "KiwoomHistoryQuery", "structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html", "structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery" ],
     [ "KiwoomMarginTier", "structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html", "structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier" ],
     [ "KiwoomOpenOrder", "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html", "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder" ],

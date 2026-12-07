@@ -141,6 +141,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a strategy's handlers receive as <span class="tt">ctx</span>: everything the strategy may read, and where it queues what it wants.  <a href="classalgotradelib_1_1runner_1_1Context.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DataEvent" id="r_DataEvent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1DataEvent.html">DataEvent</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A record of data from outside the broker, delivered to <span class="tt">on_data</span>.  <a href="structalgotradelib_1_1runner_1_1DataEvent.html#details">More...</a><br /></td></tr>
+<tr class="memitem:DepthEvent" id="r_DepthEvent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1DepthEvent.html">DepthEvent</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A book the runner has just taken from a stream, or a replay was given, delivered to <span class="tt">on_depth</span>.  <a href="structalgotradelib_1_1runner_1_1DepthEvent.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DryRunReport" id="r_DryRunReport"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1DryRunReport.html">DryRunReport</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What one runner pass decided and did, sorted by outcome (returned by <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a162a5a1d9be49ce80a71ffac434700d9" title="Feeds one bar: caches it, sets the last price and the clock to the bar&#39;s period end,...">Runner::feed</a></span>).  <a href="structalgotradelib_1_1runner_1_1DryRunReport.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DryTag" id="r_DryTag"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1DryTag.html">DryTag</a></td></tr>
@@ -354,6 +356,8 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#a3cc0ab250b8a6e9c3e107ddc121d875aabcacee7ad79abe4e25b877c5b6480a8c">CALENDAR</a>
 , <a class="el" href="#a3cc0ab250b8a6e9c3e107ddc121d875aa70c09ebbae39c3d629a3e0697031f7cc">PRICE_LIMITS</a>
 , <a class="el" href="#a3cc0ab250b8a6e9c3e107ddc121d875aae44f9e348e41cb272efa87387728571b">DATA</a>
+, <br />
+&#160;&#160;<a class="el" href="#a3cc0ab250b8a6e9c3e107ddc121d875aaaa1780b4fcce2d5d9af13dc25386d111">DEPTH</a>
 <br />
  }</td></tr>
 <tr class="memdesc:a3cc0ab250b8a6e9c3e107ddc121d875a"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> polls for; each has a cadence in <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1PollSchedule.html" title="How often a PollingLoop polls each kind; an unset interval disables that poll.">PollSchedule</a></span>.  <a href="#a3cc0ab250b8a6e9c3e107ddc121d875a">More...</a><br /></td></tr>
@@ -623,9 +627,9 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps&gt; </div>
 <div class="line">dry.context().set_instrument(reference);</div>
 <div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> report = dry.feed(<a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">strategy::make_bar_event</a>(<span class="keywordtype">id</span>, BarInterval::ONE_DAY, <a class="code hl_enumvalue" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">BarStamp::CLOSE</a>, bar));</div>
 <div class="line"><span class="comment">// report.would_place_ holds what would have been sent</span></div>
-<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a0a953e1898c7dd6ec8560a110d4db989"><div class="ttname"><a href="#a0a953e1898c7dd6ec8560a110d4db989">algotradelib::runner::DryRunner</a></div><div class="ttdeci">Runner&lt; Strategy, CapsType, DryTag, RecordingExecutor&lt; DryTag &gt; &gt; DryRunner</div><div class="ttdoc">A runner that sends nothing: handlers fire and instructions are recorded by a RecordingExecutor.</div><div class="ttdef"><b>Definition</b> <a href="runner_8hpp_source.html#l06124">runner.hpp:6124</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a0a953e1898c7dd6ec8560a110d4db989"><div class="ttname"><a href="#a0a953e1898c7dd6ec8560a110d4db989">algotradelib::runner::DryRunner</a></div><div class="ttdeci">Runner&lt; Strategy, CapsType, DryTag, RecordingExecutor&lt; DryTag &gt; &gt; DryRunner</div><div class="ttdoc">A runner that sends nothing: handlers fire and instructions are recorded by a RecordingExecutor.</div><div class="ttdef"><b>Definition</b> <a href="runner_8hpp_source.html#l06177">runner.hpp:6177</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a260ce20a00a13c5a743bd4c749e54d19"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">algotradelib::strategy::make_bar_event</a></div><div class="ttdeci">BarEvent make_bar_event(InstrumentId instrument, BarInterval interval, BarStamp stamp, Bar bar)</div><div class="ttdoc">Makes a bar event, computing its period_end_ with bar_period_end.</div><div class="ttdef"><b>Definition</b> <a href="event_8hpp_source.html#l00469">event.hpp:469</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d"><div class="ttname"><a href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">algotradelib::BarStamp::CLOSE</a></div><div class="ttdeci">@ CLOSE</div><div class="ttdoc">The timestamp is the instant the period ended.</div><div class="ttdef"><b>Definition</b> <a href="market__data_8hpp_source.html#l00127">market_data.hpp:127</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d"><div class="ttname"><a href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">algotradelib::BarStamp::CLOSE</a></div><div class="ttdeci">@ CLOSE</div><div class="ttdoc">The timestamp is the instant the period ended.</div><div class="ttdef"><b>Definition</b> <a href="market__data_8hpp_source.html#l00128">market_data.hpp:128</a></div></div>
 </div><!-- fragment --><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Strategy</td><td>The strategy type. </td></tr>
@@ -634,7 +638,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l06124">6124</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l06177">6177</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -661,7 +665,7 @@ template&lt;typename Broker&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="context_8hpp_source.html#l00047">47</a> of file <a class="el" href="context_8hpp_source.html">context.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="context_8hpp_source.html#l00048">48</a> of file <a class="el" href="context_8hpp_source.html">context.hpp</a>.</p>
 
 </div>
 </div>
@@ -963,7 +967,7 @@ template&lt;typename Broker&gt; </div>
 </div><div class="memdoc">
 
 <p>What a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> polls for; each has a cadence in <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1PollSchedule.html" title="How often a PollingLoop polls each kind; an unset interval disables that poll.">PollSchedule</a></span>. </p>
-<p>Each iteration polls in the order of <span class="tt"><a class="el" href="#a83a408937aeb3dfebceb85876482a96a" title="Every poll kind, in the order an iteration polls them.">all_poll_kinds</a></span>: calendar, price limits, working orders, holdings, buying power, data, bars, quotes. </p>
+<p>Each iteration polls in the order of <span class="tt"><a class="el" href="#a83a408937aeb3dfebceb85876482a96a" title="Every poll kind, in the order an iteration polls them.">all_poll_kinds</a></span>: calendar, price limits, working orders, holdings, buying power, data, depth, bars, quotes. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3cc0ab250b8a6e9c3e107ddc121d875aa3ee72bb3ee49a03042a5fad788a9fc0c" name="a3cc0ab250b8a6e9c3e107ddc121d875aa3ee72bb3ee49a03042a5fad788a9fc0c"></a>BARS&#160;</td><td class="fielddoc"><p>Completed bars. </p>
 </td></tr>
@@ -983,6 +987,9 @@ template&lt;typename Broker&gt; </div>
 </td></tr>
 <tr><td class="fieldname"><a id="a3cc0ab250b8a6e9c3e107ddc121d875aae44f9e348e41cb272efa87387728571b" name="a3cc0ab250b8a6e9c3e107ddc121d875aae44f9e348e41cb272efa87387728571b"></a>DATA&#160;</td><td class="fielddoc"><p>Records for a strategy's <span class="tt">on_data</span>, from the data poll <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html#a8070b401965e69f3fee3e3e1d2c85092" title="Installs the data poll that reads records for the strategy&#39;s on_data, called on PollSchedule::data_&#39;s...">PollingLoop::set_data_poll</a></span> installs; never from the source. </p>
 <p>Polled before bars, so a record and a bar read in one iteration reach the strategy record first. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a3cc0ab250b8a6e9c3e107ddc121d875aaaa1780b4fcce2d5d9af13dc25386d111" name="a3cc0ab250b8a6e9c3e107ddc121d875aaaa1780b4fcce2d5d9af13dc25386d111"></a>DEPTH&#160;</td><td class="fielddoc"><p>The latest book of each instrument from the source's stream, for <span class="tt">on_depth</span> and <span class="tt">ctx.depth</span>; off by default (set <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1PollSchedule.html#a6eca5b9149511b0d0e79fc25615a49c8" title="How often to deliver the books the source&#39;s stream received (PollKind::DEPTH); set it to the tick....">PollSchedule::depth_</a></span> to the tick). </p>
+<p>It reads the books the stream holds in memory and answers <span class="tt">UPDATED</span> (a book was fed) or <span class="tt">UNCHANGED</span> (none new, or a source without books); the stream's ordinary preparation still runs first and may start requests, and an exception from <span class="tt">on_depth</span> escapes the poll. Books go out in universe order, so the callback clock can move backward between instruments. Polled after data and before bars, so a bar read in the same iteration sees the books received before it. </p>
 </td></tr>
 </table>
 
@@ -1023,7 +1030,7 @@ template&lt;typename Broker&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00135">135</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00150">150</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -3364,9 +3371,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name; empty for a value that is not a <span class="tt"><a class="el" href="#a3cc0ab250b8a6e9c3e107ddc121d875a" title="What a PollingLoop polls for; each has a cadence in PollSchedule.">PollKind</a></span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00075">75</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00086">86</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l00075">poll_kind_name()</a>, and <a class="el" href="live__program_8hpp_source.html#l00218">live_program::print_loop()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l00086">poll_kind_name()</a>, and <a class="el" href="live__program_8hpp_source.html#l00218">live_program::print_loop()</a>.</p>
 
 </div>
 </div>
@@ -3402,9 +3409,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name; empty for a value that is not a <span class="tt"><a class="el" href="#a4b0650e6d65e9dcd541dd9e63f860dda" title="What became of one poll.">PollOutcome</a></span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00159">159</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00174">174</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l00159">poll_outcome_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l00174">poll_outcome_name()</a>.</p>
 
 </div>
 </div>
@@ -4976,6 +4983,8 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <div class="line">  <a class="code hl_enumvalue" href="#a3cc0ab250b8a6e9c3e107ddc121d875aac608ec81704f3c661a37054ff833b8ed">PollKind::BUYING_POWER</a>,</div>
 <div class="line">  </div>
 <div class="line">  <a class="code hl_enumvalue" href="#a3cc0ab250b8a6e9c3e107ddc121d875aae44f9e348e41cb272efa87387728571b">PollKind::DATA</a>,</div>
+<div class="line">  </div>
+<div class="line">  <a class="code hl_enumvalue" href="#a3cc0ab250b8a6e9c3e107ddc121d875aaaa1780b4fcce2d5d9af13dc25386d111">PollKind::DEPTH</a>,</div>
 <div class="line">  <a class="code hl_enumvalue" href="#a3cc0ab250b8a6e9c3e107ddc121d875aa3ee72bb3ee49a03042a5fad788a9fc0c">PollKind::BARS</a>,</div>
 <div class="line">  <a class="code hl_enumvalue" href="#a3cc0ab250b8a6e9c3e107ddc121d875aa81aa5e0d6fd5b222f7c90c54a126604b">PollKind::QUOTES</a>,</div>
 <div class="line">}</div>
@@ -4984,13 +4993,14 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html_a3cc0ab250b8a6e9c3e107ddc121d875aa70c09ebbae39c3d629a3e0697031f7cc"><div class="ttname"><a href="#a3cc0ab250b8a6e9c3e107ddc121d875aa70c09ebbae39c3d629a3e0697031f7cc">algotradelib::runner::PollKind::PRICE_LIMITS</a></div><div class="ttdeci">@ PRICE_LIMITS</div><div class="ttdoc">Today&#39;s price bands, which an aggressive limit price is clamped to; polled second,...</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00060">loop.hpp:60</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html_a3cc0ab250b8a6e9c3e107ddc121d875aa7d6422d2e3a45ca998ef0d8915c9d604"><div class="ttname"><a href="#a3cc0ab250b8a6e9c3e107ddc121d875aa7d6422d2e3a45ca998ef0d8915c9d604">algotradelib::runner::PollKind::HOLDINGS</a></div><div class="ttdeci">@ HOLDINGS</div><div class="ttdoc">Holdings, which orders are sized against.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00038">loop.hpp:38</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html_a3cc0ab250b8a6e9c3e107ddc121d875aa81aa5e0d6fd5b222f7c90c54a126604b"><div class="ttname"><a href="#a3cc0ab250b8a6e9c3e107ddc121d875aa81aa5e0d6fd5b222f7c90c54a126604b">algotradelib::runner::PollKind::QUOTES</a></div><div class="ttdeci">@ QUOTES</div><div class="ttdoc">Current quotes, for strategies that act between bars.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00036">loop.hpp:36</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a3cc0ab250b8a6e9c3e107ddc121d875aaaa1780b4fcce2d5d9af13dc25386d111"><div class="ttname"><a href="#a3cc0ab250b8a6e9c3e107ddc121d875aaaa1780b4fcce2d5d9af13dc25386d111">algotradelib::runner::PollKind::DEPTH</a></div><div class="ttdeci">@ DEPTH</div><div class="ttdoc">The latest book of each instrument from the source&#39;s stream, for on_depth and ctx....</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00078">loop.hpp:78</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html_a3cc0ab250b8a6e9c3e107ddc121d875aabcacee7ad79abe4e25b877c5b6480a8c"><div class="ttname"><a href="#a3cc0ab250b8a6e9c3e107ddc121d875aabcacee7ad79abe4e25b877c5b6480a8c">algotradelib::runner::PollKind::CALENDAR</a></div><div class="ttdeci">@ CALENDAR</div><div class="ttdoc">The trading calendar, from which the loop derives the market phase; polled first, and on by default.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00051">loop.hpp:51</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html_a3cc0ab250b8a6e9c3e107ddc121d875aac608ec81704f3c661a37054ff833b8ed"><div class="ttname"><a href="#a3cc0ab250b8a6e9c3e107ddc121d875aac608ec81704f3c661a37054ff833b8ed">algotradelib::runner::PollKind::BUYING_POWER</a></div><div class="ttdeci">@ BUYING_POWER</div><div class="ttdoc">Buying power, polled beside holdings (not before each order).</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00042">loop.hpp:42</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html_a3cc0ab250b8a6e9c3e107ddc121d875aae44f9e348e41cb272efa87387728571b"><div class="ttname"><a href="#a3cc0ab250b8a6e9c3e107ddc121d875aae44f9e348e41cb272efa87387728571b">algotradelib::runner::PollKind::DATA</a></div><div class="ttdeci">@ DATA</div><div class="ttdoc">Records for a strategy&#39;s on_data, from the data poll PollingLoop::set_data_poll installs; never from ...</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00067">loop.hpp:67</a></div></div>
 </div><!-- fragment -->
 <p>Every poll kind, in the order an iteration polls them. </p>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00098">98</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00111">111</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -5019,14 +5029,14 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <div class="line">  <a class="code hl_enumvalue" href="#a4b0650e6d65e9dcd541dd9e63f860ddaab9e14d9b2886bcff408b85aefa780419">PollOutcome::FAILED</a>,</div>
 <div class="line">  <a class="code hl_enumvalue" href="#a4b0650e6d65e9dcd541dd9e63f860ddaa0b481e215c9fdd207e9d14f6a0cc228f">PollOutcome::RATE_LIMITED</a>,</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a4b0650e6d65e9dcd541dd9e63f860ddaa0b481e215c9fdd207e9d14f6a0cc228f"><div class="ttname"><a href="#a4b0650e6d65e9dcd541dd9e63f860ddaa0b481e215c9fdd207e9d14f6a0cc228f">algotradelib::runner::PollOutcome::RATE_LIMITED</a></div><div class="ttdeci">@ RATE_LIMITED</div><div class="ttdoc">The rate limiter refused the poll; not counted as a failure.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00143">loop.hpp:143</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a4b0650e6d65e9dcd541dd9e63f860ddaa46335765005ff44b1fe1e38e5d2ddfcc"><div class="ttname"><a href="#a4b0650e6d65e9dcd541dd9e63f860ddaa46335765005ff44b1fe1e38e5d2ddfcc">algotradelib::runner::PollOutcome::UNCHANGED</a></div><div class="ttdeci">@ UNCHANGED</div><div class="ttdoc">The poll succeeded and there was nothing new.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00139">loop.hpp:139</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a4b0650e6d65e9dcd541dd9e63f860ddaab9e14d9b2886bcff408b85aefa780419"><div class="ttname"><a href="#a4b0650e6d65e9dcd541dd9e63f860ddaab9e14d9b2886bcff408b85aefa780419">algotradelib::runner::PollOutcome::FAILED</a></div><div class="ttdeci">@ FAILED</div><div class="ttdoc">The poll failed; counted toward the failure budget.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00141">loop.hpp:141</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a4b0650e6d65e9dcd541dd9e63f860ddaac5d66c61a88f1b214933a91fda1e13f5"><div class="ttname"><a href="#a4b0650e6d65e9dcd541dd9e63f860ddaac5d66c61a88f1b214933a91fda1e13f5">algotradelib::runner::PollOutcome::UPDATED</a></div><div class="ttdeci">@ UPDATED</div><div class="ttdoc">New data arrived and was fed to the runner, or installed in it (a calendar, price bands).</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00137">loop.hpp:137</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a4b0650e6d65e9dcd541dd9e63f860ddaa0b481e215c9fdd207e9d14f6a0cc228f"><div class="ttname"><a href="#a4b0650e6d65e9dcd541dd9e63f860ddaa0b481e215c9fdd207e9d14f6a0cc228f">algotradelib::runner::PollOutcome::RATE_LIMITED</a></div><div class="ttdeci">@ RATE_LIMITED</div><div class="ttdoc">The rate limiter refused the poll; not counted as a failure.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00158">loop.hpp:158</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a4b0650e6d65e9dcd541dd9e63f860ddaa46335765005ff44b1fe1e38e5d2ddfcc"><div class="ttname"><a href="#a4b0650e6d65e9dcd541dd9e63f860ddaa46335765005ff44b1fe1e38e5d2ddfcc">algotradelib::runner::PollOutcome::UNCHANGED</a></div><div class="ttdeci">@ UNCHANGED</div><div class="ttdoc">The poll succeeded and there was nothing new.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00154">loop.hpp:154</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a4b0650e6d65e9dcd541dd9e63f860ddaab9e14d9b2886bcff408b85aefa780419"><div class="ttname"><a href="#a4b0650e6d65e9dcd541dd9e63f860ddaab9e14d9b2886bcff408b85aefa780419">algotradelib::runner::PollOutcome::FAILED</a></div><div class="ttdeci">@ FAILED</div><div class="ttdoc">The poll failed; counted toward the failure budget.</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00156">loop.hpp:156</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a4b0650e6d65e9dcd541dd9e63f860ddaac5d66c61a88f1b214933a91fda1e13f5"><div class="ttname"><a href="#a4b0650e6d65e9dcd541dd9e63f860ddaac5d66c61a88f1b214933a91fda1e13f5">algotradelib::runner::PollOutcome::UPDATED</a></div><div class="ttdeci">@ UPDATED</div><div class="ttdoc">New data arrived and was fed to the runner, or installed in it (a calendar, price bands).</div><div class="ttdef"><b>Definition</b> <a href="loop_8hpp_source.html#l00152">loop.hpp:152</a></div></div>
 </div><!-- fragment -->
 <p>Every <span class="tt"><a class="el" href="#a4b0650e6d65e9dcd541dd9e63f860dda" title="What became of one poll.">PollOutcome</a></span>, in declaration order. </p>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00147">147</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00162">162</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -5164,7 +5174,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 
 <p>The number of <span class="tt"><a class="el" href="#a3cc0ab250b8a6e9c3e107ddc121d875a" title="What a PollingLoop polls for; each has a cadence in PollSchedule.">PollKind</a></span> values. </p>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00127">127</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l00142">142</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>

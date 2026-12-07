@@ -28,14 +28,14 @@ var guide =
       [ "Where to go next", "architecture.html#autotoc_md29", null ]
     ] ],
     [ "Writing a strategy", "writing-a-strategy.html", [
-      [ "The handlers", "writing-a-strategy.html#autotoc_md123", null ],
+      [ "The handlers", "writing-a-strategy.html#autotoc_md126", null ],
       [ "Several instruments at once: <span class=\"tt\">on_bars</span>", "writing-a-strategy.html#several-instruments", null ],
-      [ "Emit a target, not an order", "writing-a-strategy.html#autotoc_md124", null ],
-      [ "What the context gives you", "writing-a-strategy.html#autotoc_md125", null ],
-      [ "Prices", "writing-a-strategy.html#autotoc_md126", null ],
-      [ "Warm-up", "writing-a-strategy.html#autotoc_md127", null ],
-      [ "Reaching a broker-specific feature", "writing-a-strategy.html#autotoc_md128", null ],
-      [ "What you do not have to handle", "writing-a-strategy.html#autotoc_md129", null ]
+      [ "Emit a target, not an order", "writing-a-strategy.html#autotoc_md127", null ],
+      [ "What the context gives you", "writing-a-strategy.html#autotoc_md128", null ],
+      [ "Prices", "writing-a-strategy.html#autotoc_md129", null ],
+      [ "Warm-up", "writing-a-strategy.html#autotoc_md130", null ],
+      [ "Reaching a broker-specific feature", "writing-a-strategy.html#autotoc_md131", null ],
+      [ "What you do not have to handle", "writing-a-strategy.html#autotoc_md132", null ]
     ] ],
     [ "Binding a broker", "binding-a-broker.html", [
       [ "Three umbrellas, and the line between them", "binding-a-broker.html#autotoc_md30", null ],
@@ -81,59 +81,62 @@ var guide =
       [ "What the fill model assumes", "reading-a-backtest.html#autotoc_md70", null ],
       [ "Quotes, and the one place a quote-driven replay differs from a quote-driven live run", "reading-a-backtest.html#autotoc_md71", null ],
       [ "Records of external data", "reading-a-backtest.html#autotoc_md72", null ],
-      [ "What it does not model at all", "reading-a-backtest.html#autotoc_md73", null ],
-      [ "A replay's clock visits bar ends only", "reading-a-backtest.html#autotoc_md74", null ],
-      [ "What a replay says an account can do", "reading-a-backtest.html#autotoc_md75", null ],
-      [ "The equity curve is one currency's", "reading-a-backtest.html#autotoc_md76", null ],
-      [ "Costs, which are the most common way a backtest lies", "reading-a-backtest.html#autotoc_md77", null ],
-      [ "Annualizing, and the trap in it", "reading-a-backtest.html#autotoc_md78", null ],
-      [ "Absent figures mean something", "reading-a-backtest.html#autotoc_md79", null ],
-      [ "Survivorship bias, which the engine cannot fix", "reading-a-backtest.html#autotoc_md80", null ],
-      [ "Intraday", "reading-a-backtest.html#autotoc_md81", null ],
-      [ "What to distrust first", "reading-a-backtest.html#autotoc_md82", null ]
+      [ "Books", "reading-a-backtest.html#autotoc_md73", null ],
+      [ "Fills against recorded books", "reading-a-backtest.html#autotoc_md74", null ],
+      [ "What it does not model at all", "reading-a-backtest.html#autotoc_md75", null ],
+      [ "A replay's clock visits bar ends only", "reading-a-backtest.html#autotoc_md76", null ],
+      [ "What a replay says an account can do", "reading-a-backtest.html#autotoc_md77", null ],
+      [ "The equity curve is one currency's", "reading-a-backtest.html#autotoc_md78", null ],
+      [ "Costs, which are the most common way a backtest lies", "reading-a-backtest.html#autotoc_md79", null ],
+      [ "Annualizing, and the trap in it", "reading-a-backtest.html#autotoc_md80", null ],
+      [ "Absent figures mean something", "reading-a-backtest.html#autotoc_md81", null ],
+      [ "Survivorship bias, which the engine cannot fix", "reading-a-backtest.html#autotoc_md82", null ],
+      [ "Intraday", "reading-a-backtest.html#autotoc_md83", null ],
+      [ "What to distrust first", "reading-a-backtest.html#autotoc_md84", null ]
     ] ],
     [ "Running a strategy live", "running-a-strategy-live.html", [
-      [ "What the loop adds over <span class=\"tt\">feed</span>", "running-a-strategy-live.html#autotoc_md91", null ],
-      [ "The three stops, and what each leaves you holding", "running-a-strategy-live.html#autotoc_md92", null ],
-      [ "How to stop one, from outside", "running-a-strategy-live.html#autotoc_md93", null ],
-      [ "The hierarchy that actually matters", "running-a-strategy-live.html#autotoc_md94", null ],
-      [ "The trap: your supervisor's grace period", "running-a-strategy-live.html#autotoc_md95", null ],
-      [ "The three gates that stop you trading, on purpose", "running-a-strategy-live.html#autotoc_md96", null ],
-      [ "What the report says about orders that did not go out", "running-a-strategy-live.html#autotoc_md97", null ],
-      [ "Did everything I asked for go out?", "running-a-strategy-live.html#autotoc_md98", [
-        [ "The history a cold start reads", "running-a-strategy-live.html#autotoc_md99", null ]
+      [ "What the loop adds over <span class=\"tt\">feed</span>", "running-a-strategy-live.html#autotoc_md93", null ],
+      [ "The three stops, and what each leaves you holding", "running-a-strategy-live.html#autotoc_md94", null ],
+      [ "How to stop one, from outside", "running-a-strategy-live.html#autotoc_md95", null ],
+      [ "The hierarchy that actually matters", "running-a-strategy-live.html#autotoc_md96", null ],
+      [ "The trap: your supervisor's grace period", "running-a-strategy-live.html#autotoc_md97", null ],
+      [ "The three gates that stop you trading, on purpose", "running-a-strategy-live.html#autotoc_md98", null ],
+      [ "What the report says about orders that did not go out", "running-a-strategy-live.html#autotoc_md99", null ],
+      [ "Did everything I asked for go out?", "running-a-strategy-live.html#autotoc_md100", [
+        [ "The history a cold start reads", "running-a-strategy-live.html#autotoc_md101", null ]
       ] ],
-      [ "The market phase, and what the loop needs to know it", "running-a-strategy-live.html#autotoc_md100", null ],
-      [ "Reading soon after an order notice", "running-a-strategy-live.html#autotoc_md101", null ],
-      [ "Poll failures are not send failures", "running-a-strategy-live.html#autotoc_md102", null ],
-      [ "Asking the broker what the account can do", "running-a-strategy-live.html#autotoc_md103", [
-        [ "An order nobody can account for stops the run", "running-a-strategy-live.html#autotoc_md104", null ]
+      [ "The market phase, and what the loop needs to know it", "running-a-strategy-live.html#autotoc_md102", null ],
+      [ "Reading soon after an order notice", "running-a-strategy-live.html#autotoc_md103", null ],
+      [ "Books from a stream", "running-a-strategy-live.html#autotoc_md104", null ],
+      [ "Poll failures are not send failures", "running-a-strategy-live.html#autotoc_md105", null ],
+      [ "Asking the broker what the account can do", "running-a-strategy-live.html#autotoc_md106", [
+        [ "An order nobody can account for stops the run", "running-a-strategy-live.html#autotoc_md107", null ]
       ] ],
-      [ "Short positions", "running-a-strategy-live.html#autotoc_md105", null ],
-      [ "What the broker says it charged you", "running-a-strategy-live.html#autotoc_md106", null ],
-      [ "The portfolio exposure ceiling, and what it means by \"portfolio\"", "running-a-strategy-live.html#autotoc_md107", null ],
-      [ "The run budget", "running-a-strategy-live.html#autotoc_md108", null ],
-      [ "What this does not do yet", "running-a-strategy-live.html#autotoc_md109", null ],
-      [ "Trying it without a broker", "running-a-strategy-live.html#autotoc_md110", null ]
+      [ "Short positions", "running-a-strategy-live.html#autotoc_md108", null ],
+      [ "What the broker says it charged you", "running-a-strategy-live.html#autotoc_md109", null ],
+      [ "The portfolio exposure ceiling, and what it means by \"portfolio\"", "running-a-strategy-live.html#autotoc_md110", null ],
+      [ "The run budget", "running-a-strategy-live.html#autotoc_md111", null ],
+      [ "What this does not do yet", "running-a-strategy-live.html#autotoc_md112", null ],
+      [ "Trying it without a broker", "running-a-strategy-live.html#autotoc_md113", null ]
     ] ],
     [ "Recovering after a crash", "recovering-after-a-crash.html", [
-      [ "The sentence the whole thing rests on", "recovering-after-a-crash.html#autotoc_md83", null ],
-      [ "Turning it on", "recovering-after-a-crash.html#autotoc_md84", null ],
-      [ "What the file looks like", "recovering-after-a-crash.html#autotoc_md85", [
-        [ "Reading it under pressure", "recovering-after-a-crash.html#autotoc_md86", null ]
+      [ "The sentence the whole thing rests on", "recovering-after-a-crash.html#autotoc_md85", null ],
+      [ "Turning it on", "recovering-after-a-crash.html#autotoc_md86", null ],
+      [ "What the file looks like", "recovering-after-a-crash.html#autotoc_md87", [
+        [ "Reading it under pressure", "recovering-after-a-crash.html#autotoc_md88", null ]
       ] ],
-      [ "The five verdicts", "recovering-after-a-crash.html#autotoc_md87", null ],
-      [ "What matching can and cannot do", "recovering-after-a-crash.html#autotoc_md88", null ],
-      [ "What this does not do yet", "recovering-after-a-crash.html#autotoc_md89", null ],
-      [ "Trying it without a broker", "recovering-after-a-crash.html#autotoc_md90", null ]
+      [ "The five verdicts", "recovering-after-a-crash.html#autotoc_md89", null ],
+      [ "What matching can and cannot do", "recovering-after-a-crash.html#autotoc_md90", null ],
+      [ "What this does not do yet", "recovering-after-a-crash.html#autotoc_md91", null ],
+      [ "Trying it without a broker", "recovering-after-a-crash.html#autotoc_md92", null ]
     ] ],
     [ "The broker port", "broker-port.html", [
-      [ "Order identity", "broker-port.html#autotoc_md111", null ],
-      [ "Capabilities", "broker-port.html#autotoc_md112", null ],
-      [ "Example", "broker-port.html#autotoc_md113", null ],
-      [ "A market-data source that cannot trade", "broker-port.html#autotoc_md114", null ],
-      [ "Choosing a broker by name", "broker-port.html#autotoc_md115", null ],
-      [ "Where to go next", "broker-port.html#autotoc_md116", null ]
+      [ "Order identity", "broker-port.html#autotoc_md114", null ],
+      [ "Capabilities", "broker-port.html#autotoc_md115", null ],
+      [ "Example", "broker-port.html#autotoc_md116", null ],
+      [ "A market-data source that cannot trade", "broker-port.html#autotoc_md117", null ],
+      [ "Choosing a broker by name", "broker-port.html#autotoc_md118", null ],
+      [ "Where to go next", "broker-port.html#autotoc_md119", null ]
     ] ],
     [ "Talking to a broker directly", "broker-clients.html", [
       [ "Quote clients", "broker-clients.html#autotoc_md44", null ],
@@ -154,11 +157,11 @@ var guide =
       [ "Where to go next", "broker-clients.html#autotoc_md57", null ]
     ] ],
     [ "Transport and request pacing", "transport-and-pacing.html", [
-      [ "Transport behaviour", "transport-and-pacing.html#autotoc_md117", null ],
-      [ "Request pacing", "transport-and-pacing.html#autotoc_md118", null ],
-      [ "Traffic classes", "transport-and-pacing.html#autotoc_md119", null ],
-      [ "How the two brokers report a refusal", "transport-and-pacing.html#autotoc_md120", null ],
-      [ "Reading the counters", "transport-and-pacing.html#autotoc_md121", null ],
-      [ "Where to go next", "transport-and-pacing.html#autotoc_md122", null ]
+      [ "Transport behaviour", "transport-and-pacing.html#autotoc_md120", null ],
+      [ "Request pacing", "transport-and-pacing.html#autotoc_md121", null ],
+      [ "Traffic classes", "transport-and-pacing.html#autotoc_md122", null ],
+      [ "How the two brokers report a refusal", "transport-and-pacing.html#autotoc_md123", null ],
+      [ "Reading the counters", "transport-and-pacing.html#autotoc_md124", null ],
+      [ "Where to go next", "transport-and-pacing.html#autotoc_md125", null ]
     ] ]
 ];

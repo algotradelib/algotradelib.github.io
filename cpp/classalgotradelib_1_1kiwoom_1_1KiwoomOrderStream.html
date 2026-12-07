@@ -130,13 +130,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
 <div id="dynsection-0-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream__inherit__graph.svg" width="176" height="148"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream__inherit__graph.svg" width="179" height="242"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for algotradelib::kiwoom::KiwoomOrderStream:</div>
 <div id="dynsection-1-summary" class="dynsummary">
 </div>
 <div id="dynsection-1-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream__coll__graph.svg" width="203" height="174"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream__coll__graph.svg" width="500" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -169,12 +169,14 @@ Protected Attributes</h2></td></tr>
 <tr class="memdesc:a7633e98f5c1c152dc21054af33b4717c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The trading client.  <br /></td></tr>
 <tr class="memitem:ac60e1fdf38ce3ef3be6a59c038f38646" id="r_ac60e1fdf38ce3ef3be6a59c038f38646"><td class="memItemLeft">stream_detail::TradeTape *&#160;</td><td class="memItemRight"><a class="el" href="#ac60e1fdf38ce3ef3be6a59c038f38646">tape_</a> {nullptr}</td></tr>
 <tr class="memdesc:ac60e1fdf38ce3ef3be6a59c038f38646"><td class="mdescLeft">&#160;</td><td class="mdescRight">The trades the session registers after the notices; null for an order stream.  <br /></td></tr>
+<tr class="memitem:a571df7c9b9559146e7577790bb85a432" id="r_a571df7c9b9559146e7577790bb85a432"><td class="memItemLeft">stream_detail::BookTape *&#160;</td><td class="memItemRight"><a class="el" href="#a571df7c9b9559146e7577790bb85a432">book_tape_</a> {nullptr}</td></tr>
+<tr class="memdesc:a571df7c9b9559146e7577790bb85a432"><td class="mdescLeft">&#160;</td><td class="mdescRight">The books the session registers after the notices; null without books.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Kiwoom's order stream (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient.html" title="A blocking Kiwoom client: each call runs a KiwoomClient request on a private event loop and returns i...">KiwoomBlockingClient</a>&gt;::OrderStream</span>): a <span class="tt">00</span> 주문체결 notice on <span class="tt">wss://api.kiwoom.com:10000/api/websocket</span> (demo <span class="tt">mockapi.kiwoom.com</span>) tells the live loop to read now. </p>
 <p>It logs in with the REST token the client already holds, read by <span class="tt"><a class="el" href="#ad1b43328a7e9ed7db8949af66597a0a4" title="Hands the client&#39;s token to the stream when it has changed; on the loop&#39;s thread, between REST calls.">prepare()</a></span>, and never requests one: Kiwoom allows one session per token, so a second program on the same key may displace it, or be displaced. See <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span> for the contract. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00672">672</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01023">1023</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="add118ced79c6ec77931e5bb6b4c58edc" name="add118ced79c6ec77931e5bb6b4c58edc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#add118ced79c6ec77931e5bb6b4c58edc">&#9670;&#160;</a></span>KiwoomOrderStream()</h2>
@@ -218,9 +220,9 @@ Protected Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00683">683</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01034">1034</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l00786">algotradelib::kiwoom::KiwoomTradeStream::KiwoomTradeStream()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01146">algotradelib::kiwoom::KiwoomTradeStream::KiwoomTradeStream()</a>.</p>
 
 </div>
 </div>
@@ -249,7 +251,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Stops the stream. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00692">692</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01043">1043</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -280,7 +282,9 @@ Protected Attributes</h2></td></tr>
 <p>Returns the inbox the loop reads. </p>
 <dl class="section return"><dt>Returns</dt><dd>The inbox. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00740">740</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01098">1098</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01098">algotradelib::kiwoom::KiwoomDepthStream::inbox()</a>.</p>
 
 </div>
 </div>
@@ -309,7 +313,9 @@ Protected Attributes</h2></td></tr>
 
 <p>Hands the client's token to the stream when it has changed; on the loop's thread, between REST calls. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00714">714</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01070">1070</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01070">algotradelib::kiwoom::KiwoomDepthStream::prepare()</a>.</p>
 
 </div>
 </div>
@@ -338,7 +344,9 @@ Protected Attributes</h2></td></tr>
 
 <p>Starts the thread, once; a client without a rate-limit budget gives up instead. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00697">697</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01048">1048</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01048">algotradelib::kiwoom::KiwoomDepthStream::start()</a>.</p>
 
 </div>
 </div>
@@ -367,13 +375,41 @@ Protected Attributes</h2></td></tr>
 
 <p>Closes the session (waiting at most 2 s), stops the thread and drops the session. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00727">727</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01085">1085</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l00692">~KiwoomOrderStream()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01085">algotradelib::kiwoom::KiwoomDepthStream::stop()</a>, and <a class="el" href="kiwoom_2stream_8hpp_source.html#l01043">~KiwoomOrderStream()</a>.</p>
 
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a571df7c9b9559146e7577790bb85a432" name="a571df7c9b9559146e7577790bb85a432"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a571df7c9b9559146e7577790bb85a432">&#9670;&#160;</a></span>book_tape_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">stream_detail::BookTape* algotradelib::kiwoom::KiwoomOrderStream::book_tape_ {nullptr}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The books the session registers after the notices; null without books. </p>
+
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01108">1108</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01217">algotradelib::kiwoom::KiwoomDepthStream::KiwoomDepthStream()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l01070">prepare()</a>, and <a class="el" href="kiwoom_2stream_8hpp_source.html#l01048">start()</a>.</p>
+
+</div>
+</div>
 <a id="a7633e98f5c1c152dc21054af33b4717c" name="a7633e98f5c1c152dc21054af33b4717c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7633e98f5c1c152dc21054af33b4717c">&#9670;&#160;</a></span>client_</h2>
 
@@ -396,9 +432,9 @@ Protected Attributes</h2></td></tr>
 
 <p>The trading client. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00746">746</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01104">1104</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l00683">KiwoomOrderStream()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l00714">prepare()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l00801">algotradelib::kiwoom::KiwoomTradeStream::set_trades()</a>, and <a class="el" href="kiwoom_2stream_8hpp_source.html#l00697">start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01034">KiwoomOrderStream()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l01070">prepare()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l01258">algotradelib::kiwoom::KiwoomDepthStream::set_books()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l01161">algotradelib::kiwoom::KiwoomTradeStream::set_trades()</a>, and <a class="el" href="kiwoom_2stream_8hpp_source.html#l01048">start()</a>.</p>
 
 </div>
 </div>
@@ -424,7 +460,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Holdings showed a fill 1.2-1.44 s after its notice on the demo host. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00675">675</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01026">1026</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -450,9 +486,9 @@ Protected Attributes</h2></td></tr>
 
 <p>The trades the session registers after the notices; null for an order stream. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l00748">748</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01106">1106</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l00786">algotradelib::kiwoom::KiwoomTradeStream::KiwoomTradeStream()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l00714">prepare()</a>, and <a class="el" href="kiwoom_2stream_8hpp_source.html#l00697">start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01146">algotradelib::kiwoom::KiwoomTradeStream::KiwoomTradeStream()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l01070">prepare()</a>, <a class="el" href="kiwoom_2stream_8hpp_source.html#l01234">algotradelib::kiwoom::KiwoomDepthStream::set_trades()</a>, and <a class="el" href="kiwoom_2stream_8hpp_source.html#l01048">start()</a>.</p>
 
 </div>
 </div>
