@@ -25,5 +25,6 @@ var searchData=
   ['excluded_5fon_22',['excluded_on',['../structalgotradelib_1_1CommissionRate.html#aef318ed5c7b63b3fb3ee534704f95668',1,'algotradelib::CommissionRate']]],
   ['execute_23',['execute',['../classalgotradelib_1_1backtest_1_1NextBarFillModel.html#a8760951db8bbaca603c61e419e8d4637',1,'algotradelib::backtest::NextBarFillModel']]],
   ['executions_24',['executions',['../classalgotradelib_1_1backtest_1_1ReplayLedger.html#a7ac5537ee18ff03be7308ef0eeef9cf4',1,'algotradelib::backtest::ReplayLedger']]],
-  ['executor_25',['executor',['../classalgotradelib_1_1runner_1_1Runner.html#a704c58a878f4197105fa9634b0486007',1,'algotradelib::runner::Runner::executor() const noexcept'],['../classalgotradelib_1_1runner_1_1Runner.html#ab842e080e8595aab8a0571ba6b5fcd21',1,'algotradelib::runner::Runner::executor() noexcept']]]
+  ['executor_25',['executor',['../classalgotradelib_1_1runner_1_1Runner.html#a704c58a878f4197105fa9634b0486007',1,'algotradelib::runner::Runner::executor() const noexcept'],['../classalgotradelib_1_1runner_1_1Runner.html#ab842e080e8595aab8a0571ba6b5fcd21',1,'algotradelib::runner::Runner::executor() noexcept']]],
+  ['expect_5fbooks_26',['expect_books',['../classalgotradelib_1_1runner_1_1Runner.html#a5cb4feda17afb1e59214054b1dd97335',1,'algotradelib::runner::Runner']]]
 ];

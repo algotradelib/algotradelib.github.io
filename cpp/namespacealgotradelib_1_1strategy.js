@@ -144,5 +144,6 @@ var namespacealgotradelib_1_1strategy =
     [ "window_market_session", "namespacealgotradelib_1_1strategy.html#a335cd32ad059a2a7f8805e4e45940995", null ],
     [ "all_halt_reasons", "namespacealgotradelib_1_1strategy.html#afb533691e7f20b50ff3673a599b6078d", null ],
     [ "all_market_phases", "namespacealgotradelib_1_1strategy.html#a372aca5260b4331d2ee74dc5d335fb03", null ],
-    [ "halt_reason_count", "namespacealgotradelib_1_1strategy.html#a632a39df2a6691e73477d12ef4bd4c5e", null ]
+    [ "halt_reason_count", "namespacealgotradelib_1_1strategy.html#a632a39df2a6691e73477d12ef4bd4c5e", null ],
+    [ "reads_top_of_book_v", "namespacealgotradelib_1_1strategy.html#a1f014709bdc1ee6f7d47d4402c2b221b", null ]
 ];

@@ -139,6 +139,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:afa7bc4e504118975a4a1b5bd055bf144"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the best bid.  <br /></td></tr>
 <tr class="memitem:a2eb1c2b816aac0d9f5a1f25b30ac38f2" id="r_a2eb1c2b816aac0d9f5a1f25b30ac38f2"><td class="memItemLeft">std::optional&lt; <a class="el" href="structalgotradelib_1_1DepthLevel.html">DepthLevel</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2eb1c2b816aac0d9f5a1f25b30ac38f2">best_ask</a> () const</td></tr>
 <tr class="memdesc:a2eb1c2b816aac0d9f5a1f25b30ac38f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the best offer.  <br /></td></tr>
+<tr class="memitem:a2236c5f0c329caf689e930345aa370e5" id="r_a2236c5f0c329caf689e930345aa370e5"><td class="memItemLeft">std::optional&lt; <a class="el" href="structalgotradelib_1_1TopOfBook.html">TopOfBook</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2236c5f0c329caf689e930345aa370e5">top_of_book</a> () const</td></tr>
+<tr class="memdesc:a2236c5f0c329caf689e930345aa370e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the top of the book: the best bid and offer with their sizes.  <br /></td></tr>
 <tr class="memitem:a4a5ba1058bb2b6a728852935de5efea0" id="r_a4a5ba1058bb2b6a728852935de5efea0"><td class="memItemLeft">std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4a5ba1058bb2b6a728852935de5efea0">spread</a> () const</td></tr>
 <tr class="memdesc:a4a5ba1058bb2b6a728852935de5efea0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the spread, best offer minus best bid, exactly.  <br /></td></tr>
 <tr class="memitem:ad3df5ec6a7d53a51a399a4729c74b19f" id="r_ad3df5ec6a7d53a51a399a4729c74b19f"><td class="memItemLeft">std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad3df5ec6a7d53a51a399a4729c74b19f">mid</a> () const</td></tr>
@@ -162,6 +164,8 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:aa92cfd2420032b755a7873aa53b56488"><td class="mdescLeft">&#160;</td><td class="mdescRight">The stream's count of books for the instrument, from 1; 0 for a book not from a stream.  <br /></td></tr>
 <tr class="memitem:a0b51258bb86760bc8226f6d0136e1bcd" id="r_a0b51258bb86760bc8226f6d0136e1bcd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0b51258bb86760bc8226f6d0136e1bcd">indicative_</a> {false}</td></tr>
 <tr class="memdesc:a0b51258bb86760bc8226f6d0136e1bcd"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> when the feed marked the book an auction's expected book; <span class="tt">false</span> is unmarked.  <br /></td></tr>
+<tr class="memitem:a3d6a9728451294e18f7e8c7c4f5e6212" id="r_a3d6a9728451294e18f7e8c7c4f5e6212"><td class="memItemLeft">std::optional&lt; std::chrono::system_clock::time_point &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3d6a9728451294e18f7e8c7c4f5e6212">valid_until_</a> {}</td></tr>
+<tr class="memdesc:a3d6a9728451294e18f7e8c7c4f5e6212"><td class="mdescLeft">&#160;</td><td class="mdescRight">When the book stops describing the market, set by the adapter that knows the exchange's schedule (the next auction window's start); empty for no expiry.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>An instrument's order book: resting bids and offers. </p>
@@ -195,9 +199,9 @@ Public Attributes</h2></td></tr>
 <p>Returns the best offer. </p>
 <dl class="section return"><dt>Returns</dt><dd>The lowest offer level, or <span class="tt">std::nullopt</span> if no offer rests. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00248">248</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00255">255</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00272">mid()</a>, and <a class="el" href="market__data_8hpp_source.html#l00256">spread()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00299">mid()</a>, and <a class="el" href="market__data_8hpp_source.html#l00283">spread()</a>.</p>
 
 </div>
 </div>
@@ -227,9 +231,9 @@ Public Attributes</h2></td></tr>
 <p>Returns the best bid. </p>
 <dl class="section return"><dt>Returns</dt><dd>The highest bid level, or <span class="tt">std::nullopt</span> if no bid rests. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00240">240</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00247">247</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00272">mid()</a>, and <a class="el" href="market__data_8hpp_source.html#l00256">spread()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00299">mid()</a>, and <a class="el" href="market__data_8hpp_source.html#l00283">spread()</a>.</p>
 
 </div>
 </div>
@@ -260,7 +264,7 @@ Public Attributes</h2></td></tr>
 <p>Not rounded to the tick grid; round it yourself before using it as an order price.</p>
 <dl class="section return"><dt>Returns</dt><dd>The midpoint, or <span class="tt">std::nullopt</span> if a side is empty or the arithmetic does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00272">272</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00299">299</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
 </div>
 </div>
@@ -290,7 +294,37 @@ Public Attributes</h2></td></tr>
 <p>Returns the spread, best offer minus best bid, exactly. </p>
 <dl class="section return"><dt>Returns</dt><dd>The spread, or <span class="tt">std::nullopt</span> if a side is empty or the arithmetic does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00256">256</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00283">283</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a2236c5f0c329caf689e930345aa370e5" name="a2236c5f0c329caf689e930345aa370e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2236c5f0c329caf689e930345aa370e5">&#9670;&#160;</a></span>top_of_book()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="structalgotradelib_1_1TopOfBook.html">TopOfBook</a> &gt; algotradelib::DepthSnapshot::top_of_book </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the top of the book: the best bid and offer with their sizes. </p>
+<dl class="section return"><dt>Returns</dt><dd>The top, with an empty side's price and quantity left empty; <span class="tt">std::nullopt</span> if neither side has a level. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00263">263</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
 </div>
 </div>
@@ -311,7 +345,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00224">224</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00248">best_ask()</a>, and <a class="el" href="market__data_8hpp_source.html#l00290">algotradelib::order_depth()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00255">best_ask()</a>, <a class="el" href="market__data_8hpp_source.html#l00317">algotradelib::order_depth()</a>, and <a class="el" href="market__data_8hpp_source.html#l00263">top_of_book()</a>.</p>
 
 </div>
 </div>
@@ -331,7 +365,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00222">222</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00240">best_bid()</a>, and <a class="el" href="market__data_8hpp_source.html#l00290">algotradelib::order_depth()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00247">best_bid()</a>, <a class="el" href="market__data_8hpp_source.html#l00317">algotradelib::order_depth()</a>, and <a class="el" href="market__data_8hpp_source.html#l00263">top_of_book()</a>.</p>
 
 </div>
 </div>
@@ -424,7 +458,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00230">230</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l02165">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::feed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l02205">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::feed()</a>.</p>
 
 </div>
 </div>
@@ -444,7 +478,24 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00232">232</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="book__slots_8hpp_source.html#l00039">algotradelib::BookSlots::put()</a>.</p>
+</div>
+</div>
+<a id="a3d6a9728451294e18f7e8c7c4f5e6212" name="a3d6a9728451294e18f7e8c7c4f5e6212"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d6a9728451294e18f7e8c7c4f5e6212">&#9670;&#160;</a></span>valid_until_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;std::chrono::system_clock::time_point&gt; algotradelib::DepthSnapshot::valid_until_ {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>When the book stops describing the market, set by the adapter that knows the exchange's schedule (the next auction window's start); empty for no expiry. </p>
+<p>A bar whose <span class="tt">period_end_</span> is at or after it takes no top from this book (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf" title="The top of the book as it stood at period_end_: from the last book published before it,...">strategy::BarEvent::top_of_book_</a></span>). </p>
+
+<p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00241">241</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
 </div>
 </div>

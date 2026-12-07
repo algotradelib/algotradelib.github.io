@@ -8,6 +8,7 @@ var classalgotradelib_1_1runner_1_1Runner =
     [ "allow_absent_portfolio", "classalgotradelib_1_1runner_1_1Runner.html#a7a942a483981c0cfaed8ff8707981733", null ],
     [ "allow_overlapping_orders", "classalgotradelib_1_1runner_1_1Runner.html#a8c7fd29ede70c8b23448f94fa2e8d006", null ],
     [ "allow_unbounded_price_limits_age", "classalgotradelib_1_1runner_1_1Runner.html#a6674b37271739ba96b6d1bbf1fee7b2a", null ],
+    [ "allow_undefined_book", "classalgotradelib_1_1runner_1_1Runner.html#a1e6de3edbb07464e20d9aa7debce86e8", null ],
     [ "batch_session", "classalgotradelib_1_1runner_1_1Runner.html#aba65c8a9110a570835d2a734d4c740e8", null ],
     [ "book_run_fill", "classalgotradelib_1_1runner_1_1Runner.html#a8d7835d1a14b71f53b517453cf5b02d3", null ],
     [ "cancels_indeterminate", "classalgotradelib_1_1runner_1_1Runner.html#af344ae6b3086df1b885b00b88d4dcbbd", null ],
@@ -25,6 +26,7 @@ var classalgotradelib_1_1runner_1_1Runner =
     [ "deferred_targets", "classalgotradelib_1_1runner_1_1Runner.html#a968e395c4efcc070be878397e59382b0", null ],
     [ "executor", "classalgotradelib_1_1runner_1_1Runner.html#a704c58a878f4197105fa9634b0486007", null ],
     [ "executor", "classalgotradelib_1_1runner_1_1Runner.html#ab842e080e8595aab8a0571ba6b5fcd21", null ],
+    [ "expect_books", "classalgotradelib_1_1runner_1_1Runner.html#a5cb4feda17afb1e59214054b1dd97335", null ],
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#a6edfae50f57bd0dda89b3a10b68d659d", null ],
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#a162a5a1d9be49ce80a71ffac434700d9", null ],
     [ "feed", "classalgotradelib_1_1runner_1_1Runner.html#a2cc86ed050f985a8c89a7eb356523ba0", null ],
@@ -125,6 +127,7 @@ var classalgotradelib_1_1runner_1_1Runner =
     [ "journals_to_a_broker", "classalgotradelib_1_1runner_1_1Runner.html#a1696453a3bd5830cfb37c83ea08fd0c9", null ],
     [ "keeps_sent_orders_until_listed", "classalgotradelib_1_1runner_1_1Runner.html#ae668d14d931ae5161cd54fe2b8238b18", null ],
     [ "on_fill_never_fires", "classalgotradelib_1_1runner_1_1Runner.html#a1cd4fdfee878b67f6bb50a449f45e678", null ],
+    [ "reads_top_of_book", "classalgotradelib_1_1runner_1_1Runner.html#a8ceab6d9c3843f866d8aa126a4aebeee", null ],
     [ "records_bar_history", "classalgotradelib_1_1runner_1_1Runner.html#abc303e6ed583197c1b422bb3c095f589", null ],
     [ "takes_bar_slices", "classalgotradelib_1_1runner_1_1Runner.html#a76eee3bb2ff0f70afe7df9ac1f96fc92", null ],
     [ "takes_records", "classalgotradelib_1_1runner_1_1Runner.html#ab1e4f5d86b704cbbb2ef4ac565b0a20b", null ]

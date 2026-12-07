@@ -76,7 +76,7 @@ var searchData=
   ['loop_5fabandoned_73',['LOOP_ABANDONED',['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea08e9e99d525ccf84cb8315a14e786892',1,'live_program']]],
   ['loopreport_74',['LoopReport',['../structalgotradelib_1_1runner_1_1LoopReport.html',1,'algotradelib::runner']]],
   ['lose_5fnext_5freply_75',['lose_next_reply',['../classalgotradelib_1_1mock_1_1MockClient.html#a58d9eee8998098a21216269bc98419de',1,'algotradelib::mock::MockClient']]],
-  ['lost_76',['lost',['../classalgotradelib_1_1FlowBuckets.html#a827738e35fd20a4d64e39e4dafe91452',1,'algotradelib::FlowBuckets::lost()'],['../classalgotradelib_1_1FlowBuckets.html#a35cb100d24ce755b9a02df0c525f9121',1,'algotradelib::FlowBuckets::lost(std::size_t lane)']]],
+  ['lost_76',['lost',['../classalgotradelib_1_1BookSlots.html#a2b185bf5decd2373d1c1775e46eb65e6',1,'algotradelib::BookSlots::lost()'],['../classalgotradelib_1_1BookSlots.html#ab1175cd4f6bbf2f59abdade4093bb5cd',1,'algotradelib::BookSlots::lost(std::chrono::system_clock::time_point now)'],['../classalgotradelib_1_1FlowBuckets.html#a827738e35fd20a4d64e39e4dafe91452',1,'algotradelib::FlowBuckets::lost()'],['../classalgotradelib_1_1FlowBuckets.html#a35cb100d24ce755b9a02df0c525f9121',1,'algotradelib::FlowBuckets::lost(std::size_t lane)']]],
   ['lot_5fof_77',['lot_of',['../classalgotradelib_1_1backtest_1_1ReplayLedger.html#a76b2cddc4a38cdec340a3080a00a37b6',1,'algotradelib::backtest::ReplayLedger']]],
   ['lot_5fsize_5f_78',['lot_size_',['../structalgotradelib_1_1Instrument.html#a86dc03c515f5d1f7fb58d8e813918e98',1,'algotradelib::Instrument']]],
   ['low_79',['low',['../classalgotradelib_1_1analytics_1_1SeriesFrame.html#ad47bed820d7d200292473b59dfbec7b4',1,'algotradelib::analytics::SeriesFrame']]],

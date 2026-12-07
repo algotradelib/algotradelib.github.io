@@ -26,7 +26,7 @@ var searchData=
   ['token_5ftype_5f_23',['token_type_',['../structalgotradelib_1_1kiwoom_1_1KiwoomRest.html#a5b8e42d76d84a468ec6f20d67c617eb4',1,'algotradelib::kiwoom::KiwoomRest']]],
   ['tokens_5f_24',['tokens_',['../structalgotradelib_1_1network_1_1ClientStores.html#adea48af31502c16b93ada109ea7c9469',1,'algotradelib::network::ClientStores']]],
   ['tolerance_5f_25',['tolerance_',['../structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ad4b27a65decc1987f97f480ca4b533b4',1,'algotradelib::strategy::ReconcileInputs']]],
-  ['top_5fof_5fbook_5f_26',['top_of_book_',['../structalgotradelib_1_1QuoteSnapshot.html#aae5e147dfaa9651f18248a6946269316',1,'algotradelib::QuoteSnapshot']]],
+  ['top_5fof_5fbook_5f_26',['top_of_book_',['../structalgotradelib_1_1QuoteSnapshot.html#aae5e147dfaa9651f18248a6946269316',1,'algotradelib::QuoteSnapshot::top_of_book_'],['../structalgotradelib_1_1strategy_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf',1,'algotradelib::strategy::BarEvent::top_of_book_'],['../structalgotradelib_1_1runner_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf',1,'algotradelib::runner::BarEvent::top_of_book_']]],
   ['total_5freturn_5f_27',['total_return_',['../structalgotradelib_1_1backtest_1_1Report.html#a3a69398f1d645faf248f74d094c633f0',1,'algotradelib::backtest::Report']]],
   ['total_5fturnover_5f_28',['total_turnover_',['../structalgotradelib_1_1backtest_1_1Report.html#a1b54d38ccf71d6cbf8c58876f8cfe6fc',1,'algotradelib::backtest::Report']]],
   ['totals_5f_29',['totals_',['../structalgotradelib_1_1HoldingsSnapshot.html#aa51ca907ee2601f9101c540c04aeafa3',1,'algotradelib::HoldingsSnapshot']]],

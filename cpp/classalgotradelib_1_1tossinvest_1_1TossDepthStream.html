@@ -166,11 +166,12 @@ Static Public Attributes</h2></td></tr>
 <li>A book is KRX and NXT merged by price (<span class="tt">Venue::COMBINED</span>) and may look crossed or locked (<span class="tt">spread()</span> zero or negative); it is kept as sent. <span class="tt">exchange_time_</span> is when the book last changed, not when the frame was sent.</li>
 <li>Toss sends no book on subscribing: a lane has no book until its book next changes, which may take minutes.</li>
 <li>A book received or stamped inside KRX's auction windows is marked <span class="tt">indicative_</span> (<span class="tt">detail::mark_auction</span>).</li>
+<li>A book serves no bar ending at or after the opening of the next KRX auction window after the earlier of its stamp and its receipt (<span class="tt">valid_until_</span>); a closed connection leaves every lane without a top until its next acknowledgement and book, and a malformed frame its lanes, or every lane when it names none, until their next book.</li>
 <li>Refusal is all or nothing: one refused code gives up every lane for the run.</li>
 </ul>
 <p>See <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span> and <span class="tt"><a class="el" href="namespacealgotradelib.html#ad23ae884f360a751298b8460bebb64ca" title="true for a stream that carries books, and order notices where is_notice_stream: it provides BookSlots...">is_depth_stream</a></span> for the contract. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00438">438</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00464">464</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a0aa3cce69344a9318de3a332fbd2a783" name="a0aa3cce69344a9318de3a332fbd2a783"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0aa3cce69344a9318de3a332fbd2a783">&#9670;&#160;</a></span>TossDepthStream()</h2>
@@ -214,7 +215,7 @@ Static Public Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00449">449</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00475">475</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -243,7 +244,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Stops the stream. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00459">459</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00485">485</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -280,9 +281,9 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for such a lane. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00469">469</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00495">495</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00479">set_books()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00505">set_books()</a>.</p>
 
 </div>
 </div>
@@ -312,7 +313,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the books. </p>
 <dl class="section return"><dt>Returns</dt><dd>The books. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00508">508</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00534">534</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -341,7 +342,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Hands the client's token to the stream when it has changed; on the loop's thread, between REST calls. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00533">533</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00559">559</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -376,7 +377,7 @@ Static Public Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00479">479</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00505">505</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -405,7 +406,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Starts the thread, once; with no client, no lanes, or a client without a rate-limit budget, the books give up instead. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00516">516</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00542">542</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -434,9 +435,9 @@ Static Public Attributes</h2></td></tr>
 
 <p>Ends the session (waiting at most 2 s for its close), stops the thread and drops the session. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00546">546</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00572">572</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00459">~TossDepthStream()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00485">~TossDepthStream()</a>.</p>
 
 </div>
 </div>
@@ -463,9 +464,9 @@ Static Public Attributes</h2></td></tr>
 
 <p>The most distinct codes one connection subscribes ("연결당 구독 수 100건"). </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00441">441</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00467">467</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00479">set_books()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00505">set_books()</a>.</p>
 
 </div>
 </div>

@@ -145,6 +145,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One charge figure of one order, and the filled quantity it was recorded at.  <a href="structalgotradelib_1_1live_1_1SessionSource_1_1ObservedFigure.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ObservedCharge" id="r_ObservedCharge"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html">ObservedCharge</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One order's stated charges, as last recorded.  <a href="structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MissingTop" id="r_MissingTop"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html">MissingTop</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An intraday bar delivered live without a top of the book.  <a href="structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -194,6 +196,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aea06fc3f9dd42ecfdc14f3556dce372f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many bars were fed as history (<span class="tt">Runner::feed_warmup</span>), so their decisions were discarded.  <br /></td></tr>
 <tr class="memitem:afcabc62d3c83d2079d2ea339f838d2bf" id="r_afcabc62d3c83d2079d2ea339f838d2bf"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#afcabc62d3c83d2079d2ea339f838d2bf">bars_not_delivered</a> () const noexcept</td></tr>
 <tr class="memdesc:afcabc62d3c83d2079d2ea339f838d2bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many bars a strategy declaring <span class="tt">on_bars</span> was not shown.  <br /></td></tr>
+<tr class="memitem:aae84c5381d8ce66cbe4b450e4cb672ea" id="r_aae84c5381d8ce66cbe4b450e4cb672ea"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#aae84c5381d8ce66cbe4b450e4cb672ea">tops_attached</a> () const noexcept</td></tr>
+<tr class="memdesc:aae84c5381d8ce66cbe4b450e4cb672ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many intraday bars were delivered live with a top of the book; zero without a depth stream.  <br /></td></tr>
+<tr class="memitem:a36e59425f6204a7e539904ecc1abc53f" id="r_a36e59425f6204a7e539904ecc1abc53f"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a36e59425f6204a7e539904ecc1abc53f">tops_missing</a> () const noexcept</td></tr>
+<tr class="memdesc:a36e59425f6204a7e539904ecc1abc53f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many intraday bars were delivered live without a top of the book (a book with both sides empty included); zero without a depth stream.  <br /></td></tr>
+<tr class="memitem:afadf3cdaeb75a797ce36a93ac21ca86d" id="r_afadf3cdaeb75a797ce36a93ac21ca86d"><td class="memItemLeft">const std::optional&lt; <a class="el" href="structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html">MissingTop</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#afadf3cdaeb75a797ce36a93ac21ca86d">first_missing</a> () const noexcept</td></tr>
+<tr class="memdesc:afadf3cdaeb75a797ce36a93ac21ca86d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the first intraday bar delivered live without a top, when <span class="tt"><a class="el" href="#a36e59425f6204a7e539904ecc1abc53f" title="Returns how many intraday bars were delivered live without a top of the book (a book with both sides ...">tops_missing</a></span> first rose.  <br /></td></tr>
 <tr class="memitem:aa0b6cd26df0744d862bfad13beff0ea1" id="r_aa0b6cd26df0744d862bfad13beff0ea1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa0b6cd26df0744d862bfad13beff0ea1">set_bar_query</a> (<a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, int count)</td></tr>
 <tr class="memdesc:aa0b6cd26df0744d862bfad13beff0ea1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the bars each poll requests.  <br /></td></tr>
 <tr class="memitem:ae7766d1def84f7872514aec562dc158b" id="r_ae7766d1def84f7872514aec562dc158b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae7766d1def84f7872514aec562dc158b">set_calendar_country</a> (<a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> country)</td></tr>
@@ -231,7 +239,7 @@ class algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream
 <p>Requests are tagged by kind, so a client budget with a trading reserve (<span class="tt"><a class="el" href="structalgotradelib_1_1network_1_1RateLimitBudget.html#a471d3ca7b4f1499bd6d9d058cb7fd05f" title="The part of burst_ only AUTH and TRADING requests may use, so polling cannot use up the capacity an o...">network::RateLimitBudget::trading_reserve_</a></span>) keeps capacity for orders. A kind the broker does not offer compiles to no request and returns <span class="tt">UNCHANGED</span>. A failed poll leaves the previous calendar, buying power and price bands in place.</p>
 <p>With a journal (<span class="tt"><a class="el" href="#aba77d1784ceadc81742d0ef6bb969c5d" title="Sets the journal each order listing is checked against.">set_journal</a></span>), every order listing is also checked against the instructions the journal holds as unresolved, resolving them in the runner's ledger where the broker's rows settle them.</p>
 <p>Market data can come from a second session (<span class="tt">MarketData</span>): bars, quotes, price bands and the calendar are read from it, everything about the account from <span class="tt">Session</span>. For example, a KIS demo account cannot read the calendar, so it is read through a session built from a real account's keys and an empty <span class="tt">KisAccount</span> (which refuses every account request and order before any I/O).</p>
-<p>With an order stream (<span class="tt">Stream</span>, see <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span>), the first poll starts it and every poll first calls its <span class="tt">prepare()</span>; where the stream carries order notices (<span class="tt"><a class="el" href="namespacealgotradelib.html#a1dd725ec0b70f45a92e755cb1a9b6d8d" title="true for a stream type that carries order notices: a stream (is_order_stream) whose stream_order_noti...">is_notice_stream</a></span>), <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> then reads working orders and holdings soon after a notice. A stream without notices (books only) feeds its books, and the loop reads the account on its schedule, as without a stream. A stream's failure is the stream's (it gives up, and polling goes on as without it), never a poll's. A stream that also carries trades (<span class="tt"><a class="el" href="namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb" title="true for a stream that carries trades, and order notices where is_notice_stream: it provides FlowBuck...">is_trade_stream</a></span>) is given the universe before it starts, so lane <span class="tt">i</span> is <span class="tt">universe[i]</span>, and runs while its notices or its trades are live; each instrument's newest one-minute bar then takes its flow (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a2fd0e4b0ab9ac36aea86c256e175ebae" title="The minute&#39;s volume by side, from a broker&#39;s trade stream; empty unless live::SessionSource reads one...">strategy::BarEvent::flow_</a></span>) from <span class="tt"><a class="el" href="classalgotradelib_1_1FlowBuckets.html#ad79e6d6ae467bccd0e5540904c080b70" title="Answers a minute&#39;s flow for the REST bar just read and counts the answer; a flow given is taken,...">FlowBuckets::flow</a></span>, asked once as that instrument's bars arrive, before the next instrument is read. A stream that also carries books (<span class="tt"><a class="el" href="namespacealgotradelib.html#ad23ae884f360a751298b8460bebb64ca" title="true for a stream that carries books, and order notices where is_notice_stream: it provides BookSlots...">is_depth_stream</a></span>) is given the universe the same way; each depth poll (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a3cc0ab250b8a6e9c3e107ddc121d875aaaa1780b4fcce2d5d9af13dc25386d111" title="The latest book of each instrument from the source&#39;s stream, for on_depth and ctx....">runner::PollKind::DEPTH</a></span>) feeds, in universe order, each instrument's latest book not fed before, as a <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1DepthEvent.html" title="A book the runner has just taken from a stream, or a replay was given, delivered to on_depth.">strategy::DepthEvent</a></span> keyed by <span class="tt">universe[i]</span>. An exception from such a feed stops the source: every later poll, of any kind, throws <span class="tt">std::logic_error</span>; restart with a fresh runner and source.</p>
+<p>With an order stream (<span class="tt">Stream</span>, see <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span>), the first poll starts it and every poll first calls its <span class="tt">prepare()</span>; where the stream carries order notices (<span class="tt"><a class="el" href="namespacealgotradelib.html#a1dd725ec0b70f45a92e755cb1a9b6d8d" title="true for a stream type that carries order notices: a stream (is_order_stream) whose stream_order_noti...">is_notice_stream</a></span>), <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> then reads working orders and holdings soon after a notice. A stream without notices (books only) feeds its books, and the loop reads the account on its schedule, as without a stream. A stream's failure is the stream's (it gives up, and polling goes on as without it), never a poll's. A stream that also carries trades (<span class="tt"><a class="el" href="namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb" title="true for a stream that carries trades, and order notices where is_notice_stream: it provides FlowBuck...">is_trade_stream</a></span>) is given the universe before it starts, so lane <span class="tt">i</span> is <span class="tt">universe[i]</span>, and runs while its notices or its trades are live; each instrument's newest one-minute bar then takes its flow (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a2fd0e4b0ab9ac36aea86c256e175ebae" title="The minute&#39;s volume by side, from a broker&#39;s trade stream; empty unless live::SessionSource reads one...">strategy::BarEvent::flow_</a></span>) from <span class="tt"><a class="el" href="classalgotradelib_1_1FlowBuckets.html#ad79e6d6ae467bccd0e5540904c080b70" title="Answers a minute&#39;s flow for the REST bar just read and counts the answer; a flow given is taken,...">FlowBuckets::flow</a></span>, asked once as that instrument's bars arrive, before the next instrument is read. A stream that also carries books (<span class="tt"><a class="el" href="namespacealgotradelib.html#ad23ae884f360a751298b8460bebb64ca" title="true for a stream that carries books, and order notices where is_notice_stream: it provides BookSlots...">is_depth_stream</a></span>) is given the universe the same way; each depth poll (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a3cc0ab250b8a6e9c3e107ddc121d875aaaa1780b4fcce2d5d9af13dc25386d111" title="The latest book of each instrument from the source&#39;s stream, for on_depth and ctx....">runner::PollKind::DEPTH</a></span>) feeds, in universe order, each instrument's latest book not fed before, as a <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1DepthEvent.html" title="A book the runner has just taken from a stream, or a replay was given, delivered to on_depth.">strategy::DepthEvent</a></span> keyed by <span class="tt">universe[i]</span>. An exception from such a feed stops the source: every later poll, of any kind, throws <span class="tt">std::logic_error</span>; restart with a fresh runner and source. With books, each intraday bar about to reach the strategy live, alone or in a slice, takes its top (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf" title="The top of the book as it stood at period_end_: from the last book published before it,...">strategy::BarEvent::top_of_book_</a></span>) from <span class="tt"><a class="el" href="classalgotradelib_1_1BookSlots.html#afb75639b3497dfe32ada00d1e61e8f33" title="Returns the top of the book a lane stood at when a bar ended.">BookSlots::top_at</a></span> at delivery, and is counted (<span class="tt"><a class="el" href="#aae84c5381d8ce66cbe4b450e4cb672ea" title="Returns how many intraday bars were delivered live with a top of the book; zero without a depth strea...">tops_attached</a></span>, <span class="tt"><a class="el" href="#a36e59425f6204a7e539904ecc1abc53f" title="Returns how many intraday bars were delivered live without a top of the book (a book with both sides ...">tops_missing</a></span>); warm-up bars take none. A runner whose strategy declares <span class="tt">reads_top_of_book</span> does not compile with a source without books.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Session</td><td>The broker session for the account (not a market-data-only source). </td></tr>
@@ -242,7 +250,7 @@ class algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00263">263</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00269">269</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="ab3c39d2421615b19d3786e5f6fd9564e" name="ab3c39d2421615b19d3786e5f6fd9564e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab3c39d2421615b19d3786e5f6fd9564e">&#9670;&#160;</a></span>BrokerTag</h2>
@@ -260,7 +268,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 
 <p>The broker tag, from the account session. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00289">289</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00303">303</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -280,7 +288,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 
 <p>The broker's capabilities, from the account session. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00287">287</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00301">301</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -325,7 +333,7 @@ template&lt;typename S = Stream, std::enable_if_t&lt;!<a class="el" href="namesp
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00337">337</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00351">351</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -375,7 +383,7 @@ template&lt;typename S = Stream, std::enable_if_t&lt;!<a class="el" href="namesp
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00348">348</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00362">362</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -425,7 +433,7 @@ template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namesp
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00358">358</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00372">372</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -481,7 +489,7 @@ template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namesp
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00375">375</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00389">389</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -514,7 +522,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns how many bars were fed as history (<span class="tt">Runner::feed_warmup</span>), so their decisions were discarded. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the source's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00493">493</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00507">507</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -547,7 +555,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>A bar whose period was already delivered (a name that missed its period's poll and reported in a later one) is cached for its own series, without moving the last price or the clock, and not delivered: a second slice for that period, or an older one after a newer, would decide twice or backwards. A second bar of one instrument and interval for one period is skipped. Zero for a strategy with <span class="tt">on_bar</span>.</p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the source's life (each bar counted once). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00508">508</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00522">522</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -580,7 +588,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Nonzero is normal for daily bars polled during the session.</p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the source's life (each bar counted once). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00475">475</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00489">489</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -612,7 +620,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns how many intraday bars were fed as history because the runner turned the intraday policy on without <span class="tt">session_now</span> or <span class="tt">feed(event, began_in)</span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the source's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00484">484</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00498">498</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -644,7 +652,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns the buying-power currencies; with <span class="tt">RiskLimits::enforce_buying_power_</span> on, the loop holds placements until each has a usable reading. </p>
 <dl class="section return"><dt>Returns</dt><dd>The currencies. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00464">464</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00478">478</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -676,7 +684,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns the market the calendar poll asks about. </p>
 <dl class="section return"><dt>Returns</dt><dd>The market. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00538">538</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00577">577</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -709,7 +717,39 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>A subtotal: a listing cannot show an order that filled between two polls (see <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1ChargedCosts.html" title="Commission and tax the broker stated on the orders a loop happened to poll (Toss states them; KIS doe...">runner::ChargedCosts</a></span>). It accumulates over the source's life; <span class="tt">PollingLoop::run</span> reports each run's difference.</p>
 <dl class="section return"><dt>Returns</dt><dd>The costs. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00689">689</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00738">738</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a id="afadf3cdaeb75a797ce36a93ac21ca86d" name="afadf3cdaeb75a797ce36a93ac21ca86d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afadf3cdaeb75a797ce36a93ac21ca86d">&#9670;&#160;</a></span>first_missing()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::optional&lt; <a class="el" href="structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html">MissingTop</a> &gt; &amp; <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::first_missing </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the first intraday bar delivered live without a top, when <span class="tt"><a class="el" href="#a36e59425f6204a7e539904ecc1abc53f" title="Returns how many intraday bars were delivered live without a top of the book (a book with both sides ...">tops_missing</a></span> first rose. </p>
+<dl class="section return"><dt>Returns</dt><dd>The bar's instrument and period end, or <span class="tt">std::nullopt</span> while every one had a top. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00547">547</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -742,7 +782,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>A diagnostic, not the outcome of the last poll: a poll that does nothing (a kind the broker does not offer, or nothing configured) leaves it as it was, and a working-order poll can return <span class="tt">UPDATED</span> while recording a failed journal-reconciliation history read here.</p>
 <dl class="section return"><dt>Returns</dt><dd>The error, or empty if cleared by a later successful read. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00551">551</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00590">590</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -774,7 +814,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p>Returns what the last check against the journal resolved and left unresolved. </p>
 <dl class="section return"><dt>Returns</dt><dd>The report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00444">444</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00458">458</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -808,7 +848,7 @@ template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namesp
 <p>Returns how long after a notice the broker's REST reads show it (<span class="tt">Stream::settle</span>; with a stream that carries notices only). </p>
 <dl class="section return"><dt>Returns</dt><dd>The delay. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00414">414</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00428">428</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -842,7 +882,7 @@ template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namesp
 <p>Returns whether the stream's notices gave up for the run (with a stream that carries notices only). </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> once it did. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00404">404</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00418">418</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -900,7 +940,7 @@ template&lt;typename Runner&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00577">577</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00616">616</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -947,7 +987,7 @@ template&lt;typename Runner&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">UPDATED</span> on success, otherwise <span class="tt">FAILED</span> or <span class="tt">RATE_LIMITED</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00626">626</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00675">675</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -989,7 +1029,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00517">517</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00556">556</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1027,7 +1067,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00455">455</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00469">469</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1065,7 +1105,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00530">530</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00569">569</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1103,7 +1143,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00427">427</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00441">441</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1140,7 +1180,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00436">436</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00450">450</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1174,7 +1214,71 @@ template&lt;typename S = Stream, std::enable_if_t&lt; <a class="el" href="namesp
 <p>Takes the stream's pending notice (with a stream that carries notices only). </p>
 <dl class="section return"><dt>Returns</dt><dd>Whether one was pending. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00395">395</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00409">409</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a id="aae84c5381d8ce66cbe4b450e4cb672ea" name="aae84c5381d8ce66cbe4b450e4cb672ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae84c5381d8ce66cbe4b450e4cb672ea">&#9670;&#160;</a></span>tops_attached()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::tops_attached </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns how many intraday bars were delivered live with a top of the book; zero without a depth stream. </p>
+<dl class="section return"><dt>Returns</dt><dd>The count over the source's life (each bar counted once; warm-up and daily bars never). </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00530">530</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a36e59425f6204a7e539904ecc1abc53f" name="a36e59425f6204a7e539904ecc1abc53f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36e59425f6204a7e539904ecc1abc53f">&#9670;&#160;</a></span>tops_missing()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session, typename Journal = runner::MemoryJournal, typename MarketData = Session, typename Stream = NoStream&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t <a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">algotradelib::live::SessionSource</a>&lt; Session, Journal, MarketData, Stream &gt;::tops_missing </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns how many intraday bars were delivered live without a top of the book (a book with both sides empty included); zero without a depth stream. </p>
+<dl class="section return"><dt>Returns</dt><dd>The count over the source's life (each bar counted once; warm-up and daily bars never). </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00539">539</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1204,7 +1308,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p><span class="tt">true</span> if an order-list read installs the broker's working orders in the portfolio. </p>
 <p><span class="tt">false</span> at a broker without a working-order inquiry: the list is read from history, which lifts the loop's startup gate but lists nothing to cancel, so a closing pass cannot know what rests. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00313">313</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00327">327</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1233,7 +1337,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 <p><span class="tt">true</span> if the trading session's broker reports buying power (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#a7d4f0e47e9624b4d023cd451b5e83d02" title="Whether the broker reports buying power.">BrokerCaps::has_buying_power</a></span>). </p>
 <p><span class="tt">false</span> (Alpaca): <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> then holds every placement unless <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1RiskLimits.html#a27555be7ad82a4bf8e25f930d0d11161" title="The run&#39;s starting cash, in one currency: buys spend it, sells return their proceeds,...">strategy::RiskLimits::run_budget_</a></span> is set and <span class="tt">enforce_buying_power_</span> is off; a runner that sends to a broker takes a budget only when serialized and journaled (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#ac1e7d875c06c6ce4ec4df857e51c823a" title="Sets how runner::recover_runner opens a budgeted runner&#39;s run from its journal: a new run by default,...">runner::Runner::set_run_opening</a></span>). A source wrapping this one by composition must forward it. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00323">323</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00337">337</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1261,7 +1365,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 
 <p><span class="tt">true</span> if the market-data session's adapter fills each open day's session hours in the calendar it installs (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#ad31ccf8f326edd3161d956c84822d2a5" title="Whether the adapter fills each open day&#39;s session hours (TradingDay::regular_, extended_); a live loo...">BrokerCaps::has_calendar_sessions</a></span>), so <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> takes the phase from them. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00329">329</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00343">343</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>
@@ -1289,7 +1393,7 @@ template&lt;typename Session, typename Journal = runner::MemoryJournal, typename
 
 <p><span class="tt">true</span> with a stream that carries order notices (<span class="tt"><a class="el" href="namespacealgotradelib.html#a1dd725ec0b70f45a92e755cb1a9b6d8d" title="true for a stream type that carries order notices: a stream (is_order_stream) whose stream_order_noti...">is_notice_stream</a></span>): <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> then reads the account soon after its notices. </p>
 
-<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00388">388</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00402">402</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 </div>
 </div>

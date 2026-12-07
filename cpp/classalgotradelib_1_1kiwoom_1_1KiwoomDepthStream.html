@@ -178,7 +178,7 @@ Static Public Attributes</h2></td></tr>
 <div class="textblock"><p>Kiwoom's order stream with books (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient.html" title="A blocking Kiwoom client: each call runs a KiwoomClient request on a private event loop and returns i...">KiwoomBlockingClient</a>&gt;::DepthStream</span>): after the <span class="tt">00</span> registration, <span class="tt">0D</span> 주식호가잔량 for each lane's item on the client's market tape on the same connection, each full row a whole book in <span class="tt"><a class="el" href="#a41b6058c4dfec48f045ba9fa520a9b95" title="Returns the books.">books()</a></span> (see <span class="tt">stream_detail::BookTape</span> for the rows and <span class="tt">stream_detail::NoticeSession</span> for the registrations). </p>
 <p>The client's <span class="tt"><a class="el" href="structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a89b9ba94588f24029f7a090977a6a548" title="Which venue&#39;s prices every Kiwoom market-data request reads (quotes, depth, trades,...">KiwoomConfig::market_tape_</a></span> chooses the item and the venue served: <span class="tt">005930</span> and <span class="tt">KRX</span>, <span class="tt">005930_NX</span> and <span class="tt">NXT</span>, or <span class="tt">005930_AL</span> and <span class="tt">COMBINED</span>. Each book's <span class="tt">instrument_</span> is the lane's instrument with that venue, whatever venue the lane names. It also carries trades as <span class="tt"><a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html" title="Kiwoom&#39;s order stream with trades (BrokerTraits&lt;KiwoomBlockingClient&gt;::TradeStream): after the 00 reg...">KiwoomTradeStream</a></span> does, after the books, but while <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient.html" title="A blocking Kiwoom client: each call runs a KiwoomClient request on a private event loop and returns i...">KiwoomBlockingClient</a>&gt;::trade_flow_enabled</span> is false <span class="tt"><a class="el" href="#aed15e219190b575741db784751974c44" title="Takes the trade lanes as KiwoomTradeStream::set_trades does; call once, before start().">set_trades</a></span> gives them up and <span class="tt">0B</span> is never registered. See <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span>, <span class="tt"><a class="el" href="namespacealgotradelib.html#ad23ae884f360a751298b8460bebb64ca" title="true for a stream that carries books, and order notices where is_notice_stream: it provides BookSlots...">is_depth_stream</a></span> and <span class="tt"><a class="el" href="namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb" title="true for a stream that carries trades, and order notices where is_notice_stream: it provides FlowBuck...">is_trade_stream</a></span> for the contract. It is not a <span class="tt"><a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html" title="Kiwoom&#39;s order stream with trades (BrokerTraits&lt;KiwoomBlockingClient&gt;::TradeStream): after the 00 reg...">KiwoomTradeStream</a></span> to its users (the inheritance is private). </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01201">1201</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01269">1269</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a44ecbdce9f4a5e67df4f63527ca5ae3e" name="a44ecbdce9f4a5e67df4f63527ca5ae3e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a44ecbdce9f4a5e67df4f63527ca5ae3e">&#9670;&#160;</a></span>KiwoomDepthStream()</h2>
@@ -222,7 +222,7 @@ Static Public Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01217">1217</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01285">1285</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -251,7 +251,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Stops the stream before the books are destroyed. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01223">1223</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01291">1291</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -288,9 +288,9 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if <span class="tt"><a class="el" href="#a39b6e5fbb0b7e69384cd68f74783e767" title="Takes the lanes (lane i is universe[i]); call once, before start().">set_books</a></span> takes it. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01246">1246</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01314">1314</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01258">set_books()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01326">set_books()</a>.</p>
 
 </div>
 </div>
@@ -320,7 +320,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the books. </p>
 <dl class="section return"><dt>Returns</dt><dd>The books. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01282">1282</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01350">1350</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -350,7 +350,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the trades' buckets. </p>
 <dl class="section return"><dt>Returns</dt><dd>The buckets. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01183">1183</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01251">1251</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -380,7 +380,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the inbox the loop reads. </p>
 <dl class="section return"><dt>Returns</dt><dd>The inbox. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01131">1131</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01199">1199</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -409,7 +409,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Hands the client's token to the stream when it has changed; on the loop's thread, between REST calls. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01132">1132</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01200">1200</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -445,7 +445,7 @@ Static Public Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01258">1258</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01326">1326</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -481,7 +481,7 @@ Static Public Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01234">1234</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01302">1302</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -510,7 +510,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Starts the thread, once; a client without a rate-limit budget gives up instead. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01134">1134</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01202">1202</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -539,9 +539,9 @@ Static Public Attributes</h2></td></tr>
 
 <p>Closes the session (waiting at most 2 s), stops the thread and drops the session. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01135">1135</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01203">1203</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01223">~KiwoomDepthStream()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01291">~KiwoomDepthStream()</a>.</p>
 
 </div>
 </div>
@@ -568,9 +568,9 @@ Static Public Attributes</h2></td></tr>
 
 <p>The most symbols Kiwoom streams on one session (<span class="tt">docs/api/kiwoom/notices/49.txt</span>). </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01138">1138</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01206">1206</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01258">set_books()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2stream_8hpp_source.html#l01326">set_books()</a>.</p>
 
 </div>
 </div>
@@ -596,7 +596,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Holdings showed a fill 1.2-1.44 s after its notice on the demo host. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01133">1133</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2stream_8hpp_source.html#l01201">1201</a> of file <a class="el" href="kiwoom_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>

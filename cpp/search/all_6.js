@@ -97,11 +97,12 @@ var searchData=
   ['driven_20live_20run_94',['Quotes, and the one place a quote-driven replay differs from a quote-driven live run',['../reading-a-backtest.html#autotoc_md71',1,'']]],
   ['driven_20replay_20differs_20from_20a_20quote_20driven_20live_20run_95',['Quotes, and the one place a quote-driven replay differs from a quote-driven live run',['../reading-a-backtest.html#autotoc_md71',1,'']]],
   ['drop_5frows_5ffitting_5fanother_5fplacement_96',['drop_rows_fitting_another_placement',['../namespacealgotradelib_1_1runner.html#a9e12231f9fce1400dd2554f9dee1b669',1,'algotradelib::runner']]],
-  ['dropped_5f_97',['dropped_',['../structalgotradelib_1_1CommissionSchedule.html#a76e0a4b3b1b5dc322bacd4b0b3891db8',1,'algotradelib::CommissionSchedule']]],
-  ['dry_20run_98',['Order request dry-run',['../broker-clients.html#autotoc_md53',1,'']]],
-  ['dryrunner_99',['DryRunner',['../namespacealgotradelib_1_1runner.html#a0a953e1898c7dd6ec8560a110d4db989',1,'algotradelib::runner']]],
-  ['dryrunreport_100',['DryRunReport',['../structalgotradelib_1_1runner_1_1DryRunReport.html',1,'algotradelib::runner']]],
-  ['drytag_101',['DryTag',['../structalgotradelib_1_1runner_1_1DryTag.html',1,'algotradelib::runner']]],
-  ['duration_102',['Duration',['../classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a5abaf38de4a44142b4f88631b5fbb1c4',1,'algotradelib::network::BasicRateLimitBucket::Duration'],['../classalgotradelib_1_1network_1_1RateLimitController.html#a8cf1d6f57181514465a251871e9ad59b',1,'algotradelib::network::RateLimitController::Duration']]],
-  ['dynamic_103',['dynamic',['../namespacealgotradelib_1_1math.html#a0b44ebb27cc228786ca993cd83b29264',1,'algotradelib::math']]]
+  ['dropped_97',['dropped',['../classalgotradelib_1_1BookSlots.html#ae65fdeda46e3c035e8bd13f7cccf9bde',1,'algotradelib::BookSlots::dropped(std::size_t lane)'],['../classalgotradelib_1_1BookSlots.html#a1faa803b7c36977ad7e827262a4e0d63',1,'algotradelib::BookSlots::dropped(std::size_t lane, std::chrono::system_clock::time_point now)'],['../classalgotradelib_1_1BookSlots.html#acc8b94023ef0e1fca2943ad35757a271',1,'algotradelib::BookSlots::dropped()'],['../classalgotradelib_1_1BookSlots.html#af4c664168f593787619a1c299fe58643',1,'algotradelib::BookSlots::dropped(std::chrono::system_clock::time_point now)']]],
+  ['dropped_5f_98',['dropped_',['../structalgotradelib_1_1CommissionSchedule.html#a76e0a4b3b1b5dc322bacd4b0b3891db8',1,'algotradelib::CommissionSchedule']]],
+  ['dry_20run_99',['Order request dry-run',['../broker-clients.html#autotoc_md53',1,'']]],
+  ['dryrunner_100',['DryRunner',['../namespacealgotradelib_1_1runner.html#a0a953e1898c7dd6ec8560a110d4db989',1,'algotradelib::runner']]],
+  ['dryrunreport_101',['DryRunReport',['../structalgotradelib_1_1runner_1_1DryRunReport.html',1,'algotradelib::runner']]],
+  ['drytag_102',['DryTag',['../structalgotradelib_1_1runner_1_1DryTag.html',1,'algotradelib::runner']]],
+  ['duration_103',['Duration',['../classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a5abaf38de4a44142b4f88631b5fbb1c4',1,'algotradelib::network::BasicRateLimitBucket::Duration'],['../classalgotradelib_1_1network_1_1RateLimitController.html#a8cf1d6f57181514465a251871e9ad59b',1,'algotradelib::network::RateLimitController::Duration']]],
+  ['dynamic_104',['dynamic',['../namespacealgotradelib_1_1math.html#a0b44ebb27cc228786ca993cd83b29264',1,'algotradelib::math']]]
 ];

@@ -356,6 +356,9 @@ Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
+<tr class="memitem:a1f014709bdc1ee6f7d47d4402c2b221b" id="r_a1f014709bdc1ee6f7d47d4402c2b221b"><td class="memTemplParams" colspan="2">template&lt;typename S&gt; </td></tr>
+<tr class="memitem:a1f014709bdc1ee6f7d47d4402c2b221b template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a1f014709bdc1ee6f7d47d4402c2b221b">reads_top_of_book_v</a> = strategy_detail::top_of_book_policy&lt;S&gt;::value</td></tr>
+<tr class="memdesc:a1f014709bdc1ee6f7d47d4402c2b221b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether <span class="tt">S</span> reads <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf" title="The top of the book as it stood at period_end_: from the last book published before it,...">BarEvent::top_of_book_</a></span>: <span class="tt">true</span> when it declares <span class="tt">static constexpr bool reads_top_of_book = true;</span> (inherited included), <span class="tt">false</span> without the declaration.  <br /></td></tr>
 <tr class="memitem:a372aca5260b4331d2ee74dc5d335fb03" id="r_a372aca5260b4331d2ee74dc5d335fb03"><td class="memItemLeft">constexpr std::array&lt; <a class="el" href="#a268f818d283919cc59717ac4ea8fe18f">MarketPhase</a>, 5 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a372aca5260b4331d2ee74dc5d335fb03">all_market_phases</a></td></tr>
 <tr class="memdesc:a372aca5260b4331d2ee74dc5d335fb03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every <span class="tt"><a class="el" href="#a268f818d283919cc59717ac4ea8fe18f" title="Where the clock stands relative to the trading session.">MarketPhase</a></span>, in declaration order.  <br /></td></tr>
 <tr class="memitem:afb533691e7f20b50ff3673a599b6078d" id="r_afb533691e7f20b50ff3673a599b6078d"><td class="memItemLeft">constexpr std::array&lt; <a class="el" href="#aff76e0ec02bd1189fad25036355a2752">HaltReason</a>, 8 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#afb533691e7f20b50ff3673a599b6078d">all_halt_reasons</a></td></tr>
@@ -380,7 +383,7 @@ Variables</h2></td></tr>
 
 <p>A probe context whose broker implements everything optional. </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00847">847</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00889">889</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -398,7 +401,7 @@ Variables</h2></td></tr>
 
 <p>A probe context whose broker implements nothing optional. </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00844">844</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00886">886</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -798,9 +801,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">bar.timestamp_</span> for a <span class="tt">CLOSE</span>-stamped bar; for an <span class="tt">OPEN</span>-stamped bar, the timestamp plus one interval. A month counts as 31 days and a year as 366, so for those intervals the result is an upper bound, not the exact end. So is an intraday bar cut short by the session's close (KRX's 15:00 hourly bar ends at 15:30, not 16:00): late, never early. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00432">432</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00441">441</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00432">bar_period_end()</a>, and <a class="el" href="event_8hpp_source.html#l00469">make_bar_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00441">bar_period_end()</a>, and <a class="el" href="event_8hpp_source.html#l00478">make_bar_event()</a>.</p>
 
 </div>
 </div>
@@ -842,9 +845,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The start, or <span class="tt">std::nullopt</span> when the bar does not say. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00490">490</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00499">499</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00490">bar_period_start()</a>, and <a class="el" href="event_8hpp_source.html#l00547">algotradelib::strategy::SessionEdges::next()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00499">bar_period_start()</a>, and <a class="el" href="event_8hpp_source.html#l00556">algotradelib::strategy::SessionEdges::next()</a>.</p>
 
 </div>
 </div>
@@ -1102,9 +1105,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The event. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00469">469</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00478">478</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00469">make_bar_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00478">make_bar_event()</a>.</p>
 
 </div>
 </div>
@@ -1304,7 +1307,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="portfolio_8hpp_source.html#l00022">22</a> of file <a class="el" href="portfolio_8hpp_source.html">portfolio.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00797">closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01488">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="portfolio_8hpp_source.html#l00022">order_is_open()</a>, <a class="el" href="risk_8hpp_source.html#l00620">projected_gross_exposure()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00797">closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01495">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="portfolio_8hpp_source.html#l00022">order_is_open()</a>, <a class="el" href="risk_8hpp_source.html#l00620">projected_gross_exposure()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">reconcile()</a>.</p>
 
 </div>
 </div>
@@ -1596,7 +1599,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00122">122</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l01568">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, and <a class="el" href="intent_8hpp_source.html#l00122">size_kind_is_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l01575">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, and <a class="el" href="intent_8hpp_source.html#l00122">size_kind_is_target()</a>.</p>
 
 </div>
 </div>
@@ -1905,6 +1908,40 @@ template&lt;typename Broker&gt; </div>
 <p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00089">89</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01032">algotradelib::strategy::RiskGuard::blocking_reason_for()</a>, and <a class="el" href="risk_8hpp_source.html#l01055">algotradelib::strategy::RiskGuard::holds()</a>.</p>
+
+</div>
+</div>
+<a id="a1f014709bdc1ee6f7d47d4402c2b221b" name="a1f014709bdc1ee6f7d47d4402c2b221b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f014709bdc1ee6f7d47d4402c2b221b">&#9670;&#160;</a></span>reads_top_of_book_v</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename S&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::strategy::reads_top_of_book_v = strategy_detail::top_of_book_policy&lt;S&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether <span class="tt">S</span> reads <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf" title="The top of the book as it stood at period_end_: from the last book published before it,...">BarEvent::top_of_book_</a></span>: <span class="tt">true</span> when it declares <span class="tt">static constexpr bool reads_top_of_book = true;</span> (inherited included), <span class="tt">false</span> without the declaration. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">S</td><td>The strategy type. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00264">264</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>

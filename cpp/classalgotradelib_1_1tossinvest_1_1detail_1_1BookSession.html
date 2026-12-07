@@ -243,7 +243,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><p>The session behind <span class="tt"><a class="el" href="classalgotradelib_1_1tossinvest_1_1TossDepthStream.html" title="Toss&#39;s book stream (BrokerTraits&lt;TossBlockingClient&gt;::DepthStream): each subscribed Korean instrument...">TossDepthStream</a></span>: one WSS connection with the REST token as its bearer, one <span class="tt">orderbook:kr</span> declaration, each book frame put on its code's lanes, and <span class="tt">PING</span> every <span class="tt"><a class="el" href="#a7c14e9ea57bc633e22192c0a330d9f42" title="How often PING is sent on a connection, whatever arrives; set before use_token.">ping_interval_</a></span>. </p>
 <p>It connects once it holds a token. A token handed over while a connection exists or is being made waits until that connection ends. <span class="tt">auth-revoked</span> closes the connection until a token other than the refused one arrives. A refused or missing code, or a declaration error of ours, gives up the books and ends the session; the reconnect cap gives them up too. It never touches the client and logs nothing. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00064">64</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00067">67</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ad305ce1d4fcd37a6b3046a4e73ab02d8" name="ad305ce1d4fcd37a6b3046a4e73ab02d8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad305ce1d4fcd37a6b3046a4e73ab02d8">&#9670;&#160;</a></span>BookSession()</h2>
@@ -317,7 +317,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00077">77</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00080">80</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -347,7 +347,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Ends the session for good, from any thread: nothing reconnects, and <span class="tt"><a class="el" href="#a98dfa581cec642cf24e6d8af9fbf9427" title="Ends the connection&#39;s timers and lanes and promotes a waiting token; tells the thread host once the s...">on_closed</a></span> tells the thread host. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00138">138</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00141">141</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -378,7 +378,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a1ab8d5372a6114321fe220597d2e8ded">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00197">197</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00204">204</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -420,7 +420,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#aea5aeb7fe3eb26b045e69101ba5a6fed">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00183">183</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00190">190</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -451,7 +451,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a3df7f40148dc59bdb2049ff062ada5c6">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00207">207</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00214">214</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -488,7 +488,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ad22a974affb6fc2af4d3ba3a8878da6e">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00168">168</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00171">171</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -519,7 +519,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a1cd3bbec0e26c9ced8a6d5ae0a3a1b39">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00153">153</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00156">156</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -549,9 +549,9 @@ Additional Inherited Members</h2></td></tr>
 <p>The transport options: <span class="tt">/ws/v1</span>, reconnects 1-30 s capped at 8, 15 s to the acknowledgement, 1 MiB frames, at most 4 queued writes, and no write carried across connections. </p>
 <dl class="section return"><dt>Returns</dt><dd>The options. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00105">105</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00108">108</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00077">BookSession()</a>, and <a class="el" href="tossinvest_2stream_8hpp_source.html#l00105">options()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00080">BookSession()</a>, and <a class="el" href="tossinvest_2stream_8hpp_source.html#l00108">options()</a>.</p>
 
 </div>
 </div>
@@ -586,7 +586,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00124">124</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00127">127</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -605,9 +605,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>How long a connection may receive nothing before it fails; set before <span class="tt"><a class="el" href="#a4fe06f9d1d61bafe0d9e0c6f8ad2794a" title="Hands over the REST token, from any thread: it becomes the bearer at once with no connection open or ...">use_token</a></span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00149">149</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00152">152</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00153">on_open()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00156">on_open()</a>.</p>
 
 </div>
 </div>
@@ -625,7 +625,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>How often <span class="tt">PING</span> is sent on a connection, whatever arrives; set before <span class="tt"><a class="el" href="#a4fe06f9d1d61bafe0d9e0c6f8ad2794a" title="Hands over the REST token, from any thread: it becomes the bearer at once with no connection open or ...">use_token</a></span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00147">147</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00150">150</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -643,7 +643,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>How long after <span class="tt">rate-limit-exceeded</span> the declaration is sent again; set before <span class="tt"><a class="el" href="#a4fe06f9d1d61bafe0d9e0c6f8ad2794a" title="Hands over the REST token, from any thread: it becomes the bearer at once with no connection open or ...">use_token</a></span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00145">145</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00148">148</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>

@@ -253,6 +253,7 @@ var hierarchy =
     [ "algotradelib::analytics::MaxDrawdown", "structalgotradelib_1_1analytics_1_1MaxDrawdown.html", null ],
     [ "algotradelib::backtest::MeasureInput", "structalgotradelib_1_1backtest_1_1MeasureInput.html", null ],
     [ "algotradelib::runner::MemoryJournal", "classalgotradelib_1_1runner_1_1MemoryJournal.html", null ],
+    [ "algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;::MissingTop", "structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html", null ],
     [ "algotradelib::mock::MockAccount", "structalgotradelib_1_1mock_1_1MockAccount.html", null ],
     [ "algotradelib::mock::MockAmendment", "structalgotradelib_1_1mock_1_1MockAmendment.html", null ],
     [ "algotradelib::mock::MockClient", "classalgotradelib_1_1mock_1_1MockClient.html", null ],

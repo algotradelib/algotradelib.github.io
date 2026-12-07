@@ -153,6 +153,8 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:aace3b50bb7369dc3ff803080cfcd553c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The calendar <span class="tt">ctx.calendar()</span> returns, for a strategy asking about dates it has no bar for (such as whether tomorrow trades).  <br /></td></tr>
 <tr class="memitem:a492c1a0fc1dbe2a2bf60b5bb611652b8" id="r_a492c1a0fc1dbe2a2bf60b5bb611652b8"><td class="memItemLeft">std::optional&lt; std::chrono::system_clock::time_point &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a492c1a0fc1dbe2a2bf60b5bb611652b8">trade_from_</a></td></tr>
 <tr class="memdesc:a492c1a0fc1dbe2a2bf60b5bb611652b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where trading starts: an event earlier than it is history; empty, none is.  <br /></td></tr>
+<tr class="memitem:a0dd9b2f9c519c1692123d4bab9bda7cd" id="r_a0dd9b2f9c519c1692123d4bab9bda7cd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0dd9b2f9c519c1692123d4bab9bda7cd">undefined_book_</a> {false}</td></tr>
+<tr class="memdesc:a0dd9b2f9c519c1692123d4bab9bda7cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a strategy declaring <span class="tt">reads_top_of_book</span> may replay with no book fed: its bars then take no top until a book comes. Without it such a replay is refused at its first traded bar with no book fed or seeded.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A replay's settings, besides the strategy and the bars. </p>
@@ -320,9 +322,27 @@ Public Attributes</h2></td></tr>
 
 <p>Where trading starts: an event earlier than it is history; empty, none is. </p>
 <p>A bar is history when its period end is earlier, a record when it became known earlier. History runs the strategy's handlers, so its series and state warm up, and discards what they ask for, as a live warm-up does (<span class="tt">Runner::feed_warmup</span>): nothing fills, no equity point is recorded, the clock and <span class="tt">on_phase</span> do not move, and nothing is counted as rejected or refused. <span class="tt">on_start</span> still runs at the first event, and an order it places rests through history and may fill on the first traded bar. A strategy keeping its own record of having traded can start trading believing it holds a position the book does not.</p>
-<p>Set it to the smallest period end among the first traded date's bars, not to a bar's timestamp: an open-stamped daily bar ends at the next one's timestamp. A quote before it is refused. </p>
+<p>Set it to the smallest period end among the first traded date's bars, not to a bar's timestamp: an open-stamped daily bar ends at the next one's timestamp. A quote before it is refused; a book before it is a seed, which serves only as the top of that instrument's traded bars (<span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1Backtester.html#a90ec24022c7dcec94921a6b5eea0f7a4" title="Replays one bar.">Backtester::feed</a>(const DepthEvent&amp;)</span>), and is refused under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l00969">969</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l00971">971</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a0dd9b2f9c519c1692123d4bab9bda7cd" name="a0dd9b2f9c519c1692123d4bab9bda7cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0dd9b2f9c519c1692123d4bab9bda7cd">&#9670;&#160;</a></span>undefined_book_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::backtest::ReplayConfig::undefined_book_ {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Whether a strategy declaring <span class="tt">reads_top_of_book</span> may replay with no book fed: its bars then take no top until a book comes. Without it such a replay is refused at its first traded bar with no book fed or seeded. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l00976">976</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>

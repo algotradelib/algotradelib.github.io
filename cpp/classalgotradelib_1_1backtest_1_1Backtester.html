@@ -183,10 +183,10 @@ class algotradelib::backtest::Backtester&lt; Strategy, CapsType, Fills &gt;</div
 <div class="line">}</div>
 <div class="line">replay.<a class="code hl_function" href="#a1ac020e7cb9c1c6f5c1fdbc7ac993e77">finish</a>();</div>
 <div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> report = <a class="code hl_function" href="namespacealgotradelib_1_1backtest.html#a59999d704779dfc064e43ddab62a7762">backtest::summarize</a>(replay.result(), replay.fills());</div>
-<div class="ttc" id="aclassalgotradelib_1_1backtest_1_1Backtester_html"><div class="ttname"><a href="classalgotradelib_1_1backtest_1_1Backtester.html">algotradelib::backtest::Backtester</a></div><div class="ttdoc">Replays bars (and quotes) through one strategy, with a ledger and a fill model.</div><div class="ttdef"><b>Definition</b> <a href="engine_8hpp_source.html#l01000">engine.hpp:1000</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1backtest_1_1Backtester_html_a1ac020e7cb9c1c6f5c1fdbc7ac993e77"><div class="ttname"><a href="#a1ac020e7cb9c1c6f5c1fdbc7ac993e77">algotradelib::backtest::Backtester::finish</a></div><div class="ttdeci">void finish()</div><div class="ttdoc">Ends the replay: calls on_stop (with the current portfolio, including orders from the last bar),...</div><div class="ttdef"><b>Definition</b> <a href="engine_8hpp_source.html#l01767">engine.hpp:1767</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1backtest_1_1Backtester_html"><div class="ttname"><a href="classalgotradelib_1_1backtest_1_1Backtester.html">algotradelib::backtest::Backtester</a></div><div class="ttdoc">Replays bars (and quotes) through one strategy, with a ledger and a fill model.</div><div class="ttdef"><b>Definition</b> <a href="engine_8hpp_source.html#l01007">engine.hpp:1007</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1backtest_1_1Backtester_html_a1ac020e7cb9c1c6f5c1fdbc7ac993e77"><div class="ttname"><a href="#a1ac020e7cb9c1c6f5c1fdbc7ac993e77">algotradelib::backtest::Backtester::finish</a></div><div class="ttdeci">void finish()</div><div class="ttdoc">Ends the replay: calls on_stop (with the current portfolio, including orders from the last bar),...</div><div class="ttdef"><b>Definition</b> <a href="engine_8hpp_source.html#l01852">engine.hpp:1852</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1backtest_html_a59999d704779dfc064e43ddab62a7762"><div class="ttname"><a href="namespacealgotradelib_1_1backtest.html#a59999d704779dfc064e43ddab62a7762">algotradelib::backtest::summarize</a></div><div class="ttdeci">Report summarize(const ReplayResult &amp;result, const NextBarFillModel &amp;fills, std::optional&lt; math::Scalar &gt; periods_per_year=std::nullopt, math::Scalar risk_free=math::Scalar{0})</div><div class="ttdoc">Summarizes a replay into a Report.</div><div class="ttdef"><b>Definition</b> <a href="report_8hpp_source.html#l00615">report.hpp:615</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a260ce20a00a13c5a743bd4c749e54d19"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">algotradelib::strategy::make_bar_event</a></div><div class="ttdeci">BarEvent make_bar_event(InstrumentId instrument, BarInterval interval, BarStamp stamp, Bar bar)</div><div class="ttdoc">Makes a bar event, computing its period_end_ with bar_period_end.</div><div class="ttdef"><b>Definition</b> <a href="event_8hpp_source.html#l00469">event.hpp:469</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a260ce20a00a13c5a743bd4c749e54d19"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">algotradelib::strategy::make_bar_event</a></div><div class="ttdeci">BarEvent make_bar_event(InstrumentId instrument, BarInterval interval, BarStamp stamp, Bar bar)</div><div class="ttdoc">Makes a bar event, computing its period_end_ with bar_period_end.</div><div class="ttdef"><b>Definition</b> <a href="event_8hpp_source.html#l00478">event.hpp:478</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d"><div class="ttname"><a href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">algotradelib::BarStamp::CLOSE</a></div><div class="ttdeci">@ CLOSE</div><div class="ttdoc">The timestamp is the instant the period ended.</div><div class="ttdef"><b>Definition</b> <a href="market__data_8hpp_source.html#l00128">market_data.hpp:128</a></div></div>
 </div><!-- fragment --><p>Two replays, each with its own strategy, configuration and fill model, may run at once on two threads: a replay writes only to its own objects. What they share (bars, records, instruments, price rules) must not change meanwhile, and code of yours they call (a market-price rule, the strategy's own) must be safe on two threads.</p>
 <p>With <span class="tt">Fills = <a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> the replay fills against recorded books and trades instead (<span class="tt"><a class="el" href="#a90ec24022c7dcec94921a6b5eea0f7a4" title="Replays one bar.">feed</a>(const <a class="el" href="structalgotradelib_1_1backtest_1_1RecordedBook.html" title="One recorded book, with the importer&#39;s statement of whether it belongs to continuous trading.">RecordedBook</a>&amp;, std::optional&lt;bool&gt;)</span>, <span class="tt"><a class="el" href="#a90ec24022c7dcec94921a6b5eea0f7a4" title="Replays one bar.">feed</a>(const <a class="el" href="structalgotradelib_1_1backtest_1_1RecordedTrade.html" title="One recorded trade from one venue&#39;s tape, with the importer&#39;s statement of whether it belongs to cont...">RecordedTrade</a>&amp;, std::optional&lt;bool&gt;)</span>), and bars fill nothing; see the vignette "Reading a backtest".</p>
@@ -199,7 +199,7 @@ class algotradelib::backtest::Backtester&lt; Strategy, CapsType, Fills &gt;</div
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01000">1000</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01007">1007</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a9b09ae1c05c500554b966bc31fd64c1b" name="a9b09ae1c05c500554b966bc31fd64c1b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9b09ae1c05c500554b966bc31fd64c1b">&#9670;&#160;</a></span>Executor</h2>
@@ -217,7 +217,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 
 <p>The executor type. </p>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01012">1012</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01019">1019</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -237,7 +237,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 
 <p>The <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">runner::Runner</a></span> the replay drives, the same type a live session uses. </p>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01014">1014</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01021">1021</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -257,7 +257,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 
 <p>The order-reference tag. </p>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01010">1010</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01017">1017</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -306,7 +306,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01022">1022</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01029">1029</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -367,7 +367,7 @@ template&lt;typename Recorded, std::enable_if_t&lt; fills_books &amp;&amp;std::i
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01484">1484</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01556">1556</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -404,6 +404,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 <p>In order: on the replay's first event, call <span class="tt">on_start</span> (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a72ad5263968ff073424caea9538bffb2">Runner::start</a></span>; its orders are eligible on this bar), record the previous period's equity point if this bar begins another period (<span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a5ae8ac3ad807ec038186d36b1d1e60c2a3dfdca6e5a562e3c4b4940b2d6d85b96" title="One point per period end, after the last bar of that period: one a day for daily bars,...">EquityCurve::PER_PERIOD</a></span>), fill orders resting from earlier bars against this bar (and call <span class="tt">on_fill</span>), mark positions at the close (recording this bar's point under <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a5ae8ac3ad807ec038186d36b1d1e60c2ab2949d3565f3ecd12fd41bebc0ffae23" title="One point per bar fed. A replay of many instruments records one per instrument per period,...">EquityCurve::PER_BAR</a></span>), advance the clock to the bar's period end (calling <span class="tt">on_phase</span> on a change), then call <span class="tt">on_bar</span>, whose orders wait for a later bar. After a halt it does nothing.</p>
 <p>For a strategy declaring <span class="tt">on_bars</span>, the bar is cached instead and held with the rest of its period; the period goes to <span class="tt">on_bars</span> (one call per interval) when the first later bar arrives, before that bar settles, or at a quote or a book at or after it, or at <span class="tt"><a class="el" href="#a1ac020e7cb9c1c6f5c1fdbc7ac993e77" title="Ends the replay: calls on_stop (with the current portfolio, including orders from the last bar),...">finish</a></span>. Its orders wait for a later period's bar, as <span class="tt">on_bar</span>'s do. Such a strategy is fed every bar of a period before anything later.</p>
 <p>A bar before <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html#a492c1a0fc1dbe2a2bf60b5bb611652b8" title="Where trading starts: an event earlier than it is history; empty, none is.">ReplayConfig::trade_from_</a></span> is history: it is priced and goes to <span class="tt">on_bar</span> (or its period to <span class="tt">on_bars</span>), whose orders are discarded, and none of the other steps runs.</p>
+<p>Once a book has been fed or seeded, or for a bar carrying one, the bar goes on with <span class="tt">top_of_book_</span> set by the replay from the instrument's last book (or its seed), received before the bar's end and after the session opened on its date, not <span class="tt">indicative_</span> and not expired; a history or daily bar takes none, and a caller's own is cleared.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">event</td><td>The bar; feed bars in timestamp order across instruments. Within one instrument and interval each bar's timestamp must be later than the last. </td></tr>
@@ -416,11 +417,12 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
     <tr><td class="paramname">std::invalid_argument</td><td>if <span class="tt">series_capacity_</span> is zero, or the bar is not later than the previous bar of its instrument and interval. The exception propagates after the bar was counted and settled; it does not set <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html#a9c4ff8ca110347c57c415b281fa5935c" title="Why the replay stopped early, if it did.">ReplayResult::halted_</a></span>. </td></tr>
     <tr><td class="paramname">std::invalid_argument</td><td>(for a strategy declaring <span class="tt">on_bars</span>) if the bar's period was already delivered, it is earlier than bars already fed, or its instrument and interval already have a bar for that period; thrown before anything changes. </td></tr>
     <tr><td class="paramname">std::invalid_argument</td><td>if the bar is history and history has ended (<span class="tt"><a class="el" href="#aec4cd2170baadc539d9f79acbb05f750" title="Ends history now (ReplayConfig::trade_from_): delivers a pending history period to on_bars,...">finish_history</a></span>, or a traded event), or it ends at or before a book already fed, before anything changes. </td></tr>
+    <tr><td class="paramname">std::logic_error</td><td>for a strategy declaring <span class="tt">reads_top_of_book</span>, at a traded bar with no book fed or seeded, unless <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html#a0dd9b2f9c519c1692123d4bab9bda7cd" title="Whether a strategy declaring reads_top_of_book may replay with no book fed: its bars then take no top...">ReplayConfig::undefined_book_</a></span> is set, before anything changes. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01132">1132</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01148">1148</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -479,7 +481,7 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01677">1677</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01762">1762</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -516,6 +518,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 <p>A book prices nothing, marks nothing and fills nothing. An order placed from <span class="tt">on_depth</span> is dated at the book's <span class="tt">received_at_</span> and fills against a later bar (see <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReportCaveats.html#aa4b7c4f661f00565381cb31f220eb449" title="How many books the replay was fed (zero without books).">ReportCaveats::books_</a></span>). On the replay's first event, <span class="tt">on_start</span> is called first, before the book is stored, and its orders are undated, as on a bar.</p>
 <p>Under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> such a book, without the importer's statement (<span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1RecordedBook.html" title="One recorded book, with the importer&#39;s statement of whether it belongs to continuous trading.">RecordedBook</a></span>), is never matchable: it is stored and dispatched as above, counted in <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html#a06ef02b7d5552bdef562a10aac21c167" title="Books not matchable when fed (not marked continuous, indicative, empty, or outside OPEN),...">ReplayResult::unmatchable_books_</a></span>, and is a gap for its key.</p>
 <p>Feed books in time order with the other events. A bar or a record at a book's instant must be fed before the book, and is refused after it; a quote at its instant may come on either side. With <span class="tt">on_bars</span>, a buffered period that ends at or before the book is delivered first, so its slice does not see the book.</p>
+<p>Under the bar model, a book before <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html#a492c1a0fc1dbe2a2bf60b5bb611652b8" title="Where trading starts: an event earlier than it is history; empty, none is.">ReplayConfig::trade_from_</a></span> is a seed: staged for that instrument's traded bars only (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf" title="The top of the book as it stood at period_end_: from the last book published before it,...">strategy::BarEvent::top_of_book_</a></span>) until a book for it is fed; it starts nothing, is not counted in <span class="tt">books_</span>, and never reaches <span class="tt">on_start</span>, <span class="tt">on_depth</span>, <span class="tt">ctx.depth</span> or the clock. A <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> replay refuses it.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">event</td><td>The book, and the instrument subscribed, whose country and symbol must be the book's (the venue may differ). </td></tr>
@@ -525,12 +528,12 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 </dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>before anything changes if the instruments differ, the book is before <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html#a492c1a0fc1dbe2a2bf60b5bb611652b8" title="Where trading starts: an event earlier than it is history; empty, none is.">ReplayConfig::trade_from_</a></span>, or it is earlier than a bar period end, a quote, a record or a book already fed; under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> also as <span class="tt"><a class="el" href="#a90ec24022c7dcec94921a6b5eea0f7a4" title="Replays one bar.">feed</a>(const <a class="el" href="structalgotradelib_1_1backtest_1_1RecordedBook.html" title="One recorded book, with the importer&#39;s statement of whether it belongs to continuous trading.">RecordedBook</a>&amp;, std::optional&lt;bool&gt;)</span> says. </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>before anything changes if the instruments differ, the book is a seed after history ended (<span class="tt"><a class="el" href="#aec4cd2170baadc539d9f79acbb05f750" title="Ends history now (ReplayConfig::trade_from_): delivers a pending history period to on_bars,...">finish_history</a></span>, or a traded event), or under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> is before <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html#a492c1a0fc1dbe2a2bf60b5bb611652b8" title="Where trading starts: an event earlier than it is history; empty, none is.">ReplayConfig::trade_from_</a></span>, or it is earlier than a bar period end, a quote, a record or a book already fed; under a <span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span> also as <span class="tt"><a class="el" href="#a90ec24022c7dcec94921a6b5eea0f7a4" title="Replays one bar.">feed</a>(const <a class="el" href="structalgotradelib_1_1backtest_1_1RecordedBook.html" title="One recorded book, with the importer&#39;s statement of whether it belongs to continuous trading.">RecordedBook</a>&amp;, std::optional&lt;bool&gt;)</span> says. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01453">1453</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01525">1525</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -581,7 +584,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01338">1338</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01405">1405</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -640,7 +643,7 @@ template&lt;typename Trade, std::enable_if_t&lt; fills_books &amp;&amp;std::is_s
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01517">1517</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01589">1589</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -672,7 +675,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the fill model, for <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a59999d704779dfc064e43ddab62a7762" title="Summarizes a replay into a Report.">summarize</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The fill model. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01071">1071</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01081">1081</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -705,7 +708,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 <p>For a strategy declaring <span class="tt">on_bars</span>, the last period's bars are delivered first. A replay given no event calls <span class="tt">on_start</span> before <span class="tt">on_stop</span>.</p>
 <p>After a halt it does nothing; <span class="tt">on_stop</span> is not called. </p>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01767">1767</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01852">1852</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -736,7 +739,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 
 <p>Ends history now (<span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html#a492c1a0fc1dbe2a2bf60b5bb611652b8" title="Where trading starts: an event earlier than it is history; empty, none is.">ReplayConfig::trade_from_</a></span>): delivers a pending history period to <span class="tt">on_bars</span>, after which every history handler has run and no traded one has. An event before <span class="tt">trade_from_</span> is refused afterwards. Optional, and idempotent: without it the first traded event delivers that period. </p>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01304">1304</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01371">1371</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -769,7 +772,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 <p>It keeps no executions (<span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a8d358a3a982cb4529f94d41572de0279ab50339a10e1de285ac99d4c3990b8693" title="Keep none, for an owner that records them itself (a Backtester, in ReplayResult::executions_).">ExecutionHistory::NONE</a></span>): they are in <span class="tt"><a class="el" href="#a462b13bdbed8f0a01df9c2d4b425b146" title="Returns what the replay has produced so far.">result()</a>.executions_</span>, once.</p>
 <dl class="section return"><dt>Returns</dt><dd>The ledger. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01063">1063</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01073">1073</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -801,7 +804,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> what the replay has produced so far. </p>
 <dl class="section return"><dt>Returns</dt><dd>The result. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01079">1079</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01089">1089</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -833,7 +836,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the run's cash, with <span class="tt">RiskLimits::run_budget_</span> set (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a1b81053b3d23d17e94d7a3d7bf5b39db" title="Returns the run&#39;s cash, with RiskLimits::run_budget_ set.">runner::Runner::run_cash</a></span>). </p>
 <dl class="section return"><dt>Returns</dt><dd>The budget less what the replay's fills spent, plus what they returned, less their costs; or <span class="tt">std::nullopt</span> without a budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01088">1088</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01098">1098</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -871,7 +874,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The shares, or <span class="tt">std::nullopt</span> without a budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01097">1097</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01107">1107</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>
@@ -903,7 +906,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Fi
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the strategy, to read the state it kept. </p>
 <dl class="section return"><dt>Returns</dt><dd>The strategy. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01052">1052</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="engine_8hpp_source.html#l01062">1062</a> of file <a class="el" href="engine_8hpp_source.html">engine.hpp</a>.</p>
 
 </div>
 </div>

@@ -67,11 +67,12 @@ var searchData=
   ['executor_64',['executor',['../classalgotradelib_1_1runner_1_1Runner.html#a704c58a878f4197105fa9634b0486007',1,'algotradelib::runner::Runner::executor() const noexcept'],['../classalgotradelib_1_1runner_1_1Runner.html#ab842e080e8595aab8a0571ba6b5fcd21',1,'algotradelib::runner::Runner::executor() noexcept']]],
   ['exit_65',['Exit',['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66e',1,'live_program']]],
   ['expanding_66',['Expanding',['../structalgotradelib_1_1backtest_1_1Expanding.html',1,'algotradelib::backtest']]],
-  ['expired_5fday_5forders_5f_67',['expired_day_orders_',['../structalgotradelib_1_1backtest_1_1ReplayResult.html#a917ac58525054be1fd3d8cd090ad3469',1,'algotradelib::backtest::ReplayResult::expired_day_orders_'],['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#ae01363b0921197661a6ab4d890a4e053',1,'algotradelib::backtest::ReportCaveats::expired_day_orders_']]],
-  ['expires_5fat_5f_68',['expires_at_',['../structalgotradelib_1_1network_1_1AuthBody.html#a19f1a02ae78e918458ba86e37aee2e2e',1,'algotradelib::network::AuthBody::expires_at_'],['../structalgotradelib_1_1network_1_1StoredToken.html#a4092922f0805ad4c5c8eb6695bb8476e',1,'algotradelib::network::StoredToken::expires_at_']]],
-  ['expose_20the_20difference_69',['Normalize the intersection, expose the difference',['../architecture.html#autotoc_md27',1,'']]],
-  ['exposure_20ceiling_20and_20what_20it_20means_20by_20portfolio_70',['The portfolio exposure ceiling, and what it means by &quot;portfolio&quot;',['../running-a-strategy-live.html#autotoc_md110',1,'']]],
-  ['exposure_5fbasis_5f_71',['exposure_basis_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#ab3d2dcc31ead5cfc9c5cee17f38dcbce',1,'algotradelib::strategy::GuardInputs']]],
-  ['extended_5f_72',['extended_',['../structalgotradelib_1_1TradingDay.html#ab27b5bcc79ce754dad50c16534873f0f',1,'algotradelib::TradingDay']]],
-  ['external_20data_73',['Records of external data',['../reading-a-backtest.html#autotoc_md72',1,'']]]
+  ['expect_5fbooks_67',['expect_books',['../classalgotradelib_1_1runner_1_1Runner.html#a5cb4feda17afb1e59214054b1dd97335',1,'algotradelib::runner::Runner']]],
+  ['expired_5fday_5forders_5f_68',['expired_day_orders_',['../structalgotradelib_1_1backtest_1_1ReplayResult.html#a917ac58525054be1fd3d8cd090ad3469',1,'algotradelib::backtest::ReplayResult::expired_day_orders_'],['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#ae01363b0921197661a6ab4d890a4e053',1,'algotradelib::backtest::ReportCaveats::expired_day_orders_']]],
+  ['expires_5fat_5f_69',['expires_at_',['../structalgotradelib_1_1network_1_1AuthBody.html#a19f1a02ae78e918458ba86e37aee2e2e',1,'algotradelib::network::AuthBody::expires_at_'],['../structalgotradelib_1_1network_1_1StoredToken.html#a4092922f0805ad4c5c8eb6695bb8476e',1,'algotradelib::network::StoredToken::expires_at_']]],
+  ['expose_20the_20difference_70',['Normalize the intersection, expose the difference',['../architecture.html#autotoc_md27',1,'']]],
+  ['exposure_20ceiling_20and_20what_20it_20means_20by_20portfolio_71',['The portfolio exposure ceiling, and what it means by &quot;portfolio&quot;',['../running-a-strategy-live.html#autotoc_md110',1,'']]],
+  ['exposure_5fbasis_5f_72',['exposure_basis_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#ab3d2dcc31ead5cfc9c5cee17f38dcbce',1,'algotradelib::strategy::GuardInputs']]],
+  ['extended_5f_73',['extended_',['../structalgotradelib_1_1TradingDay.html#ab27b5bcc79ce754dad50c16534873f0f',1,'algotradelib::TradingDay']]],
+  ['external_20data_74',['Records of external data',['../reading-a-backtest.html#autotoc_md72',1,'']]]
 ];

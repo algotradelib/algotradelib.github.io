@@ -14,9 +14,10 @@ var searchData=
   ['maxdrawdown_11',['MaxDrawdown',['../structalgotradelib_1_1analytics_1_1MaxDrawdown.html',1,'algotradelib::analytics']]],
   ['measureinput_12',['MeasureInput',['../structalgotradelib_1_1backtest_1_1MeasureInput.html',1,'algotradelib::backtest']]],
   ['memoryjournal_13',['MemoryJournal',['../classalgotradelib_1_1runner_1_1MemoryJournal.html',1,'algotradelib::runner']]],
-  ['mockaccount_14',['MockAccount',['../structalgotradelib_1_1mock_1_1MockAccount.html',1,'algotradelib::mock']]],
-  ['mockamendment_15',['MockAmendment',['../structalgotradelib_1_1mock_1_1MockAmendment.html',1,'algotradelib::mock']]],
-  ['mockclient_16',['MockClient',['../classalgotradelib_1_1mock_1_1MockClient.html',1,'algotradelib::mock']]],
-  ['money_17',['Money',['../structalgotradelib_1_1Money.html',1,'algotradelib']]],
-  ['moveonlycallback_18',['MoveOnlyCallback',['../structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html',1,'algotradelib::conformance']]]
+  ['missingtop_14',['MissingTop',['../structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html',1,'algotradelib::live::SessionSource']]],
+  ['mockaccount_15',['MockAccount',['../structalgotradelib_1_1mock_1_1MockAccount.html',1,'algotradelib::mock']]],
+  ['mockamendment_16',['MockAmendment',['../structalgotradelib_1_1mock_1_1MockAmendment.html',1,'algotradelib::mock']]],
+  ['mockclient_17',['MockClient',['../classalgotradelib_1_1mock_1_1MockClient.html',1,'algotradelib::mock']]],
+  ['money_18',['Money',['../structalgotradelib_1_1Money.html',1,'algotradelib']]],
+  ['moveonlycallback_19',['MoveOnlyCallback',['../structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html',1,'algotradelib::conformance']]]
 ];
