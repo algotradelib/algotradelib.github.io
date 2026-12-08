@@ -1,5 +1,8 @@
 var NAVTREEINDEX18 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a5dfcdcb07e19cb48f41962639e487ed3":[2,0,0,31,26],
+"structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a7c46211c905adeaa5ec00ec46d24116b":[1,0,0,33,27],
+"structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a7c46211c905adeaa5ec00ec46d24116b":[2,0,0,31,27],
 "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a94dac13878dfa64dbeb979c5a33e500e":[1,0,0,33,5],
 "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a94dac13878dfa64dbeb979c5a33e500e":[2,0,0,31,5],
 "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a961b54e48be2eb2947e882ff3718347e":[1,0,0,33,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX18 =
 "structalgotradelib_1_1DepthSnapshot.html#a5a4ca92595c0a8b6dd479f327aa73119":[2,0,0,42,10],
 "structalgotradelib_1_1DepthSnapshot.html#aa92cfd2420032b755a7873aa53b56488":[1,0,0,44,12],
 "structalgotradelib_1_1DepthSnapshot.html#aa92cfd2420032b755a7873aa53b56488":[2,0,0,42,12],
-"structalgotradelib_1_1DepthSnapshot.html#ac71be635433c85f29a0f6b1188f6a726":[1,0,0,44,6],
-"structalgotradelib_1_1DepthSnapshot.html#ac71be635433c85f29a0f6b1188f6a726":[2,0,0,42,6],
-"structalgotradelib_1_1DepthSnapshot.html#ace23782ebad58f23c616aea947f86fef":[1,0,0,44,5],
-"structalgotradelib_1_1DepthSnapshot.html#ace23782ebad58f23c616aea947f86fef":[2,0,0,42,5]
+"structalgotradelib_1_1DepthSnapshot.html#ac71be635433c85f29a0f6b1188f6a726":[1,0,0,44,6]
 };

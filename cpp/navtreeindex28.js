@@ -1,5 +1,8 @@
 var NAVTREEINDEX28 =
 {
+"structalgotradelib_1_1strategy_1_1CancelIntent.html#aedb701a1d695b3c2c1a86575d879d9bc":[2,0,0,12,3,1],
+"structalgotradelib_1_1strategy_1_1DataEvent.html":[1,0,0,13,5],
+"structalgotradelib_1_1strategy_1_1DataEvent.html":[2,0,0,12,4],
 "structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c":[1,0,0,13,5,0],
 "structalgotradelib_1_1strategy_1_1DataEvent.html#a26eaef161160e35ba670fcbf1bd8188c":[2,0,0,12,4,0],
 "structalgotradelib_1_1strategy_1_1DataEvent.html#a4d185f8d056116a9db306987e9341c78":[1,0,0,13,5,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX28 =
 "structalgotradelib_1_1strategy_1_1ReconcileInputs.html#a9152242ec6d8a82a20c06cdae04e2af9":[2,0,0,12,22,5],
 "structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ac73d303ff15f2d9c75fbee904c59a366":[1,0,0,13,23,2],
 "structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ac73d303ff15f2d9c75fbee904c59a366":[2,0,0,12,22,2],
-"structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ad4b27a65decc1987f97f480ca4b533b4":[1,0,0,13,23,7],
-"structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ad4b27a65decc1987f97f480ca4b533b4":[2,0,0,12,22,7],
-"structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ada0d25a5a16bc7cfc2027d5370cc12f3":[1,0,0,13,23,0],
-"structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ada0d25a5a16bc7cfc2027d5370cc12f3":[2,0,0,12,22,0]
+"structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ad4b27a65decc1987f97f480ca4b533b4":[1,0,0,13,23,7]
 };

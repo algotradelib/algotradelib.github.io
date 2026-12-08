@@ -419,6 +419,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a06ee848453697ea1af26f4869e30325a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether an error means the broker could not be reached (as opposed to the binding refusing the instruction itself).  <br /></td></tr>
 <tr class="memitem:aeb454bf37a56177c3488b918771de00a" id="r_aeb454bf37a56177c3488b918771de00a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aeb454bf37a56177c3488b918771de00a">broker_rate_limited</a> (const <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &amp;error) noexcept</td></tr>
 <tr class="memdesc:aeb454bf37a56177c3488b918771de00a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether an error is the broker's rate-limit refusal (such as KIS <span class="tt">EGW00201</span>).  <br /></td></tr>
+<tr class="memitem:a3a276baed135e41724b115f86e30d7fb" id="r_a3a276baed135e41724b115f86e30d7fb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3a276baed135e41724b115f86e30d7fb">broker_refused_for_opposing_order</a> (const <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &amp;error) noexcept</td></tr>
+<tr class="memdesc:a3a276baed135e41724b115f86e30d7fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether an error is the broker's refusal of an order for an opposite order on the instrument, open or being cancelled (Toss's <span class="tt">409 opposite-pending-order-exists</span>).  <br /></td></tr>
 <tr class="memitem:a28edcc25b3bbfceacb91edca370ff441" id="r_a28edcc25b3bbfceacb91edca370ff441"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a28edcc25b3bbfceacb91edca370ff441">send_outcome_reached_broker</a> (<a class="el" href="#a79785df27a6d83da887dd61a78218ccc">SendOutcome</a> outcome) noexcept</td></tr>
 <tr class="memdesc:a28edcc25b3bbfceacb91edca370ff441"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether an outcome means a request reached the broker.  <br /></td></tr>
 <tr class="memitem:ac5e0fd11d65ec2afc7bb66b7671284c1" id="r_ac5e0fd11d65ec2afc7bb66b7671284c1"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ac5e0fd11d65ec2afc7bb66b7671284c1">send_outcome_is_local_failure</a> (<a class="el" href="#a79785df27a6d83da887dd61a78218ccc">SendOutcome</a> outcome) noexcept</td></tr>
@@ -627,7 +629,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps&gt; </div>
 <div class="line">dry.context().set_instrument(reference);</div>
 <div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> report = dry.feed(<a class="code hl_function" href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">strategy::make_bar_event</a>(<span class="keywordtype">id</span>, BarInterval::ONE_DAY, <a class="code hl_enumvalue" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">BarStamp::CLOSE</a>, bar));</div>
 <div class="line"><span class="comment">// report.would_place_ holds what would have been sent</span></div>
-<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a0a953e1898c7dd6ec8560a110d4db989"><div class="ttname"><a href="#a0a953e1898c7dd6ec8560a110d4db989">algotradelib::runner::DryRunner</a></div><div class="ttdeci">Runner&lt; Strategy, CapsType, DryTag, RecordingExecutor&lt; DryTag &gt; &gt; DryRunner</div><div class="ttdoc">A runner that sends nothing: handlers fire and instructions are recorded by a RecordingExecutor.</div><div class="ttdef"><b>Definition</b> <a href="runner_8hpp_source.html#l06219">runner.hpp:6219</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a0a953e1898c7dd6ec8560a110d4db989"><div class="ttname"><a href="#a0a953e1898c7dd6ec8560a110d4db989">algotradelib::runner::DryRunner</a></div><div class="ttdeci">Runner&lt; Strategy, CapsType, DryTag, RecordingExecutor&lt; DryTag &gt; &gt; DryRunner</div><div class="ttdoc">A runner that sends nothing: handlers fire and instructions are recorded by a RecordingExecutor.</div><div class="ttdef"><b>Definition</b> <a href="runner_8hpp_source.html#l06221">runner.hpp:6221</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1strategy_html_a260ce20a00a13c5a743bd4c749e54d19"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19">algotradelib::strategy::make_bar_event</a></div><div class="ttdeci">BarEvent make_bar_event(InstrumentId instrument, BarInterval interval, BarStamp stamp, Bar bar)</div><div class="ttdoc">Makes a bar event, computing its period_end_ with bar_period_end.</div><div class="ttdef"><b>Definition</b> <a href="event_8hpp_source.html#l00478">event.hpp:478</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d"><div class="ttname"><a href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bda7286293c9125ac7d7bace94c190bc16d">algotradelib::BarStamp::CLOSE</a></div><div class="ttdeci">@ CLOSE</div><div class="ttdoc">The timestamp is the instant the period ended.</div><div class="ttdef"><b>Definition</b> <a href="market__data_8hpp_source.html#l00128">market_data.hpp:128</a></div></div>
 </div><!-- fragment --><dl class="tparams"><dt>Template Parameters</dt><dd>
@@ -638,7 +640,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l06219">6219</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l06221">6221</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -942,7 +944,7 @@ template&lt;typename Broker&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00379">379</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00393">393</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
 </div>
 </div>
@@ -1271,7 +1273,7 @@ template&lt;typename Broker&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00304">304</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00318">318</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
 </div>
 </div>
@@ -1305,7 +1307,7 @@ template&lt;typename Broker&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00268">268</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00282">282</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
 </div>
 </div>
@@ -1435,6 +1437,45 @@ template&lt;typename Enum&gt; </div>
 <p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00195">195</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00195">broker_rate_limited()</a>.</p>
+
+</div>
+</div>
+<a id="a3a276baed135e41724b115f86e30d7fb" name="a3a276baed135e41724b115f86e30d7fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a276baed135e41724b115f86e30d7fb">&#9670;&#160;</a></span>broker_refused_for_opposing_order()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::runner::broker_refused_for_opposing_order </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tests whether an error is the broker's refusal of an order for an opposite order on the instrument, open or being cancelled (Toss's <span class="tt">409 opposite-pending-order-exists</span>). </p>
+<p>It is <span class="tt">REJECTED</span>. <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">Runner</a></span> does not carry such an exit, admitted outside the permitted phases, to the next permitted phase: the phase opening says nothing about the opposite order.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">error</td><td>The error. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if the request reached the broker and <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerError.html#a47c08efa39c9087e99e561ec188d4ba9" title="Whether the broker refused an order because an opposite order on the instrument is open or being canc...">BrokerError::opposing_order_pending_</a></span> is set. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00209">209</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00209">broker_refused_for_opposing_order()</a>.</p>
 
 </div>
 </div>
@@ -3092,9 +3133,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">UNNAMED</span> and <span class="tt">OPERATOR</span>: an order nobody can account for without help. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00416">416</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00430">430</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00416">obligation_is_unaccounted()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00430">obligation_is_unaccounted()</a>.</p>
 
 </div>
 </div>
@@ -3130,9 +3171,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">OPERATOR</span> only. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00434">434</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00448">448</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00434">obligation_needs_operator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00448">obligation_needs_operator()</a>.</p>
 
 </div>
 </div>
@@ -3168,9 +3209,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00469">469</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00483">483</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00469">obligation_state_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00483">obligation_state_name()</a>.</p>
 
 </div>
 </div>
@@ -3206,9 +3247,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>0 for <span class="tt">NONE</span>, 1 for <span class="tt">NAMED</span>, 2 for <span class="tt">UNNAMED</span>, 3 for <span class="tt">OPERATOR</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00396">396</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00410">410</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l01255">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::obligation_state()</a>, and <a class="el" href="execution_8hpp_source.html#l00396">obligation_weight()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l01255">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::obligation_state()</a>, and <a class="el" href="execution_8hpp_source.html#l00410">obligation_weight()</a>.</p>
 
 </div>
 </div>
@@ -4252,9 +4293,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">UNAVAILABLE</span> only. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00223">223</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00237">237</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00223">send_outcome_is_local_failure()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00237">send_outcome_is_local_failure()</a>.</p>
 
 </div>
 </div>
@@ -4328,9 +4369,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> for <span class="tt">UNAVAILABLE</span> and <span class="tt">REFUSED_LOCALLY</span>; <span class="tt">true</span> otherwise. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00204">204</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00218">218</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00204">send_outcome_reached_broker()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00218">send_outcome_reached_broker()</a>.</p>
 
 </div>
 </div>
@@ -4824,9 +4865,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00339">339</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00353">353</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00339">withheld_plan_reason_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00353">withheld_plan_reason_name()</a>.</p>
 
 </div>
 </div>
@@ -4862,9 +4903,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00288">288</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="execution_8hpp_source.html#l00302">302</a> of file <a class="el" href="execution_8hpp_source.html">execution.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00288">withheld_reason_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00302">withheld_reason_name()</a>.</p>
 
 </div>
 </div>

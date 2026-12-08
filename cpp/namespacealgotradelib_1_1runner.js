@@ -184,6 +184,7 @@ var namespacealgotradelib_1_1runner =
     [ "any_placement", "namespacealgotradelib_1_1runner.html#a1931daae388f0dde909f7cf685a36b16", null ],
     [ "attribute_evidence", "namespacealgotradelib_1_1runner.html#af54c956cb9b43dd48c95f76dbb781001", null ],
     [ "broker_rate_limited", "namespacealgotradelib_1_1runner.html#aeb454bf37a56177c3488b918771de00a", null ],
+    [ "broker_refused_for_opposing_order", "namespacealgotradelib_1_1runner.html#a3a276baed135e41724b115f86e30d7fb", null ],
     [ "broker_unreachable", "namespacealgotradelib_1_1runner.html#a06ee848453697ea1af26f4869e30325a", null ],
     [ "date_of", "namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6", null ],
     [ "dates_listed_order", "namespacealgotradelib_1_1runner.html#a9223085a614d17b1e54a9f29660c2301", null ],

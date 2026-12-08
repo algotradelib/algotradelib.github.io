@@ -1,5 +1,8 @@
 var NAVTREEINDEX29 =
 {
+"structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ad4b27a65decc1987f97f480ca4b533b4":[2,0,0,12,22,7],
+"structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ada0d25a5a16bc7cfc2027d5370cc12f3":[1,0,0,13,23,0],
+"structalgotradelib_1_1strategy_1_1ReconcileInputs.html#ada0d25a5a16bc7cfc2027d5370cc12f3":[2,0,0,12,22,0],
 "structalgotradelib_1_1strategy_1_1Rejection.html":[1,0,0,13,24],
 "structalgotradelib_1_1strategy_1_1Rejection.html":[2,0,0,12,23],
 "structalgotradelib_1_1strategy_1_1Rejection.html#a898db0307f516fc5a8d80b56d6410aca":[1,0,0,13,24,0],
