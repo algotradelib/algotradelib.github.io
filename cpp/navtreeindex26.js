@@ -1,5 +1,15 @@
 var NAVTREEINDEX26 =
 {
+"structalgotradelib_1_1runner_1_1LoopReport.html#a5885fe3771f8922e95adc8cc18714724":[2,0,0,11,20,6],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a5b386bf2e9a6b9a07f94f88bf01c8696":[1,0,0,12,20,30],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a5b386bf2e9a6b9a07f94f88bf01c8696":[2,0,0,11,20,30],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a5bb053ef4a07f205e09bc88bd6fda8d3":[1,0,0,12,20,47],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a5bb053ef4a07f205e09bc88bd6fda8d3":[2,0,0,11,20,47],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a612ddf8ff9269e3f6d7e8e507b259aa8":[1,0,0,12,20,17],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a612ddf8ff9269e3f6d7e8e507b259aa8":[2,0,0,11,20,17],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a6f8ba5f413a7bbeb10a047682efb2698":[1,0,0,12,20,19],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a6f8ba5f413a7bbeb10a047682efb2698":[2,0,0,11,20,19],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a77c0bd459d392740d8a84d311cb88176":[1,0,0,12,20,50],
 "structalgotradelib_1_1runner_1_1LoopReport.html#a77c0bd459d392740d8a84d311cb88176":[2,0,0,11,20,50],
 "structalgotradelib_1_1runner_1_1LoopReport.html#a7b57318c644c6e61990e57a1864e4523":[1,0,0,12,20,48],
 "structalgotradelib_1_1runner_1_1LoopReport.html#a7b57318c644c6e61990e57a1864e4523":[2,0,0,11,20,48],
@@ -239,15 +249,5 @@ var NAVTREEINDEX26 =
 "structalgotradelib_1_1runner_1_1RejectedCancel.html#adc941071cf04e233c26992eb716b3fc7":[2,0,0,11,38,1],
 "structalgotradelib_1_1runner_1_1RunOpening.html":[1,0,0,12,53],
 "structalgotradelib_1_1runner_1_1RunOpening.html":[2,0,0,11,53],
-"structalgotradelib_1_1runner_1_1RunOpening.html#a098099a8febd64d9fd2f5df1215a49db":[1,0,0,12,53,0],
-"structalgotradelib_1_1runner_1_1RunOpening.html#a098099a8febd64d9fd2f5df1215a49db":[2,0,0,11,53,0],
-"structalgotradelib_1_1runner_1_1RunOpening.html#a7f05a8da6726b0e058d36beb49372b6a":[1,0,0,12,53,1],
-"structalgotradelib_1_1runner_1_1RunOpening.html#a7f05a8da6726b0e058d36beb49372b6a":[2,0,0,11,53,1],
-"structalgotradelib_1_1runner_1_1RunOpening.html#abad5b7bb1b9d96251caa87fdbd906cf1":[1,0,0,12,53,2],
-"structalgotradelib_1_1runner_1_1RunOpening.html#abad5b7bb1b9d96251caa87fdbd906cf1":[2,0,0,11,53,2],
-"structalgotradelib_1_1runner_1_1RunPlacement.html":[1,0,0,12,54],
-"structalgotradelib_1_1runner_1_1RunPlacement.html":[2,0,0,11,54],
-"structalgotradelib_1_1runner_1_1RunPlacement.html#a0d73cd67039caae2cfecd1945b8cf63f":[1,0,0,12,54,0],
-"structalgotradelib_1_1runner_1_1RunPlacement.html#a0d73cd67039caae2cfecd1945b8cf63f":[2,0,0,11,54,0],
-"structalgotradelib_1_1runner_1_1RunPlacement.html#a5048c65192290df95d45241c266263a7":[1,0,0,12,54,3]
+"structalgotradelib_1_1runner_1_1RunOpening.html#a098099a8febd64d9fd2f5df1215a49db":[1,0,0,12,53,0]
 };

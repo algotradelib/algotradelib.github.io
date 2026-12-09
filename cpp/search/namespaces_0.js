@@ -11,11 +11,12 @@ var searchData=
   ['algotradelib_3a_3akrx_8',['krx',['../namespacealgotradelib_1_1krx.html',1,'algotradelib']]],
   ['algotradelib_3a_3alive_9',['live',['../namespacealgotradelib_1_1live.html',1,'algotradelib']]],
   ['algotradelib_3a_3amath_10',['math',['../namespacealgotradelib_1_1math.html',1,'algotradelib']]],
-  ['algotradelib_3a_3amock_11',['mock',['../namespacealgotradelib_1_1mock.html',1,'algotradelib']]],
-  ['algotradelib_3a_3anetwork_12',['network',['../namespacealgotradelib_1_1network.html',1,'algotradelib']]],
-  ['algotradelib_3a_3arunner_13',['runner',['../namespacealgotradelib_1_1runner.html',1,'algotradelib']]],
-  ['algotradelib_3a_3astrategy_14',['strategy',['../namespacealgotradelib_1_1strategy.html',1,'algotradelib']]],
-  ['algotradelib_3a_3astrategy_3a_3adispatch_15',['dispatch',['../namespacealgotradelib_1_1strategy_1_1dispatch.html',1,'algotradelib::strategy']]],
-  ['algotradelib_3a_3atossinvest_16',['tossinvest',['../namespacealgotradelib_1_1tossinvest.html',1,'algotradelib']]],
-  ['algotradelib_3a_3aus_17',['us',['../namespacealgotradelib_1_1us.html',1,'algotradelib']]]
+  ['algotradelib_3a_3amath_3a_3asimd_11',['simd',['../namespacealgotradelib_1_1math_1_1simd.html',1,'algotradelib::math']]],
+  ['algotradelib_3a_3amock_12',['mock',['../namespacealgotradelib_1_1mock.html',1,'algotradelib']]],
+  ['algotradelib_3a_3anetwork_13',['network',['../namespacealgotradelib_1_1network.html',1,'algotradelib']]],
+  ['algotradelib_3a_3arunner_14',['runner',['../namespacealgotradelib_1_1runner.html',1,'algotradelib']]],
+  ['algotradelib_3a_3astrategy_15',['strategy',['../namespacealgotradelib_1_1strategy.html',1,'algotradelib']]],
+  ['algotradelib_3a_3astrategy_3a_3adispatch_16',['dispatch',['../namespacealgotradelib_1_1strategy_1_1dispatch.html',1,'algotradelib::strategy']]],
+  ['algotradelib_3a_3atossinvest_17',['tossinvest',['../namespacealgotradelib_1_1tossinvest.html',1,'algotradelib']]],
+  ['algotradelib_3a_3aus_18',['us',['../namespacealgotradelib_1_1us.html',1,'algotradelib']]]
 ];

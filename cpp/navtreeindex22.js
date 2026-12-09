@@ -1,5 +1,15 @@
 var NAVTREEINDEX22 =
 {
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#ab4530985b149ff0cd8a75d9e6399969f":[2,0,0,2,30,2],
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#aba0bf17a4f3d4a82f54c61476d4d49f2":[1,0,0,2,30,4],
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#aba0bf17a4f3d4a82f54c61476d4d49f2":[2,0,0,2,30,4],
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#abc96e62f4c4ec05da2bb0d2d7a95366c":[1,0,0,2,30,6],
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#abc96e62f4c4ec05da2bb0d2d7a95366c":[2,0,0,2,30,6],
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#ade8215df12bb493eb9dba669fe037700":[1,0,0,2,30,7],
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#ade8215df12bb493eb9dba669fe037700":[2,0,0,2,30,7],
+"structalgotradelib_1_1backtest_1_1ReplayResult.html":[1,0,0,2,32],
+"structalgotradelib_1_1backtest_1_1ReplayResult.html":[2,0,0,2,32],
+"structalgotradelib_1_1backtest_1_1ReplayResult.html#a06ef02b7d5552bdef562a10aac21c167":[1,0,0,2,32,34],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#a06ef02b7d5552bdef562a10aac21c167":[2,0,0,2,32,34],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#a33d9b018911470bdac0df7ef8a973ee6":[1,0,0,2,32,35],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#a33d9b018911470bdac0df7ef8a973ee6":[2,0,0,2,32,35],
@@ -239,15 +249,5 @@ var NAVTREEINDEX22 =
 "structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html":[2,0,0,2,16],
 "structalgotradelib_1_1backtest_1_1is__price__join.html":[1,0,0,2,17],
 "structalgotradelib_1_1backtest_1_1is__price__join.html":[2,0,0,2,17],
-"structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html":[1,0,0,2,18],
-"structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html":[2,0,0,2,18],
-"structalgotradelib_1_1backtest_1_1is__window__scheme.html":[1,0,0,2,19],
-"structalgotradelib_1_1backtest_1_1is__window__scheme.html":[2,0,0,2,19],
-"structalgotradelib_1_1backtest_1_1is__window__scheme_3_01Scheme_00_01std_1_1enable__if__t_3_01st78dd9823fcdae9fb5106fec7a4ed3015.html":[1,0,0,2,20],
-"structalgotradelib_1_1backtest_1_1is__window__scheme_3_01Scheme_00_01std_1_1enable__if__t_3_01st78dd9823fcdae9fb5106fec7a4ed3015.html":[2,0,0,2,20],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html":[1,0,0,3,1],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html":[2,0,0,3,1],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a267a9612081bf9fddc0fa8a56e77b2a3":[1,0,0,3,1,2],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a267a9612081bf9fddc0fa8a56e77b2a3":[2,0,0,3,1,2],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a568b1568383f066a56c6cfcfb0fdee51":[1,0,0,3,1,1]
+"structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html":[1,0,0,2,18]
 };

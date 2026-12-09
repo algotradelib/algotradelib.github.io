@@ -81,7 +81,8 @@ var searchData=
   ['cool_5fdown_78',['cool_down',['../classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a683652f09cfa7122e15228fab4fdd9ce',1,'algotradelib::network::BasicRateLimitBucket']]],
   ['costs_79',['costs',['../classalgotradelib_1_1backtest_1_1BookFillModel.html#a7954e8143dda56c9e0cb4e897f56aa5b',1,'algotradelib::backtest::BookFillModel']]],
   ['count_80',['count',['../classalgotradelib_1_1FlowBuckets.html#a0b66619688c52ca6e72c18e2563442c1',1,'algotradelib::FlowBuckets']]],
-  ['covered_81',['covered',['../structalgotradelib_1_1TradingCalendar.html#afde8fa6b25876de7bbc549c5e77d9269',1,'algotradelib::TradingCalendar']]],
-  ['currency_82',['Currency',['../classalgotradelib_1_1Currency.html#a7307177d8174102cfeaf15f23e7b17db',1,'algotradelib::Currency::Currency()'],['../classalgotradelib_1_1Currency.html#afa7a9daaf60b9cd522324cd028024c0e',1,'algotradelib::Currency::Currency(std::string_view code)']]],
-  ['currency_83',['currency',['../classalgotradelib_1_1runner_1_1RunLedger.html#a9a3876c69184d3c84c126cb8c3fa9735',1,'algotradelib::runner::RunLedger']]]
+  ['count_5fobserved_81',['count_observed',['../namespacealgotradelib_1_1math_1_1simd.html#a9a6b4a2c87c587ba571b2062b5574cc6',1,'algotradelib::math::simd']]],
+  ['covered_82',['covered',['../structalgotradelib_1_1TradingCalendar.html#afde8fa6b25876de7bbc549c5e77d9269',1,'algotradelib::TradingCalendar']]],
+  ['currency_83',['Currency',['../classalgotradelib_1_1Currency.html#a7307177d8174102cfeaf15f23e7b17db',1,'algotradelib::Currency::Currency()'],['../classalgotradelib_1_1Currency.html#afa7a9daaf60b9cd522324cd028024c0e',1,'algotradelib::Currency::Currency(std::string_view code)']]],
+  ['currency_84',['currency',['../classalgotradelib_1_1runner_1_1RunLedger.html#a9a3876c69184d3c84c126cb8c3fa9735',1,'algotradelib::runner::RunLedger']]]
 ];
