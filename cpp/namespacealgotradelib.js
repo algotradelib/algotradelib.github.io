@@ -103,7 +103,10 @@ var namespacealgotradelib =
       [ "FIVE_MINUTES", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a0cf459333080acbf409155b1440745be", null ],
       [ "FIFTEEN_MINUTES", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a9a30940ccbf9e813c96bcbd9547ae63e", null ],
       [ "THIRTY_MINUTES", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a87435f46fb04b44a62551b360e799f71", null ],
-      [ "ONE_HOUR", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4aad5c4a6fa6075f48c570ef94622af14d", null ]
+      [ "ONE_HOUR", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4aad5c4a6fa6075f48c570ef94622af14d", null ],
+      [ "THREE_MINUTES", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a81d82613450d7153b4b322c08c098f75", null ],
+      [ "TEN_MINUTES", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a0d010e897411da60498ce46ed77f661d", null ],
+      [ "FOUR_HOURS", "namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a40085d085237a0d26f697c4dd0da0433", null ]
     ] ],
     [ "BarStamp", "namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd", [
       [ "OPEN", "namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bdaa38bd5138bf35514df41a1795ebbf5c3", null ],
@@ -182,7 +185,8 @@ var namespacealgotradelib =
     [ "TimeInForce", "namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877", [
       [ "DAY", "namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877a5b1d59b5451c06afb65ab1bc2713cfb4", null ],
       [ "IMMEDIATE_OR_CANCEL", "namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877a623f31e0edb052f302774f306f5ddb1b", null ],
-      [ "FILL_OR_KILL", "namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877a5391ae427dc0ea14dda406b7ef10b3b4", null ]
+      [ "FILL_OR_KILL", "namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877a5391ae427dc0ea14dda406b7ef10b3b4", null ],
+      [ "GOOD_TILL_CANCELLED", "namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877a69c5466f8923cce8554a212d33226649", null ]
     ] ],
     [ "TradeSide", "namespacealgotradelib.html#a293a281826054d452cf1f17f93fba15e", [
       [ "UNKNOWN", "namespacealgotradelib.html#a293a281826054d452cf1f17f93fba15ea696b031073e74bf2cb98e5ef201d4aa3", null ],
@@ -242,12 +246,12 @@ var namespacealgotradelib =
     [ "venue_key_kind_name", "namespacealgotradelib.html#acb1bdb317e47ebf5db6d010bff0818b4", null ],
     [ "venue_name", "namespacealgotradelib.html#aa49b19dede2f29ad86b989492cebb3fa", null ],
     [ "with_broker", "namespacealgotradelib.html#a8e8c9ccc4884fb3c5dd9472c972ac7ec", null ],
-    [ "all_bar_intervals", "namespacealgotradelib.html#a85e9374870c97bff686ceb49c57f98a7", null ],
+    [ "all_bar_intervals", "namespacealgotradelib.html#a9afbe02816cb28583fb2ff7f2879a05b", null ],
     [ "all_countries", "namespacealgotradelib.html#afc1c52a4ff48a22103c77ab744d53dd0", null ],
     [ "all_order_sessions", "namespacealgotradelib.html#ac2fb45599649c51c7117ddcefa3f60c7", null ],
     [ "all_order_sides", "namespacealgotradelib.html#abb26206f7f47d73b0f4476af6af4537b", null ],
     [ "all_order_types", "namespacealgotradelib.html#a5c2ce28eb39f75faf5244d4116906130", null ],
-    [ "all_times_in_force", "namespacealgotradelib.html#ac93e69b5506de70260d7db470aec4210", null ],
+    [ "all_times_in_force", "namespacealgotradelib.html#afafaa7889ff1f6a57522c986a3482629", null ],
     [ "all_venues", "namespacealgotradelib.html#a2bf2e6f5bea43948325db73914e16bb9", null ],
     [ "flow_gap_count", "namespacealgotradelib.html#a5b06ed119443ff7c413110743319e222", null ],
     [ "is_depth_stream", "namespacealgotradelib.html#ad23ae884f360a751298b8460bebb64ca", null ],

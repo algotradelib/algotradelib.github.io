@@ -1,5 +1,17 @@
 var NAVTREEINDEX23 =
 {
+"structalgotradelib_1_1backtest_1_1SlippageModel.html#a420c32611f08e2fbd0fc113d54bbde13":[2,0,0,2,38,1],
+"structalgotradelib_1_1backtest_1_1SlippageModel.html#a4d74345639a0253f304425c09db629f2":[1,0,0,2,38,5],
+"structalgotradelib_1_1backtest_1_1SlippageModel.html#a4d74345639a0253f304425c09db629f2":[2,0,0,2,38,5],
+"structalgotradelib_1_1backtest_1_1SlippageModel.html#ad4ed4a4618e424b1361e151d2b4ea79d":[1,0,0,2,38,0],
+"structalgotradelib_1_1backtest_1_1SlippageModel.html#ad4ed4a4618e424b1361e151d2b4ea79d":[2,0,0,2,38,0],
+"structalgotradelib_1_1backtest_1_1is__book__fill__model.html":[1,0,0,2,15],
+"structalgotradelib_1_1backtest_1_1is__book__fill__model.html":[2,0,0,2,15],
+"structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html":[1,0,0,2,16],
+"structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html":[2,0,0,2,16],
+"structalgotradelib_1_1backtest_1_1is__price__join.html":[1,0,0,2,17],
+"structalgotradelib_1_1backtest_1_1is__price__join.html":[2,0,0,2,17],
+"structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html":[1,0,0,2,18],
 "structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html":[2,0,0,2,18],
 "structalgotradelib_1_1backtest_1_1is__window__scheme.html":[1,0,0,2,19],
 "structalgotradelib_1_1backtest_1_1is__window__scheme.html":[2,0,0,2,19],
@@ -237,17 +249,5 @@ var NAVTREEINDEX23 =
 "structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#aa44e2757c6d5c6d2d6ad5033a0b99aaf":[2,0,0,6,8,3],
 "structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#acc90df06695bff40ccea824cb77cc3cd":[1,0,0,6,8,6],
 "structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#acc90df06695bff40ccea824cb77cc3cd":[2,0,0,6,8,6],
-"structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#ae1e0f622b7b35ec0953ffdb1bea9107f":[1,0,0,6,8,0],
-"structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#ae1e0f622b7b35ec0953ffdb1bea9107f":[2,0,0,6,8,0],
-"structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#af615499bbb708d720a8a6a30bebb026c":[1,0,0,6,8,4],
-"structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#af615499bbb708d720a8a6a30bebb026c":[2,0,0,6,8,4],
-"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html":[1,0,0,6,10],
-"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html":[2,0,0,6,10],
-"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a721cb44a286be6292b8b9fe49c5924dc":[1,0,0,6,10,0],
-"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a721cb44a286be6292b8b9fe49c5924dc":[2,0,0,6,10,0],
-"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a8c81a7915d2272f34b17fb19f8012f07":[1,0,0,6,10,1],
-"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a8c81a7915d2272f34b17fb19f8012f07":[2,0,0,6,10,1],
-"structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html":[1,0,0,6,11],
-"structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html":[2,0,0,6,11],
-"structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html#a059b2b53fa7abab7516a4c25854ade24":[1,0,0,6,11,2]
+"structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#ae1e0f622b7b35ec0953ffdb1bea9107f":[1,0,0,6,8,0]
 };

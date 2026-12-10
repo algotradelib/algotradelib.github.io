@@ -1,5 +1,17 @@
 var NAVTREEINDEX24 =
 {
+"structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#ae1e0f622b7b35ec0953ffdb1bea9107f":[2,0,0,6,8,0],
+"structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#af615499bbb708d720a8a6a30bebb026c":[1,0,0,6,8,4],
+"structalgotradelib_1_1kiwoom_1_1KiwoomDeposit.html#af615499bbb708d720a8a6a30bebb026c":[2,0,0,6,8,4],
+"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html":[1,0,0,6,10],
+"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html":[2,0,0,6,10],
+"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a721cb44a286be6292b8b9fe49c5924dc":[1,0,0,6,10,0],
+"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a721cb44a286be6292b8b9fe49c5924dc":[2,0,0,6,10,0],
+"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a8c81a7915d2272f34b17fb19f8012f07":[1,0,0,6,10,1],
+"structalgotradelib_1_1kiwoom_1_1KiwoomHistoryQuery.html#a8c81a7915d2272f34b17fb19f8012f07":[2,0,0,6,10,1],
+"structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html":[1,0,0,6,11],
+"structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html":[2,0,0,6,11],
+"structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html#a059b2b53fa7abab7516a4c25854ade24":[1,0,0,6,11,2],
 "structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html#a059b2b53fa7abab7516a4c25854ade24":[2,0,0,6,11,2],
 "structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html#a19e13715ed1dfecc3ccb002e514cc78e":[1,0,0,6,11,1],
 "structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html#a19e13715ed1dfecc3ccb002e514cc78e":[2,0,0,6,11,1],
@@ -237,17 +249,5 @@ var NAVTREEINDEX24 =
 "structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ab408a789a2adce22cc67a2e50db0428f":[2,0,0,10,19,9],
 "structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ac29f224af385dcbabf12181aa7460b9e":[1,0,0,11,19,8],
 "structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ac29f224af385dcbabf12181aa7460b9e":[2,0,0,10,19,8],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ad506d5ddfcf19bff7f9b4fcf7a926396":[1,0,0,11,19,5],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ad506d5ddfcf19bff7f9b4fcf7a926396":[2,0,0,10,19,5],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ae64f03a2c9aa384e0821083a1a1f16d9":[1,0,0,11,19,1],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ae64f03a2c9aa384e0821083a1a1f16d9":[2,0,0,10,19,1],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ae924ad2fc10b4058405484d7b690ed30":[1,0,0,11,19,0],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ae924ad2fc10b4058405484d7b690ed30":[2,0,0,10,19,0],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#af2e02b8adbbe8c7cd9befb9e866f81ad":[1,0,0,11,19,10],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#af2e02b8adbbe8c7cd9befb9e866f81ad":[2,0,0,10,19,10],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#afbe2916d626bafc2f45c234b6ee8f03e":[1,0,0,11,19,7],
-"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#afbe2916d626bafc2f45c234b6ee8f03e":[2,0,0,10,19,7],
-"structalgotradelib_1_1runner_1_1BarEvent.html":[1,0,0,12,0],
-"structalgotradelib_1_1runner_1_1BarEvent.html":[2,0,0,11,0],
-"structalgotradelib_1_1runner_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf":[1,0,0,12,0,6]
+"structalgotradelib_1_1network_1_1WebSocketSessionOptions.html#ad506d5ddfcf19bff7f9b4fcf7a926396":[1,0,0,11,19,5]
 };

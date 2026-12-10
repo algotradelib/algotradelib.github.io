@@ -18,6 +18,7 @@ var structalgotradelib_1_1BrokerCaps =
     [ "has_history_cursor", "structalgotradelib_1_1BrokerCaps.html#a2d93decf119e177923a3c2c4f27eac90", null ],
     [ "has_history_limit", "structalgotradelib_1_1BrokerCaps.html#a011872c08750eec5bd350b93a8a56708", null ],
     [ "has_history_symbol_filter", "structalgotradelib_1_1BrokerCaps.html#a4440f51c7bb4cd44e098f65e93570cec", null ],
+    [ "has_notional_order", "structalgotradelib_1_1BrokerCaps.html#a57c08152d0125959851a4d3335d367a1", null ],
     [ "has_order_by_id", "structalgotradelib_1_1BrokerCaps.html#a9d019b50d8c028c8a06296f18ee62f44", null ],
     [ "has_partial_cancel", "structalgotradelib_1_1BrokerCaps.html#a7cf07ee97d0e6199f49536de36c9e99d", null ],
     [ "has_price_limits", "structalgotradelib_1_1BrokerCaps.html#a3dffea1725b4e88ce63f7afad2c425fd", null ],

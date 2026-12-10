@@ -166,7 +166,7 @@ Public Attributes</h2></td></tr>
 <div class="textblock"><p>The price grid (tick sizes) an instrument's order prices must sit on. </p>
 <p>A broker states at most the tick at one price, not the ladder, so the library maintains the tables, beside the adapters that attach them (<span class="tt"><a class="el" href="#a060035c08ed5e5b6a36e85484587da44" title="Where the table came from and its revision, or why there is none.">source_</a></span> names the table and its revision). Replace a rule if the exchange revises its grid. A rule of kind <span class="tt">UNKNOWN</span> refuses to check or round a price. A custom table needs positive ticks and bands sorted by <span class="tt">from_</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00150">150</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00151">151</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="a82faddcfa34f6b56193a5b8e7756cf62" name="a82faddcfa34f6b56193a5b8e7756cf62"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a82faddcfa34f6b56193a5b8e7756cf62">&#9670;&#160;</a></span>Kind</h2>
@@ -198,7 +198,7 @@ Public Attributes</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00152">152</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00153">153</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
 </div>
 </div>
@@ -229,9 +229,9 @@ Public Attributes</h2></td></tr>
 <p>Tests whether the rule says anything about the grid: a stated one, or none at all. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> for <span class="tt">UNKNOWN</span>. A <span class="tt">STATED</span> and an <span class="tt">UNCONSTRAINED</span> rule are both read from <span class="tt"><a class="el" href="#a4aa52490cbe08dd9ff701a48d381a86d" title="The bands, ascending by from_; empty unless kind_ is STATED.">bands_</a></span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00174">174</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00175">175</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="instrument_8hpp_source.html#l00209">on_tick()</a>, and <a class="el" href="instrument_8hpp_source.html#l00235">round_to_tick()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="instrument_8hpp_source.html#l00210">on_tick()</a>, and <a class="el" href="instrument_8hpp_source.html#l00236">round_to_tick()</a>.</p>
 
 </div>
 </div>
@@ -267,7 +267,7 @@ Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">std::nullopt</span> if the grid is unknown (kind <span class="tt">UNKNOWN</span>) or the remainder does not fit a <span class="tt"><a class="el" href="classalgotradelib_1_1Decimal64.html" title="An exact signed decimal: an int64 coefficient times 10^-scale.">Decimal64</a></span>; <span class="tt">true</span> if <span class="tt">price</span> is on its band's tick, or there is no band at <span class="tt">price</span> (an unconstrained rule); otherwise <span class="tt">false</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00209">209</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00210">210</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="intent_8hpp_source.html#l00039">algotradelib::strategy::Price::checked()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>.</p>
 
@@ -311,7 +311,7 @@ Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The rounded price (unchanged if already on the grid or there is no band at <span class="tt">price</span>), or <span class="tt">std::nullopt</span> if the grid is unknown or the arithmetic does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00235">235</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00236">236</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="conversion_8hpp_source.html#l00099">algotradelib::analytics::round_scalar_to_tick()</a>, and <a class="el" href="intent_8hpp_source.html#l00057">algotradelib::strategy::Price::rounded()</a>.</p>
 
@@ -349,9 +349,9 @@ Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The tick of the band containing <span class="tt">price</span>, or <span class="tt">std::nullopt</span> if there are no bands or <span class="tt">price</span> is below the first. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00191">191</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00192">192</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="instrument_8hpp_source.html#l00209">on_tick()</a>, and <a class="el" href="instrument_8hpp_source.html#l00235">round_to_tick()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="instrument_8hpp_source.html#l00210">on_tick()</a>, and <a class="el" href="instrument_8hpp_source.html#l00236">round_to_tick()</a>.</p>
 
 </div>
 </div>
@@ -381,7 +381,7 @@ Public Attributes</h2></td></tr>
 <p>Returns a rule with no grid, for a market quoted in free decimals. </p>
 <dl class="section return"><dt>Returns</dt><dd>The rule, of kind <span class="tt">UNCONSTRAINED</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00264">264</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00265">265</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
 </div>
 </div>
@@ -417,7 +417,7 @@ Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The rule, of kind <span class="tt">UNKNOWN</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00276">276</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00277">277</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00056">algotradelib::krx::price_rule_for()</a>.</p>
 
@@ -438,9 +438,9 @@ Public Attributes</h2></td></tr>
 
 <p>The bands, ascending by <span class="tt">from_</span>; empty unless <span class="tt"><a class="el" href="#ae841fb8998208e077d220b78a5679161" title="The kind of rule; UNKNOWN by default, so an unset rule refuses to round.">kind_</a></span> is <span class="tt">STATED</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00166">166</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00167">167</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00016">algotradelib::krx::equity_price_rule()</a>, <a class="el" href="us_8hpp_source.html#l00018">algotradelib::us::equity_price_rule()</a>, <a class="el" href="krx_8hpp_source.html#l00036">algotradelib::krx::fund_price_rule()</a>, and <a class="el" href="instrument_8hpp_source.html#l00191">tick_at()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00016">algotradelib::krx::equity_price_rule()</a>, <a class="el" href="us_8hpp_source.html#l00018">algotradelib::us::equity_price_rule()</a>, <a class="el" href="krx_8hpp_source.html#l00036">algotradelib::krx::fund_price_rule()</a>, and <a class="el" href="instrument_8hpp_source.html#l00192">tick_at()</a>.</p>
 
 </div>
 </div>
@@ -458,9 +458,9 @@ Public Attributes</h2></td></tr>
 
 <p>The kind of rule; <span class="tt">UNKNOWN</span> by default, so an unset rule refuses to round. </p>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00164">164</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00165">165</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00016">algotradelib::krx::equity_price_rule()</a>, <a class="el" href="us_8hpp_source.html#l00018">algotradelib::us::equity_price_rule()</a>, <a class="el" href="krx_8hpp_source.html#l00036">algotradelib::krx::fund_price_rule()</a>, <a class="el" href="instrument_8hpp_source.html#l00174">grid_known()</a>, <a class="el" href="instrument_8hpp_source.html#l00264">unconstrained()</a>, and <a class="el" href="instrument_8hpp_source.html#l00276">unknown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00016">algotradelib::krx::equity_price_rule()</a>, <a class="el" href="us_8hpp_source.html#l00018">algotradelib::us::equity_price_rule()</a>, <a class="el" href="krx_8hpp_source.html#l00036">algotradelib::krx::fund_price_rule()</a>, <a class="el" href="instrument_8hpp_source.html#l00175">grid_known()</a>, <a class="el" href="instrument_8hpp_source.html#l00265">unconstrained()</a>, and <a class="el" href="instrument_8hpp_source.html#l00277">unknown()</a>.</p>
 
 </div>
 </div>
@@ -478,9 +478,9 @@ Public Attributes</h2></td></tr>
 
 <p>Where the table came from and its revision, or why there is none. </p>
 
-<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00168">168</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00169">169</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00016">algotradelib::krx::equity_price_rule()</a>, <a class="el" href="us_8hpp_source.html#l00018">algotradelib::us::equity_price_rule()</a>, <a class="el" href="krx_8hpp_source.html#l00036">algotradelib::krx::fund_price_rule()</a>, <a class="el" href="instrument_8hpp_source.html#l00264">unconstrained()</a>, and <a class="el" href="instrument_8hpp_source.html#l00276">unknown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00016">algotradelib::krx::equity_price_rule()</a>, <a class="el" href="us_8hpp_source.html#l00018">algotradelib::us::equity_price_rule()</a>, <a class="el" href="krx_8hpp_source.html#l00036">algotradelib::krx::fund_price_rule()</a>, <a class="el" href="instrument_8hpp_source.html#l00265">unconstrained()</a>, and <a class="el" href="instrument_8hpp_source.html#l00277">unknown()</a>.</p>
 
 </div>
 </div>

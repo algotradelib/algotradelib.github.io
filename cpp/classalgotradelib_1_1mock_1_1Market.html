@@ -413,7 +413,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement; <span class="tt">INVALID_ARGUMENT</span> <span class="tt">nothing_to_cancel</span> (with <span class="tt">reached_broker_</span> set) for an id that is unknown or already finished; for a kept market whose file could not record the cancellation, as <span class="tt"><a class="el" href="#a31c16ed8007ad2f4171e7d79939eb285" title="Places an order.">place</a></span> answers. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="market_8hpp_source.html#l00553">553</a> of file <a class="el" href="market_8hpp_source.html">market.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="market_8hpp_source.html#l00562">562</a> of file <a class="el" href="market_8hpp_source.html">market.hpp</a>.</p>
 
 </div>
 </div>
@@ -609,7 +609,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The page, each order with its status (<span class="tt">PENDING</span>, <span class="tt">FILLED</span> or <span class="tt">CANCELED</span>) and execution. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="market_8hpp_source.html#l00602">602</a> of file <a class="el" href="market_8hpp_source.html">market.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="market_8hpp_source.html#l00611">611</a> of file <a class="el" href="market_8hpp_source.html">market.hpp</a>.</p>
 
 </div>
 </div>
@@ -637,7 +637,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Places an order. </p>
-<p>Checked in this order, each refusal <span class="tt">INVALID_ARGUMENT</span> with <span class="tt">reached_broker_</span> set: <span class="tt">market_halted</span>; <span class="tt">unknown_instrument</span>; <span class="tt">unsupported_order_type</span> (market and limit only); <span class="tt">unsupported_time_in_force</span> (<span class="tt">DAY</span>, immediate-or-cancel, fill-or-kill); <span class="tt">invalid_quantity</span> (not a positive whole number); <span class="tt">invalid_price</span> (a limit without a positive price, or a market order with one); <span class="tt">no_price</span> (a market buy before any bar of its instrument ended); <span class="tt">insufficient_cash</span> (a buy reserving more than the buying power, or in a currency without cash); <span class="tt">insufficient_holdings</span> (a sell of more than is held less open sells).</p>
+<p>Checked in this order, each refusal <span class="tt">INVALID_ARGUMENT</span> with <span class="tt">reached_broker_</span> set: <span class="tt">market_halted</span>; <span class="tt">unknown_instrument</span>; <span class="tt">unsupported_notional</span>; <span class="tt">unsupported_order_type</span> (market and limit only); <span class="tt">unsupported_time_in_force</span> (<span class="tt">DAY</span>, immediate-or-cancel, fill-or-kill); <span class="tt">invalid_quantity</span> (not a positive whole number); <span class="tt">invalid_price</span> (a limit without a positive price, or a market order with one); <span class="tt">no_price</span> (a market buy before any bar of its instrument ended); <span class="tt">insufficient_cash</span> (a buy reserving more than the buying power, or in a currency without cash); <span class="tt">insufficient_holdings</span> (a sell of more than is held less open sells).</p>
 <p>A kept market whose file could not record the order answers <span class="tt">TRANSPORT</span>: <span class="tt">state_not_written</span> without <span class="tt">reached_broker_</span>, or <span class="tt">state_unconfirmed</span> with it (reopening the file may accept the order).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -715,7 +715,7 @@ Friends</h2></td></tr>
 <p>Answers a working-order request. </p>
 <dl class="section return"><dt>Returns</dt><dd>The open orders, oldest first, each with its whole quantity amendable. A finished order leaves the list; read its outcome from <span class="tt"><a class="el" href="#ae5c590a496ad49b27dc327c260bb7b51" title="Answers an order-history request: every order, oldest first, in one page.">order_history</a></span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="market_8hpp_source.html#l00580">580</a> of file <a class="el" href="market_8hpp_source.html">market.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="market_8hpp_source.html#l00589">589</a> of file <a class="el" href="market_8hpp_source.html">market.hpp</a>.</p>
 
 </div>
 </div>
@@ -740,7 +740,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="market_8hpp_source.html#l00616">616</a> of file <a class="el" href="market_8hpp_source.html">market.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="market_8hpp_source.html#l00625">625</a> of file <a class="el" href="market_8hpp_source.html">market.hpp</a>.</p>
 
 </div>
 </div>

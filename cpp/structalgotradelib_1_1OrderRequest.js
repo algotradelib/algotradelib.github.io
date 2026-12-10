@@ -3,6 +3,7 @@ var structalgotradelib_1_1OrderRequest =
     [ "client_order_id_", "structalgotradelib_1_1OrderRequest.html#a12d658528ceca58fcf0862d8206d8f2b", null ],
     [ "confirm_high_value_", "structalgotradelib_1_1OrderRequest.html#aed0f926c0b74aba2f47da7642efd2a8b", null ],
     [ "instrument_", "structalgotradelib_1_1OrderRequest.html#a7f5aa26a941c6cea513d51c7764faec7", null ],
+    [ "notional_", "structalgotradelib_1_1OrderRequest.html#a339cdf8ccf1ea06fdb3a4bd7e80ad3a3", null ],
     [ "price_", "structalgotradelib_1_1OrderRequest.html#a90e1bcd92ce03f7a16a7debbc5ffb9d0", null ],
     [ "quantity_", "structalgotradelib_1_1OrderRequest.html#a456672d925ca5370bfaf32a8b34d9aa2", null ],
     [ "session_", "structalgotradelib_1_1OrderRequest.html#aa2475c16a379ee6a70d0e07c4f577612", null ],

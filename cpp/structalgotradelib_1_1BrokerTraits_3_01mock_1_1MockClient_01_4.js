@@ -46,6 +46,7 @@ var structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4 =
     [ "has_history_cursor", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a7e89b1803d9254a8d1b1330ee240c757", null ],
     [ "has_history_limit", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a92e797a920ad46686323c23166f41e97", null ],
     [ "has_history_symbol_filter", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a78cec20e88880f08b4c02b12432b56ea", null ],
+    [ "has_notional_order", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#ac8ff6cf99907f835604da7eebbcbb33e", null ],
     [ "has_order_by_id", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#ad8956e8eab136d98850f2db94d448904", null ],
     [ "has_partial_cancel", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a1bd477204fb993c5e2cb485882d26539", null ],
     [ "has_price_limits", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a268f21cf3de9d54969f91d4c3a2a6540", null ],

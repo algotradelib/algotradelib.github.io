@@ -17,6 +17,7 @@ var structalgotradelib_1_1strategy_1_1NoCaps =
     [ "has_history_cursor", "structalgotradelib_1_1strategy_1_1NoCaps.html#abb4944043edf850056a59e23392c1b0d", null ],
     [ "has_history_limit", "structalgotradelib_1_1strategy_1_1NoCaps.html#a711f469f0fa69906fd077895427f2888", null ],
     [ "has_history_symbol_filter", "structalgotradelib_1_1strategy_1_1NoCaps.html#af212d029173e3b9547b5612e230a6e06", null ],
+    [ "has_notional_order", "structalgotradelib_1_1strategy_1_1NoCaps.html#a183e2b8c54ba7992957b0beb2471c857", null ],
     [ "has_order_by_id", "structalgotradelib_1_1strategy_1_1NoCaps.html#a21d74d492db9bf8c3e18bbbc72af7d09", null ],
     [ "has_partial_cancel", "structalgotradelib_1_1strategy_1_1NoCaps.html#adb275f007e44271ee15aab3b96a3e550", null ],
     [ "has_price_limits", "structalgotradelib_1_1strategy_1_1NoCaps.html#ac6fa5ae39db58be923f02ec1cb97b620", null ],

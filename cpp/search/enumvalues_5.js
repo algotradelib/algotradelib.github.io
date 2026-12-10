@@ -6,5 +6,6 @@ var searchData=
   ['fill_5for_5fkill_3',['FILL_OR_KILL',['../namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877a5391ae427dc0ea14dda406b7ef10b3b4',1,'algotradelib']]],
   ['five_5fminutes_4',['FIVE_MINUTES',['../namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a0cf459333080acbf409155b1440745be',1,'algotradelib']]],
   ['flatten_5',['FLATTEN',['../namespacealgotradelib_1_1runner.html#a9e46bc656c462267adcfa957a041d677a67fe3c3b350234a9755db0deddd116cf',1,'algotradelib::runner']]],
-  ['forward_5ffill_6',['FORWARD_FILL',['../namespacealgotradelib_1_1analytics.html#af6f97fb805bc5968f1157db44a8d2020a7938d3eb8c9ef87a0dd8661d42543688',1,'algotradelib::analytics']]]
+  ['forward_5ffill_6',['FORWARD_FILL',['../namespacealgotradelib_1_1analytics.html#af6f97fb805bc5968f1157db44a8d2020a7938d3eb8c9ef87a0dd8661d42543688',1,'algotradelib::analytics']]],
+  ['four_5fhours_7',['FOUR_HOURS',['../namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4a40085d085237a0d26f697c4dd0da0433',1,'algotradelib']]]
 ];

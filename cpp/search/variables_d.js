@@ -8,5 +8,6 @@ var searchData=
   ['not_5fcanceled_5f_5',['not_canceled_',['../structalgotradelib_1_1runner_1_1WithheldPlan.html#a39c120be4e6db01b011a6c3c18f0fa5b',1,'algotradelib::runner::WithheldPlan']]],
   ['not_5fplaced_5f_6',['not_placed_',['../structalgotradelib_1_1runner_1_1WithheldPlan.html#a90d468bda985cedd5151e6c59825dd5e',1,'algotradelib::runner::WithheldPlan']]],
   ['notes_5f_7',['notes_',['../structalgotradelib_1_1runner_1_1LoopReport.html#af39bdd81034d234614b80deabf327474',1,'algotradelib::runner::LoopReport']]],
-  ['now_5f_8',['now_',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html#abcf11704e24b35f27415d1a9856cc8ea',1,'algotradelib::strategy::ProbeContextT::now_'],['../structalgotradelib_1_1strategy_1_1GuardInputs.html#a169c0a83f2df777004883b8d7346d778',1,'algotradelib::strategy::GuardInputs::now_']]]
+  ['notional_5f_8',['notional_',['../structalgotradelib_1_1OrderRequest.html#a339cdf8ccf1ea06fdb3a4bd7e80ad3a3',1,'algotradelib::OrderRequest']]],
+  ['now_5f_9',['now_',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html#abcf11704e24b35f27415d1a9856cc8ea',1,'algotradelib::strategy::ProbeContextT::now_'],['../structalgotradelib_1_1strategy_1_1GuardInputs.html#a169c0a83f2df777004883b8d7346d778',1,'algotradelib::strategy::GuardInputs::now_']]]
 ];

@@ -53,6 +53,7 @@ var structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4 =
     [ "has_history_cursor", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a6c0ebb3fba11d13c1b100252d579c4bf", null ],
     [ "has_history_limit", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a522a5115997d9f411f774e3184cb982e", null ],
     [ "has_history_symbol_filter", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a807d58bbd0122a190d52383ea391e2f7", null ],
+    [ "has_notional_order", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#aeaa3aa12e7211e1b4cd0ff0e2680b8eb", null ],
     [ "has_order_by_id", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a3f4df5592cd32519169d616b694ac0db", null ],
     [ "has_partial_cancel", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#abea7e90469d17416d2243ce43de25978", null ],
     [ "has_price_limits", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a03d34004b2bc45d6a6d1e90bd4f6333d", null ],

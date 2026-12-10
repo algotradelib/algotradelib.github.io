@@ -1,5 +1,17 @@
 var NAVTREEINDEX26 =
 {
+"structalgotradelib_1_1runner_1_1LoopReport.html#a370b82b43d5359a522b8d0df50b0b38b":[2,0,0,11,20,31],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a37c1cc194bc4bec09024e0f143169f27":[1,0,0,12,20,28],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a37c1cc194bc4bec09024e0f143169f27":[2,0,0,11,20,28],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a46de8255da7e8350f2b01f4b7fb81b10":[1,0,0,12,20,42],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a46de8255da7e8350f2b01f4b7fb81b10":[2,0,0,11,20,42],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a498db9b79df41a986b94bcc6d3911db2":[1,0,0,12,20,23],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a498db9b79df41a986b94bcc6d3911db2":[2,0,0,11,20,23],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a4b4b1faf26dabb1a75e21ea39ce2991a":[1,0,0,12,20,15],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a4b4b1faf26dabb1a75e21ea39ce2991a":[2,0,0,11,20,15],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a4fc45fbffcf96a432ad059163c3d9d56":[1,0,0,12,20,4],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a4fc45fbffcf96a432ad059163c3d9d56":[2,0,0,11,20,4],
+"structalgotradelib_1_1runner_1_1LoopReport.html#a5885fe3771f8922e95adc8cc18714724":[1,0,0,12,20,6],
 "structalgotradelib_1_1runner_1_1LoopReport.html#a5885fe3771f8922e95adc8cc18714724":[2,0,0,11,20,6],
 "structalgotradelib_1_1runner_1_1LoopReport.html#a5b386bf2e9a6b9a07f94f88bf01c8696":[1,0,0,12,20,30],
 "structalgotradelib_1_1runner_1_1LoopReport.html#a5b386bf2e9a6b9a07f94f88bf01c8696":[2,0,0,11,20,30],
@@ -237,17 +249,5 @@ var NAVTREEINDEX26 =
 "structalgotradelib_1_1runner_1_1RecoveryReport.html#aff0b726acf013ebd75595bef45e013d5":[2,0,0,11,36,7],
 "structalgotradelib_1_1runner_1_1RefusedCancel.html":[1,0,0,12,37],
 "structalgotradelib_1_1runner_1_1RefusedCancel.html":[2,0,0,11,37],
-"structalgotradelib_1_1runner_1_1RefusedCancel.html#a48a94ba559bd038bb99e1e685125de7a":[1,0,0,12,37,0],
-"structalgotradelib_1_1runner_1_1RefusedCancel.html#a48a94ba559bd038bb99e1e685125de7a":[2,0,0,11,37,0],
-"structalgotradelib_1_1runner_1_1RefusedCancel.html#adf4ed4e845b8c359b174c6595b140417":[1,0,0,12,37,1],
-"structalgotradelib_1_1runner_1_1RefusedCancel.html#adf4ed4e845b8c359b174c6595b140417":[2,0,0,11,37,1],
-"structalgotradelib_1_1runner_1_1RejectedCancel.html":[1,0,0,12,38],
-"structalgotradelib_1_1runner_1_1RejectedCancel.html":[2,0,0,11,38],
-"structalgotradelib_1_1runner_1_1RejectedCancel.html#ac73c326638efe89318f8612f68575718":[1,0,0,12,38,0],
-"structalgotradelib_1_1runner_1_1RejectedCancel.html#ac73c326638efe89318f8612f68575718":[2,0,0,11,38,0],
-"structalgotradelib_1_1runner_1_1RejectedCancel.html#adc941071cf04e233c26992eb716b3fc7":[1,0,0,12,38,1],
-"structalgotradelib_1_1runner_1_1RejectedCancel.html#adc941071cf04e233c26992eb716b3fc7":[2,0,0,11,38,1],
-"structalgotradelib_1_1runner_1_1RunOpening.html":[1,0,0,12,53],
-"structalgotradelib_1_1runner_1_1RunOpening.html":[2,0,0,11,53],
-"structalgotradelib_1_1runner_1_1RunOpening.html#a098099a8febd64d9fd2f5df1215a49db":[1,0,0,12,53,0]
+"structalgotradelib_1_1runner_1_1RefusedCancel.html#a48a94ba559bd038bb99e1e685125de7a":[1,0,0,12,37,0]
 };
