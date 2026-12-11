@@ -12,7 +12,7 @@ var searchData=
   ['bookfillmodel_9',['BookFillModel',['../classalgotradelib_1_1backtest_1_1BookFillModel.html',1,'algotradelib::backtest']]],
   ['booksession_10',['BookSession',['../classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession.html',1,'algotradelib::tossinvest::detail']]],
   ['bookslots_11',['BookSlots',['../classalgotradelib_1_1BookSlots.html',1,'algotradelib']]],
-  ['broker_12',['Broker',['../structalgotradelib_1_1alpaca_1_1Broker.html',1,'algotradelib::alpaca::Broker'],['../structalgotradelib_1_1kis_1_1Broker.html',1,'algotradelib::kis::Broker'],['../structalgotradelib_1_1kiwoom_1_1Broker.html',1,'algotradelib::kiwoom::Broker'],['../structalgotradelib_1_1mock_1_1Broker.html',1,'algotradelib::mock::Broker'],['../structalgotradelib_1_1tossinvest_1_1Broker.html',1,'algotradelib::tossinvest::Broker']]],
+  ['broker_12',['Broker',['../structalgotradelib_1_1alpaca_1_1Broker.html',1,'algotradelib::alpaca::Broker'],['../structalgotradelib_1_1kis_1_1Broker.html',1,'algotradelib::kis::Broker'],['../structalgotradelib_1_1kiwoom_1_1Broker.html',1,'algotradelib::kiwoom::Broker'],['../structalgotradelib_1_1mock_1_1Broker.html',1,'algotradelib::mock::Broker'],['../structalgotradelib_1_1tossinvest_1_1Broker.html',1,'algotradelib::tossinvest::Broker'],['../structalgotradelib_1_1upbit_1_1Broker.html',1,'algotradelib::upbit::Broker']]],
   ['brokercaps_13',['BrokerCaps',['../structalgotradelib_1_1BrokerCaps.html',1,'algotradelib']]],
   ['brokererror_14',['BrokerError',['../structalgotradelib_1_1BrokerError.html',1,'algotradelib']]],
   ['brokerrefusal_15',['BrokerRefusal',['../structalgotradelib_1_1runner_1_1BrokerRefusal.html',1,'algotradelib::runner']]],
@@ -26,6 +26,7 @@ var searchData=
   ['brokertraits_3c_20mock_3a_3amockclient_20_3e_23',['BrokerTraits&lt; mock::MockClient &gt;',['../structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html',1,'algotradelib']]],
   ['brokertraits_3c_20tossinvest_3a_3atossblockingclient_20_3e_24',['BrokerTraits&lt; tossinvest::TossBlockingClient &gt;',['../structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html',1,'algotradelib']]],
   ['brokertraits_3c_20tossinvest_3a_3atossclient_20_3e_25',['BrokerTraits&lt; tossinvest::TossClient &gt;',['../structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html',1,'algotradelib']]],
-  ['buyingpower_26',['BuyingPower',['../structalgotradelib_1_1BuyingPower.html',1,'algotradelib']]],
-  ['byinterval_27',['ByInterval',['../structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html',1,'algotradelib::backtest::Backtester::InstrumentSlot']]]
+  ['brokertraits_3c_20upbit_3a_3aupbitblockingclient_20_3e_26',['BrokerTraits&lt; upbit::UpbitBlockingClient &gt;',['../structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html',1,'algotradelib']]],
+  ['buyingpower_27',['BuyingPower',['../structalgotradelib_1_1BuyingPower.html',1,'algotradelib']]],
+  ['byinterval_28',['ByInterval',['../structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html',1,'algotradelib::backtest::Backtester::InstrumentSlot']]]
 ];

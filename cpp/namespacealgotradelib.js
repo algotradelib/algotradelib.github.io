@@ -21,6 +21,7 @@ var namespacealgotradelib =
     [ "runner", "namespacealgotradelib_1_1runner.html", "namespacealgotradelib_1_1runner" ],
     [ "strategy", "namespacealgotradelib_1_1strategy.html", "namespacealgotradelib_1_1strategy" ],
     [ "tossinvest", "namespacealgotradelib_1_1tossinvest.html", "namespacealgotradelib_1_1tossinvest" ],
+    [ "upbit", "namespacealgotradelib_1_1upbit.html", "namespacealgotradelib_1_1upbit" ],
     [ "us", "namespacealgotradelib_1_1us.html", [
       [ "equity_price_rule", "namespacealgotradelib_1_1us.html#ace766a700d3eddc00bd051fd92fe9cee", null ]
     ] ],
@@ -43,6 +44,7 @@ var namespacealgotradelib =
     [ "BrokerTraits&lt; mock::MockClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4" ],
     [ "BrokerTraits&lt; tossinvest::TossBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4" ],
     [ "BrokerTraits&lt; tossinvest::TossClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4" ],
+    [ "BrokerTraits&lt; upbit::UpbitBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4" ],
     [ "BuyingPower", "structalgotradelib_1_1BuyingPower.html", "structalgotradelib_1_1BuyingPower" ],
     [ "Code", "classalgotradelib_1_1Code.html", "classalgotradelib_1_1Code" ],
     [ "CommissionRate", "structalgotradelib_1_1CommissionRate.html", "structalgotradelib_1_1CommissionRate" ],
@@ -94,7 +96,7 @@ var namespacealgotradelib =
     [ "VenueKey", "classalgotradelib_1_1VenueKey.html", "classalgotradelib_1_1VenueKey" ],
     [ "WorkingOrder", "structalgotradelib_1_1WorkingOrder.html", "structalgotradelib_1_1WorkingOrder" ],
     [ "WorkingOrders", "structalgotradelib_1_1WorkingOrders.html", "structalgotradelib_1_1WorkingOrders" ],
-    [ "builtin_brokers", "namespacealgotradelib.html#aed383668aabfd0ef30517b9b0a34f79c", null ],
+    [ "builtin_brokers", "namespacealgotradelib.html#a6331f2ba35ad182bff6492570f4eb5b4", null ],
     [ "depth_stream_t", "namespacealgotradelib.html#a18057e82d7e8fddb52587035b5aa7191", null ],
     [ "order_stream_t", "namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c", null ],
     [ "tcp", "namespacealgotradelib.html#ad4cc4cfbaae4e7d14288fd523c8a73e3", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX5 =
 {
+"classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html#add118ced79c6ec77931e5bb6b4c58edc":[2,0,0,6,18,0],
 "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html#af3639d8b1439cb9641b9f4a540f7fd46":[1,0,0,6,18,8],
 "classalgotradelib_1_1kiwoom_1_1KiwoomOrderStream.html#af3639d8b1439cb9641b9f4a540f7fd46":[2,0,0,6,18,8],
 "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html":[1,0,0,6,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "classalgotradelib_1_1mock_1_1MarketFile.html#ae9bd11023b557592c7db146eb060eafd":[2,0,0,9,4,2],
 "classalgotradelib_1_1mock_1_1MarketFile.html#af5de82a6373492ebe1e3eb18300e09c0":[1,0,0,10,4,9],
 "classalgotradelib_1_1mock_1_1MarketFile.html#af5de82a6373492ebe1e3eb18300e09c0":[2,0,0,9,4,9],
-"classalgotradelib_1_1mock_1_1MarketFile.html#af8fd794e1e9acdded51f135ae621311b":[1,0,0,10,4,7],
-"classalgotradelib_1_1mock_1_1MarketFile.html#af8fd794e1e9acdded51f135ae621311b":[2,0,0,9,4,7]
+"classalgotradelib_1_1mock_1_1MarketFile.html#af8fd794e1e9acdded51f135ae621311b":[1,0,0,10,4,7]
 };

@@ -45,6 +45,7 @@ var hierarchy =
     [ "algotradelib::kiwoom::Broker", "structalgotradelib_1_1kiwoom_1_1Broker.html", null ],
     [ "algotradelib::mock::Broker", "structalgotradelib_1_1mock_1_1Broker.html", null ],
     [ "algotradelib::tossinvest::Broker", "structalgotradelib_1_1tossinvest_1_1Broker.html", null ],
+    [ "algotradelib::upbit::Broker", "structalgotradelib_1_1upbit_1_1Broker.html", null ],
     [ "algotradelib::BrokerCaps&lt; Client &gt;", "structalgotradelib_1_1BrokerCaps.html", null ],
     [ "algotradelib::BrokerError", "structalgotradelib_1_1BrokerError.html", null ],
     [ "algotradelib::runner::BrokerRefusal", "structalgotradelib_1_1runner_1_1BrokerRefusal.html", null ],
@@ -52,6 +53,7 @@ var hierarchy =
     [ "algotradelib::BrokerTraits&lt; Client &gt;", "structalgotradelib_1_1BrokerTraits.html", null ],
     [ "algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html", null ],
     [ "algotradelib::BrokerTraits&lt; mock::MockClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html", null ],
+    [ "algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html", null ],
     [ "algotradelib::BuyingPower", "structalgotradelib_1_1BuyingPower.html", null ],
     [ "algotradelib::backtest::Backtester&lt; Strategy, CapsType, Fills &gt;::InstrumentSlot::ByInterval", "structalgotradelib_1_1backtest_1_1Backtester_1_1InstrumentSlot_1_1ByInterval.html", null ],
     [ "algotradelib::network::CalendarCache", "classalgotradelib_1_1network_1_1CalendarCache.html", [
@@ -84,6 +86,9 @@ var hierarchy =
     ] ],
     [ "algotradelib::network::ClientCredentials&lt; TossConfig &gt;", "classalgotradelib_1_1network_1_1ClientCredentials.html", [
       [ "algotradelib::tossinvest::TossConfig", "structalgotradelib_1_1tossinvest_1_1TossConfig.html", null ]
+    ] ],
+    [ "algotradelib::network::ClientCredentials&lt; UpbitConfig &gt;", "classalgotradelib_1_1network_1_1ClientCredentials.html", [
+      [ "algotradelib::upbit::UpbitConfig", "structalgotradelib_1_1upbit_1_1UpbitConfig.html", null ]
     ] ],
     [ "algotradelib::network::ClientStores", "structalgotradelib_1_1network_1_1ClientStores.html", null ],
     [ "algotradelib::runner::ClockReference&lt; Clock &gt;", "classalgotradelib_1_1runner_1_1ClockReference.html", null ],
@@ -424,6 +429,10 @@ var hierarchy =
     ] ],
     [ "algotradelib::type_list&lt; Clients &gt;", "structalgotradelib_1_1type__list.html", null ],
     [ "algotradelib::type_tag&lt; T &gt;", "structalgotradelib_1_1type__tag.html", null ],
+    [ "algotradelib::upbit::UpbitAccount", "structalgotradelib_1_1upbit_1_1UpbitAccount.html", null ],
+    [ "algotradelib::upbit::UpbitAmendment", "structalgotradelib_1_1upbit_1_1UpbitAmendment.html", null ],
+    [ "algotradelib::upbit::UpbitBlockingClient", "classalgotradelib_1_1upbit_1_1UpbitBlockingClient.html", null ],
+    [ "algotradelib::upbit::UpbitOrderAck", "structalgotradelib_1_1upbit_1_1UpbitOrderAck.html", null ],
     [ "algotradelib::VenueKey", "classalgotradelib_1_1VenueKey.html", null ],
     [ "algotradelib::network::WebSocketSessionOptions", "structalgotradelib_1_1network_1_1WebSocketSessionOptions.html", null ],
     [ "algotradelib::strategy::WeightTarget", "structalgotradelib_1_1strategy_1_1WeightTarget.html", null ],

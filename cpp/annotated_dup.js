@@ -295,6 +295,14 @@ var annotated_dup =
         [ "TossOrderQuery", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery" ],
         [ "TossRest", "structalgotradelib_1_1tossinvest_1_1TossRest.html", "structalgotradelib_1_1tossinvest_1_1TossRest" ]
       ] ],
+      [ "upbit", "namespacealgotradelib_1_1upbit.html", [
+        [ "Broker", "structalgotradelib_1_1upbit_1_1Broker.html", "structalgotradelib_1_1upbit_1_1Broker" ],
+        [ "UpbitAccount", "structalgotradelib_1_1upbit_1_1UpbitAccount.html", "structalgotradelib_1_1upbit_1_1UpbitAccount" ],
+        [ "UpbitAmendment", "structalgotradelib_1_1upbit_1_1UpbitAmendment.html", "structalgotradelib_1_1upbit_1_1UpbitAmendment" ],
+        [ "UpbitBlockingClient", "classalgotradelib_1_1upbit_1_1UpbitBlockingClient.html", "classalgotradelib_1_1upbit_1_1UpbitBlockingClient" ],
+        [ "UpbitConfig", "structalgotradelib_1_1upbit_1_1UpbitConfig.html", "structalgotradelib_1_1upbit_1_1UpbitConfig" ],
+        [ "UpbitOrderAck", "structalgotradelib_1_1upbit_1_1UpbitOrderAck.html", "structalgotradelib_1_1upbit_1_1UpbitOrderAck" ]
+      ] ],
       [ "AccountInfo", "structalgotradelib_1_1AccountInfo.html", "structalgotradelib_1_1AccountInfo" ],
       [ "AmendInstruction", "structalgotradelib_1_1AmendInstruction.html", "structalgotradelib_1_1AmendInstruction" ],
       [ "Bar", "structalgotradelib_1_1Bar.html", "structalgotradelib_1_1Bar" ],
@@ -314,6 +322,7 @@ var annotated_dup =
       [ "BrokerTraits&lt; mock::MockClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4" ],
       [ "BrokerTraits&lt; tossinvest::TossBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4" ],
       [ "BrokerTraits&lt; tossinvest::TossClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4" ],
+      [ "BrokerTraits&lt; upbit::UpbitBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4" ],
       [ "BuyingPower", "structalgotradelib_1_1BuyingPower.html", "structalgotradelib_1_1BuyingPower" ],
       [ "Code", "classalgotradelib_1_1Code.html", "classalgotradelib_1_1Code" ],
       [ "CommissionRate", "structalgotradelib_1_1CommissionRate.html", "structalgotradelib_1_1CommissionRate" ],

@@ -18,5 +18,6 @@ var searchData=
   ['algotradelib_3a_3astrategy_15',['strategy',['../namespacealgotradelib_1_1strategy.html',1,'algotradelib']]],
   ['algotradelib_3a_3astrategy_3a_3adispatch_16',['dispatch',['../namespacealgotradelib_1_1strategy_1_1dispatch.html',1,'algotradelib::strategy']]],
   ['algotradelib_3a_3atossinvest_17',['tossinvest',['../namespacealgotradelib_1_1tossinvest.html',1,'algotradelib']]],
-  ['algotradelib_3a_3aus_18',['us',['../namespacealgotradelib_1_1us.html',1,'algotradelib']]]
+  ['algotradelib_3a_3aupbit_18',['upbit',['../namespacealgotradelib_1_1upbit.html',1,'algotradelib']]],
+  ['algotradelib_3a_3aus_19',['us',['../namespacealgotradelib_1_1us.html',1,'algotradelib']]]
 ];
