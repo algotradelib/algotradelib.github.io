@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-147836aa028000c8f43acaefe04f05ef.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-041b4c8b7e0b111ac3cb94595dd958aa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-070834da161db6b393bc45cff3f62a2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-248d7cf01e7ab24d6e899a0d861072e3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-070834da161db6b393bc45cff3f62a2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -428,7 +428,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td>strategy</td>
 <td>object</td>
-<td>An object with <code>on_bar(ctx, bar)</code> or <code>on_bars(ctx, bars)</code> (not both), and optionally <code>on_stop(ctx)</code>. A target set at a bar’s close fills at the next bar’s open (see <code>fill</code>). <code>on_start</code> is refused: the library’s replay never calls it, so set up in <code>__init__</code>.</td>
+<td>An object with <code>on_bar(ctx, bar)</code> or <code>on_bars(ctx, bars)</code> (not both), and optionally <code>on_start(ctx)</code>, called once before the first bar, and <code>on_stop(ctx)</code>. A target set at a bar’s close fills at the next bar’s open (see <code>fill</code>); one set in <code>on_start</code>, where <code>ctx.now</code> is 0, at the first bar’s open.</td>
 <td><em>required</em></td>
 </tr>
 <tr class="even">
@@ -488,13 +488,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td>shorts</td>
 <td>bool</td>
-<td>Whether a target below zero may sell shares not held. Off by default: such a sale is refused whole as <code>quantity_not_sellable</code>, so a long position targeted below zero is not closed either. On, the sale fills like any other (taxed by <code>sell_tax</code>, its proceeds added to cash) and the position is valued at each bar’s close; no borrow, fee, margin or recall is modelled. Since the proceeds count as cash, <code>ctx.cash()</code> includes them, and leverage through shorts does not show in <code>lowest_cash</code> or <code>overdrawn_bars</code>.</td>
+<td>Whether a sale may sell shares not held. Off by default: such a sale is refused whole as <code>quantity_not_sellable</code>, so a long position targeted below zero is not closed either. On, the sale fills like any other (taxed by <code>sell_tax</code>, its proceeds added to cash) and the position is valued at each bar’s close; no borrow, fee, margin or recall is modelled. Since the proceeds count as cash, <code>ctx.cash()</code> includes them, and leverage through shorts does not show in <code>lowest_cash</code> or <code>overdrawn_bars</code>.</td>
 <td><code>False</code></td>
 </tr>
 <tr class="even">
 <td>fill</td>
 <td>str</td>
-<td>The price a target’s orders fill at, on the next eligible bar of that symbol, stamped at its period end. “next-open” (the default) is that bar’s open. “decision-close” is the symbol’s last observed close when the target was set, before slippage: the convention of backtests that trade on the close. It is optimistic, since a real order cannot trade at a close already seen. After a gap in the symbol’s data that close can be days old; with no close seen yet, the order fills at the next bar’s open. “next-close” is that bar’s close: the price basis of backtests that fill on the next bar’s close, a price convention, not a simulation of a closing order, and a bar stamped at its close is taken at that instant. It prices bars of a day or less: an order that would fill on a weekly or longer bar halts the replay, with the reason in <code>halted</code>; receiving such bars alone does not. <code>market_price_rule</code> and <code>market_fills_by_rule</code> in the result name the rule and count its fills.</td>
+<td>The price a market order fills at, on the next eligible bar of that symbol, stamped at its period end. “next-open” (the default) is that bar’s open. “decision-close” is the symbol’s last observed close when the order was decided, before slippage: the convention of backtests that trade on the close. It is optimistic, since a real order cannot trade at a close already seen. After a gap in the symbol’s data that close can be days old; with no close seen yet, the order fills at the next bar’s open. “next-close” is that bar’s close: the price basis of backtests that fill on the next bar’s close, a price convention, not a simulation of a closing order, and a bar stamped at its close is taken at that instant. It prices bars of a day or less: an order that would fill on a weekly or longer bar halts the replay, with the reason in <code>halted</code>; receiving such bars alone does not. <code>market_price_rule</code> and <code>market_fills_by_rule</code> in the result name the rule and count its fills.</td>
 <td><code>'next-open'</code></td>
 </tr>
 <tr class="odd">

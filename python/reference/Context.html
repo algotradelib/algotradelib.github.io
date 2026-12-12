@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-147836aa028000c8f43acaefe04f05ef.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-041b4c8b7e0b111ac3cb94595dd958aa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-070834da161db6b393bc45cff3f62a2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-248d7cf01e7ab24d6e899a0d861072e3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-070834da161db6b393bc45cff3f62a2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -428,12 +428,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </thead>
 <tbody>
 <tr class="odd">
+<td><a href="#pyatl.Context.buy">buy</a></td>
+<td>Submit one order to buy a number of shares, good for the day.</td>
+</tr>
+<tr class="even">
 <td><a href="#pyatl.Context.cash">cash</a></td>
 <td>Cash in the replay’s currency (KRW).</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#pyatl.Context.position">position</a></td>
 <td>The net quantity held of a symbol.</td>
+</tr>
+<tr class="even">
+<td><a href="#pyatl.Context.sell">sell</a></td>
+<td>Submit one order to sell a number of shares, good for the day.</td>
 </tr>
 <tr class="odd">
 <td><a href="#pyatl.Context.target">target</a></td>
@@ -441,9 +449,83 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
+<section id="pyatl.Context.buy" class="level3">
+<h3 class="anchored" data-anchor-id="pyatl.Context.buy">buy</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Context.buy(symbol, quantity, <span class="op">*</span>, limit<span class="op">=</span><span class="va">None</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Submit one order to buy a number of shares, good for the day.</p>
+<p>Every call is one more order. A backtest can work several for one symbol; <code>trade()</code> sends one per symbol and drops the others until that one is accounted for, and drops an order made in <code>on_start</code>. <code>position</code> shows an order only once it fills.</p>
+<section id="parameters" class="level4 doc-section doc-section-parameters">
+<h4 class="doc-section doc-section-parameters anchored" data-anchor-id="parameters">Parameters</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 3%">
+<col style="width: 86%">
+<col style="width: 5%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Type</th>
+<th>Description</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>symbol</td>
+<td>str</td>
+<td>One of the replay’s symbols.</td>
+<td><em>required</em></td>
+</tr>
+<tr class="even">
+<td>quantity</td>
+<td>int</td>
+<td>The shares to buy, above 0.</td>
+<td><em>required</em></td>
+</tr>
+<tr class="odd">
+<td>limit</td>
+<td>float</td>
+<td>The highest price to pay, rounded down to the tick grid; within floating-point error of a whole won, it counts as that won first. None is a market order, which fills as a target’s does.</td>
+<td><code>None</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="raises" class="level4 doc-section doc-section-raises">
+<h4 class="doc-section doc-section-raises anchored" data-anchor-id="raises">Raises</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 5%">
+<col style="width: 90%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td>ValueError</td>
+<td>If the symbol is not one of the replay’s or has a target in this handler call, the quantity is not above 0, or the limit is not finite and above 0, rounded too. Nothing is submitted.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>TypeError</td>
+<td>If the quantity is not an int.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
 <section id="pyatl.Context.cash" class="level3">
 <h3 class="anchored" data-anchor-id="pyatl.Context.cash">cash</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Context.cash()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>Context.cash()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Cash in the replay’s currency (KRW).</p>
 <section id="returns" class="level4 doc-section doc-section-returns">
 <h4 class="doc-section doc-section-returns anchored" data-anchor-id="returns">Returns</h4>
@@ -472,10 +554,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="pyatl.Context.position" class="level3">
 <h3 class="anchored" data-anchor-id="pyatl.Context.position">position</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>Context.position(symbol)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Context.position(symbol)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>The net quantity held of a symbol.</p>
-<section id="parameters" class="level4 doc-section doc-section-parameters">
-<h4 class="doc-section doc-section-parameters anchored" data-anchor-id="parameters">Parameters</h4>
+<section id="parameters-1" class="level4 doc-section doc-section-parameters">
+<h4 class="doc-section doc-section-parameters anchored" data-anchor-id="parameters-1">Parameters</h4>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -515,13 +597,82 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </table>
 </section>
 </section>
+<section id="pyatl.Context.sell" class="level3">
+<h3 class="anchored" data-anchor-id="pyatl.Context.sell">sell</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>Context.sell(symbol, quantity, <span class="op">*</span>, limit<span class="op">=</span><span class="va">None</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Submit one order to sell a number of shares, good for the day.</p>
+<p>As <code>buy</code>. Selling more than is held is refused whole, unless the replay was made with <code>shorts=True</code>.</p>
+<section id="parameters-2" class="level4 doc-section doc-section-parameters">
+<h4 class="doc-section doc-section-parameters anchored" data-anchor-id="parameters-2">Parameters</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 4%">
+<col style="width: 83%">
+<col style="width: 6%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Type</th>
+<th>Description</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>symbol</td>
+<td>str</td>
+<td>One of the replay’s symbols.</td>
+<td><em>required</em></td>
+</tr>
+<tr class="even">
+<td>quantity</td>
+<td>int</td>
+<td>The shares to sell, above 0.</td>
+<td><em>required</em></td>
+</tr>
+<tr class="odd">
+<td>limit</td>
+<td>float</td>
+<td>The lowest price to take, rounded up to the tick grid; within floating-point error of a whole won, it counts as that won first. None is a market order.</td>
+<td><code>None</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="raises-1" class="level4 doc-section doc-section-raises">
+<h4 class="doc-section doc-section-raises anchored" data-anchor-id="raises-1">Raises</h4>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td>ValueError</td>
+<td>As <code>buy</code>.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>TypeError</td>
+<td>As <code>buy</code>.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
 <section id="pyatl.Context.target" class="level3">
 <h3 class="anchored" data-anchor-id="pyatl.Context.target">target</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Context.target(symbol, quantity)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>Context.target(symbol, quantity)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Hold a number of shares of a symbol.</p>
-<p>The runner sends the orders the difference from the current position and working orders needs; a target set at a bar’s close fills at the next bar’s open (with <code>fill="decision-close"</code>, at the symbol’s last observed close when the target was set; with <code>fill="next-close"</code>, at the next bar’s close).</p>
-<section id="parameters-1" class="level4 doc-section doc-section-parameters">
-<h4 class="doc-section doc-section-parameters anchored" data-anchor-id="parameters-1">Parameters</h4>
+<p>The runner sends the orders the difference from the current position and working orders needs; a target set at a bar’s close fills at the next bar’s open (with <code>fill="decision-close"</code>, at the symbol’s last observed close when the target was set; with <code>fill="next-close"</code>, at the next bar’s close). Set it once per symbol in a handler call: the orders of two targets can add up.</p>
+<section id="parameters-3" class="level4 doc-section doc-section-parameters">
+<h4 class="doc-section doc-section-parameters anchored" data-anchor-id="parameters-3">Parameters</h4>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 3%">
@@ -553,9 +704,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tbody>
 </table>
 </section>
-<section id="raises" class="level4 doc-section doc-section-raises">
-<h4 class="doc-section doc-section-raises anchored" data-anchor-id="raises">Raises</h4>
+<section id="raises-2" class="level4 doc-section doc-section-raises">
+<h4 class="doc-section doc-section-raises anchored" data-anchor-id="raises-2">Raises</h4>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 10%">
+<col style="width: 81%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Name</th>
@@ -567,7 +723,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td></td>
 <td>ValueError</td>
-<td>If the symbol is not one of the replay’s.</td>
+<td>If the symbol is not one of the replay’s, or this handler call already bought or sold it.</td>
 </tr>
 </tbody>
 </table>
