@@ -2,7 +2,7 @@ var searchData=
 [
   ['bands_5f_0',['bands_',['../structalgotradelib_1_1PriceRule.html#a4aa52490cbe08dd9ff701a48d381a86d',1,'algotradelib::PriceRule']]],
   ['bar_5f_1',['bar_',['../structalgotradelib_1_1strategy_1_1BarEvent.html#af03bc137e005425b14046a6ac32b705b',1,'algotradelib::strategy::BarEvent::bar_'],['../structalgotradelib_1_1runner_1_1BarEvent.html#af03bc137e005425b14046a6ac32b705b',1,'algotradelib::runner::BarEvent::bar_']]],
-  ['bar_5fcount_5f_2',['bar_count_',['../structlive__program_1_1Settings.html#a79a3ca9e720190a3afd1c89e8d4c1dcd',1,'live_program::Settings']]],
+  ['bar_5fcount_5f_2',['bar_count_',['../structalgotradelib_1_1live_1_1RunSettings.html#a4dbe3bfed913ee2230552adb7be2c4d5',1,'algotradelib::live::RunSettings::bar_count_'],['../structlive__program_1_1Settings.html#a79a3ca9e720190a3afd1c89e8d4c1dcd',1,'live_program::Settings::bar_count_']]],
   ['bar_5ffield_5fcount_3',['bar_field_count',['../namespacealgotradelib_1_1analytics.html#aa9b64127b8c9f0d01c99f29abe7efde7',1,'algotradelib::analytics']]],
   ['bar_5finterval_5f_4',['bar_interval_',['../structlive__program_1_1Settings.html#a018afad10095a9667fe57f8416c5bf7e',1,'live_program::Settings']]],
   ['bar_5ftape_5funverified_5',['bar_tape_unverified',['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#a5a1041f5e8cb62a8848330082487a026',1,'algotradelib::backtest::ReportCaveats']]],

@@ -32,7 +32,7 @@ var searchData=
   ['rejected_5fcancel_5f_29',['rejected_cancel_',['../structalgotradelib_1_1runner_1_1DryRunReport.html#a6fa118216259554e505e735b50f681ae',1,'algotradelib::runner::DryRunReport']]],
   ['rejection_5f_30',['rejection_',['../structalgotradelib_1_1strategy_1_1GuardDecision.html#aa12efcbbd3d69e475321bc12d45b466c',1,'algotradelib::strategy::GuardDecision']]],
   ['released_5f_31',['released_',['../structalgotradelib_1_1backtest_1_1QueuedOrder.html#a41db251f5e34e117ed1467de86a97738',1,'algotradelib::backtest::QueuedOrder::released_'],['../structalgotradelib_1_1backtest_1_1FillDecision.html#a6d302c3623e96f65ceba4b13a15502b7',1,'algotradelib::backtest::FillDecision::released_']]],
-  ['report_5f_32',['report_',['../structalgotradelib_1_1backtest_1_1MeasureInput.html#aff661e17dc50814181b0b0f20e4e7ce2',1,'algotradelib::backtest::MeasureInput']]],
+  ['report_5f_32',['report_',['../structalgotradelib_1_1backtest_1_1MeasureInput.html#aff661e17dc50814181b0b0f20e4e7ce2',1,'algotradelib::backtest::MeasureInput::report_'],['../structalgotradelib_1_1live_1_1RunResult.html#afe844e3925da478fc1c00660c8df0f53',1,'algotradelib::live::RunResult::report_']]],
   ['reports_5fbuying_5fpower_33',['reports_buying_power',['../classalgotradelib_1_1live_1_1SessionSource.html#a50a880b915941b33e1eaf6b97387acea',1,'algotradelib::live::SessionSource::reports_buying_power'],['../classalgotradelib_1_1runner_1_1ManualSource.html#a8950780e5b55263bf0dec9d2d28aa617',1,'algotradelib::runner::ManualSource::reports_buying_power']]],
   ['request_5fid_5f_34',['request_id_',['../structalgotradelib_1_1BrokerError.html#a02714fdb8287c37e2f895fe5609bcc63',1,'algotradelib::BrokerError']]],
   ['requestable_5f_35',['requestable_',['../structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html#a565a886f8bf91735f17687f1311e854d',1,'algotradelib::kiwoom::KiwoomOrderShapeRow']]],
@@ -57,5 +57,6 @@ var searchData=
   ['run_5fbudget_5f_54',['run_budget_',['../structalgotradelib_1_1strategy_1_1RiskLimits.html#a27555be7ad82a4bf8e25f930d0d11161',1,'algotradelib::strategy::RiskLimits']]],
   ['run_5fcash_5f_55',['run_cash_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#af3232a9cf705b7ae21156ccf2b5d870b',1,'algotradelib::strategy::GuardInputs']]],
   ['run_5ffees_5f_56',['run_fees_',['../structalgotradelib_1_1strategy_1_1RiskLimits.html#a6fb5a9ca9d6871ca9b4904d6f86701f4',1,'algotradelib::strategy::RiskLimits']]],
-  ['run_5fholding_5f_57',['run_holding_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#ad9010aa7bee4b4805bf58367c8b72be5',1,'algotradelib::strategy::GuardInputs']]]
+  ['run_5fholding_5f_57',['run_holding_',['../structalgotradelib_1_1strategy_1_1GuardInputs.html#ad9010aa7bee4b4805bf58367c8b72be5',1,'algotradelib::strategy::GuardInputs']]],
+  ['run_5frefusal_5f_58',['run_refusal_',['../structalgotradelib_1_1live_1_1RunResult.html#aad0a659b1d17ea9d4db8ac977b336eed',1,'algotradelib::live::RunResult']]]
 ];

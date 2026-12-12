@@ -248,6 +248,7 @@ var hierarchy =
       ] ]
     ] ],
     [ "algotradelib::backtest::Levels", "structalgotradelib_1_1backtest_1_1Levels.html", null ],
+    [ "algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;", "classalgotradelib_1_1live_1_1LiveRun.html", null ],
     [ "algotradelib::network::TokenStore::Lock", "classalgotradelib_1_1network_1_1TokenStore_1_1Lock.html", null ],
     [ "algotradelib::runner::Context&lt; BrokerTag, CapsType &gt;::Log", "classalgotradelib_1_1runner_1_1Context_1_1Log.html", null ],
     [ "algotradelib::strategy::ProbeContextT&lt; CapsType &gt;::Log", "classalgotradelib_1_1strategy_1_1ProbeContextT_1_1Log.html", null ],
@@ -362,6 +363,8 @@ var hierarchy =
     [ "algotradelib::runner::RunPlacement", "structalgotradelib_1_1runner_1_1RunPlacement.html", null ],
     [ "algotradelib::runner::RunRecord", "structalgotradelib_1_1runner_1_1RunRecord.html", null ],
     [ "algotradelib::runner::RunRecoverySummary", "structalgotradelib_1_1runner_1_1RunRecoverySummary.html", null ],
+    [ "algotradelib::live::RunResult", "structalgotradelib_1_1live_1_1RunResult.html", null ],
+    [ "algotradelib::live::RunSettings", "structalgotradelib_1_1live_1_1RunSettings.html", null ],
     [ "std::runtime_error", null, [
       [ "algotradelib::mock::MarketFileError", "classalgotradelib_1_1mock_1_1MarketFileError.html", null ]
     ] ],

@@ -1,5 +1,6 @@
 var searchData=
 [
   ['scalar_0',['Scalar',['../namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e',1,'algotradelib::math::Scalar'],['../namespacealgotradelib_1_1analytics.html#a12b8c1ca53ee5215eab439879f5e394e',1,'algotradelib::analytics::Scalar']]],
-  ['sellablequantityhandler_1',['SellableQuantityHandler',['../classalgotradelib_1_1tossinvest_1_1TossClient.html#ad9631b0dc45c2dcf4ae1dcf272abfde0',1,'algotradelib::tossinvest::TossClient']]]
+  ['sellablequantityhandler_1',['SellableQuantityHandler',['../classalgotradelib_1_1tossinvest_1_1TossClient.html#ad9631b0dc45c2dcf4ae1dcf272abfde0',1,'algotradelib::tossinvest::TossClient']]],
+  ['sharedclock_2',['SharedClock',['../classalgotradelib_1_1live_1_1LiveRun.html#a017f2df32efe882caa3509852d52e4a8',1,'algotradelib::live::LiveRun']]]
 ];

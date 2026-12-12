@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['end_5f_0',['end_',['../structalgotradelib_1_1backtest_1_1IndexRange.html#aa4816b912d4dcbff10ef3bcd29d5937c',1,'algotradelib::backtest::IndexRange']]],
+  ['end_5f_0',['end_',['../structalgotradelib_1_1backtest_1_1IndexRange.html#aa4816b912d4dcbff10ef3bcd29d5937c',1,'algotradelib::backtest::IndexRange::end_'],['../structalgotradelib_1_1live_1_1RunResult.html#a9357395b7be2800b4d769d57edb96480',1,'algotradelib::live::RunResult::end_']]],
   ['enforce_5fbuying_5fpower_5f_1',['enforce_buying_power_',['../structalgotradelib_1_1strategy_1_1RiskLimits.html#a0af48d7dd5e99dc03fa0a217e977692f',1,'algotradelib::strategy::RiskLimits']]],
   ['enforce_5fsellable_5fquantity_5f_2',['enforce_sellable_quantity_',['../structalgotradelib_1_1strategy_1_1RiskLimits.html#a0134a5cbaa1a04ead5b90fd739ea6edf',1,'algotradelib::strategy::RiskLimits']]],
   ['english_5fname_5f_3',['english_name_',['../structalgotradelib_1_1Instrument.html#a8e95ccf9bd82297d0dfbef90afb16440',1,'algotradelib::Instrument']]],

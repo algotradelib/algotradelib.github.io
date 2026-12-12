@@ -2,5 +2,6 @@ var dir_f13168d1dcde8a2da55bdbfbc92a9891 =
 [
     [ "bind.hpp", "bind_8hpp.html", "bind_8hpp" ],
     [ "session_executor.hpp", "session__executor_8hpp_source.html", null ],
-    [ "session_source.hpp", "session__source_8hpp_source.html", null ]
+    [ "session_source.hpp", "session__source_8hpp_source.html", null ],
+    [ "trade.hpp", "trade_8hpp.html", "trade_8hpp" ]
 ];

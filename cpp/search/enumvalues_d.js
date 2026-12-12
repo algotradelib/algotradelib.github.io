@@ -17,11 +17,12 @@ var searchData=
   ['not_5facknowledged_14',['NOT_ACKNOWLEDGED',['../namespacealgotradelib.html#a8b45b57062265d1a82cce790929007f9a21bbcf3b747cb6ee0337a3b12730634a',1,'algotradelib']]],
   ['not_5fclosed_15',['NOT_CLOSED',['../namespacealgotradelib.html#a8b45b57062265d1a82cce790929007f9af1e623609eb9cdf51d84bc0a9baa6a16',1,'algotradelib']]],
   ['not_5fexcluded_16',['NOT_EXCLUDED',['../namespacealgotradelib.html#a94ea833d7ee9eee95608c06f08fa7dfaa7516ff9b169531ead9ff2e720be4dd6f',1,'algotradelib']]],
-  ['not_5fplaced_17',['NOT_PLACED',['../namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6a42ddb795b78f1b508dae792c2b100c2e',1,'algotradelib::runner']]],
-  ['not_5frepresentable_18',['NOT_REPRESENTABLE',['../namespacealgotradelib_1_1strategy.html#aae377ebdae21b45a09b6e1132773163fa4c786ffea7d608153f2ededf8eab455b',1,'algotradelib::strategy']]],
-  ['not_5fstated_19',['NOT_STATED',['../classalgotradelib_1_1StatedDate.html#a0dfab292f116b371859c2abc62d7d614af1686678cb22f32699dd6c77841fafc4',1,'algotradelib::StatedDate']]],
-  ['not_5fwritten_20',['NOT_WRITTEN',['../classalgotradelib_1_1mock_1_1MarketFileError.html#af8953c4d76746e3aad14035191ffa92daed57a430ad12f0b2ae1cc29611de8906',1,'algotradelib::mock::MarketFileError']]],
-  ['notice_21',['NOTICE',['../namespacealgotradelib_1_1kis.html#ab94d198b0a2bf81dcb3ac5afc0e069c4aaa14599dc3fdfa9cc81a7c3c247b77b9',1,'algotradelib::kis']]],
-  ['notional_22',['NOTIONAL',['../namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f',1,'algotradelib::strategy']]],
-  ['nxt_23',['NXT',['../namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289a3f15fada7994f98f3bc6207bed01c16b',1,'algotradelib::kis::NXT'],['../namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1a3f15fada7994f98f3bc6207bed01c16b',1,'algotradelib::kiwoom::NXT']]]
+  ['not_5ffinished_17',['NOT_FINISHED',['../namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a6fedf13483ec820962d5b88967564dae',1,'algotradelib::live']]],
+  ['not_5fplaced_18',['NOT_PLACED',['../namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6a42ddb795b78f1b508dae792c2b100c2e',1,'algotradelib::runner']]],
+  ['not_5frepresentable_19',['NOT_REPRESENTABLE',['../namespacealgotradelib_1_1strategy.html#aae377ebdae21b45a09b6e1132773163fa4c786ffea7d608153f2ededf8eab455b',1,'algotradelib::strategy']]],
+  ['not_5fstated_20',['NOT_STATED',['../classalgotradelib_1_1StatedDate.html#a0dfab292f116b371859c2abc62d7d614af1686678cb22f32699dd6c77841fafc4',1,'algotradelib::StatedDate']]],
+  ['not_5fwritten_21',['NOT_WRITTEN',['../classalgotradelib_1_1mock_1_1MarketFileError.html#af8953c4d76746e3aad14035191ffa92daed57a430ad12f0b2ae1cc29611de8906',1,'algotradelib::mock::MarketFileError']]],
+  ['notice_22',['NOTICE',['../namespacealgotradelib_1_1kis.html#ab94d198b0a2bf81dcb3ac5afc0e069c4aaa14599dc3fdfa9cc81a7c3c247b77b9',1,'algotradelib::kis']]],
+  ['notional_23',['NOTIONAL',['../namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f',1,'algotradelib::strategy']]],
+  ['nxt_24',['NXT',['../namespacealgotradelib_1_1kis.html#a180426dcbaf904ff2cca1189c5dc3289a3f15fada7994f98f3bc6207bed01c16b',1,'algotradelib::kis::NXT'],['../namespacealgotradelib_1_1kiwoom.html#a1476aa7a976b83d95727aee083da2ca1a3f15fada7994f98f3bc6207bed01c16b',1,'algotradelib::kiwoom::NXT']]]
 ];

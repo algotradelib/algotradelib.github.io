@@ -7,9 +7,9 @@ var searchData=
   ['ready_4',['READY',['../classalgotradelib_1_1BookSlots.html#a51c54a5927d34ec5159efae17783ae0ea2baa69eafc7204f3bd8648eba580c489',1,'algotradelib::BookSlots']]],
   ['reconcile_5frequired_5',['RECONCILE_REQUIRED',['../namespacealgotradelib_1_1runner.html#ab3fe514045d31d3ebca6809ec91908c0aba5dd7e3179440636585ff61ea0817f9',1,'algotradelib::runner']]],
   ['recorded_6',['RECORDED',['../namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56eae11c6364ef1be6b5ec2b5e507c7d0910',1,'algotradelib::runner']]],
-  ['recovery_5fhalted_7',['RECOVERY_HALTED',['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea9e7b94a76479c5d8e43f57abfaa5393b',1,'live_program']]],
+  ['recovery_5fhalted_7',['RECOVERY_HALTED',['../namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a9e7b94a76479c5d8e43f57abfaa5393b',1,'algotradelib::live::RECOVERY_HALTED'],['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea9e7b94a76479c5d8e43f57abfaa5393b',1,'RECOVERY_HALTEDlive_program']]],
   ['reference_8',['REFERENCE',['../namespacealgotradelib_1_1network.html#a083ad43ca671110d78741e3c5b113940adcd320d017d7f3c317bc8b234287bc9f',1,'algotradelib::network']]],
-  ['reference_5funreadable_9',['REFERENCE_UNREADABLE',['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea7a5dbd9daedce6626026aadf31fd3e8b',1,'live_program']]],
+  ['reference_5funreadable_9',['REFERENCE_UNREADABLE',['../namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a7a5dbd9daedce6626026aadf31fd3e8b',1,'algotradelib::live::REFERENCE_UNREADABLE'],['../live__program_8hpp.html#a884423a0df4c098aaafd7db2b7f1d66ea7a5dbd9daedce6626026aadf31fd3e8b',1,'REFERENCE_UNREADABLElive_program']]],
   ['refused_10',['REFUSED',['../namespacealgotradelib_1_1kis.html#ab94d198b0a2bf81dcb3ac5afc0e069c4a392253eaea22aafdb199bc238bafc082',1,'algotradelib::kis']]],
   ['refused_5flocally_11',['REFUSED_LOCALLY',['../namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218cccaeaf76cfd16204ceb09ddda1fe5f9e722',1,'algotradelib::runner']]],
   ['reg_5faccepted_12',['REG_ACCEPTED',['../namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a152228ac96cd22b33da72cfbde0bb3e1',1,'algotradelib::kiwoom']]],
@@ -20,5 +20,6 @@ var searchData=
   ['run_5fbudget_5fexceeded_17',['RUN_BUDGET_EXCEEDED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badaf8867ce9876505d51d517687dd9c2555',1,'algotradelib::strategy']]],
   ['run_5fbuy_5fneeds_5flimit_18',['RUN_BUY_NEEDS_LIMIT',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada5b76a3d5033bd5e1f16b5a2c3c068555',1,'algotradelib::strategy']]],
   ['run_5fholding_5fexceeded_19',['RUN_HOLDING_EXCEEDED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badaa828697af7d84ee1c4d80becadd066ea',1,'algotradelib::strategy']]],
-  ['run_5fledger_5funsettled_20',['RUN_LEDGER_UNSETTLED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada184abf310ed7c4b106a2890730ed7b13',1,'algotradelib::strategy']]]
+  ['run_5fledger_5funsettled_20',['RUN_LEDGER_UNSETTLED',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada184abf310ed7c4b106a2890730ed7b13',1,'algotradelib::strategy']]],
+  ['run_5frefused_21',['RUN_REFUSED',['../namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78ad01d10381868212eeedcfb58ee99a926',1,'algotradelib::live']]]
 ];

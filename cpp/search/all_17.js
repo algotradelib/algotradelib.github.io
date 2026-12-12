@@ -32,7 +32,7 @@ var searchData=
   ['uninstall_29',['uninstall',['../classalgotradelib_1_1runner_1_1SignalStop.html#ae4fa4e32463c428f8dd02142287baebe',1,'algotradelib::runner::SignalStop']]],
   ['union_5funobserved_30',['UNION_UNOBSERVED',['../namespacealgotradelib_1_1analytics.html#af6f97fb805bc5968f1157db44a8d2020ae47ea60847cd9166264ea3815d3434ef',1,'algotradelib::analytics']]],
   ['units_20and_20why_20one_20share_20count_20is_20the_20weakest_31',['Three units, and why one share count is the weakest',['../binding-a-broker.html#autotoc_md34',1,'']]],
-  ['universe_5f_32',['universe_',['../structlive__program_1_1Settings.html#a1f11a2727eea28012c2bb586fc7ce30f',1,'live_program::Settings']]],
+  ['universe_5f_32',['universe_',['../structalgotradelib_1_1live_1_1RunSettings.html#ac8c96d060839e4524c9385e1babab36c',1,'algotradelib::live::RunSettings::universe_'],['../structlive__program_1_1Settings.html#a1f11a2727eea28012c2bb586fc7ce30f',1,'live_program::Settings::universe_']]],
   ['unjournaled_5frefusals_33',['unjournaled_refusals',['../classalgotradelib_1_1runner_1_1JournalingExecutor.html#a1fa56bfec5e11565e89093c2bde38dfd',1,'algotradelib::runner::JournalingExecutor']]],
   ['unknown_34',['UNKNOWN',['../structalgotradelib_1_1PriceRule.html#a82faddcfa34f6b56193a5b8e7756cf62a696b031073e74bf2cb98e5ef201d4aa3',1,'algotradelib::PriceRule::UNKNOWN'],['../namespacealgotradelib.html#a293a281826054d452cf1f17f93fba15ea696b031073e74bf2cb98e5ef201d4aa3',1,'algotradelib::UNKNOWN'],['../namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18fa696b031073e74bf2cb98e5ef201d4aa3',1,'algotradelib::strategy::UNKNOWN']]],
   ['unknown_35',['unknown',['../structalgotradelib_1_1PriceRule.html#aa816bb3597d2f4d203e0ffc5583257dd',1,'algotradelib::PriceRule']]],

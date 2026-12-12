@@ -130,6 +130,9 @@ var annotated_dup =
         [ "KiwoomTradeStream", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream" ]
       ] ],
       [ "live", "namespacealgotradelib_1_1live.html", [
+        [ "LiveRun", "classalgotradelib_1_1live_1_1LiveRun.html", "classalgotradelib_1_1live_1_1LiveRun" ],
+        [ "RunResult", "structalgotradelib_1_1live_1_1RunResult.html", "structalgotradelib_1_1live_1_1RunResult" ],
+        [ "RunSettings", "structalgotradelib_1_1live_1_1RunSettings.html", "structalgotradelib_1_1live_1_1RunSettings" ],
         [ "SessionExecutor", "classalgotradelib_1_1live_1_1SessionExecutor.html", "classalgotradelib_1_1live_1_1SessionExecutor" ],
         [ "SessionSource", "classalgotradelib_1_1live_1_1SessionSource.html", "classalgotradelib_1_1live_1_1SessionSource" ]
       ] ],

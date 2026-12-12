@@ -5,5 +5,5 @@ var searchData=
   ['reference_2',['reference',['../classalgotradelib_1_1backtest_1_1QueueingExecutor_1_1Queue_1_1const__iterator.html#afb6218a6c3bb8fbdbec422718decf8a2',1,'algotradelib::backtest::QueueingExecutor::Queue::const_iterator']]],
   ['report_3',['Report',['../classalgotradelib_1_1runner_1_1Runner.html#a9d9db7103115bb0766acacc943f85d08',1,'algotradelib::runner::Runner']]],
   ['routeevidence_4',['RouteEvidence',['../namespacealgotradelib_1_1runner.html#aa91a1b779bdb2a53ed54486511a2a8ff',1,'algotradelib::runner']]],
-  ['runner_5',['Runner',['../classalgotradelib_1_1backtest_1_1Backtester.html#a4df868c547d47fde72bef102e715df53',1,'algotradelib::backtest::Backtester']]]
+  ['runner_5',['Runner',['../classalgotradelib_1_1backtest_1_1Backtester.html#a4df868c547d47fde72bef102e715df53',1,'algotradelib::backtest::Backtester::Runner'],['../classalgotradelib_1_1live_1_1LiveRun.html#a45160230b686ca30d569b76f54897865',1,'algotradelib::live::LiveRun::Runner']]]
 ];
