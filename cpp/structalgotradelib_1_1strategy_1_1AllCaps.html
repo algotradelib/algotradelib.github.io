@@ -168,6 +168,8 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:a1e59ae0fed17dbc80e0d571e10d646bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether an order-history inquiry accepts a row limit (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderHistoryQuery.html#a7b57cde192e18978773e68ddb5af68fb" title="The most rows to return, where the broker supports a limit.">OrderHistoryQuery::limit_</a></span>).     <br /></td></tr>
 <tr class="memitem:ae9c8435aca4776fb7e99e887e0edc647" id="r_ae9c8435aca4776fb7e99e887e0edc647"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ae9c8435aca4776fb7e99e887e0edc647">has_history_symbol_filter</a> = true</td></tr>
 <tr class="memdesc:ae9c8435aca4776fb7e99e887e0edc647"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether an order-history inquiry can filter by symbol.     <br /></td></tr>
+<tr class="memitem:ab81a1ab6e2884638e9394ed6cc7fd86a" id="r_ab81a1ab6e2884638e9394ed6cc7fd86a"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ab81a1ab6e2884638e9394ed6cc7fd86a">history_requires_symbol</a> = false</td></tr>
+<tr class="memdesc:ab81a1ab6e2884638e9394ed6cc7fd86a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether an order-history inquiry needs a symbol (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderHistoryQuery.html#a01b588e1f836be3734942ce5c78e35e8" title="Only this symbol, where the broker supports the filter.">OrderHistoryQuery::symbol_</a></span>).     <br /></td></tr>
 <tr class="memitem:a946f54b0261606345b788c8d8ef91d21" id="r_a946f54b0261606345b788c8d8ef91d21"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a946f54b0261606345b788c8d8ef91d21">has_depth</a> = true</td></tr>
 <tr class="memdesc:a946f54b0261606345b788c8d8ef91d21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the broker publishes the order book (<span class="tt">depth</span>).     <br /></td></tr>
 <tr class="memitem:a409aacb5389f8a1af67d2044cfa43938" id="r_a409aacb5389f8a1af67d2044cfa43938"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a409aacb5389f8a1af67d2044cfa43938">has_price_limits</a> = true</td></tr>
@@ -200,7 +202,7 @@ Static Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A capability set in which the broker implements everything optional. </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00608">608</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00610">610</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a163ca5ef8f685afb7005b18b8f373e13" name="a163ca5ef8f685afb7005b18b8f373e13"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a163ca5ef8f685afb7005b18b8f373e13">&#9670;&#160;</a></span>supports_interval()</h2>
@@ -228,7 +230,7 @@ Static Public Attributes</h2></td></tr>
 <p>Tests whether the broker serves bars of an interval (the unnamed argument). </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for every interval. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00673">673</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00677">677</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -255,7 +257,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: this broker takes orders. </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00618">618</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00620">620</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -281,7 +283,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker lists the selectable accounts.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00610">610</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00612">612</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -307,7 +309,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker reports the quantity still amendable on an open order.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00624">624</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00626">626</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -333,7 +335,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker quotes several instruments in one request.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00644">644</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00648">648</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -360,7 +362,7 @@ Static Public Attributes</h2></td></tr>
 <p>Whether one reference-data request can cover several instruments.    </p>
 <p>Toss takes up to 200 symbols; KIS one. The port asks for one; use <span class="tt">session.client()</span> for more.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00648">648</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00652">652</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -386,7 +388,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker reports buying power.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00656">656</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00660">660</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -413,7 +415,7 @@ Static Public Attributes</h2></td></tr>
 <p>Whether the broker can also say how many shares are affordable.    </p>
 <p><span class="tt">true</span> for Kiwoom (per margin tier), <span class="tt">false</span> for Toss and KIS. The port returns only the amount; reach the quantity through <span class="tt">session.client()</span>.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00658">658</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00662">662</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -439,7 +441,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker publishes the trading calendar.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00650">650</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00654">654</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -466,7 +468,7 @@ Static Public Attributes</h2></td></tr>
 <p>Whether one calendar request covers a span of dates.    </p>
 <p>KIS answers from a base date onward; Toss answers the requested day and the trading day either side.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00652">652</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00656">656</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -492,7 +494,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the adapter fills each open day's session hours (<span class="tt"><a class="el" href="structalgotradelib_1_1TradingDay.html#abec6a4ccb4eb588306fdf888b7cc62ce" title="The exchange&#39;s regular session on an open day, where the adapter fills it.">TradingDay::regular_</a></span>, <span class="tt">extended_</span>); a live loop over such a broker takes the market phase from them (<span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#aef96e6043f3632b1bcacbdaad6c0fcd3" title="Returns the market phase at an instant from the session hours filled in a calendar.">strategy::stated_session_phase</a></span>).    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00654">654</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00658">658</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -518,7 +520,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker accepts an idempotency key (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderRequest.html#a12d658528ceca58fcf0862d8206d8f2b" title="An idempotency key, if the broker offers one; never generated by the library.">OrderRequest::client_order_id_</a></span>).    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00612">612</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00614">614</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -544,7 +546,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker publishes the account's commission rates.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00660">660</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00664">664</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -570,7 +572,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker publishes the order book (<span class="tt">depth</span>).    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00638">638</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00642">642</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -597,7 +599,7 @@ Static Public Attributes</h2></td></tr>
 <p>Whether an order-history answer can carry a cursor to the next page.    </p>
 <p>When <span class="tt">false</span>, the adapter returns the whole history in one answer.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00632">632</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00634">634</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -624,7 +626,7 @@ Static Public Attributes</h2></td></tr>
 <p>Whether an order-history inquiry accepts a row limit (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderHistoryQuery.html#a7b57cde192e18978773e68ddb5af68fb" title="The most rows to return, where the broker supports a limit.">OrderHistoryQuery::limit_</a></span>).    </p>
 <p><span class="tt">false</span> for KIS, which refuses a query with a limit (<span class="tt">INVALID_ARGUMENT</span>, before any I/O).    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00634">634</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00636">636</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -650,7 +652,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether an order-history inquiry can filter by symbol.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00636">636</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00638">638</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -676,7 +678,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the adapter sends a market buy sized by <span class="tt"><a class="el" href="structalgotradelib_1_1OrderRequest.html#a339cdf8ccf1ea06fdb3a4bd7e80ad3a3" title="The amount to spend, in the instrument&#39;s currency, on a market buy; set instead of quantity_.">OrderRequest::notional_</a></span>; when <span class="tt">false</span>, <span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span> refuses one.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00616">616</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00618">618</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -702,7 +704,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker can look up one order by its id.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00626">626</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00628">628</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -728,7 +730,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker can cancel part of an order.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00628">628</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00630">630</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -754,7 +756,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker publishes the day's price limits.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00640">640</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00644">644</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -780,7 +782,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker publishes instrument reference data.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00646">646</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00650">650</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -806,7 +808,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker publishes recent trades.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00642">642</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00646">646</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -833,7 +835,7 @@ Static Public Attributes</h2></td></tr>
 <p>Whether the adapter sends trigger prices (stop-limit orders).    </p>
 <p>When <span class="tt">false</span>, <span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span> refuses a placement or modification carrying a trigger (<span class="tt">unsupported_trigger_price</span>) before the adapter runs; cancellations are unaffected. <span class="tt">true</span> for KIS and Kiwoom, <span class="tt">false</span> for Toss.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00614">614</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00616">616</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -859,7 +861,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether the broker lists the orders still open to amendment. A listing shows only what the broker's API lists (at Toss, not orders of types placed outside it).    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00620">620</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00622">622</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -885,7 +887,34 @@ Static Public Attributes</h2></td></tr>
 
 <p>Whether an order-history inquiry needs a date range (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderHistoryQuery.html#ad8d3309ae91cb732a65947cf495d3950" title="The first date to include; required where BrokerCaps::history_requires_range.">OrderHistoryQuery::from_</a></span>).    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00630">630</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00632">632</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+
+</div>
+</div>
+<a id="ab81a1ab6e2884638e9394ed6cc7fd86a" name="ab81a1ab6e2884638e9394ed6cc7fd86a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab81a1ab6e2884638e9394ed6cc7fd86a">&#9670;&#160;</a></span>history_requires_symbol</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::strategy::AllCaps::history_requires_symbol = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether an order-history inquiry needs a symbol (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderHistoryQuery.html#a01b588e1f836be3734942ce5c78e35e8" title="Only this symbol, where the broker supports the filter.">OrderHistoryQuery::symbol_</a></span>).    </p>
+<p>When <span class="tt">true</span>, <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> asks the history once per instrument it must settle.    </p>
+
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00640">640</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -913,12 +942,12 @@ Static Public Attributes</h2></td></tr>
 <div class="line">    <a class="code hl_enumvalue" href="structalgotradelib_1_1SellableBasis.html#ad1c1c9552a211c457b821eb57cb6deaea64ea873b5bafd1a936d7cf5f537bcee4">SellableBasis::RestingTreatment::DEDUCT</a>,</div>
 <div class="line">    <span class="keyword">false</span>,</div>
 <div class="line">  }</div>
-<div class="ttc" id="astructalgotradelib_1_1SellableBasis_html_ac0fcaee4889db5950920bea85e880aaca3d25d49ae73ca30ec902da4baa83bbd3"><div class="ttname"><a href="structalgotradelib_1_1SellableBasis.html#ac0fcaee4889db5950920bea85e880aaca3d25d49ae73ca30ec902da4baa83bbd3">algotradelib::SellableBasis::Coverage::WHOLE_HOLDING</a></div><div class="ttdeci">@ WHOLE_HOLDING</div><div class="ttdoc">Every share held of the instrument, whatever venue or lot.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01207">types.hpp:1207</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1SellableBasis_html_ad1c1c9552a211c457b821eb57cb6deaea64ea873b5bafd1a936d7cf5f537bcee4"><div class="ttname"><a href="structalgotradelib_1_1SellableBasis.html#ad1c1c9552a211c457b821eb57cb6deaea64ea873b5bafd1a936d7cf5f537bcee4">algotradelib::SellableBasis::RestingTreatment::DEDUCT</a></div><div class="ttdeci">@ DEDUCT</div><div class="ttdoc">Subtract every resting sell from the figure.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01225">types.hpp:1225</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1SellableBasis_html_ac0fcaee4889db5950920bea85e880aaca3d25d49ae73ca30ec902da4baa83bbd3"><div class="ttname"><a href="structalgotradelib_1_1SellableBasis.html#ac0fcaee4889db5950920bea85e880aaca3d25d49ae73ca30ec902da4baa83bbd3">algotradelib::SellableBasis::Coverage::WHOLE_HOLDING</a></div><div class="ttdeci">@ WHOLE_HOLDING</div><div class="ttdoc">Every share held of the instrument, whatever venue or lot.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01212">types.hpp:1212</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1SellableBasis_html_ad1c1c9552a211c457b821eb57cb6deaea64ea873b5bafd1a936d7cf5f537bcee4"><div class="ttname"><a href="structalgotradelib_1_1SellableBasis.html#ad1c1c9552a211c457b821eb57cb6deaea64ea873b5bafd1a936d7cf5f537bcee4">algotradelib::SellableBasis::RestingTreatment::DEDUCT</a></div><div class="ttdeci">@ DEDUCT</div><div class="ttdoc">Subtract every resting sell from the figure.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01230">types.hpp:1230</a></div></div>
 </div><!-- fragment -->
 <p>The whole holding, with resting sells deducted (the basis the library assumes for Toss, unverified). </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00664">664</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00668">668</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -944,7 +973,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>The sellable quantity comes from an inquiry. </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00662">662</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00666">666</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -971,7 +1000,7 @@ Static Public Attributes</h2></td></tr>
 <p>Whether the working-order listing can show a terminal status (filled, cancelled, ...).    </p>
 <p><span class="tt">false</span> for KIS, Toss and Kiwoom: their listings show only open orders. Then an order that leaves the listing has no terminal <span class="tt">on_order_update</span>; read its outcome from holdings or an order inquiry instead of waiting for one. <span class="tt">false</span> here when <span class="tt"><a class="el" href="#a2ce307762f253da72955ead70dc83e58" title="Whether the broker lists the orders still open to amendment. A listing shows only what the broker&#39;s A...">has_working_orders</a></span> is <span class="tt">false</span>.    </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00622">622</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00624">624</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>

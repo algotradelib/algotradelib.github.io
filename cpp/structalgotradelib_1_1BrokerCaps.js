@@ -27,6 +27,7 @@ var structalgotradelib_1_1BrokerCaps =
     [ "has_trigger_price", "structalgotradelib_1_1BrokerCaps.html#abf07d5aa3ca7b23e0ea0be2b55708b37", null ],
     [ "has_working_orders", "structalgotradelib_1_1BrokerCaps.html#afdbb66d6aea96293ba719894925e350b", null ],
     [ "history_requires_range", "structalgotradelib_1_1BrokerCaps.html#a33983698fde3c4633f3fc44826e925ad", null ],
+    [ "history_requires_symbol", "structalgotradelib_1_1BrokerCaps.html#a52403ef11b0099b9afc5431596d8836b", null ],
     [ "sellable_inquiry_basis", "structalgotradelib_1_1BrokerCaps.html#a16d63ebc5eb8985d54d059878802d878", null ],
     [ "sellable_source", "structalgotradelib_1_1BrokerCaps.html#a4cf994f59ec59c8214351815eeed2fb7", null ],
     [ "working_orders_state_terminal", "structalgotradelib_1_1BrokerCaps.html#ac2567768970d4415922adf3a476d040d", null ]

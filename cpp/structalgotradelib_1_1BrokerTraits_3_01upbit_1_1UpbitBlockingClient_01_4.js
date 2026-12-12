@@ -60,6 +60,7 @@ var structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4 =
     [ "has_working_orders", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a8a996e805ae09c79cfe70b9a14b50e45", null ],
     [ "history_limit", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a6340b1b272109b77ca9bef0fb86e6554", null ],
     [ "history_requires_range", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#af190b89a6f8b2a8aac938917dde3166d", null ],
+    [ "history_requires_symbol", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#aa7546fa0f459a242ccca2db4798d1118", null ],
     [ "name", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#adf8f8962153145c8edfde2bc1cd71efd", null ],
     [ "sellable_source", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a16569aa477bd385391afaacec4662668", null ],
     [ "working_orders_state_terminal", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a8223da9df59341134a773b01f6d83aa9", null ]

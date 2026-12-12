@@ -173,6 +173,8 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:a011872c08750eec5bd350b93a8a56708"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether an order-history inquiry accepts a row limit (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderHistoryQuery.html#a7b57cde192e18978773e68ddb5af68fb" title="The most rows to return, where the broker supports a limit.">OrderHistoryQuery::limit_</a></span>).  <br /></td></tr>
 <tr class="memitem:a4440f51c7bb4cd44e098f65e93570cec" id="r_a4440f51c7bb4cd44e098f65e93570cec"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a4440f51c7bb4cd44e098f65e93570cec">has_history_symbol_filter</a> = Traits::has_history_symbol_filter</td></tr>
 <tr class="memdesc:a4440f51c7bb4cd44e098f65e93570cec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether an order-history inquiry can filter by symbol.  <br /></td></tr>
+<tr class="memitem:a52403ef11b0099b9afc5431596d8836b" id="r_a52403ef11b0099b9afc5431596d8836b"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a52403ef11b0099b9afc5431596d8836b">history_requires_symbol</a> = Traits::history_requires_symbol</td></tr>
+<tr class="memdesc:a52403ef11b0099b9afc5431596d8836b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether an order-history inquiry needs a symbol (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderHistoryQuery.html#a01b588e1f836be3734942ce5c78e35e8" title="Only this symbol, where the broker supports the filter.">OrderHistoryQuery::symbol_</a></span>).  <br /></td></tr>
 <tr class="memitem:aec09ebdb8b37d577d2b3c1e56bc874a8" id="r_aec09ebdb8b37d577d2b3c1e56bc874a8"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#aec09ebdb8b37d577d2b3c1e56bc874a8">has_depth</a> = Traits::has_depth</td></tr>
 <tr class="memdesc:aec09ebdb8b37d577d2b3c1e56bc874a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the broker publishes the order book (<span class="tt">depth</span>).  <br /></td></tr>
 <tr class="memitem:a3dffea1725b4e88ce63f7afad2c425fd" id="r_a3dffea1725b4e88ce63f7afad2c425fd"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a3dffea1725b4e88ce63f7afad2c425fd">has_price_limits</a> = Traits::has_price_limits</td></tr>
@@ -272,7 +274,7 @@ template&lt;typename Client&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if the broker publishes it. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00207">207</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00214">214</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 </div>
 </div>
@@ -388,7 +390,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the broker quotes several instruments in one request. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00141">141</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00148">148</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00753">algotradelib::BrokerSession&lt; Client &gt;::async_prices()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01125">algotradelib::BlockingSession&lt; Client &gt;::prices()</a>.</p>
 
@@ -419,7 +421,7 @@ template&lt;typename Client&gt; </div>
 <p>Whether one reference-data request can cover several instruments. </p>
 <p>Toss takes up to 200 symbols; KIS one. The port asks for one; use <span class="tt">session.client()</span> for more. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00179">179</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00186">186</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 </div>
 </div>
@@ -447,7 +449,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the broker reports buying power. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00144">144</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00151">151</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00330">algotradelib::BrokerSession&lt; Client &gt;::async_buying_power()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01001">algotradelib::BlockingSession&lt; Client &gt;::buying_power()</a>.</p>
 
@@ -478,7 +480,7 @@ template&lt;typename Client&gt; </div>
 <p>Whether the broker can also say how many shares are affordable. </p>
 <p><span class="tt">true</span> for Kiwoom (per margin tier), <span class="tt">false</span> for Toss and KIS. The port returns only the amount; reach the quantity through <span class="tt">session.client()</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00152">152</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00159">159</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 </div>
 </div>
@@ -506,7 +508,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the broker publishes the trading calendar. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00182">182</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00189">189</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00653">algotradelib::BrokerSession&lt; Client &gt;::async_calendar()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01070">algotradelib::BlockingSession&lt; Client &gt;::calendar()</a>.</p>
 
@@ -537,7 +539,7 @@ template&lt;typename Client&gt; </div>
 <p>Whether one calendar request covers a span of dates. </p>
 <p>KIS answers from a base date onward; Toss answers the requested day and the trading day either side. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00190">190</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00197">197</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 </div>
 </div>
@@ -565,7 +567,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the adapter fills each open day's session hours (<span class="tt"><a class="el" href="structalgotradelib_1_1TradingDay.html#abec6a4ccb4eb588306fdf888b7cc62ce" title="The exchange&#39;s regular session on an open day, where the adapter fills it.">TradingDay::regular_</a></span>, <span class="tt">extended_</span>); a live loop over such a broker takes the market phase from them (<span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#aef96e6043f3632b1bcacbdaad6c0fcd3" title="Returns the market phase at an instant from the session hours filled in a calendar.">strategy::stated_session_phase</a></span>). </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00196">196</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00203">203</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 </div>
 </div>
@@ -621,7 +623,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the broker publishes the account's commission rates. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00169">169</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00176">176</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00396">algotradelib::BrokerSession&lt; Client &gt;::async_commissions()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01035">algotradelib::BlockingSession&lt; Client &gt;::commissions()</a>.</p>
 
@@ -651,7 +653,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the broker publishes the order book (<span class="tt">depth</span>). </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00132">132</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00139">139</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00785">algotradelib::BrokerSession&lt; Client &gt;::async_depth()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01142">algotradelib::BlockingSession&lt; Client &gt;::depth()</a>.</p>
 
@@ -853,7 +855,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the broker publishes the day's price limits. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00135">135</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00142">142</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00688">algotradelib::BrokerSession&lt; Client &gt;::async_price_limits()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01090">algotradelib::BlockingSession&lt; Client &gt;::price_limits()</a>.</p>
 
@@ -883,7 +885,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the broker publishes instrument reference data. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00172">172</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00179">179</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00619">algotradelib::BrokerSession&lt; Client &gt;::async_instrument()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01052">algotradelib::BlockingSession&lt; Client &gt;::instrument()</a>.</p>
 
@@ -913,7 +915,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Whether the broker publishes recent trades. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00138">138</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00145">145</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00721">algotradelib::BrokerSession&lt; Client &gt;::async_trades()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01108">algotradelib::BlockingSession&lt; Client &gt;::trades()</a>.</p>
 
@@ -1006,6 +1008,35 @@ template&lt;typename Client&gt; </div>
 
 </div>
 </div>
+<a id="a52403ef11b0099b9afc5431596d8836b" name="a52403ef11b0099b9afc5431596d8836b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52403ef11b0099b9afc5431596d8836b">&#9670;&#160;</a></span>history_requires_symbol</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Client&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerCaps.html">algotradelib::BrokerCaps</a>&lt; Client &gt;::history_requires_symbol = Traits::history_requires_symbol</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether an order-history inquiry needs a symbol (<span class="tt"><a class="el" href="structalgotradelib_1_1OrderHistoryQuery.html#a01b588e1f836be3734942ce5c78e35e8" title="Only this symbol, where the broker supports the filter.">OrderHistoryQuery::symbol_</a></span>). </p>
+<p>When <span class="tt">true</span>, <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> asks the history once per instrument it must settle. </p>
+
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00136">136</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a16d63ebc5eb8985d54d059878802d878" name="a16d63ebc5eb8985d54d059878802d878"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a16d63ebc5eb8985d54d059878802d878">&#9670;&#160;</a></span>sellable_inquiry_basis</h2>
 
@@ -1031,7 +1062,7 @@ template&lt;typename Client&gt; </div>
 <p>What a sellable figure from the per-instrument inquiry covers. </p>
 <p>Set only where <span class="tt"><a class="el" href="#a4cf994f59ec59c8214351815eeed2fb7" title="Where the library gets the sellable quantity: HOLDINGS costs nothing, INQUIRY one request per instrum...">sellable_source</a></span> is <span class="tt">INQUIRY</span> (unestablished otherwise). If unestablished, checked sells are refused. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00166">166</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00173">173</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 </div>
 </div>
@@ -1059,7 +1090,7 @@ template&lt;typename Client&gt; </div>
 
 <p>Where the library gets the sellable quantity: <span class="tt">HOLDINGS</span> costs nothing, <span class="tt">INQUIRY</span> one request per instrument sold, <span class="tt">NONE</span> means it is not available. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00158">158</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00165">165</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="broker__session_8hpp_source.html#l00363">algotradelib::BrokerSession&lt; Client &gt;::async_sellable_quantity()</a>, and <a class="el" href="broker__session_8hpp_source.html#l01018">algotradelib::BlockingSession&lt; Client &gt;::sellable_quantity()</a>.</p>
 

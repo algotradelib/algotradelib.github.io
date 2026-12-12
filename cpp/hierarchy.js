@@ -1,6 +1,8 @@
 var hierarchy =
 [
+    [ "algotradelib::binance::Account", "structalgotradelib_1_1binance_1_1Account.html", null ],
     [ "algotradelib::AccountInfo&lt; Client &gt;", "structalgotradelib_1_1AccountInfo.html", null ],
+    [ "algotradelib::binance::Ack", "structalgotradelib_1_1binance_1_1Ack.html", null ],
     [ "algotradelib::strategy::AllCaps", "structalgotradelib_1_1strategy_1_1AllCaps.html", null ],
     [ "algotradelib::alpaca::AlpacaAccount", "structalgotradelib_1_1alpaca_1_1AlpacaAccount.html", null ],
     [ "algotradelib::alpaca::AlpacaAccountInfo", "structalgotradelib_1_1alpaca_1_1AlpacaAccountInfo.html", null ],
@@ -10,6 +12,7 @@ var hierarchy =
     [ "algotradelib::alpaca::AlpacaOrderAck", "structalgotradelib_1_1alpaca_1_1AlpacaOrderAck.html", null ],
     [ "algotradelib::alpaca::AlpacaOrderStream", "classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html", null ],
     [ "algotradelib::AmendInstruction", "structalgotradelib_1_1AmendInstruction.html", null ],
+    [ "algotradelib::binance::Amendment", "structalgotradelib_1_1binance_1_1Amendment.html", null ],
     [ "algotradelib::backtest::AppliedRate", "structalgotradelib_1_1backtest_1_1AppliedRate.html", null ],
     [ "algotradelib::network::AuthBody&lt; BrokerType &gt;", "structalgotradelib_1_1network_1_1AuthBody.html", null ],
     [ "algotradelib::network::AuthBody&lt; KisRest &gt;", "structalgotradelib_1_1network_1_1AuthBody.html", [
@@ -41,6 +44,7 @@ var hierarchy =
       [ "algotradelib::runner::source_streams_order_notices< Source, std::void_t< decltype(Source::streams_order_notices)> >", "structalgotradelib_1_1runner_1_1source__streams__order__notices_3_01Source_00_01std_1_1void__t_3bbaa7c41acec08c42d1a15f2cd2f5f9e.html", null ]
     ] ],
     [ "algotradelib::alpaca::Broker", "structalgotradelib_1_1alpaca_1_1Broker.html", null ],
+    [ "algotradelib::binance::Broker", "structalgotradelib_1_1binance_1_1Broker.html", null ],
     [ "algotradelib::kis::Broker", "structalgotradelib_1_1kis_1_1Broker.html", null ],
     [ "algotradelib::kiwoom::Broker", "structalgotradelib_1_1kiwoom_1_1Broker.html", null ],
     [ "algotradelib::mock::Broker", "structalgotradelib_1_1mock_1_1Broker.html", null ],
@@ -52,6 +56,7 @@ var hierarchy =
     [ "algotradelib::BrokerSession&lt; Client &gt;", "classalgotradelib_1_1BrokerSession.html", null ],
     [ "algotradelib::BrokerTraits&lt; Client &gt;", "structalgotradelib_1_1BrokerTraits.html", null ],
     [ "algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html", null ],
+    [ "algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html", null ],
     [ "algotradelib::BrokerTraits&lt; mock::MockClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html", null ],
     [ "algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html", null ],
     [ "algotradelib::BuyingPower", "structalgotradelib_1_1BuyingPower.html", null ],
@@ -74,6 +79,7 @@ var hierarchy =
       [ "algotradelib::BrokerTraits< tossinvest::TossClient >", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html", null ]
     ] ],
     [ "algotradelib::runner::ChargedCosts", "structalgotradelib_1_1runner_1_1ChargedCosts.html", null ],
+    [ "algotradelib::binance::Client&lt; Transport &gt;", "classalgotradelib_1_1binance_1_1Client.html", null ],
     [ "algotradelib::network::ClientCredentials&lt; BrokerType &gt;", "classalgotradelib_1_1network_1_1ClientCredentials.html", null ],
     [ "algotradelib::network::ClientCredentials&lt; AlpacaConfig &gt;", "classalgotradelib_1_1network_1_1ClientCredentials.html", [
       [ "algotradelib::alpaca::AlpacaConfig", "structalgotradelib_1_1alpaca_1_1AlpacaConfig.html", null ]
@@ -99,6 +105,7 @@ var hierarchy =
     [ "algotradelib::backtest::CommissionPolicy", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html", null ],
     [ "algotradelib::CommissionRate", "structalgotradelib_1_1CommissionRate.html", null ],
     [ "algotradelib::CommissionSchedule", "structalgotradelib_1_1CommissionSchedule.html", null ],
+    [ "algotradelib::binance::Config", "structalgotradelib_1_1binance_1_1Config.html", null ],
     [ "algotradelib::network::WebSocketSessionBase&lt; Derived, Stream &gt;::Connection", "structalgotradelib_1_1network_1_1WebSocketSessionBase_1_1Connection.html", null ],
     [ "algotradelib::backtest::QueueingExecutor&lt; BrokerTag &gt;::Queue::const_iterator", "classalgotradelib_1_1backtest_1_1QueueingExecutor_1_1Queue_1_1const__iterator.html", null ],
     [ "algotradelib::runner::Context&lt; BrokerTag, CapsType &gt;", "classalgotradelib_1_1runner_1_1Context.html", null ],
@@ -341,6 +348,7 @@ var hierarchy =
     [ "algotradelib::backtest::ReplayResult", "structalgotradelib_1_1backtest_1_1ReplayResult.html", null ],
     [ "algotradelib::backtest::Report", "structalgotradelib_1_1backtest_1_1Report.html", null ],
     [ "algotradelib::backtest::ReportCaveats", "structalgotradelib_1_1backtest_1_1ReportCaveats.html", null ],
+    [ "algotradelib::binance::Rest", "structalgotradelib_1_1binance_1_1Rest.html", null ],
     [ "algotradelib::Result&lt; T &gt;", "classalgotradelib_1_1Result.html", null ],
     [ "algotradelib::backtest::Returns", "structalgotradelib_1_1backtest_1_1Returns.html", null ],
     [ "algotradelib::strategy::RiskGuard", "classalgotradelib_1_1strategy_1_1RiskGuard.html", null ],
@@ -376,6 +384,7 @@ var hierarchy =
     [ "algotradelib::strategy::SessionWindow", "structalgotradelib_1_1strategy_1_1SessionWindow.html", null ],
     [ "live_program::Settings", "structlive__program_1_1Settings.html", null ],
     [ "algotradelib::runner::SignalStop", "classalgotradelib_1_1runner_1_1SignalStop.html", null ],
+    [ "algotradelib::binance::detail::Signer", "classalgotradelib_1_1binance_1_1detail_1_1Signer.html", null ],
     [ "algotradelib::strategy::SizeSpec", "classalgotradelib_1_1strategy_1_1SizeSpec.html", null ],
     [ "algotradelib::backtest::SlippageModel", "structalgotradelib_1_1backtest_1_1SlippageModel.html", null ],
     [ "algotradelib::StatedDate", "classalgotradelib_1_1StatedDate.html", null ],

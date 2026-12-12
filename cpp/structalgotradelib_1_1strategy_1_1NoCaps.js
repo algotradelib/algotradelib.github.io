@@ -26,6 +26,7 @@ var structalgotradelib_1_1strategy_1_1NoCaps =
     [ "has_trigger_price", "structalgotradelib_1_1strategy_1_1NoCaps.html#aaa0690df18b8404c2e45950ae9305bcd", null ],
     [ "has_working_orders", "structalgotradelib_1_1strategy_1_1NoCaps.html#ac1a70c9970d12fb3ab4fcb9bb6080ee0", null ],
     [ "history_requires_range", "structalgotradelib_1_1strategy_1_1NoCaps.html#a0d81b73239e3562c91156f5ad676d2c7", null ],
+    [ "history_requires_symbol", "structalgotradelib_1_1strategy_1_1NoCaps.html#af2eee90df5c624f4550e6a3be9e5fa0e", null ],
     [ "sellable_inquiry_basis", "structalgotradelib_1_1strategy_1_1NoCaps.html#a9226b3de91833070964bd15343ccaf79", null ],
     [ "sellable_source", "structalgotradelib_1_1strategy_1_1NoCaps.html#afdd47136f557e613a93abb75e8a4233d", null ],
     [ "working_orders_state_terminal", "structalgotradelib_1_1strategy_1_1NoCaps.html#a894925fd1bcb9bac14abed49a87dc6f4", null ]

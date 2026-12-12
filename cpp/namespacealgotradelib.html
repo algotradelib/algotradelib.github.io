@@ -133,6 +133,8 @@ Namespaces</h2></td></tr>
 <tr class="memdesc:namespacealgotradelib_1_1analytics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Series buffers and frames, the conversions to and from exact decimals, and performance metrics. <br /></td></tr>
 <tr class="memitem:backtest" id="r_backtest"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1backtest.html">backtest</a></td></tr>
 <tr class="memdesc:namespacealgotradelib_1_1backtest"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replays a strategy over stored bars: fill and cost models, the replay ledger, and the report. <br /></td></tr>
+<tr class="memitem:binance" id="r_binance"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1binance.html">binance</a></td></tr>
+<tr class="memdesc:namespacealgotradelib_1_1binance"><td class="mdescLeft">&#160;</td><td class="mdescRight">The Binance Spot REST API client: USDT markets on the Spot testnet. <br /></td></tr>
 <tr class="memitem:conformance" id="r_conformance"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1conformance.html">conformance</a></td></tr>
 <tr class="memdesc:namespacealgotradelib_1_1conformance"><td class="mdescLeft">&#160;</td><td class="mdescRight">The compile-time check behind <span class="tt">ATL_ASSERT_BROKER(Client)</span>. <br /></td></tr>
 <tr class="memitem:data_5Fonly" id="r_data_5Fonly"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1data__only.html">data_only</a></td></tr>
@@ -188,6 +190,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Describes one broker client to the library: its types, capabilities, call thunks and normalizers.  <a href="structalgotradelib_1_1BrokerTraits.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BrokerTraits_3C_20alpaca_3A_3AAlpacaBlockingClient_20_3E" id="r_BrokerTraits_3C_20alpaca_3A_3AAlpacaBlockingClient_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html">BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The <span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span> adapter for <span class="tt"><a class="el" href="classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html" title="A blocking client for Alpaca&#39;s Trading API and Market Data API: exchange-listed US equities,...">alpaca::AlpacaBlockingClient</a></span>.  <a href="structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#details">More...</a><br /></td></tr>
+<tr class="memitem:BrokerTraits_3C_20binance_3A_3AClient_3C_20binance_3A_3ARest_20_3E_20_3E" id="r_BrokerTraits_3C_20binance_3A_3AClient_3C_20binance_3A_3ARest_20_3E_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html">BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The <span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span> adapter for <span class="tt"><a class="el" href="classalgotradelib_1_1binance_1_1Client.html" title="A blocking client for Binance Spot&#39;s USDT markets on the Spot testnet.">binance::Client</a>&lt;<a class="el" href="structalgotradelib_1_1binance_1_1Rest.html" title="The REST transport, the only one shipped.">binance::Rest</a>&gt;</span>, on the Spot testnet.  <a href="structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BrokerTraits_3C_20kis_3A_3AKisBlockingClient_20_3E" id="r_BrokerTraits_3C_20kis_3A_3AKisBlockingClient_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html">BrokerTraits&lt; kis::KisBlockingClient &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The <span class="tt"><a class="el" href="classalgotradelib_1_1BlockingSession.html" title="A blocking broker client bound to one account, with the same broker operations as BrokerSession,...">BlockingSession</a></span> adapter for <span class="tt"><a class="el" href="classalgotradelib_1_1kis_1_1KisBlockingClient.html" title="A blocking KIS client: each call runs a KisClient request on a private event loop and returns its res...">kis::KisBlockingClient</a></span>.  <a href="structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BrokerTraits_3C_20kis_3A_3AKisClient_20_3E" id="r_BrokerTraits_3C_20kis_3A_3AKisClient_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisClient_01_4.html">BrokerTraits&lt; kis::KisClient &gt;</a></td></tr>
@@ -213,7 +217,7 @@ Classes</h2></td></tr>
 <tr class="memitem:CommissionSchedule" id="r_CommissionSchedule"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1CommissionSchedule.html">CommissionSchedule</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The commission rates a broker published for an account, or a caller stated.  <a href="structalgotradelib_1_1CommissionSchedule.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Currency" id="r_Currency"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1Currency.html">Currency</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A three-letter currency code, such as <span class="tt">KRW</span> or <span class="tt">USD</span> (ISO 4217 style).  <a href="classalgotradelib_1_1Currency.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A currency or asset code of 1 to 8 characters, such as <span class="tt">KRW</span>, <span class="tt">USD</span> or <span class="tt">USDT</span>.  <a href="classalgotradelib_1_1Currency.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DataOnlyTraits" id="r_DataOnlyTraits"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1DataOnlyTraits.html">DataOnlyTraits</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A base for the <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a></span> of a market-data client that cannot trade.  <a href="structalgotradelib_1_1DataOnlyTraits.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Date" id="r_Date"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1Date.html">Date</a></td></tr>
@@ -309,8 +313,8 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:a6331f2ba35ad182bff6492570f4eb5b4" id="r_a6331f2ba35ad182bff6492570f4eb5b4"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a6331f2ba35ad182bff6492570f4eb5b4">builtin_brokers</a></td></tr>
-<tr class="memdesc:a6331f2ba35ad182bff6492570f4eb5b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The library's blocking broker clients, for <span class="tt"><a class="el" href="#a8e8c9ccc4884fb3c5dd9472c972ac7ec" title="Calls visit with the type_tag of the client in List whose BrokerTraits&lt;Client&gt;::name is name.">with_broker</a></span>; including it parses every listed adapter. A broker added later joins it: a consumer that keeps each broker in its own translation unit then adds one.  <br /></td></tr>
+<tr class="memitem:ae084882a26d398e3a49bd1efdabbed08" id="r_ae084882a26d398e3a49bd1efdabbed08"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ae084882a26d398e3a49bd1efdabbed08">builtin_brokers</a></td></tr>
+<tr class="memdesc:ae084882a26d398e3a49bd1efdabbed08"><td class="mdescLeft">&#160;</td><td class="mdescRight">The library's blocking broker clients, for <span class="tt"><a class="el" href="#a8e8c9ccc4884fb3c5dd9472c972ac7ec" title="Calls visit with the type_tag of the client in List whose BrokerTraits&lt;Client&gt;::name is name.">with_broker</a></span>; including it parses every listed adapter. A broker added later joins it: a consumer that keeps each broker in its own translation unit then adds one.  <br /></td></tr>
 <tr class="memitem:a65c6d56b78f9ed1746fbffe0fa7e767c" id="r_a65c6d56b78f9ed1746fbffe0fa7e767c"><td class="memTemplParams" colspan="2">template&lt;typename Session&gt; </td></tr>
 <tr class="memitem:a65c6d56b78f9ed1746fbffe0fa7e767c template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a65c6d56b78f9ed1746fbffe0fa7e767c">order_stream_t</a> = typename order_stream_detail::Of&lt;Session&gt;::type</td></tr>
 <tr class="memdesc:a65c6d56b78f9ed1746fbffe0fa7e767c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The order stream type of a session's broker: <span class="tt">Session::Traits::OrderStream</span> where both exist, else <span class="tt"><a class="el" href="structalgotradelib_1_1NoStream.html" title="The order stream of a broker without one: a live::SessionSource over it polls exactly as before.">NoStream</a></span>.  <br /></td></tr>
@@ -650,22 +654,23 @@ Variables</h2></td></tr>
 <div class="textblock"><p>The library: broker-neutral types (<span class="tt">core</span>), and the modules below. </p>
 <p>Include <span class="tt">&lt;algotradelib/core&gt;</span> for orders, quotes, bars, instruments and the calendar, and <span class="tt">&lt;algotradelib/broker&gt;</span> for the broker port (<span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span>, <span class="tt"><a class="el" href="classalgotradelib_1_1BlockingSession.html" title="A blocking broker client bound to one account, with the same broker operations as BrokerSession,...">BlockingSession</a></span>, <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a></span>, <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html" title="What one broker client implements, as compile-time constants.">BrokerCaps</a></span>); each module has its own umbrella header (<span class="tt">&lt;algotradelib/runner&gt;</span>, <span class="tt">&lt;algotradelib/kis&gt;</span>, ...). </p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
-<a id="a6331f2ba35ad182bff6492570f4eb5b4" name="a6331f2ba35ad182bff6492570f4eb5b4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6331f2ba35ad182bff6492570f4eb5b4">&#9670;&#160;</a></span>builtin_brokers</h2>
+<a id="ae084882a26d398e3a49bd1efdabbed08" name="ae084882a26d398e3a49bd1efdabbed08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae084882a26d398e3a49bd1efdabbed08">&#9670;&#160;</a></span>builtin_brokers</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="#a6331f2ba35ad182bff6492570f4eb5b4">algotradelib::builtin_brokers</a></td>
+          <td class="memname">using <a class="el" href="#ae084882a26d398e3a49bd1efdabbed08">algotradelib::builtin_brokers</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line"> <a class="code hl_struct" href="structalgotradelib_1_1type__list.html">type_list</a>&lt;</div>
 <div class="line">  <a class="code hl_class" href="classalgotradelib_1_1kis_1_1KisBlockingClient.html">kis::KisBlockingClient</a>, <a class="code hl_class" href="classalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient.html">kiwoom::KiwoomBlockingClient</a>, <a class="code hl_class" href="classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html">tossinvest::TossBlockingClient</a>, <a class="code hl_class" href="classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html">alpaca::AlpacaBlockingClient</a>,</div>
-<div class="line">  <a class="code hl_class" href="classalgotradelib_1_1upbit_1_1UpbitBlockingClient.html">upbit::UpbitBlockingClient</a></div>
+<div class="line">  <a class="code hl_class" href="classalgotradelib_1_1upbit_1_1UpbitBlockingClient.html">upbit::UpbitBlockingClient</a>, <a class="code hl_class" href="classalgotradelib_1_1binance_1_1Client.html">binance::Client&lt;&gt;</a></div>
 <div class="line">&gt;</div>
 <div class="ttc" id="aclassalgotradelib_1_1alpaca_1_1AlpacaBlockingClient_html"><div class="ttname"><a href="classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html">algotradelib::alpaca::AlpacaBlockingClient</a></div><div class="ttdoc">A blocking client for Alpaca&#39;s Trading API and Market Data API: exchange-listed US equities,...</div><div class="ttdef"><b>Definition</b> <a href="alpaca_2client_8hpp_source.html#l00582">client.hpp:582</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1binance_1_1Client_html"><div class="ttname"><a href="classalgotradelib_1_1binance_1_1Client.html">algotradelib::binance::Client</a></div><div class="ttdoc">A blocking client for Binance Spot&#39;s USDT markets on the Spot testnet.</div><div class="ttdef"><b>Definition</b> <a href="binance_2client_8hpp_source.html#l00747">client.hpp:747</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1kis_1_1KisBlockingClient_html"><div class="ttname"><a href="classalgotradelib_1_1kis_1_1KisBlockingClient.html">algotradelib::kis::KisBlockingClient</a></div><div class="ttdoc">A blocking KIS client: each call runs a KisClient request on a private event loop and returns its res...</div><div class="ttdef"><b>Definition</b> <a href="kis_2client_8hpp_source.html#l04288">client.hpp:4288</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient_html"><div class="ttname"><a href="classalgotradelib_1_1kiwoom_1_1KiwoomBlockingClient.html">algotradelib::kiwoom::KiwoomBlockingClient</a></div><div class="ttdoc">A blocking Kiwoom client: each call runs a KiwoomClient request on a private event loop and returns i...</div><div class="ttdef"><b>Definition</b> <a href="kiwoom_2client_8hpp_source.html#l03653">client.hpp:3653</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1tossinvest_1_1TossBlockingClient_html"><div class="ttname"><a href="classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html">algotradelib::tossinvest::TossBlockingClient</a></div><div class="ttdoc">Blocking facade that drives TossClient on a private event loop.</div><div class="ttdef"><b>Definition</b> <a href="tossinvest_2client_8hpp_source.html#l03745">client.hpp:3745</a></div></div>
@@ -674,7 +679,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>The library's blocking broker clients, for <span class="tt"><a class="el" href="#a8e8c9ccc4884fb3c5dd9472c972ac7ec" title="Calls visit with the type_tag of the client in List whose BrokerTraits&lt;Client&gt;::name is name.">with_broker</a></span>; including it parses every listed adapter. A broker added later joins it: a consumer that keeps each broker in its own translation unit then adds one. </p>
 
-<p class="definition">Definition at line <a class="el" href="builtin_8hpp_source.html#l00016">16</a> of file <a class="el" href="builtin_8hpp_source.html">builtin.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="builtin_8hpp_source.html#l00017">17</a> of file <a class="el" href="builtin_8hpp_source.html">builtin.hpp</a>.</p>
 
 </div>
 </div>
@@ -880,7 +885,7 @@ template&lt;typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01677">1677</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01682">1682</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -985,7 +990,7 @@ template&lt;typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00948">948</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00953">953</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1138,7 +1143,7 @@ template&lt;typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02147">2147</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02152">2152</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1165,7 +1170,7 @@ template&lt;typename Session&gt; </div>
 <p>The side of an order: its economic direction, buy or sell. </p>
 <p>Closed at two values. A short sale is a sell and a cover is a buy; a mark that says which (short, short-exempt, cover only) is a separate fact this library does not carry yet. </p>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01984">1984</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01989">1989</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1192,7 +1197,7 @@ template&lt;typename Session&gt; </div>
 <p>Where an order stands in its lifecycle. </p>
 <p><span class="tt">CANCEL_REJECTED</span>, <span class="tt">REPLACE_REJECTED</span> and <span class="tt">REPLACED</span> describe a cancel or modify instruction, which brokers list as rows of their own. <span class="tt">UNKNOWN</span> is a status the library does not recognize; one such row does not fail a listing. </p>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02187">2187</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02192">2192</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1237,7 +1242,7 @@ template&lt;typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02008">2008</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02013">2013</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1272,7 +1277,7 @@ template&lt;typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01730">1730</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01735">1735</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1333,7 +1338,7 @@ template&lt;typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01372">1372</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01377">1377</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1370,7 +1375,7 @@ template&lt;typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02098">2098</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02103">2103</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1465,7 +1470,7 @@ template&lt;typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01517">1517</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01522">1522</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -1502,9 +1507,9 @@ template&lt;typename Session&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The trigger <span class="tt">shape_</span> states; otherwise the resting order's trigger if both shapes are <span class="tt">STOP_LIMIT</span>; otherwise <span class="tt">std::nullopt</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02582">2582</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02587">2587</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02582">amended_trigger_price()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02587">amended_trigger_price()</a>.</p>
 
 </div>
 </div>
@@ -1542,9 +1547,9 @@ template&lt;typename Client&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Always <span class="tt">true</span>; a missing capability fails to compile. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00263">263</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00271">271</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="broker__caps_8hpp_source.html#l00263">answers_every_capability()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="broker__caps_8hpp_source.html#l00271">answers_every_capability()</a>.</p>
 
 </div>
 </div>
@@ -1626,7 +1631,7 @@ template&lt;typename Client, typename CompletionToken&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="market__data_8hpp_source.html#l00100">100</a> of file <a class="el" href="market__data_8hpp_source.html">market_data.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00100">bar_interval_length()</a>, <a class="el" href="event_8hpp_source.html#l00505">algotradelib::strategy::bar_period_start()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00697">algotradelib::alpaca::AlpacaBlockingClient::bars()</a>, <a class="el" href="backtest_2clock_8hpp_source.html#l00030">algotradelib::backtest::interval_duration()</a>, and <a class="el" href="mock_2traits_8hpp_source.html#l00116">algotradelib::BrokerTraits&lt; mock::MockClient &gt;::supports_interval()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="market__data_8hpp_source.html#l00100">bar_interval_length()</a>, <a class="el" href="event_8hpp_source.html#l00505">algotradelib::strategy::bar_period_start()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00697">algotradelib::alpaca::AlpacaBlockingClient::bars()</a>, <a class="el" href="backtest_2clock_8hpp_source.html#l00030">algotradelib::backtest::interval_duration()</a>, and <a class="el" href="mock_2traits_8hpp_source.html#l00118">algotradelib::BrokerTraits&lt; mock::MockClient &gt;::supports_interval()</a>.</p>
 
 </div>
 </div>
@@ -1708,9 +1713,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instruction, carrying the order's shape, venue and amendable quantity. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02673">2673</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02678">2678</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="session__executor_8hpp_source.html#l00160">algotradelib::live::SessionExecutor&lt; Session &gt;::cancel()</a>, and <a class="el" href="types_8hpp_source.html#l02673">cancel_all()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="session__executor_8hpp_source.html#l00160">algotradelib::live::SessionExecutor&lt; Session &gt;::cancel()</a>, and <a class="el" href="types_8hpp_source.html#l02678">cancel_all()</a>.</p>
 
 </div>
 </div>
@@ -1759,9 +1764,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instruction. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02696">2696</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02701">2701</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02696">cancel_quantity()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02701">cancel_quantity()</a>.</p>
 
 </div>
 </div>
@@ -1798,9 +1803,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">LIMIT</span>, <span class="tt">CONDITIONAL_LIMIT</span> and <span class="tt">STOP_LIMIT</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02049">2049</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02054">2054</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02049">carries_caller_price()</a>, and <a class="el" href="reconcile__orders_8hpp_source.html#l00472">algotradelib::runner::unresolvable_reason()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02054">carries_caller_price()</a>, and <a class="el" href="reconcile__orders_8hpp_source.html#l00472">algotradelib::runner::unresolvable_reason()</a>.</p>
 
 </div>
 </div>
@@ -1837,9 +1842,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">STOP_LIMIT</span> only. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02075">2075</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02080">2080</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02582">amended_trigger_price()</a>, <a class="el" href="types_8hpp_source.html#l02075">carries_trigger_price()</a>, <a class="el" href="fill_8hpp_source.html#l00404">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="kiwoom_2client_8hpp_source.html#l00243">algotradelib::kiwoom::invalid_trigger()</a>, <a class="el" href="reconcile_8hpp_source.html#l00541">algotradelib::strategy::is_stop_order()</a>, and <a class="el" href="reconcile__orders_8hpp_source.html#l00472">algotradelib::runner::unresolvable_reason()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02587">amended_trigger_price()</a>, <a class="el" href="types_8hpp_source.html#l02080">carries_trigger_price()</a>, <a class="el" href="fill_8hpp_source.html#l00404">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="kiwoom_2client_8hpp_source.html#l00243">algotradelib::kiwoom::invalid_trigger()</a>, <a class="el" href="reconcile_8hpp_source.html#l00541">algotradelib::strategy::is_stop_order()</a>, and <a class="el" href="reconcile__orders_8hpp_source.html#l00472">algotradelib::runner::unresolvable_reason()</a>.</p>
 
 </div>
 </div>
@@ -1875,9 +1880,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">BROKER_PUBLISHED</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01689">1689</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01694">1694</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00125">algotradelib::backtest::commission_model_from()</a>, and <a class="el" href="types_8hpp_source.html#l01689">commission_origin_is_broker()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00125">algotradelib::backtest::commission_model_from()</a>, and <a class="el" href="types_8hpp_source.html#l01694">commission_origin_is_broker()</a>.</p>
 
 </div>
 </div>
@@ -1913,9 +1918,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01719">1719</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01724">1724</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01719">commission_origin_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01724">commission_origin_name()</a>.</p>
 
 </div>
 </div>
@@ -1951,9 +1956,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">CALLER_STATED</span>: nothing else says which channel's published table it is. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01704">1704</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01709">1709</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01704">commission_origin_names_tariff()</a>, and <a class="el" href="cost_8hpp_source.html#l00247">algotradelib::backtest::CommissionPolicy::scheduled()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01709">commission_origin_names_tariff()</a>, and <a class="el" href="cost_8hpp_source.html#l00247">algotradelib::backtest::CommissionPolicy::scheduled()</a>.</p>
 
 </div>
 </div>
@@ -1990,9 +1995,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The date. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01466">1466</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01471">1471</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00889">algotradelib::alpaca::AlpacaBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01328">algotradelib::upbit::UpbitBlockingClient::calendar()</a>, <a class="el" href="types_8hpp_source.html#l01466">date_from_epoch_days()</a>, <a class="el" href="event_8hpp_source.html#l00176">algotradelib::strategy::SessionWindow::local_date()</a>, and <a class="el" href="upbit_2client_8hpp_source.html#l01503">algotradelib::upbit::UpbitBlockingClient::order_history()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00889">algotradelib::alpaca::AlpacaBlockingClient::calendar()</a>, <a class="el" href="binance_2client_8hpp_source.html#l01071">algotradelib::binance::Client&lt; binance::Rest &gt;::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01328">algotradelib::upbit::UpbitBlockingClient::calendar()</a>, <a class="el" href="types_8hpp_source.html#l01471">date_from_epoch_days()</a>, <a class="el" href="event_8hpp_source.html#l00176">algotradelib::strategy::SessionWindow::local_date()</a>, and <a class="el" href="upbit_2client_8hpp_source.html#l01503">algotradelib::upbit::UpbitBlockingClient::order_history()</a>.</p>
 
 </div>
 </div>
@@ -2033,9 +2038,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The normalized sum, or <span class="tt">std::nullopt</span> if it, or either operand rescaled to the larger scale, does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00760">760</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00765">765</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="loop_8hpp_source.html#l00558">algotradelib::runner::ChargedCosts::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00797">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="types_8hpp_source.html#l00760">decimal_add()</a>, <a class="el" href="ledger_8hpp_source.html#l00619">algotradelib::backtest::ReplayLedger::equity_in()</a>, <a class="el" href="risk_8hpp_source.html#l00338">algotradelib::strategy::RunFees::estimate_commission()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market__data_8hpp_source.html#l00320">algotradelib::DepthSnapshot::mid()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="engine_8hpp_source.html#l00539">algotradelib::backtest::QueueingExecutor&lt; Tag &gt;::record_fill()</a>, <a class="el" href="instrument_8hpp_source.html#l00236">algotradelib::PriceRule::round_to_tick()</a>, and <a class="el" href="trade__flow_8hpp_source.html#l00112">trade_flow_matches()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="loop_8hpp_source.html#l00558">algotradelib::runner::ChargedCosts::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00797">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="types_8hpp_source.html#l00765">decimal_add()</a>, <a class="el" href="ledger_8hpp_source.html#l00619">algotradelib::backtest::ReplayLedger::equity_in()</a>, <a class="el" href="risk_8hpp_source.html#l00338">algotradelib::strategy::RunFees::estimate_commission()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market__data_8hpp_source.html#l00320">algotradelib::DepthSnapshot::mid()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="engine_8hpp_source.html#l00539">algotradelib::backtest::QueueingExecutor&lt; Tag &gt;::record_fill()</a>, <a class="el" href="instrument_8hpp_source.html#l00236">algotradelib::PriceRule::round_to_tick()</a>, and <a class="el" href="trade__flow_8hpp_source.html#l00112">trade_flow_matches()</a>.</p>
 
 </div>
 </div>
@@ -2083,9 +2088,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The normalized quotient, or <span class="tt">std::nullopt</span> if <span class="tt">rhs</span> is zero or the normalized quotient does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00860">860</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00865">865</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="types_8hpp_source.html#l00860">decimal_divide()</a>, <a class="el" href="cost_8hpp_source.html#l00054">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="types_8hpp_source.html#l00865">decimal_divide()</a>, <a class="el" href="cost_8hpp_source.html#l00054">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
 
 </div>
 </div>
@@ -2127,9 +2132,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The largest multiple of <span class="tt">step</span> not above <span class="tt">value</span>, or <span class="tt">std::nullopt</span> if <span class="tt">step</span> is not positive, the operands rescaled to a common scale do not fit, or the result does not fit (a negative <span class="tt">value</span> near the smallest <span class="tt">int64</span> coefficient). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00903">903</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00908">908</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l00903">decimal_floor_to_multiple()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l00908">decimal_floor_to_multiple()</a>.</p>
 
 </div>
 </div>
@@ -2165,9 +2170,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The normalized half, or <span class="tt">std::nullopt</span> if it does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00804">804</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00809">809</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l00804">decimal_halve()</a>, and <a class="el" href="market__data_8hpp_source.html#l00320">algotradelib::DepthSnapshot::mid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l00809">decimal_halve()</a>, and <a class="el" href="market__data_8hpp_source.html#l00320">algotradelib::DepthSnapshot::mid()</a>.</p>
 
 </div>
 </div>
@@ -2208,9 +2213,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if <span class="tt">lhs &lt; rhs</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00926">926</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00931">931</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="runner_8hpp_source.html#l00957">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::book_run_fill()</a>, <a class="el" href="report_8hpp_source.html#l00756">algotradelib::backtest::chain_results()</a>, <a class="el" href="risk_8hpp_source.html#l00797">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01495">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="fill_8hpp_source.html#l00404">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00926">decimal_less()</a>, <a class="el" href="risk_8hpp_source.html#l00338">algotradelib::strategy::RunFees::estimate_commission()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="cost_8hpp_source.html#l00054">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="market__data_8hpp_source.html#l00338">order_depth()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="portfolio_8hpp_source.html#l00222">algotradelib::strategy::Portfolio&lt; Broker &gt;::sellable_reading_for()</a>, <a class="el" href="runner_8hpp_source.html#l00884">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::set_run_opening()</a>, <a class="el" href="instrument_8hpp_source.html#l00192">algotradelib::PriceRule::tick_at()</a>, <a class="el" href="trade__flow_8hpp_source.html#l00112">trade_flow_matches()</a>, <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>, and <a class="el" href="fill_8hpp_source.html#l00212">algotradelib::backtest::NextBarFillModel::with_sell_tax()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="runner_8hpp_source.html#l00957">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::book_run_fill()</a>, <a class="el" href="report_8hpp_source.html#l00756">algotradelib::backtest::chain_results()</a>, <a class="el" href="risk_8hpp_source.html#l00797">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01521">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="fill_8hpp_source.html#l00404">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00931">decimal_less()</a>, <a class="el" href="risk_8hpp_source.html#l00338">algotradelib::strategy::RunFees::estimate_commission()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="cost_8hpp_source.html#l00054">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="market__data_8hpp_source.html#l00338">order_depth()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="portfolio_8hpp_source.html#l00222">algotradelib::strategy::Portfolio&lt; Broker &gt;::sellable_reading_for()</a>, <a class="el" href="runner_8hpp_source.html#l00884">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::set_run_opening()</a>, <a class="el" href="instrument_8hpp_source.html#l00192">algotradelib::PriceRule::tick_at()</a>, <a class="el" href="trade__flow_8hpp_source.html#l00112">trade_flow_matches()</a>, <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>, and <a class="el" href="fill_8hpp_source.html#l00212">algotradelib::backtest::NextBarFillModel::with_sell_tax()</a>.</p>
 
 </div>
 </div>
@@ -2251,9 +2256,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The normalized product, or <span class="tt">std::nullopt</span> if the product of the coefficients or the sum of the scales does not fit (checked before trailing zeros are removed). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00826">826</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00831">831</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="types_8hpp_source.html#l00826">decimal_multiply()</a>, <a class="el" href="ledger_8hpp_source.html#l00619">algotradelib::backtest::ReplayLedger::equity_in()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market_8hpp_source.html#l00373">algotradelib::mock::Market::holdings()</a>, <a class="el" href="ledger_8hpp_source.html#l00489">algotradelib::backtest::ReplayLedger::mark_lot()</a>, <a class="el" href="cost_8hpp_source.html#l00054">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="types_8hpp_source.html#l00831">decimal_multiply()</a>, <a class="el" href="ledger_8hpp_source.html#l00619">algotradelib::backtest::ReplayLedger::equity_in()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market_8hpp_source.html#l00373">algotradelib::mock::Market::holdings()</a>, <a class="el" href="ledger_8hpp_source.html#l00489">algotradelib::backtest::ReplayLedger::mark_lot()</a>, <a class="el" href="cost_8hpp_source.html#l00054">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
 
 </div>
 </div>
@@ -2289,9 +2294,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The same number at the smallest scale that represents it. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00600">600</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00605">605</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l00760">decimal_add()</a>, <a class="el" href="types_8hpp_source.html#l00903">decimal_floor_to_multiple()</a>, <a class="el" href="types_8hpp_source.html#l00804">decimal_halve()</a>, <a class="el" href="types_8hpp_source.html#l00826">decimal_multiply()</a>, <a class="el" href="types_8hpp_source.html#l00600">decimal_normalized()</a>, <a class="el" href="types_8hpp_source.html#l00783">decimal_subtract()</a>, <a class="el" href="cost_8hpp_source.html#l00095">algotradelib::backtest::CommissionModel::of()</a>, <a class="el" href="cost_8hpp_source.html#l00054">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00972">algotradelib::alpaca::AlpacaBlockingClient::place_order()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01157">algotradelib::upbit::UpbitBlockingClient::prices()</a>, <a class="el" href="instrument_8hpp_source.html#l00236">algotradelib::PriceRule::round_to_tick()</a>, and <a class="el" href="fill_8hpp_source.html#l00212">algotradelib::backtest::NextBarFillModel::with_sell_tax()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l00765">decimal_add()</a>, <a class="el" href="types_8hpp_source.html#l00908">decimal_floor_to_multiple()</a>, <a class="el" href="types_8hpp_source.html#l00809">decimal_halve()</a>, <a class="el" href="types_8hpp_source.html#l00831">decimal_multiply()</a>, <a class="el" href="types_8hpp_source.html#l00605">decimal_normalized()</a>, <a class="el" href="types_8hpp_source.html#l00788">decimal_subtract()</a>, <a class="el" href="cost_8hpp_source.html#l00095">algotradelib::backtest::CommissionModel::of()</a>, <a class="el" href="cost_8hpp_source.html#l00054">algotradelib::backtest::CommissionModel::on()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00972">algotradelib::alpaca::AlpacaBlockingClient::place_order()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01157">algotradelib::upbit::UpbitBlockingClient::prices()</a>, <a class="el" href="instrument_8hpp_source.html#l00236">algotradelib::PriceRule::round_to_tick()</a>, and <a class="el" href="fill_8hpp_source.html#l00212">algotradelib::backtest::NextBarFillModel::with_sell_tax()</a>.</p>
 
 </div>
 </div>
@@ -2332,9 +2337,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The normalized difference, or <span class="tt">std::nullopt</span> if it, or either operand rescaled to the larger scale, does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00783">783</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00788">788</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00797">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="fill_8hpp_source.html#l00404">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00783">decimal_subtract()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market_8hpp_source.html#l00373">algotradelib::mock::Market::holdings()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00242">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::normalize_working_orders()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="runner_8hpp_source.html#l01580">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, <a class="el" href="instrument_8hpp_source.html#l00236">algotradelib::PriceRule::round_to_tick()</a>, <a class="el" href="loop_8hpp_source.html#l00614">algotradelib::runner::ChargedCosts::since()</a>, and <a class="el" href="market__data_8hpp_source.html#l00304">algotradelib::DepthSnapshot::spread()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00797">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="fill_8hpp_source.html#l00404">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00788">decimal_subtract()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market_8hpp_source.html#l00373">algotradelib::mock::Market::holdings()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00244">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::normalize_working_orders()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="runner_8hpp_source.html#l01606">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, <a class="el" href="instrument_8hpp_source.html#l00236">algotradelib::PriceRule::round_to_tick()</a>, <a class="el" href="loop_8hpp_source.html#l00614">algotradelib::runner::ChargedCosts::since()</a>, and <a class="el" href="market__data_8hpp_source.html#l00304">algotradelib::DepthSnapshot::spread()</a>.</p>
 
 </div>
 </div>
@@ -2370,9 +2375,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">RATE_LIMIT</span> only. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00985">985</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00990">990</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00195">algotradelib::runner::broker_rate_limited()</a>, <a class="el" href="types_8hpp_source.html#l00985">error_category_is_rate_limit()</a>, and <a class="el" href="session__source_8hpp_source.html#l00039">algotradelib::live::poll_outcome_of()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="execution_8hpp_source.html#l00195">algotradelib::runner::broker_rate_limited()</a>, <a class="el" href="types_8hpp_source.html#l00990">error_category_is_rate_limit()</a>, and <a class="el" href="session__source_8hpp_source.html#l00039">algotradelib::live::poll_outcome_of()</a>.</p>
 
 </div>
 </div>
@@ -2408,9 +2413,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The text. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02760">2760</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02765">2765</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00697">algotradelib::alpaca::AlpacaBlockingClient::bars()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01212">algotradelib::upbit::UpbitBlockingClient::bars()</a>, <a class="el" href="types_8hpp_source.html#l02760">format_iso8601_utc()</a>, <a class="el" href="file__journal_8hpp_source.html#l00805">algotradelib::runner::journal_entry_to_line()</a>, and <a class="el" href="alpaca_2client_8hpp_source.html#l01078">algotradelib::alpaca::AlpacaBlockingClient::order_history()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00697">algotradelib::alpaca::AlpacaBlockingClient::bars()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01212">algotradelib::upbit::UpbitBlockingClient::bars()</a>, <a class="el" href="types_8hpp_source.html#l02765">format_iso8601_utc()</a>, <a class="el" href="file__journal_8hpp_source.html#l00805">algotradelib::runner::journal_entry_to_line()</a>, and <a class="el" href="alpaca_2client_8hpp_source.html#l01078">algotradelib::alpaca::AlpacaBlockingClient::order_history()</a>.</p>
 
 </div>
 </div>
@@ -2446,9 +2451,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if valid. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01490">1490</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01495">1495</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l00919">algotradelib::kis::KisClient::adopt_calendar()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00889">algotradelib::alpaca::AlpacaBlockingClient::calendar()</a>, <a class="el" href="kis_2client_8hpp_source.html#l04350">algotradelib::kis::KisBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01328">algotradelib::upbit::UpbitBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01562">algotradelib::upbit::UpbitBlockingClient::history_refusal()</a>, <a class="el" href="types_8hpp_source.html#l01490">is_valid_date()</a>, <a class="el" href="types_8hpp_source.html#l02785">parse_iso8601_timestamp()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00292">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::to_history_query()</a>, <a class="el" href="upbit_2traits_8hpp_source.html#l00221">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::to_history_query()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00200">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::validate_calendar()</a>, and <a class="el" href="upbit_2traits_8hpp_source.html#l00143">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::validate_calendar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l00919">algotradelib::kis::KisClient::adopt_calendar()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00889">algotradelib::alpaca::AlpacaBlockingClient::calendar()</a>, <a class="el" href="binance_2client_8hpp_source.html#l01071">algotradelib::binance::Client&lt; binance::Rest &gt;::calendar()</a>, <a class="el" href="kis_2client_8hpp_source.html#l04350">algotradelib::kis::KisBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01328">algotradelib::upbit::UpbitBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01562">algotradelib::upbit::UpbitBlockingClient::history_refusal()</a>, <a class="el" href="types_8hpp_source.html#l01495">is_valid_date()</a>, <a class="el" href="types_8hpp_source.html#l02790">parse_iso8601_timestamp()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00294">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::to_history_query()</a>, <a class="el" href="upbit_2traits_8hpp_source.html#l00223">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::to_history_query()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00202">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::validate_calendar()</a>, <a class="el" href="binance_2traits_8hpp_source.html#l00145">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::validate_calendar()</a>, and <a class="el" href="upbit_2traits_8hpp_source.html#l00145">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::validate_calendar()</a>.</p>
 
 </div>
 </div>
@@ -2484,9 +2489,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">KRX</span> if <span class="tt">asked</span> is <span class="tt">UNSPECIFIED</span> (KIS's documented default), otherwise <span class="tt">asked</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2traits_8hpp_source.html#l00404">404</a> of file <a class="el" href="kis_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2traits_8hpp_source.html#l00406">406</a> of file <a class="el" href="kis_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00657">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::effective_route()</a>, <a class="el" href="kis_2traits_8hpp_source.html#l00416">algotradelib::BrokerTraits&lt; kis::KisClient &gt;::effective_route()</a>, and <a class="el" href="kis_2traits_8hpp_source.html#l00404">kis_effective_route()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00659">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::effective_route()</a>, <a class="el" href="kis_2traits_8hpp_source.html#l00418">algotradelib::BrokerTraits&lt; kis::KisClient &gt;::effective_route()</a>, and <a class="el" href="kis_2traits_8hpp_source.html#l00406">kis_effective_route()</a>.</p>
 
 </div>
 </div>
@@ -2522,9 +2527,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">asked</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2traits_8hpp_source.html#l00572">572</a> of file <a class="el" href="kiwoom_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2traits_8hpp_source.html#l00574">574</a> of file <a class="el" href="kiwoom_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00845">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::effective_route()</a>, <a class="el" href="kiwoom_2traits_8hpp_source.html#l00584">algotradelib::BrokerTraits&lt; kiwoom::KiwoomClient &gt;::effective_route()</a>, and <a class="el" href="kiwoom_2traits_8hpp_source.html#l00572">kiwoom_route()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00847">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::effective_route()</a>, <a class="el" href="kiwoom_2traits_8hpp_source.html#l00586">algotradelib::BrokerTraits&lt; kiwoom::KiwoomClient &gt;::effective_route()</a>, and <a class="el" href="kiwoom_2traits_8hpp_source.html#l00574">kiwoom_route()</a>.</p>
 
 </div>
 </div>
@@ -2712,7 +2717,7 @@ template&lt;typename Enum, std::size_t N, typename IsEnumerator&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="instrument_8hpp_source.html#l00088">88</a> of file <a class="el" href="instrument_8hpp_source.html">instrument.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00852">algotradelib::alpaca::AlpacaBlockingClient::instrument()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01290">algotradelib::upbit::UpbitBlockingClient::instrument()</a>, and <a class="el" href="instrument_8hpp_source.html#l00088">market_segment()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00852">algotradelib::alpaca::AlpacaBlockingClient::instrument()</a>, <a class="el" href="binance_2client_8hpp_source.html#l01005">algotradelib::binance::Client&lt; binance::Rest &gt;::instrument()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01290">algotradelib::upbit::UpbitBlockingClient::instrument()</a>, and <a class="el" href="instrument_8hpp_source.html#l00088">market_segment()</a>.</p>
 
 </div>
 </div>
@@ -2785,9 +2790,9 @@ template&lt;typename Enum, std::size_t N, typename IsEnumerator&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">PENDING_CANCEL</span> only. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02207">2207</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02212">2212</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02207">order_status_cancel_pending()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02212">order_status_cancel_pending()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>.</p>
 
 </div>
 </div>
@@ -2824,9 +2829,9 @@ template&lt;typename Enum, std::size_t N, typename IsEnumerator&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instant, or <span class="tt">std::nullopt</span> if the text is not exactly that form (a non-digit in the fraction, an offset outside <span class="tt">-23:59</span>..<span class="tt">+23:59</span>, or anything after the zone included), or the date or time is invalid. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02785">2785</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02790">2790</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02785">parse_iso8601_timestamp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02790">parse_iso8601_timestamp()</a>.</p>
 
 </div>
 </div>
@@ -2864,9 +2869,9 @@ template&lt;typename Caps&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Always <span class="tt">true</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00220">220</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__caps_8hpp_source.html#l00227">227</a> of file <a class="el" href="broker__caps_8hpp_source.html">broker_caps.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="broker__caps_8hpp_source.html#l00263">answers_every_capability()</a>, and <a class="el" href="broker__caps_8hpp_source.html#l00220">reads_every_capability()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="broker__caps_8hpp_source.html#l00271">answers_every_capability()</a>, and <a class="el" href="broker__caps_8hpp_source.html#l00227">reads_every_capability()</a>.</p>
 
 </div>
 </div>
@@ -2922,9 +2927,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instruction. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02725">2725</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02730">2730</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02725">replace_with()</a>, and <a class="el" href="types_8hpp_source.html#l02747">reprice()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02730">replace_with()</a>, and <a class="el" href="types_8hpp_source.html#l02752">reprice()</a>.</p>
 
 </div>
 </div>
@@ -2979,9 +2984,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instruction. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02747">2747</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02752">2752</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02747">reprice()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02752">reprice()</a>.</p>
 
 </div>
 </div>
@@ -3075,9 +3080,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Its type, price, trigger, time in force and session. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02656">2656</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02661">2661</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02725">replace_with()</a>, <a class="el" href="types_8hpp_source.html#l02747">reprice()</a>, and <a class="el" href="types_8hpp_source.html#l02656">resting_shape()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02730">replace_with()</a>, <a class="el" href="types_8hpp_source.html#l02752">reprice()</a>, and <a class="el" href="types_8hpp_source.html#l02661">resting_shape()</a>.</p>
 
 </div>
 </div>
@@ -3113,9 +3118,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01270">1270</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01275">1275</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01270">sellable_coverage_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01275">sellable_coverage_name()</a>.</p>
 
 </div>
 </div>
@@ -3151,9 +3156,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01287">1287</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01292">1292</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01287">sellable_resting_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01292">sellable_resting_name()</a>.</p>
 
 </div>
 </div>
@@ -3189,9 +3194,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01386">1386</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01391">1391</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01386">sellable_source_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01391">sellable_source_name()</a>.</p>
 
 </div>
 </div>
@@ -3227,9 +3232,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">DAY</span>; <span class="tt">false</span> for <span class="tt">IMMEDIATE_OR_CANCEL</span> and <span class="tt">FILL_OR_KILL</span> (never resting), for <span class="tt">GOOD_TILL_CANCELLED</span> and for <span class="tt">UNKNOWN</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02129">2129</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02134">2134</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02129">time_in_force_expires_at_close()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l02134">time_in_force_expires_at_close()</a>.</p>
 
 </div>
 </div>
@@ -3367,9 +3372,9 @@ template&lt;typename Enum, std::size_t N, typename Name&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01664">1664</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01669">1669</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01664">venue_key_kind_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="types_8hpp_source.html#l01669">venue_key_kind_name()</a>.</p>
 
 </div>
 </div>
@@ -3559,18 +3564,18 @@ template&lt;typename List, typename Visit&gt; </div>
 <div class="line">  <a class="code hl_enumvalue" href="#a9fc162948f78288f2fbe4f0ed8e1de5eabfbae9cc80927232fc35495cd0b9c1a9">OrderSession::AFTER_MARKET</a>,</div>
 <div class="line">  <a class="code hl_enumvalue" href="#a9fc162948f78288f2fbe4f0ed8e1de5eaf3ea15f01999fd6406ecf9096b25cdbc">OrderSession::GTP</a>,</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5ea2e42a640be4ef0236d0dfe2c3ada880d"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5ea2e42a640be4ef0236d0dfe2c3ada880d">algotradelib::OrderSession::OPENING_AUCTION</a></div><div class="ttdeci">@ OPENING_AUCTION</div><div class="ttdoc">The opening single-price auction (시가단일가; Toss OPG).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02152">types.hpp:2152</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5ea5c619bb2cf0b8ec27982e4c1137ff5a9"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5ea5c619bb2cf0b8ec27982e4c1137ff5a9">algotradelib::OrderSession::AFTER_HOURS</a></div><div class="ttdeci">@ AFTER_HOURS</div><div class="ttdoc">After the close, at that session&#39;s close (장후 시간외).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02158">types.hpp:2158</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5ea70d9a9da51881fcc9236ff20e8b3a1fa"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5ea70d9a9da51881fcc9236ff20e8b3a1fa">algotradelib::OrderSession::CLOSING_AUCTION</a></div><div class="ttdeci">@ CLOSING_AUCTION</div><div class="ttdoc">The closing auction (Toss CLS, a US limit-on-close).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02154">types.hpp:2154</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5ea820ead78f0fa32544c7ba38fe7ff53d9"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5ea820ead78f0fa32544c7ba38fe7ff53d9">algotradelib::OrderSession::REGULAR</a></div><div class="ttdeci">@ REGULAR</div><div class="ttdoc">The continuous regular session.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02150">types.hpp:2150</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eabfbae9cc80927232fc35495cd0b9c1a9"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5eabfbae9cc80927232fc35495cd0b9c1a9">algotradelib::OrderSession::AFTER_MARKET</a></div><div class="ttdeci">@ AFTER_MARKET</div><div class="ttdoc">KRX&#39;s after-market session (애프터마켓).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02162">types.hpp:2162</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eadba7b3136a304491c02e8f18495437e5"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5eadba7b3136a304491c02e8f18495437e5">algotradelib::OrderSession::AFTER_HOURS_AUCTION</a></div><div class="ttdeci">@ AFTER_HOURS_AUCTION</div><div class="ttdoc">The after-hours single-price auction (시간외 단일가).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02160">types.hpp:2160</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eaf1cf8f0f60db87f162bb83d57ea89949"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5eaf1cf8f0f60db87f162bb83d57ea89949">algotradelib::OrderSession::PRE_MARKET</a></div><div class="ttdeci">@ PRE_MARKET</div><div class="ttdoc">Before the open, at the previous session&#39;s close (장전 시간외).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02156">types.hpp:2156</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eaf3ea15f01999fd6406ecf9096b25cdbc"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5eaf3ea15f01999fd6406ecf9096b25cdbc">algotradelib::OrderSession::GTP</a></div><div class="ttdeci">@ GTP</div><div class="ttdoc">NXT&#39;s GTP session.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02164">types.hpp:2164</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5ea2e42a640be4ef0236d0dfe2c3ada880d"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5ea2e42a640be4ef0236d0dfe2c3ada880d">algotradelib::OrderSession::OPENING_AUCTION</a></div><div class="ttdeci">@ OPENING_AUCTION</div><div class="ttdoc">The opening single-price auction (시가단일가; Toss OPG).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02157">types.hpp:2157</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5ea5c619bb2cf0b8ec27982e4c1137ff5a9"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5ea5c619bb2cf0b8ec27982e4c1137ff5a9">algotradelib::OrderSession::AFTER_HOURS</a></div><div class="ttdeci">@ AFTER_HOURS</div><div class="ttdoc">After the close, at that session&#39;s close (장후 시간외).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02163">types.hpp:2163</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5ea70d9a9da51881fcc9236ff20e8b3a1fa"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5ea70d9a9da51881fcc9236ff20e8b3a1fa">algotradelib::OrderSession::CLOSING_AUCTION</a></div><div class="ttdeci">@ CLOSING_AUCTION</div><div class="ttdoc">The closing auction (Toss CLS, a US limit-on-close).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02159">types.hpp:2159</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5ea820ead78f0fa32544c7ba38fe7ff53d9"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5ea820ead78f0fa32544c7ba38fe7ff53d9">algotradelib::OrderSession::REGULAR</a></div><div class="ttdeci">@ REGULAR</div><div class="ttdoc">The continuous regular session.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02155">types.hpp:2155</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eabfbae9cc80927232fc35495cd0b9c1a9"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5eabfbae9cc80927232fc35495cd0b9c1a9">algotradelib::OrderSession::AFTER_MARKET</a></div><div class="ttdeci">@ AFTER_MARKET</div><div class="ttdoc">KRX&#39;s after-market session (애프터마켓).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02167">types.hpp:2167</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eadba7b3136a304491c02e8f18495437e5"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5eadba7b3136a304491c02e8f18495437e5">algotradelib::OrderSession::AFTER_HOURS_AUCTION</a></div><div class="ttdeci">@ AFTER_HOURS_AUCTION</div><div class="ttdoc">The after-hours single-price auction (시간외 단일가).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02165">types.hpp:2165</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eaf1cf8f0f60db87f162bb83d57ea89949"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5eaf1cf8f0f60db87f162bb83d57ea89949">algotradelib::OrderSession::PRE_MARKET</a></div><div class="ttdeci">@ PRE_MARKET</div><div class="ttdoc">Before the open, at the previous session&#39;s close (장전 시간외).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02161">types.hpp:2161</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eaf3ea15f01999fd6406ecf9096b25cdbc"><div class="ttname"><a href="#a9fc162948f78288f2fbe4f0ed8e1de5eaf3ea15f01999fd6406ecf9096b25cdbc">algotradelib::OrderSession::GTP</a></div><div class="ttdeci">@ GTP</div><div class="ttdoc">NXT&#39;s GTP session.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02169">types.hpp:2169</a></div></div>
 </div><!-- fragment -->
 <p>Every <span class="tt"><a class="el" href="#a9fc162948f78288f2fbe4f0ed8e1de5e" title="The trading session an order is submitted into.">OrderSession</a></span>, in declaration order. </p>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02168">2168</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02173">2173</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -3596,7 +3601,7 @@ template&lt;typename List, typename Visit&gt; </div>
 
 <p>Every <span class="tt"><a class="el" href="#ae2d6f37a7311b1956dac26c57b416067" title="The side of an order: its economic direction, buy or sell.">OrderSide</a></span>, in declaration order. </p>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01990">1990</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01995">1995</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -3630,18 +3635,18 @@ template&lt;typename List, typename Visit&gt; </div>
 <div class="line">  <a class="code hl_enumvalue" href="#a431efa8049bf5c7f539e97b34e8bcbcead0accbbf57627cf21325b732eb98fde6">OrderType::STOP_LIMIT</a>,</div>
 <div class="line">  <a class="code hl_enumvalue" href="#a431efa8049bf5c7f539e97b34e8bcbceaedbd340d5a948f52adb85b7aa4e3b47a">OrderType::CLOSING_PRICE</a>,</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbcea3d49b5cb41d88e381beb0d887d7023a2"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbcea3d49b5cb41d88e381beb0d887d7023a2">algotradelib::OrderType::LIMIT</a></div><div class="ttdeci">@ LIMIT</div><div class="ttdoc">지정가: fills at the stated price or better.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02011">types.hpp:2011</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbcea7fdfd5c352b3f4e8e90e6b87a86ef390"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbcea7fdfd5c352b3f4e8e90e6b87a86ef390">algotradelib::OrderType::BEST_LIMIT</a></div><div class="ttdeci">@ BEST_LIMIT</div><div class="ttdoc">최유리지정가: priced at the best quote on the opposite side.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02017">types.hpp:2017</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbcea85b7ecd22407f523e3b8e6567f4ad260"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbcea85b7ecd22407f523e3b8e6567f4ad260">algotradelib::OrderType::PRIMARY_LIMIT</a></div><div class="ttdeci">@ PRIMARY_LIMIT</div><div class="ttdoc">최우선지정가: priced at the best quote on the order&#39;s own side.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02019">types.hpp:2019</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbceaa460067d0f461d25b49707733b06d27e"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbceaa460067d0f461d25b49707733b06d27e">algotradelib::OrderType::CONDITIONAL_LIMIT</a></div><div class="ttdeci">@ CONDITIONAL_LIMIT</div><div class="ttdoc">조건부지정가: a limit that becomes a market order at the close.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02015">types.hpp:2015</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbceacd0cac6d6a99a7ddc9f0930d0b029672"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbceacd0cac6d6a99a7ddc9f0930d0b029672">algotradelib::OrderType::MID_PRICE</a></div><div class="ttdeci">@ MID_PRICE</div><div class="ttdoc">중간가: priced at the midpoint of the spread.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02021">types.hpp:2021</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbcead0accbbf57627cf21325b732eb98fde6"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbcead0accbbf57627cf21325b732eb98fde6">algotradelib::OrderType::STOP_LIMIT</a></div><div class="ttdeci">@ STOP_LIMIT</div><div class="ttdoc">스톱지정가: a limit released when a trigger price is reached.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02023">types.hpp:2023</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbceaedbd340d5a948f52adb85b7aa4e3b47a"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbceaedbd340d5a948f52adb85b7aa4e3b47a">algotradelib::OrderType::CLOSING_PRICE</a></div><div class="ttdeci">@ CLOSING_PRICE</div><div class="ttdoc">시간외종가: priced at a session&#39;s closing price.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02025">types.hpp:2025</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbceaffb8d99dc885d37eec36c5497244cba8"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbceaffb8d99dc885d37eec36c5497244cba8">algotradelib::OrderType::MARKET</a></div><div class="ttdeci">@ MARKET</div><div class="ttdoc">시장가: fills at whatever the book offers.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02013">types.hpp:2013</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbcea3d49b5cb41d88e381beb0d887d7023a2"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbcea3d49b5cb41d88e381beb0d887d7023a2">algotradelib::OrderType::LIMIT</a></div><div class="ttdeci">@ LIMIT</div><div class="ttdoc">지정가: fills at the stated price or better.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02016">types.hpp:2016</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbcea7fdfd5c352b3f4e8e90e6b87a86ef390"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbcea7fdfd5c352b3f4e8e90e6b87a86ef390">algotradelib::OrderType::BEST_LIMIT</a></div><div class="ttdeci">@ BEST_LIMIT</div><div class="ttdoc">최유리지정가: priced at the best quote on the opposite side.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02022">types.hpp:2022</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbcea85b7ecd22407f523e3b8e6567f4ad260"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbcea85b7ecd22407f523e3b8e6567f4ad260">algotradelib::OrderType::PRIMARY_LIMIT</a></div><div class="ttdeci">@ PRIMARY_LIMIT</div><div class="ttdoc">최우선지정가: priced at the best quote on the order&#39;s own side.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02024">types.hpp:2024</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbceaa460067d0f461d25b49707733b06d27e"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbceaa460067d0f461d25b49707733b06d27e">algotradelib::OrderType::CONDITIONAL_LIMIT</a></div><div class="ttdeci">@ CONDITIONAL_LIMIT</div><div class="ttdoc">조건부지정가: a limit that becomes a market order at the close.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02020">types.hpp:2020</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbceacd0cac6d6a99a7ddc9f0930d0b029672"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbceacd0cac6d6a99a7ddc9f0930d0b029672">algotradelib::OrderType::MID_PRICE</a></div><div class="ttdeci">@ MID_PRICE</div><div class="ttdoc">중간가: priced at the midpoint of the spread.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02026">types.hpp:2026</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbcead0accbbf57627cf21325b732eb98fde6"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbcead0accbbf57627cf21325b732eb98fde6">algotradelib::OrderType::STOP_LIMIT</a></div><div class="ttdeci">@ STOP_LIMIT</div><div class="ttdoc">스톱지정가: a limit released when a trigger price is reached.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02028">types.hpp:2028</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbceaedbd340d5a948f52adb85b7aa4e3b47a"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbceaedbd340d5a948f52adb85b7aa4e3b47a">algotradelib::OrderType::CLOSING_PRICE</a></div><div class="ttdeci">@ CLOSING_PRICE</div><div class="ttdoc">시간외종가: priced at a session&#39;s closing price.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02030">types.hpp:2030</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a431efa8049bf5c7f539e97b34e8bcbceaffb8d99dc885d37eec36c5497244cba8"><div class="ttname"><a href="#a431efa8049bf5c7f539e97b34e8bcbceaffb8d99dc885d37eec36c5497244cba8">algotradelib::OrderType::MARKET</a></div><div class="ttdeci">@ MARKET</div><div class="ttdoc">시장가: fills at whatever the book offers.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02018">types.hpp:2018</a></div></div>
 </div><!-- fragment -->
 <p>Every <span class="tt"><a class="el" href="#a431efa8049bf5c7f539e97b34e8bcbce" title="How an order&#39;s price is decided (its price basis).">OrderType</a></span>, in declaration order. </p>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02029">2029</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02034">2034</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>
@@ -3671,14 +3676,14 @@ template&lt;typename List, typename Visit&gt; </div>
 <div class="line">  <a class="code hl_enumvalue" href="#ae154d19ecf2e6ae8ad52a6a12bc22877a5391ae427dc0ea14dda406b7ef10b3b4">TimeInForce::FILL_OR_KILL</a>,</div>
 <div class="line">  <a class="code hl_enumvalue" href="#ae154d19ecf2e6ae8ad52a6a12bc22877a69c5466f8923cce8554a212d33226649">TimeInForce::GOOD_TILL_CANCELLED</a>,</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespacealgotradelib_html_ae154d19ecf2e6ae8ad52a6a12bc22877a5391ae427dc0ea14dda406b7ef10b3b4"><div class="ttname"><a href="#ae154d19ecf2e6ae8ad52a6a12bc22877a5391ae427dc0ea14dda406b7ef10b3b4">algotradelib::TimeInForce::FILL_OR_KILL</a></div><div class="ttdeci">@ FILL_OR_KILL</div><div class="ttdoc">Fills entirely and immediately, or not at all.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02105">types.hpp:2105</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_ae154d19ecf2e6ae8ad52a6a12bc22877a5b1d59b5451c06afb65ab1bc2713cfb4"><div class="ttname"><a href="#ae154d19ecf2e6ae8ad52a6a12bc22877a5b1d59b5451c06afb65ab1bc2713cfb4">algotradelib::TimeInForce::DAY</a></div><div class="ttdeci">@ DAY</div><div class="ttdoc">Rests until the session ends; an unfilled remainder is cancelled then.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02101">types.hpp:2101</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_ae154d19ecf2e6ae8ad52a6a12bc22877a623f31e0edb052f302774f306f5ddb1b"><div class="ttname"><a href="#ae154d19ecf2e6ae8ad52a6a12bc22877a623f31e0edb052f302774f306f5ddb1b">algotradelib::TimeInForce::IMMEDIATE_OR_CANCEL</a></div><div class="ttdeci">@ IMMEDIATE_OR_CANCEL</div><div class="ttdoc">Fills what it can immediately and cancels the remainder.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02103">types.hpp:2103</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_ae154d19ecf2e6ae8ad52a6a12bc22877a69c5466f8923cce8554a212d33226649"><div class="ttname"><a href="#ae154d19ecf2e6ae8ad52a6a12bc22877a69c5466f8923cce8554a212d33226649">algotradelib::TimeInForce::GOOD_TILL_CANCELLED</a></div><div class="ttdeci">@ GOOD_TILL_CANCELLED</div><div class="ttdoc">Rests until filled or cancelled; no session ends it; an adapter that accepts it must use order ids un...</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02110">types.hpp:2110</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_ae154d19ecf2e6ae8ad52a6a12bc22877a5391ae427dc0ea14dda406b7ef10b3b4"><div class="ttname"><a href="#ae154d19ecf2e6ae8ad52a6a12bc22877a5391ae427dc0ea14dda406b7ef10b3b4">algotradelib::TimeInForce::FILL_OR_KILL</a></div><div class="ttdeci">@ FILL_OR_KILL</div><div class="ttdoc">Fills entirely and immediately, or not at all.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02110">types.hpp:2110</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_ae154d19ecf2e6ae8ad52a6a12bc22877a5b1d59b5451c06afb65ab1bc2713cfb4"><div class="ttname"><a href="#ae154d19ecf2e6ae8ad52a6a12bc22877a5b1d59b5451c06afb65ab1bc2713cfb4">algotradelib::TimeInForce::DAY</a></div><div class="ttdeci">@ DAY</div><div class="ttdoc">Rests until the session ends; an unfilled remainder is cancelled then.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02106">types.hpp:2106</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_ae154d19ecf2e6ae8ad52a6a12bc22877a623f31e0edb052f302774f306f5ddb1b"><div class="ttname"><a href="#ae154d19ecf2e6ae8ad52a6a12bc22877a623f31e0edb052f302774f306f5ddb1b">algotradelib::TimeInForce::IMMEDIATE_OR_CANCEL</a></div><div class="ttdeci">@ IMMEDIATE_OR_CANCEL</div><div class="ttdoc">Fills what it can immediately and cancels the remainder.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02108">types.hpp:2108</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_ae154d19ecf2e6ae8ad52a6a12bc22877a69c5466f8923cce8554a212d33226649"><div class="ttname"><a href="#ae154d19ecf2e6ae8ad52a6a12bc22877a69c5466f8923cce8554a212d33226649">algotradelib::TimeInForce::GOOD_TILL_CANCELLED</a></div><div class="ttdeci">@ GOOD_TILL_CANCELLED</div><div class="ttdoc">Rests until filled or cancelled; no session ends it; an adapter that accepts it must use order ids un...</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02115">types.hpp:2115</a></div></div>
 </div><!-- fragment -->
 <p>Every <span class="tt"><a class="el" href="#ae154d19ecf2e6ae8ad52a6a12bc22877" title="How long an order stays valid and what happens to an unfilled remainder.">TimeInForce</a></span>, in declaration order. </p>
 
-<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02114">2114</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l02119">2119</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
 </div>
 </div>

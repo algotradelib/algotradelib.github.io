@@ -45,6 +45,7 @@ var classalgotradelib_1_1runner_1_1Runner =
     [ "guard", "classalgotradelib_1_1runner_1_1Runner.html#a7b9d359e09eaffbed27f22f5655cd6ac", null ],
     [ "halt_locally", "classalgotradelib_1_1runner_1_1Runner.html#a99d28dfaf904c2d07f72276ce2a7ed74", null ],
     [ "instructions_unavailable", "classalgotradelib_1_1runner_1_1Runner.html#acfb334a8425e5708ce9d4d5cb9ae5765", null ],
+    [ "instruments_awaiting_evidence", "classalgotradelib_1_1runner_1_1Runner.html#a48f6582bfb135319e41b6eb6cd3f41c9", null ],
     [ "intents_kept_for_phase", "classalgotradelib_1_1runner_1_1Runner.html#a0d1daff71a4a87190b439128b7b7ae4b", null ],
     [ "intraday_live", "classalgotradelib_1_1runner_1_1Runner.html#abe98d61f3481da5c942afd9841c94bcc", null ],
     [ "kept_intents_dropped", "classalgotradelib_1_1runner_1_1Runner.html#a3042e254a28087e6ae5def52116b7ba2", null ],

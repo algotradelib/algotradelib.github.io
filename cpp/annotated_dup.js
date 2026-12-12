@@ -63,6 +63,18 @@ var annotated_dup =
         [ "SellTax", "structalgotradelib_1_1backtest_1_1SellTax.html", "structalgotradelib_1_1backtest_1_1SellTax" ],
         [ "SlippageModel", "structalgotradelib_1_1backtest_1_1SlippageModel.html", "structalgotradelib_1_1backtest_1_1SlippageModel" ]
       ] ],
+      [ "binance", "namespacealgotradelib_1_1binance.html", [
+        [ "detail", null, [
+          [ "Signer", "classalgotradelib_1_1binance_1_1detail_1_1Signer.html", "classalgotradelib_1_1binance_1_1detail_1_1Signer" ]
+        ] ],
+        [ "Account", "structalgotradelib_1_1binance_1_1Account.html", "structalgotradelib_1_1binance_1_1Account" ],
+        [ "Ack", "structalgotradelib_1_1binance_1_1Ack.html", "structalgotradelib_1_1binance_1_1Ack" ],
+        [ "Amendment", "structalgotradelib_1_1binance_1_1Amendment.html", "structalgotradelib_1_1binance_1_1Amendment" ],
+        [ "Broker", "structalgotradelib_1_1binance_1_1Broker.html", "structalgotradelib_1_1binance_1_1Broker" ],
+        [ "Client", "classalgotradelib_1_1binance_1_1Client.html", "classalgotradelib_1_1binance_1_1Client" ],
+        [ "Config", "structalgotradelib_1_1binance_1_1Config.html", "structalgotradelib_1_1binance_1_1Config" ],
+        [ "Rest", "structalgotradelib_1_1binance_1_1Rest.html", null ]
+      ] ],
       [ "conformance", "namespacealgotradelib_1_1conformance.html", [
         [ "PlainCallback", "structalgotradelib_1_1conformance_1_1PlainCallback.html", "structalgotradelib_1_1conformance_1_1PlainCallback" ],
         [ "MoveOnlyCallback", "structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html", "structalgotradelib_1_1conformance_1_1MoveOnlyCallback" ]
@@ -315,6 +327,7 @@ var annotated_dup =
       [ "BrokerSession", "classalgotradelib_1_1BrokerSession.html", "classalgotradelib_1_1BrokerSession" ],
       [ "BrokerTraits", "structalgotradelib_1_1BrokerTraits.html", null ],
       [ "BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4" ],
+      [ "BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4" ],
       [ "BrokerTraits&lt; kis::KisBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4" ],
       [ "BrokerTraits&lt; kis::KisClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisClient_01_4" ],
       [ "BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01kiwoom_1_1KiwoomBlockingClient_01_4" ],

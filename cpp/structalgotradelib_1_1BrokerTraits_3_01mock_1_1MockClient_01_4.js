@@ -55,6 +55,7 @@ var structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4 =
     [ "has_trigger_price", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a58ff69da4f406ed4729f8955e404d2ab", null ],
     [ "has_working_orders", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a1978a95e7c9786aa31a953438bf7c882", null ],
     [ "history_requires_range", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a845bdea777b3bc0e48c1933ead0c4389", null ],
+    [ "history_requires_symbol", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a6c9c15a6c771c79fe93632edb8769432", null ],
     [ "name", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a5c48bd845c1f22f2550a604f7e7536a6", null ],
     [ "sellable_source", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#ad42944e3dad89b75eaf7ea6dbb1deea4", null ],
     [ "working_orders_state_terminal", "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#ada957d167f670b9963a4a18aeb506439", null ]

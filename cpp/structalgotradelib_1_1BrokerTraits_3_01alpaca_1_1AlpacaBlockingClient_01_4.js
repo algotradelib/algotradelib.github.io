@@ -63,6 +63,7 @@ var structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4 =
     [ "has_working_orders", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a23492e60f111181383b9cb5b1d0a5d13", null ],
     [ "history_limit", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a7e0873031ebfb759da0ecde21280a45e", null ],
     [ "history_requires_range", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a67bd8747f3427ad7a7b7e88c9757ad25", null ],
+    [ "history_requires_symbol", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a7437eecfd6c4fcd52931f421e5c44246", null ],
     [ "name", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a619bcdf962b93b7fd809d945803be4b6", null ],
     [ "sellable_source", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a145bd613df6ad21c413f63d0890a47fc", null ],
     [ "working_orders_state_terminal", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#ac7fe053db946a05413a2b5ca9dc47542", null ]

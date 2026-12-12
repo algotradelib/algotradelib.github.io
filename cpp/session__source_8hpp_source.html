@@ -582,7 +582,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('session__sourc
 <div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>      <a class="code hl_struct" href="structalgotradelib_1_1OrderHistoryQuery.html">OrderHistoryQuery</a> query;</div>
 <div class="line"><a id="l00690" name="l00690"></a><span class="lineno">  690</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::has_history_limit) {</div>
 <div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>        <span class="comment">// Gated as `read_history_in` gates it: a broker that cannot honour a limit may refuse the query.</span></div>
-<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>        query.<a class="code hl_variable" href="structalgotradelib_1_1OrderHistoryQuery.html#a7b57cde192e18978773e68ddb5af68fb">limit_</a> = history_limit_;</div>
+<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>        query.limit_ = history_limit_;</div>
 <div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span>      }</div>
 <div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>      <span class="comment">// Rows are kept as listed, page after page, with no de-duplication: this listing is undated, and</span></div>
 <div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span>      <span class="comment">// two orders on different days can share a number. Nothing reaches `reconcile` unless the whole</span></div>
@@ -601,7 +601,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('session__sourc
 <div class="line"><a id="l00708" name="l00708"></a><span class="lineno">  708</span>        <span class="keywordflow">if</span> (!more) {</div>
 <div class="line"><a id="l00709" name="l00709"></a><span class="lineno">  709</span>          complete = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00710" name="l00710"></a><span class="lineno">  710</span>        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::has_history_cursor) {</div>
-<div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>          query.<a class="code hl_variable" href="structalgotradelib_1_1OrderHistoryQuery.html#ac6b30fd7eee0f7c4c98255b7dcca2532">cursor_</a> = result.value().next_cursor_;</div>
+<div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>          query.cursor_ = result.value().next_cursor_;</div>
 <div class="line"><a id="l00712" name="l00712"></a><span class="lineno">  712</span>        } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span>          last_error_ = <a class="code hl_function" href="namespacealgotradelib_1_1live.html#a931682d712de6be0bc314892fb61ab39">history_not_continued</a>();</div>
 <div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>          <span class="keywordflow">return</span> <a class="code hl_function" href="namespacealgotradelib_1_1live.html#af8333a5ed01da35b7f1b1f27b0da3647">poll_outcome_of</a>(*last_error_);</div>
@@ -1583,490 +1583,531 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('session__sourc
 <div class="line"><a id="l01696" name="l01696"></a><span class="lineno"> 1696</span>        <span class="comment">// is the last session&#39;s end -- after a weekend that ended the range before the day the order</span></div>
 <div class="line"><a id="l01697" name="l01697"></a><span class="lineno"> 1697</span>        <span class="comment">// was sent, and the order could never be found.</span></div>
 <div class="line"><a id="l01698" name="l01698"></a><span class="lineno"> 1698</span>        <span class="keyword">const</span> <span class="keyword">auto</span> until = std::max({runner_instance.context().now(), runner_instance.observed_at(), since});</div>
-<div class="line"><a id="l01699" name="l01699"></a><span class="lineno"> 1699</span>        <span class="keywordflow">if</span> (!read_evidence(since, until, evidence)) {</div>
-<div class="line"><a id="l01700" name="l01700"></a><span class="lineno"> 1700</span>          <span class="keywordflow">return</span> <a class="code hl_function" href="namespacealgotradelib_1_1live.html#af8333a5ed01da35b7f1b1f27b0da3647">poll_outcome_of</a>(*last_error_);</div>
-<div class="line"><a id="l01701" name="l01701"></a><span class="lineno"> 1701</span>        }</div>
-<div class="line"><a id="l01702" name="l01702"></a><span class="lineno"> 1702</span>        <span class="keywordflow">if</span> (unconfirmed_since) {</div>
-<div class="line"><a id="l01703" name="l01703"></a><span class="lineno"> 1703</span>          runner_instance.confirm_from_history(evidence);</div>
+<div class="line"><a id="l01699" name="l01699"></a><span class="lineno"> 1699</span>        std::vector&lt;std::string&gt; symbols;</div>
+<div class="line"><a id="l01700" name="l01700"></a><span class="lineno"> 1700</span>        <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_symbol) {</div>
+<div class="line"><a id="l01701" name="l01701"></a><span class="lineno"> 1701</span>          <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instrument : runner_instance.instruments_awaiting_evidence()) {</div>
+<div class="line"><a id="l01702" name="l01702"></a><span class="lineno"> 1702</span>            add_symbol(symbols, instrument);</div>
+<div class="line"><a id="l01703" name="l01703"></a><span class="lineno"> 1703</span>          }</div>
 <div class="line"><a id="l01704" name="l01704"></a><span class="lineno"> 1704</span>        }</div>
-<div class="line"><a id="l01705" name="l01705"></a><span class="lineno"> 1705</span>        <span class="keywordflow">if</span> (deferred_since) {</div>
-<div class="line"><a id="l01706" name="l01706"></a><span class="lineno"> 1706</span>          runner_instance.retry_deferred(evidence);</div>
+<div class="line"><a id="l01705" name="l01705"></a><span class="lineno"> 1705</span>        <span class="keywordflow">if</span> (!read_evidence(since, until, evidence, symbols)) {</div>
+<div class="line"><a id="l01706" name="l01706"></a><span class="lineno"> 1706</span>          <span class="keywordflow">return</span> <a class="code hl_function" href="namespacealgotradelib_1_1live.html#af8333a5ed01da35b7f1b1f27b0da3647">poll_outcome_of</a>(*last_error_);</div>
 <div class="line"><a id="l01707" name="l01707"></a><span class="lineno"> 1707</span>        }</div>
-<div class="line"><a id="l01708" name="l01708"></a><span class="lineno"> 1708</span>      }</div>
-<div class="line"><a id="l01709" name="l01709"></a><span class="lineno"> 1709</span>      <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860ddaac5d66c61a88f1b214933a91fda1e13f5">runner::PollOutcome::UPDATED</a>;</div>
-<div class="line"><a id="l01710" name="l01710"></a><span class="lineno"> 1710</span>    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l01711" name="l01711"></a><span class="lineno"> 1711</span>      (void)publish;</div>
-<div class="line"><a id="l01712" name="l01712"></a><span class="lineno"> 1712</span>      <span class="comment">// Unreachable through the loop, which never schedules a kind the caller left unset, and a</span></div>
-<div class="line"><a id="l01713" name="l01713"></a><span class="lineno"> 1713</span>      <span class="comment">// caller who sets a cadence for an inquiry this broker lacks gets a poll that does nothing</span></div>
-<div class="line"><a id="l01714" name="l01714"></a><span class="lineno"> 1714</span>      <span class="comment">// rather than a compile error -- the cadence is data, not a capability claim.</span></div>
-<div class="line"><a id="l01715" name="l01715"></a><span class="lineno"> 1715</span>      (void)runner_instance;</div>
-<div class="line"><a id="l01716" name="l01716"></a><span class="lineno"> 1716</span>      <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860ddaa46335765005ff44b1fe1e38e5d2ddfcc">runner::PollOutcome::UNCHANGED</a>;</div>
-<div class="line"><a id="l01717" name="l01717"></a><span class="lineno"> 1717</span>    }</div>
-<div class="line"><a id="l01718" name="l01718"></a><span class="lineno"> 1718</span>  }</div>
-<div class="line"><a id="l01719" name="l01719"></a><span class="lineno"> 1719</span> </div>
-<div class="line"><a id="l01720" name="l01720"></a><span class="lineno"> 1720</span>  <span class="comment">// Resolves what `rows` settle, leaving withheld whatever they do not.</span></div>
-<div class="line"><a id="l01721" name="l01721"></a><span class="lineno"> 1721</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l01722" name="l01722"></a><span class="lineno"> 1722</span>  <span class="comment">// Does nothing at all without a journal, which is what keeps the pre-existing behaviour exactly</span></div>
-<div class="line"><a id="l01723" name="l01723"></a><span class="lineno"> 1723</span>  <span class="comment">// as it was: a source with no journal reads the list, lifts the gate, and matches nothing.</span></div>
-<div class="line"><a id="l01724" name="l01724"></a><span class="lineno"> 1724</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l01725" name="l01725"></a><span class="lineno"> 1725</span>  <span class="comment">// `now` comes from the runner&#39;s own context rather than from the page&#39;s `received_at_`. The two</span></div>
-<div class="line"><a id="l01726" name="l01726"></a><span class="lineno"> 1726</span>  <span class="comment">// are different clocks -- the context&#39;s is local, like the journal&#39;s stamps, and the page&#39;s is the</span></div>
-<div class="line"><a id="l01727" name="l01727"></a><span class="lineno"> 1727</span>  <span class="comment">// broker&#39;s -- and the matcher already widens for that difference in one place. Measuring the</span></div>
-<div class="line"><a id="l01728" name="l01728"></a><span class="lineno"> 1728</span>  <span class="comment">// window against the broker&#39;s clock as well would apply the allowance twice.</span></div>
-<div class="line"><a id="l01729" name="l01729"></a><span class="lineno"> 1729</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l01730" name="l01730"></a><span class="lineno"> 1730</span>  <span class="comment">// A budgeted runner&#39;s stopped journal (`Runner::run_writes_closed`) is not written either.</span></div>
-<div class="line"><a id="l01731" name="l01731"></a><span class="lineno"> 1731</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
-<div class="line"><a id="l01732" name="l01732"></a><span class="lineno"> 1732</span>  <span class="keywordtype">void</span> reconcile(Runner&amp; runner_instance, <span class="keyword">const</span> std::vector&lt;OrderSnapshot&gt;&amp; rows) {</div>
-<div class="line"><a id="l01733" name="l01733"></a><span class="lineno"> 1733</span>    <span class="keywordflow">if</span> (journal_ == <span class="keyword">nullptr</span> || runner_instance.run_writes_closed()) {</div>
-<div class="line"><a id="l01734" name="l01734"></a><span class="lineno"> 1734</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01735" name="l01735"></a><span class="lineno"> 1735</span>    }</div>
-<div class="line"><a id="l01736" name="l01736"></a><span class="lineno"> 1736</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; replay = journal_-&gt;replay();</div>
-<div class="line"><a id="l01737" name="l01737"></a><span class="lineno"> 1737</span>    <span class="keyword">const</span> <span class="keyword">auto</span> open = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#abe75759c1f7351fcc6b793f2beac3198">runner::unresolved_instructions</a>(replay);</div>
-<div class="line"><a id="l01738" name="l01738"></a><span class="lineno"> 1738</span>    <span class="keywordflow">if</span> (open.empty()) {</div>
-<div class="line"><a id="l01739" name="l01739"></a><span class="lineno"> 1739</span>      reconcile_ = runner::ReconcileReport{};</div>
-<div class="line"><a id="l01740" name="l01740"></a><span class="lineno"> 1740</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!sweep(runner_instance, replay, open, rows)) {</div>
-<div class="line"><a id="l01741" name="l01741"></a><span class="lineno"> 1741</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01742" name="l01742"></a><span class="lineno"> 1742</span>    }</div>
-<div class="line"><a id="l01743" name="l01743"></a><span class="lineno"> 1743</span>    search_again(runner_instance, replay, open, rows);</div>
-<div class="line"><a id="l01744" name="l01744"></a><span class="lineno"> 1744</span>  }</div>
-<div class="line"><a id="l01745" name="l01745"></a><span class="lineno"> 1745</span> </div>
-<div class="line"><a id="l01746" name="l01746"></a><span class="lineno"> 1746</span>  <span class="comment">// The instant a sweep measures the matching window against.</span></div>
-<div class="line"><a id="l01747" name="l01747"></a><span class="lineno"> 1747</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l01748" name="l01748"></a><span class="lineno"> 1748</span>  <span class="comment">// The later of the decision instant and the loop&#39;s last reading of the wall clock. The decision</span></div>
-<div class="line"><a id="l01749" name="l01749"></a><span class="lineno"> 1749</span>  <span class="comment">// instant alone moves only with bars, quotes and phase changes: on daily bars, or with a stop</span></div>
-<div class="line"><a id="l01750" name="l01750"></a><span class="lineno"> 1750</span>  <span class="comment">// pending, an order that is plainly absent from every listing stayed &quot;not enough time has passed&quot;</span></div>
-<div class="line"><a id="l01751" name="l01751"></a><span class="lineno"> 1751</span>  <span class="comment">// until the next bar, and its instrument stayed withheld. Both have to be wall time on the journal&#39;s</span></div>
-<div class="line"><a id="l01752" name="l01752"></a><span class="lineno"> 1752</span>  <span class="comment">// clock: the decision instant comes from a bar&#39;s or quote&#39;s own time or from the caller, the other</span></div>
-<div class="line"><a id="l01753" name="l01753"></a><span class="lineno"> 1753</span>  <span class="comment">// from whoever drives the runner. One that runs ahead of the journal, or a wall clock set forward,</span></div>
-<div class="line"><a id="l01754" name="l01754"></a><span class="lineno"> 1754</span>  <span class="comment">// shortens the window; nothing here makes the sweep safe against a clock that is wrong.</span></div>
-<div class="line"><a id="l01755" name="l01755"></a><span class="lineno"> 1755</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l01756" name="l01756"></a><span class="lineno"> 1756</span>  <span class="comment">// Before anything was fed and without a loop both are the epoch, as at the startup read after a</span></div>
-<div class="line"><a id="l01757" name="l01757"></a><span class="lineno"> 1757</span>  <span class="comment">// restart. A resolution stamped there reads back as damage and halts the next start, so the wall</span></div>
-<div class="line"><a id="l01758" name="l01758"></a><span class="lineno"> 1758</span>  <span class="comment">// clock stands in.</span></div>
-<div class="line"><a id="l01759" name="l01759"></a><span class="lineno"> 1759</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
-<div class="line"><a id="l01760" name="l01760"></a><span class="lineno"> 1760</span>  <span class="keyword">static</span> std::chrono::system_clock::time_point sweep_instant(<span class="keyword">const</span> Runner&amp; runner_instance) {</div>
-<div class="line"><a id="l01761" name="l01761"></a><span class="lineno"> 1761</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = std::max(runner_instance.context().now(), runner_instance.observed_at());</div>
-<div class="line"><a id="l01762" name="l01762"></a><span class="lineno"> 1762</span>    <span class="keywordflow">return</span> now == std::chrono::system_clock::time_point{} ? std::chrono::system_clock::now() : now;</div>
-<div class="line"><a id="l01763" name="l01763"></a><span class="lineno"> 1763</span>  }</div>
-<div class="line"><a id="l01764" name="l01764"></a><span class="lineno"> 1764</span> </div>
-<div class="line"><a id="l01765" name="l01765"></a><span class="lineno"> 1765</span>  <span class="comment">// The journal&#39;s own sweep: decides what `rows` settle of `open`. Returns `false` where nothing</span></div>
-<div class="line"><a id="l01766" name="l01766"></a><span class="lineno"> 1766</span>  <span class="comment">// further may be concluded from this read (the history did not arrive, or a resolution could not be</span></div>
-<div class="line"><a id="l01767" name="l01767"></a><span class="lineno"> 1767</span>  <span class="comment">// written).</span></div>
-<div class="line"><a id="l01768" name="l01768"></a><span class="lineno"> 1768</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
-<div class="line"><a id="l01769" name="l01769"></a><span class="lineno"> 1769</span>  <span class="keywordtype">bool</span> sweep(</div>
-<div class="line"><a id="l01770" name="l01770"></a><span class="lineno"> 1770</span>    Runner&amp; runner_instance, <span class="keyword">const</span> runner::JournalReplay&amp; replay, <span class="keyword">const</span> std::vector&lt;runner::OpenInstruction&gt;&amp; open,</div>
-<div class="line"><a id="l01771" name="l01771"></a><span class="lineno"> 1771</span>    <span class="keyword">const</span> std::vector&lt;OrderSnapshot&gt;&amp; rows</div>
-<div class="line"><a id="l01772" name="l01772"></a><span class="lineno"> 1772</span>  ) {</div>
-<div class="line"><a id="l01773" name="l01773"></a><span class="lineno"> 1773</span>    <span class="keyword">auto</span> candidates = rows;</div>
-<div class="line"><a id="l01774" name="l01774"></a><span class="lineno"> 1774</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a1931daae388f0dde909f7cf685a36b16">runner::any_placement</a>(open)) {</div>
-<div class="line"><a id="l01775" name="l01775"></a><span class="lineno"> 1775</span>      <span class="comment">// **An open-orders listing cannot answer the placement question.** Each broker&#39;s working-order</span></div>
-<div class="line"><a id="l01776" name="l01776"></a><span class="lineno"> 1776</span>      <span class="comment">// inquiry returns only what is still resting -- Toss maps it to its `OPEN` scope, KIS to the</span></div>
-<div class="line"><a id="l01777" name="l01777"></a><span class="lineno"> 1777</span>      <span class="comment">// modifiable set, Kiwoom to its unfilled-order list -- and a market or aggressive limit order can fill and leave that listing</span></div>
-<div class="line"><a id="l01778" name="l01778"></a><span class="lineno"> 1778</span>      <span class="comment">// before the first sweep. Matching against it alone would then find nothing, and after the</span></div>
-<div class="line"><a id="l01779" name="l01779"></a><span class="lineno"> 1779</span>      <span class="comment">// window closed would report `NOT_PLACED` and clear the ledger for an order that existed and</span></div>
-<div class="line"><a id="l01780" name="l01780"></a><span class="lineno"> 1780</span>      <span class="comment">// executed. So a sweep with any placement owed reads the history as well.</span></div>
-<div class="line"><a id="l01781" name="l01781"></a><span class="lineno"> 1781</span>      <span class="comment">//</span></div>
-<div class="line"><a id="l01782" name="l01782"></a><span class="lineno"> 1782</span>      <span class="comment">// Paid for only when something is actually owed, which is rare: the normal sweep still costs</span></div>
-<div class="line"><a id="l01783" name="l01783"></a><span class="lineno"> 1783</span>      <span class="comment">// no request of its own.</span></div>
-<div class="line"><a id="l01784" name="l01784"></a><span class="lineno"> 1784</span>      std::vector&lt;OrderSnapshot&gt; history;</div>
-<div class="line"><a id="l01785" name="l01785"></a><span class="lineno"> 1785</span>      <span class="keywordflow">if</span> (!read_history(open, history)) {</div>
-<div class="line"><a id="l01786" name="l01786"></a><span class="lineno"> 1786</span>        <span class="comment">// Seeing part of the picture is worse than seeing none. `NOT_PLACED` is a conclusion drawn</span></div>
-<div class="line"><a id="l01787" name="l01787"></a><span class="lineno"> 1787</span>        <span class="comment">// from absence, and absence from a listing that failed to arrive is not evidence.</span></div>
-<div class="line"><a id="l01788" name="l01788"></a><span class="lineno"> 1788</span>        reconcile_ = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a23de9e32a77abe4c93e53c2971a569cd">runner::decide_nothing</a>(</div>
-<div class="line"><a id="l01789" name="l01789"></a><span class="lineno"> 1789</span>          open, <span class="stringliteral">&quot;the order history could not be read, so nothing could be concluded from absence&quot;</span></div>
-<div class="line"><a id="l01790" name="l01790"></a><span class="lineno"> 1790</span>        );</div>
-<div class="line"><a id="l01791" name="l01791"></a><span class="lineno"> 1791</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01792" name="l01792"></a><span class="lineno"> 1792</span>      }</div>
-<div class="line"><a id="l01793" name="l01793"></a><span class="lineno"> 1793</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_range) {</div>
-<div class="line"><a id="l01794" name="l01794"></a><span class="lineno"> 1794</span>        <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a046e5e74089001e9ef33b696ddb6f79a">runner::merge_rows</a>(candidates, history);</div>
-<div class="line"><a id="l01795" name="l01795"></a><span class="lineno"> 1795</span>      } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l01796" name="l01796"></a><span class="lineno"> 1796</span>        <span class="comment">// A history that takes no range (Kiwoom reads one date at a time, Toss a cursor); see</span></div>
-<div class="line"><a id="l01797" name="l01797"></a><span class="lineno"> 1797</span>        <span class="comment">// `runner::merge_dated_history`.</span></div>
-<div class="line"><a id="l01798" name="l01798"></a><span class="lineno"> 1798</span>        <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a1a4303eeb962820b40a64e2248246f4f">runner::merge_dated_history</a>(candidates, history);</div>
-<div class="line"><a id="l01799" name="l01799"></a><span class="lineno"> 1799</span>      }</div>
-<div class="line"><a id="l01800" name="l01800"></a><span class="lineno"> 1800</span>    }</div>
-<div class="line"><a id="l01801" name="l01801"></a><span class="lineno"> 1801</span> </div>
-<div class="line"><a id="l01802" name="l01802"></a><span class="lineno"> 1802</span>    <span class="comment">// The line says what was found; this says what was read, and what the runner then does about it.</span></div>
-<div class="line"><a id="l01803" name="l01803"></a><span class="lineno"> 1803</span>    <span class="keyword">const</span> <span class="keyword">auto</span> note = runner_instance.serialized() ?</div>
-<div class="line"><a id="l01804" name="l01804"></a><span class="lineno"> 1804</span>      std::string_view(</div>
-<div class="line"><a id="l01805" name="l01805"></a><span class="lineno"> 1805</span>        <span class="stringliteral">&quot; (the order list and the order history of its send); that does not establish that no order was &quot;</span></div>
-<div class="line"><a id="l01806" name="l01806"></a><span class="lineno"> 1806</span>        <span class="stringliteral">&quot;placed, and a serialized runner keeps the order owed until dated evidence accounts for it or an &quot;</span></div>
-<div class="line"><a id="l01807" name="l01807"></a><span class="lineno"> 1807</span>        <span class="stringliteral">&quot;operator releases it (Runner::release_obligations)&quot;</span></div>
-<div class="line"><a id="l01808" name="l01808"></a><span class="lineno"> 1808</span>      ) :</div>
-<div class="line"><a id="l01809" name="l01809"></a><span class="lineno"> 1809</span>      std::string_view(</div>
-<div class="line"><a id="l01810" name="l01810"></a><span class="lineno"> 1810</span>        <span class="stringliteral">&quot; (the order list and the order history of its send); that does not establish that no order was &quot;</span></div>
-<div class="line"><a id="l01811" name="l01811"></a><span class="lineno"> 1811</span>        <span class="stringliteral">&quot;placed&quot;</span></div>
-<div class="line"><a id="l01812" name="l01812"></a><span class="lineno"> 1812</span>      );</div>
-<div class="line"><a id="l01813" name="l01813"></a><span class="lineno"> 1813</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = sweep_instant(runner_instance);</div>
-<div class="line"><a id="l01814" name="l01814"></a><span class="lineno"> 1814</span>    <span class="keywordflow">if</span> (runner_instance.guard().limits().run_budget_) {</div>
-<div class="line"><a id="l01815" name="l01815"></a><span class="lineno"> 1815</span>      <span class="comment">// A budgeted run&#39;s sweep stops at its first failed append, which stops the runner&#39;s writes too.</span></div>
-<div class="line"><a id="l01816" name="l01816"></a><span class="lineno"> 1816</span>      RunJournalWrites&lt;Runner&gt; writes{journal_, &amp;runner_instance};</div>
-<div class="line"><a id="l01817" name="l01817"></a><span class="lineno"> 1817</span>      reconcile_ =</div>
-<div class="line"><a id="l01818" name="l01818"></a><span class="lineno"> 1818</span>        <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#aa5f22f2f266d334cd2a07c8d8ddacf16">runner::reconcile_against</a>(open, candidates, replay, now, runner_instance.ledger(), writes, window_, note);</div>
-<div class="line"><a id="l01819" name="l01819"></a><span class="lineno"> 1819</span>    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l01820" name="l01820"></a><span class="lineno"> 1820</span>      reconcile_ =</div>
-<div class="line"><a id="l01821" name="l01821"></a><span class="lineno"> 1821</span>        <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#aa5f22f2f266d334cd2a07c8d8ddacf16">runner::reconcile_against</a>(open, candidates, replay, now, runner_instance.ledger(), *journal_, window_, note);</div>
-<div class="line"><a id="l01822" name="l01822"></a><span class="lineno"> 1822</span>    }</div>
-<div class="line"><a id="l01823" name="l01823"></a><span class="lineno"> 1823</span>    <span class="keywordflow">if</span> (reconcile_.unrecorded_) {</div>
-<div class="line"><a id="l01824" name="l01824"></a><span class="lineno"> 1824</span>      <span class="comment">// The sweep decided, and the decision could not be written down. Trading on a resolution that</span></div>
-<div class="line"><a id="l01825" name="l01825"></a><span class="lineno"> 1825</span>      <span class="comment">// exists only in memory is how a restart re-opens a question that was already answered -- and</span></div>
-<div class="line"><a id="l01826" name="l01826"></a><span class="lineno"> 1826</span>      <span class="comment">// a journal that cannot be written will not manage the next order either.</span></div>
-<div class="line"><a id="l01827" name="l01827"></a><span class="lineno"> 1827</span>      runner_instance.halt_locally(<span class="stringliteral">&quot;the order journal could not record a reconciliation, so the hold stands&quot;</span>);</div>
-<div class="line"><a id="l01828" name="l01828"></a><span class="lineno"> 1828</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01829" name="l01829"></a><span class="lineno"> 1829</span>    }</div>
-<div class="line"><a id="l01830" name="l01830"></a><span class="lineno"> 1830</span>    <span class="comment">// **A placement whose reply was lost, now answered**: the runner has counted it since the</span></div>
-<div class="line"><a id="l01831" name="l01831"></a><span class="lineno"> 1831</span>    <span class="comment">// send, and keeps counting a matched one until holdings show it -- the ledger, just cleared, no</span></div>
-<div class="line"><a id="l01832" name="l01832"></a><span class="lineno"> 1832</span>    <span class="comment">// longer withholds the instrument, and a filled market order is in no listing.</span></div>
-<div class="line"><a id="l01833" name="l01833"></a><span class="lineno"> 1833</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; match : reconcile_.matches_) {</div>
-<div class="line"><a id="l01834" name="l01834"></a><span class="lineno"> 1834</span>      <span class="keywordflow">if</span> (match.verdict_ != <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6ac568b03df166c70fa975411ac9400645">runner::MatchVerdict::MATCHED</a> &amp;&amp; match.verdict_ != <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6a42ddb795b78f1b508dae792c2b100c2e">runner::MatchVerdict::NOT_PLACED</a>) {</div>
-<div class="line"><a id="l01835" name="l01835"></a><span class="lineno"> 1835</span>        <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01836" name="l01836"></a><span class="lineno"> 1836</span>      }</div>
-<div class="line"><a id="l01837" name="l01837"></a><span class="lineno"> 1837</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : open) {</div>
-<div class="line"><a id="l01838" name="l01838"></a><span class="lineno"> 1838</span>        <span class="keywordflow">if</span> (instruction.entry_.id_ != match.entry_id_ || instruction.entry_.action_ != <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#ac6ce2dd3ddcfc9bddc4a003a65ad5835a8c756b7e3daff6db3808a377b05a148f">runner::JournalAction::PLACE</a>) {</div>
-<div class="line"><a id="l01839" name="l01839"></a><span class="lineno"> 1839</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01840" name="l01840"></a><span class="lineno"> 1840</span>        }</div>
-<div class="line"><a id="l01841" name="l01841"></a><span class="lineno"> 1841</span>        runner_instance.resolve_indeterminate_placement(</div>
-<div class="line"><a id="l01842" name="l01842"></a><span class="lineno"> 1842</span>          instruction.entry_.instrument_, instruction.entry_.side_,</div>
-<div class="line"><a id="l01843" name="l01843"></a><span class="lineno"> 1843</span>          match.verdict_ == <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6ac568b03df166c70fa975411ac9400645">runner::MatchVerdict::MATCHED</a> ? std::optional&lt;std::string&gt;(match.order_id_) : std::nullopt,</div>
-<div class="line"><a id="l01844" name="l01844"></a><span class="lineno"> 1844</span>          instruction.entry_.id_</div>
-<div class="line"><a id="l01845" name="l01845"></a><span class="lineno"> 1845</span>        );</div>
-<div class="line"><a id="l01846" name="l01846"></a><span class="lineno"> 1846</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l01847" name="l01847"></a><span class="lineno"> 1847</span>      }</div>
-<div class="line"><a id="l01848" name="l01848"></a><span class="lineno"> 1848</span>    }</div>
-<div class="line"><a id="l01849" name="l01849"></a><span class="lineno"> 1849</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01850" name="l01850"></a><span class="lineno"> 1850</span>  }</div>
-<div class="line"><a id="l01851" name="l01851"></a><span class="lineno"> 1851</span> </div>
-<div class="line"><a id="l01852" name="l01852"></a><span class="lineno"> 1852</span>  <span class="comment">// Looks again for the placements a serialized runner still owes without a name after a sweep closed</span></div>
-<div class="line"><a id="l01853" name="l01853"></a><span class="lineno"> 1853</span>  <span class="comment">// the journal&#39;s question about them (`Runner::serialized`): a row can reach the broker&#39;s lists after</span></div>
-<div class="line"><a id="l01854" name="l01854"></a><span class="lineno"> 1854</span>  <span class="comment">// that sweep, and nothing else would ever name the order.</span></div>
-<div class="line"><a id="l01855" name="l01855"></a><span class="lineno"> 1855</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l01856" name="l01856"></a><span class="lineno"> 1856</span>  <span class="comment">// Positive evidence only. A row must be dated inside the send&#39;s window to count, since this runs for</span></div>
-<div class="line"><a id="l01857" name="l01857"></a><span class="lineno"> 1857</span>  <span class="comment">// as long as the order is owed and an undated row of the same shape may be another day&#39;s order; and a</span></div>
-<div class="line"><a id="l01858" name="l01858"></a><span class="lineno"> 1858</span>  <span class="comment">// row that could be another placement&#39;s as well (an order of the same shape sent just before or after,</span></div>
-<div class="line"><a id="l01859" name="l01859"></a><span class="lineno"> 1859</span>  <span class="comment">// whatever number the journal has for it) is nobody&#39;s here. Anything but one row left changes nothing</span></div>
-<div class="line"><a id="l01860" name="l01860"></a><span class="lineno"> 1860</span>  <span class="comment">// and writes nothing: no order is forgotten here.</span></div>
-<div class="line"><a id="l01861" name="l01861"></a><span class="lineno"> 1861</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
-<div class="line"><a id="l01862" name="l01862"></a><span class="lineno"> 1862</span>  <span class="keywordtype">void</span> search_again(</div>
-<div class="line"><a id="l01863" name="l01863"></a><span class="lineno"> 1863</span>    Runner&amp; runner_instance, <span class="keyword">const</span> runner::JournalReplay&amp; replay, <span class="keyword">const</span> std::vector&lt;runner::OpenInstruction&gt;&amp; open,</div>
-<div class="line"><a id="l01864" name="l01864"></a><span class="lineno"> 1864</span>    <span class="keyword">const</span> std::vector&lt;OrderSnapshot&gt;&amp; rows</div>
-<div class="line"><a id="l01865" name="l01865"></a><span class="lineno"> 1865</span>  ) {</div>
-<div class="line"><a id="l01866" name="l01866"></a><span class="lineno"> 1866</span>    <span class="keywordflow">if</span> (!runner_instance.serialized()) {</div>
-<div class="line"><a id="l01867" name="l01867"></a><span class="lineno"> 1867</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01868" name="l01868"></a><span class="lineno"> 1868</span>    }</div>
-<div class="line"><a id="l01869" name="l01869"></a><span class="lineno"> 1869</span>    std::vector&lt;std::string&gt; ids;</div>
-<div class="line"><a id="l01870" name="l01870"></a><span class="lineno"> 1870</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; owed : runner_instance.obligations()) {</div>
-<div class="line"><a id="l01871" name="l01871"></a><span class="lineno"> 1871</span>      <span class="keyword">const</span> <span class="keywordtype">bool</span> still_open = std::any_of(open.begin(), open.end(), [&amp;](<span class="keyword">const</span> runner::OpenInstruction&amp; instruction) {</div>
-<div class="line"><a id="l01872" name="l01872"></a><span class="lineno"> 1872</span>        return instruction.entry_.id_ == owed.journal_id_;</div>
-<div class="line"><a id="l01873" name="l01873"></a><span class="lineno"> 1873</span>      });</div>
-<div class="line"><a id="l01874" name="l01874"></a><span class="lineno"> 1874</span>      <span class="keywordflow">if</span> (owed.state_ == <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#acf9bb5d24156a671ddad6f45253135c7ae1aa4ed51b22a39ce1649671f6b68268">runner::ObligationState::UNNAMED</a> &amp;&amp; !owed.journal_id_.empty() &amp;&amp; !still_open) {</div>
-<div class="line"><a id="l01875" name="l01875"></a><span class="lineno"> 1875</span>        ids.push_back(owed.journal_id_);</div>
-<div class="line"><a id="l01876" name="l01876"></a><span class="lineno"> 1876</span>      }</div>
-<div class="line"><a id="l01877" name="l01877"></a><span class="lineno"> 1877</span>    }</div>
-<div class="line"><a id="l01878" name="l01878"></a><span class="lineno"> 1878</span>    <span class="keyword">const</span> <span class="keyword">auto</span> late = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#ab496cf32bce914a61f97eeb78e2f4829">runner::placements_of</a>(replay, ids);</div>
-<div class="line"><a id="l01879" name="l01879"></a><span class="lineno"> 1879</span>    <span class="keywordflow">if</span> (late.empty()) {</div>
-<div class="line"><a id="l01880" name="l01880"></a><span class="lineno"> 1880</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01881" name="l01881"></a><span class="lineno"> 1881</span>    }</div>
-<div class="line"><a id="l01882" name="l01882"></a><span class="lineno"> 1882</span>    std::vector&lt;OrderSnapshot&gt; history;</div>
-<div class="line"><a id="l01883" name="l01883"></a><span class="lineno"> 1883</span>    <span class="keywordflow">if</span> (!read_history(late, history)) {</div>
-<div class="line"><a id="l01884" name="l01884"></a><span class="lineno"> 1884</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01885" name="l01885"></a><span class="lineno"> 1885</span>    }</div>
-<div class="line"><a id="l01886" name="l01886"></a><span class="lineno"> 1886</span>    <span class="comment">// Undated rows go before the two lists are merged: a listing row with no date (KIS real dates none)</span></div>
-<div class="line"><a id="l01887" name="l01887"></a><span class="lineno"> 1887</span>    <span class="comment">// would otherwise stand in for the dated history row of the same order, and then be set aside.</span></div>
-<div class="line"><a id="l01888" name="l01888"></a><span class="lineno"> 1888</span>    <span class="keyword">const</span> <span class="keyword">auto</span> dated = [](std::vector&lt;OrderSnapshot&gt; all) {</div>
-<div class="line"><a id="l01889" name="l01889"></a><span class="lineno"> 1889</span>      all.erase(</div>
-<div class="line"><a id="l01890" name="l01890"></a><span class="lineno"> 1890</span>        std::remove_if(</div>
-<div class="line"><a id="l01891" name="l01891"></a><span class="lineno"> 1891</span>          all.begin(), all.end(),</div>
-<div class="line"><a id="l01892" name="l01892"></a><span class="lineno"> 1892</span>          [](<span class="keyword">const</span> OrderSnapshot&amp; row) {</div>
-<div class="line"><a id="l01893" name="l01893"></a><span class="lineno"> 1893</span>            return !row.ordered_at_;</div>
-<div class="line"><a id="l01894" name="l01894"></a><span class="lineno"> 1894</span>          }</div>
-<div class="line"><a id="l01895" name="l01895"></a><span class="lineno"> 1895</span>        ),</div>
-<div class="line"><a id="l01896" name="l01896"></a><span class="lineno"> 1896</span>        all.end()</div>
-<div class="line"><a id="l01897" name="l01897"></a><span class="lineno"> 1897</span>      );</div>
-<div class="line"><a id="l01898" name="l01898"></a><span class="lineno"> 1898</span>      <span class="keywordflow">return</span> all;</div>
-<div class="line"><a id="l01899" name="l01899"></a><span class="lineno"> 1899</span>    };</div>
-<div class="line"><a id="l01900" name="l01900"></a><span class="lineno"> 1900</span>    <span class="keyword">auto</span> candidates = dated(rows);</div>
-<div class="line"><a id="l01901" name="l01901"></a><span class="lineno"> 1901</span>    <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a1a4303eeb962820b40a64e2248246f4f">runner::merge_dated_history</a>(candidates, dated(history));</div>
-<div class="line"><a id="l01902" name="l01902"></a><span class="lineno"> 1902</span>    <span class="comment">// A listing row whose day the history did not establish is undated here too.</span></div>
-<div class="line"><a id="l01903" name="l01903"></a><span class="lineno"> 1903</span>    candidates.erase(</div>
-<div class="line"><a id="l01904" name="l01904"></a><span class="lineno"> 1904</span>      std::remove_if(</div>
-<div class="line"><a id="l01905" name="l01905"></a><span class="lineno"> 1905</span>        candidates.begin(), candidates.end(),</div>
-<div class="line"><a id="l01906" name="l01906"></a><span class="lineno"> 1906</span>        [](<span class="keyword">const</span> OrderSnapshot&amp; row) {</div>
-<div class="line"><a id="l01907" name="l01907"></a><span class="lineno"> 1907</span>          return row.ordered_date_assumed_;</div>
-<div class="line"><a id="l01908" name="l01908"></a><span class="lineno"> 1908</span>        }</div>
-<div class="line"><a id="l01909" name="l01909"></a><span class="lineno"> 1909</span>      ),</div>
-<div class="line"><a id="l01910" name="l01910"></a><span class="lineno"> 1910</span>      candidates.end()</div>
-<div class="line"><a id="l01911" name="l01911"></a><span class="lineno"> 1911</span>    );</div>
-<div class="line"><a id="l01912" name="l01912"></a><span class="lineno"> 1912</span>    <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a9e12231f9fce1400dd2554f9dee1b669">runner::drop_rows_fitting_another_placement</a>(candidates, replay, late, window_);</div>
-<div class="line"><a id="l01913" name="l01913"></a><span class="lineno"> 1913</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = sweep_instant(runner_instance);</div>
-<div class="line"><a id="l01914" name="l01914"></a><span class="lineno"> 1914</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : late) {</div>
-<div class="line"><a id="l01915" name="l01915"></a><span class="lineno"> 1915</span>      <span class="keyword">const</span> <span class="keyword">auto</span> match = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#aa394dc4435e3533c5fd6305c2fb90255">runner::match_against</a>(instruction, candidates, now, window_);</div>
-<div class="line"><a id="l01916" name="l01916"></a><span class="lineno"> 1916</span>      <span class="keywordflow">if</span> (match.verdict_ != <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6ac568b03df166c70fa975411ac9400645">runner::MatchVerdict::MATCHED</a>) {</div>
-<div class="line"><a id="l01917" name="l01917"></a><span class="lineno"> 1917</span>        <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01918" name="l01918"></a><span class="lineno"> 1918</span>      }</div>
-<div class="line"><a id="l01919" name="l01919"></a><span class="lineno"> 1919</span>      <span class="comment">// Written before the runner hears of it, as every resolution is: a restart restores the name.</span></div>
-<div class="line"><a id="l01920" name="l01920"></a><span class="lineno"> 1920</span>      <span class="keywordflow">if</span> (runner_instance.run_writes_closed()) {</div>
-<div class="line"><a id="l01921" name="l01921"></a><span class="lineno"> 1921</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01922" name="l01922"></a><span class="lineno"> 1922</span>      }</div>
-<div class="line"><a id="l01923" name="l01923"></a><span class="lineno"> 1923</span>      <span class="keywordflow">if</span> (!journal_-&gt;append(<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#aaa95a67e08ee0d98ecad38ba9d94bcf2">runner::resolution_entry</a>(instruction, match, now))) {</div>
-<div class="line"><a id="l01924" name="l01924"></a><span class="lineno"> 1924</span>        runner_instance.note_run_journal_write_failed();</div>
-<div class="line"><a id="l01925" name="l01925"></a><span class="lineno"> 1925</span>        runner_instance.halt_locally(<span class="stringliteral">&quot;the order journal could not record a reconciliation, so the hold stands&quot;</span>);</div>
-<div class="line"><a id="l01926" name="l01926"></a><span class="lineno"> 1926</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01927" name="l01927"></a><span class="lineno"> 1927</span>      }</div>
-<div class="line"><a id="l01928" name="l01928"></a><span class="lineno"> 1928</span>      runner_instance.resolve_indeterminate_placement(</div>
-<div class="line"><a id="l01929" name="l01929"></a><span class="lineno"> 1929</span>        instruction.entry_.instrument_, instruction.entry_.side_, std::optional&lt;std::string&gt;(match.order_id_),</div>
-<div class="line"><a id="l01930" name="l01930"></a><span class="lineno"> 1930</span>        instruction.entry_.id_</div>
-<div class="line"><a id="l01931" name="l01931"></a><span class="lineno"> 1931</span>      );</div>
-<div class="line"><a id="l01932" name="l01932"></a><span class="lineno"> 1932</span>      <span class="comment">// The ledger: what may have marked the instrument meanwhile is this order&#39;s own timeout, which a</span></div>
-<div class="line"><a id="l01933" name="l01933"></a><span class="lineno"> 1933</span>      <span class="comment">// named order does not carry. Lifted unless this sweep left something undecided on the instrument,</span></div>
-<div class="line"><a id="l01934" name="l01934"></a><span class="lineno"> 1934</span>      <span class="comment">// or the runner still owes there an order no sweep named or one held for an operator.</span></div>
-<div class="line"><a id="l01935" name="l01935"></a><span class="lineno"> 1935</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; withheld = reconcile_.withheld_;</div>
-<div class="line"><a id="l01936" name="l01936"></a><span class="lineno"> 1936</span>      <span class="keywordflow">if</span> (</div>
-<div class="line"><a id="l01937" name="l01937"></a><span class="lineno"> 1937</span>        std::find(withheld.begin(), withheld.end(), match.instrument_) == withheld.end() &amp;&amp;</div>
-<div class="line"><a id="l01938" name="l01938"></a><span class="lineno"> 1938</span>        runner_instance.obligation_state(match.instrument_) == <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#acf9bb5d24156a671ddad6f45253135c7a76fb73ba78ce9cd3159dd3ce315223be">runner::ObligationState::NAMED</a></div>
-<div class="line"><a id="l01939" name="l01939"></a><span class="lineno"> 1939</span>      ) {</div>
-<div class="line"><a id="l01940" name="l01940"></a><span class="lineno"> 1940</span>        runner_instance.ledger().resolve_after_reading_orders(match.instrument_);</div>
-<div class="line"><a id="l01941" name="l01941"></a><span class="lineno"> 1941</span>      }</div>
-<div class="line"><a id="l01942" name="l01942"></a><span class="lineno"> 1942</span>    }</div>
-<div class="line"><a id="l01943" name="l01943"></a><span class="lineno"> 1943</span>  }</div>
-<div class="line"><a id="l01944" name="l01944"></a><span class="lineno"> 1944</span> </div>
-<div class="line"><a id="l01945" name="l01945"></a><span class="lineno"> 1945</span>  <span class="comment">// Fills `into` with the order history covering everything `open` could have reached the broker in.</span></div>
-<div class="line"><a id="l01946" name="l01946"></a><span class="lineno"> 1946</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l01947" name="l01947"></a><span class="lineno"> 1947</span>  <span class="comment">// Returns whether the whole range was read. A partial read is a failure, not a smaller success,</span></div>
-<div class="line"><a id="l01948" name="l01948"></a><span class="lineno"> 1948</span>  <span class="comment">// because every row this misses is one the matcher will count as absent.</span></div>
-<div class="line"><a id="l01949" name="l01949"></a><span class="lineno"> 1949</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l01950" name="l01950"></a><span class="lineno"> 1950</span>  <span class="comment">// Both broker differences are handled here rather than pushed onto the caller: a calendar range</span></div>
-<div class="line"><a id="l01951" name="l01951"></a><span class="lineno"> 1951</span>  <span class="comment">// where the broker requires one, and cursor paging where the broker offers one. The page cap is a</span></div>
-<div class="line"><a id="l01952" name="l01952"></a><span class="lineno"> 1952</span>  <span class="comment">// guard against a cursor that never terminates, and exhausting it is reported as a failure for the</span></div>
-<div class="line"><a id="l01953" name="l01953"></a><span class="lineno"> 1953</span>  <span class="comment">// same reason -- a truncated listing is a listing with holes in it.</span></div>
-<div class="line"><a id="l01954" name="l01954"></a><span class="lineno"> 1954</span>  <span class="keywordtype">bool</span> read_history(<span class="keyword">const</span> std::vector&lt;runner::OpenInstruction&gt;&amp; all, std::vector&lt;OrderSnapshot&gt;&amp; into) {</div>
-<div class="line"><a id="l01955" name="l01955"></a><span class="lineno"> 1955</span>    <span class="comment">// **An operator-only instruction sets no bound.** A sweep cannot resolve it, and one salvaged from a</span></div>
-<div class="line"><a id="l01956" name="l01956"></a><span class="lineno"> 1956</span>    <span class="comment">// torn line carries no time, which reads as the epoch: counted, it would ask for every day since 1970.</span></div>
-<div class="line"><a id="l01957" name="l01957"></a><span class="lineno"> 1957</span>    std::vector&lt;runner::OpenInstruction&gt; open;</div>
-<div class="line"><a id="l01958" name="l01958"></a><span class="lineno"> 1958</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : all) {</div>
-<div class="line"><a id="l01959" name="l01959"></a><span class="lineno"> 1959</span>      <span class="keywordflow">if</span> (!instruction.entry_.requires_operator_) {</div>
-<div class="line"><a id="l01960" name="l01960"></a><span class="lineno"> 1960</span>        open.push_back(instruction);</div>
-<div class="line"><a id="l01961" name="l01961"></a><span class="lineno"> 1961</span>      }</div>
-<div class="line"><a id="l01962" name="l01962"></a><span class="lineno"> 1962</span>    }</div>
-<div class="line"><a id="l01963" name="l01963"></a><span class="lineno"> 1963</span>    <span class="keywordflow">if</span> (open.empty()) {</div>
-<div class="line"><a id="l01964" name="l01964"></a><span class="lineno"> 1964</span>      <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01965" name="l01965"></a><span class="lineno"> 1965</span>    }</div>
-<div class="line"><a id="l01966" name="l01966"></a><span class="lineno"> 1966</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_range) {</div>
-<div class="line"><a id="l01967" name="l01967"></a><span class="lineno"> 1967</span>      <span class="keywordflow">return</span> read_history_in(<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a24c509fb2bfdb36d7e80a13545957620">runner::history_range_for</a>(open, window_), into);</div>
-<div class="line"><a id="l01968" name="l01968"></a><span class="lineno"> 1968</span>    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l01969" name="l01969"></a><span class="lineno"> 1969</span>      <span class="comment">// **One stated date at a time** for a broker whose history takes a single date -- Kiwoom&#39;s</span></div>
-<div class="line"><a id="l01970" name="l01970"></a><span class="lineno"> 1970</span>      <span class="comment">// `kt00007` requires it and refuses a range, so an undated sweep failed every time and a journalled</span></div>
-<div class="line"><a id="l01971" name="l01971"></a><span class="lineno"> 1971</span>      <span class="comment">// Kiwoom runner could resolve nothing. The days are the ones `history_range_for` spans: a day</span></div>
-<div class="line"><a id="l01972" name="l01972"></a><span class="lineno"> 1972</span>      <span class="comment">// either side of the instructions&#39; own window, in UTC, which contains every market-local day.</span></div>
-<div class="line"><a id="l01973" name="l01973"></a><span class="lineno"> 1973</span>      <span class="keyword">auto</span> earliest = open.front().opened_at_;</div>
-<div class="line"><a id="l01974" name="l01974"></a><span class="lineno"> 1974</span>      <span class="keyword">auto</span> latest = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a257f1281f988d2de88f50f7fc5a5af18">runner::instruction_sent_by</a>(open.front(), window_);</div>
-<div class="line"><a id="l01975" name="l01975"></a><span class="lineno"> 1975</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : open) {</div>
-<div class="line"><a id="l01976" name="l01976"></a><span class="lineno"> 1976</span>        <span class="keywordflow">if</span> (instruction.opened_at_ &lt; earliest) {</div>
-<div class="line"><a id="l01977" name="l01977"></a><span class="lineno"> 1977</span>          earliest = instruction.opened_at_;</div>
-<div class="line"><a id="l01978" name="l01978"></a><span class="lineno"> 1978</span>        }</div>
-<div class="line"><a id="l01979" name="l01979"></a><span class="lineno"> 1979</span>        <span class="keyword">const</span> <span class="keyword">auto</span> sent_by = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a257f1281f988d2de88f50f7fc5a5af18">runner::instruction_sent_by</a>(instruction, window_);</div>
-<div class="line"><a id="l01980" name="l01980"></a><span class="lineno"> 1980</span>        <span class="keywordflow">if</span> (sent_by &gt; latest) {</div>
-<div class="line"><a id="l01981" name="l01981"></a><span class="lineno"> 1981</span>          latest = sent_by;</div>
-<div class="line"><a id="l01982" name="l01982"></a><span class="lineno"> 1982</span>        }</div>
-<div class="line"><a id="l01983" name="l01983"></a><span class="lineno"> 1983</span>      }</div>
-<div class="line"><a id="l01984" name="l01984"></a><span class="lineno"> 1984</span>      <span class="keywordflow">return</span> read_history_days(earliest, latest, into);</div>
-<div class="line"><a id="l01985" name="l01985"></a><span class="lineno"> 1985</span>    }</div>
-<div class="line"><a id="l01986" name="l01986"></a><span class="lineno"> 1986</span>  }</div>
-<div class="line"><a id="l01987" name="l01987"></a><span class="lineno"> 1987</span> </div>
-<div class="line"><a id="l01988" name="l01988"></a><span class="lineno"> 1988</span>  <span class="comment">// Reads the history one stated date at a time, for every UTC day from the day before `from` to the</span></div>
-<div class="line"><a id="l01989" name="l01989"></a><span class="lineno"> 1989</span>  <span class="comment">// day after `to`: a broker&#39;s order date is its own market&#39;s, and that span contains it.</span></div>
-<div class="line"><a id="l01990" name="l01990"></a><span class="lineno"> 1990</span>  <span class="keywordtype">bool</span> read_history_days(</div>
-<div class="line"><a id="l01991" name="l01991"></a><span class="lineno"> 1991</span>    std::chrono::system_clock::time_point from, std::chrono::system_clock::time_point to,</div>
-<div class="line"><a id="l01992" name="l01992"></a><span class="lineno"> 1992</span>    std::vector&lt;OrderSnapshot&gt;&amp; into</div>
-<div class="line"><a id="l01993" name="l01993"></a><span class="lineno"> 1993</span>  ) {</div>
-<div class="line"><a id="l01994" name="l01994"></a><span class="lineno"> 1994</span>    std::vector&lt;Date&gt; days;</div>
-<div class="line"><a id="l01995" name="l01995"></a><span class="lineno"> 1995</span>    <span class="keyword">const</span> <span class="keyword">auto</span> add = [&amp;days](<span class="keyword">const</span> Date&amp; day) {</div>
-<div class="line"><a id="l01996" name="l01996"></a><span class="lineno"> 1996</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; seen : days) {</div>
-<div class="line"><a id="l01997" name="l01997"></a><span class="lineno"> 1997</span>        <span class="keywordflow">if</span> (seen.year_ == day.year_ &amp;&amp; seen.month_ == day.month_ &amp;&amp; seen.day_ == day.day_) {</div>
-<div class="line"><a id="l01998" name="l01998"></a><span class="lineno"> 1998</span>          <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01999" name="l01999"></a><span class="lineno"> 1999</span>        }</div>
-<div class="line"><a id="l02000" name="l02000"></a><span class="lineno"> 2000</span>      }</div>
-<div class="line"><a id="l02001" name="l02001"></a><span class="lineno"> 2001</span>      days.push_back(day);</div>
-<div class="line"><a id="l02002" name="l02002"></a><span class="lineno"> 2002</span>    };</div>
-<div class="line"><a id="l02003" name="l02003"></a><span class="lineno"> 2003</span>    <span class="keyword">const</span> <span class="keyword">auto</span> until = to + std::chrono::hours(24);</div>
-<div class="line"><a id="l02004" name="l02004"></a><span class="lineno"> 2004</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> at = from - std::chrono::hours(24); at &lt; until; at += std::chrono::hours(24)) {</div>
-<div class="line"><a id="l02005" name="l02005"></a><span class="lineno"> 2005</span>      add(<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6">runner::date_of</a>(at));</div>
-<div class="line"><a id="l02006" name="l02006"></a><span class="lineno"> 2006</span>    }</div>
-<div class="line"><a id="l02007" name="l02007"></a><span class="lineno"> 2007</span>    add(<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6">runner::date_of</a>(until));</div>
-<div class="line"><a id="l02008" name="l02008"></a><span class="lineno"> 2008</span>    <span class="comment">// Pages are concatenated, dropping only an **exact** copy -- the same id and instrument with the</span></div>
-<div class="line"><a id="l02009" name="l02009"></a><span class="lineno"> 2009</span>    <span class="comment">// same order time stated on both. Two days&#39; orders can share a number, so the id alone is not</span></div>
-<div class="line"><a id="l02010" name="l02010"></a><span class="lineno"> 2010</span>    <span class="comment">// identity, and a row with no time is never assumed to be another&#39;s copy. See</span></div>
-<div class="line"><a id="l02011" name="l02011"></a><span class="lineno"> 2011</span>    <span class="comment">// `runner::merge_dated_history`.</span></div>
-<div class="line"><a id="l02012" name="l02012"></a><span class="lineno"> 2012</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; day : days) {</div>
-<div class="line"><a id="l02013" name="l02013"></a><span class="lineno"> 2013</span>      std::vector&lt;OrderSnapshot&gt; page;</div>
-<div class="line"><a id="l02014" name="l02014"></a><span class="lineno"> 2014</span>      <span class="keywordflow">if</span> (!read_history_in({day, day}, page, <span class="keyword">true</span>)) {</div>
-<div class="line"><a id="l02015" name="l02015"></a><span class="lineno"> 2015</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02016" name="l02016"></a><span class="lineno"> 2016</span>      }</div>
-<div class="line"><a id="l02017" name="l02017"></a><span class="lineno"> 2017</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : page) {</div>
-<div class="line"><a id="l02018" name="l02018"></a><span class="lineno"> 2018</span>        <span class="keywordtype">bool</span> copy = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02019" name="l02019"></a><span class="lineno"> 2019</span>        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; held : into) {</div>
-<div class="line"><a id="l02020" name="l02020"></a><span class="lineno"> 2020</span>          <span class="keywordflow">if</span> (same_history_row(held, row)) {</div>
-<div class="line"><a id="l02021" name="l02021"></a><span class="lineno"> 2021</span>            copy = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l02022" name="l02022"></a><span class="lineno"> 2022</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l02023" name="l02023"></a><span class="lineno"> 2023</span>          }</div>
-<div class="line"><a id="l02024" name="l02024"></a><span class="lineno"> 2024</span>        }</div>
-<div class="line"><a id="l02025" name="l02025"></a><span class="lineno"> 2025</span>        <span class="keywordflow">if</span> (!copy) {</div>
-<div class="line"><a id="l02026" name="l02026"></a><span class="lineno"> 2026</span>          into.push_back(row);</div>
-<div class="line"><a id="l02027" name="l02027"></a><span class="lineno"> 2027</span>        }</div>
-<div class="line"><a id="l02028" name="l02028"></a><span class="lineno"> 2028</span>      }</div>
-<div class="line"><a id="l02029" name="l02029"></a><span class="lineno"> 2029</span>    }</div>
-<div class="line"><a id="l02030" name="l02030"></a><span class="lineno"> 2030</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l02031" name="l02031"></a><span class="lineno"> 2031</span>  }</div>
-<div class="line"><a id="l02032" name="l02032"></a><span class="lineno"> 2032</span> </div>
-<div class="line"><a id="l02033" name="l02033"></a><span class="lineno"> 2033</span>  <span class="comment">// Fills `into` with the history a deferred target&#39;s stops can appear in: from the day before it was</span></div>
-<div class="line"><a id="l02034" name="l02034"></a><span class="lineno"> 2034</span>  <span class="comment">// deferred to today.</span></div>
-<div class="line"><a id="l02035" name="l02035"></a><span class="lineno"> 2035</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l02036" name="l02036"></a><span class="lineno"> 2036</span>  <span class="comment">// **Two query shapes, because the brokers that hold stops disagree.** KIS takes a range</span></div>
-<div class="line"><a id="l02037" name="l02037"></a><span class="lineno"> 2037</span>  <span class="comment">// (`history_requires_range`), so one query covers it. Kiwoom&#39;s `kt00007` takes **one** date, which it</span></div>
-<div class="line"><a id="l02038" name="l02038"></a><span class="lineno"> 2038</span>  <span class="comment">// requires, and refuses a range -- so each day is asked for on its own, from the day before the</span></div>
-<div class="line"><a id="l02039" name="l02039"></a><span class="lineno"> 2039</span>  <span class="comment">// deferral (or the send) to the day after now, both in UTC so the market-local day is always inside:</span></div>
-<div class="line"><a id="l02040" name="l02040"></a><span class="lineno"> 2040</span>  <span class="comment">// three or four requests within a week, six across a weekend on daily bars, repeated on each listing</span></div>
-<div class="line"><a id="l02041" name="l02041"></a><span class="lineno"> 2041</span>  <span class="comment">// poll while an entry waits. A broker taking neither shape is asked each day as well, which states a</span></div>
-<div class="line"><a id="l02042" name="l02042"></a><span class="lineno"> 2042</span>  <span class="comment">// date it may ignore rather than omitting one it may need.</span></div>
-<div class="line"><a id="l02043" name="l02043"></a><span class="lineno"> 2043</span>  <span class="keywordtype">bool</span> read_evidence(</div>
-<div class="line"><a id="l02044" name="l02044"></a><span class="lineno"> 2044</span>    std::chrono::system_clock::time_point since, std::chrono::system_clock::time_point now,</div>
-<div class="line"><a id="l02045" name="l02045"></a><span class="lineno"> 2045</span>    std::vector&lt;OrderSnapshot&gt;&amp; into</div>
-<div class="line"><a id="l02046" name="l02046"></a><span class="lineno"> 2046</span>  ) {</div>
-<div class="line"><a id="l02047" name="l02047"></a><span class="lineno"> 2047</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_range) {</div>
-<div class="line"><a id="l02048" name="l02048"></a><span class="lineno"> 2048</span>      <span class="keywordflow">return</span> read_history_in(</div>
-<div class="line"><a id="l02049" name="l02049"></a><span class="lineno"> 2049</span>        {<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6">runner::date_of</a>(since - std::chrono::hours(24)), <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6">runner::date_of</a>(now + std::chrono::hours(24))}, into</div>
-<div class="line"><a id="l02050" name="l02050"></a><span class="lineno"> 2050</span>      );</div>
-<div class="line"><a id="l02051" name="l02051"></a><span class="lineno"> 2051</span>    } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l02052" name="l02052"></a><span class="lineno"> 2052</span>      <span class="comment">// **Through the day after `now` in UTC**, the same upper bound as the ranged query. `date_of` is a</span></div>
-<div class="line"><a id="l02053" name="l02053"></a><span class="lineno"> 2053</span>      <span class="comment">// UTC date and a broker&#39;s order date is its own market&#39;s: at 08:45 KST it is still the previous</span></div>
-<div class="line"><a id="l02054" name="l02054"></a><span class="lineno"> 2054</span>      <span class="comment">// day in UTC, and stopping at `date_of(now)` never asked for the Korean day the stop was on.</span></div>
-<div class="line"><a id="l02055" name="l02055"></a><span class="lineno"> 2055</span>      <span class="keywordflow">return</span> read_history_days(since, now, into);</div>
-<div class="line"><a id="l02056" name="l02056"></a><span class="lineno"> 2056</span>    }</div>
-<div class="line"><a id="l02057" name="l02057"></a><span class="lineno"> 2057</span>  }</div>
-<div class="line"><a id="l02058" name="l02058"></a><span class="lineno"> 2058</span> </div>
-<div class="line"><a id="l02059" name="l02059"></a><span class="lineno"> 2059</span>  <span class="comment">// Fills `into` with the order history over `range` where the broker takes one, or wherever `dated`</span></div>
-<div class="line"><a id="l02060" name="l02060"></a><span class="lineno"> 2060</span>  <span class="comment">// asks for the dates to be stated regardless; see `read_history`.</span></div>
-<div class="line"><a id="l02061" name="l02061"></a><span class="lineno"> 2061</span>  <span class="keywordtype">bool</span> read_history_in(</div>
-<div class="line"><a id="l02062" name="l02062"></a><span class="lineno"> 2062</span>    <span class="keyword">const</span> std::pair&lt;Date, Date&gt;&amp; range, std::vector&lt;OrderSnapshot&gt;&amp; into, <span class="keywordtype">bool</span> dated = Caps::history_requires_range</div>
-<div class="line"><a id="l02063" name="l02063"></a><span class="lineno"> 2063</span>  ) {</div>
-<div class="line"><a id="l02064" name="l02064"></a><span class="lineno"> 2064</span>    OrderHistoryQuery query;</div>
-<div class="line"><a id="l02065" name="l02065"></a><span class="lineno"> 2065</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::has_history_limit) {</div>
-<div class="line"><a id="l02066" name="l02066"></a><span class="lineno"> 2066</span>      <span class="comment">// Gated, because KIS does not ignore a limit it cannot honour -- it refuses the whole inquiry</span></div>
-<div class="line"><a id="l02067" name="l02067"></a><span class="lineno"> 2067</span>      <span class="comment">// with `limit_unsupported`. An ungated assignment here made every KIS placement sweep take the</span></div>
-<div class="line"><a id="l02068" name="l02068"></a><span class="lineno"> 2068</span>      <span class="comment">// history-failure branch, so a KIS runner recovered nothing and withheld forever.</span></div>
-<div class="line"><a id="l02069" name="l02069"></a><span class="lineno"> 2069</span>      query.limit_ = history_limit_;</div>
-<div class="line"><a id="l02070" name="l02070"></a><span class="lineno"> 2070</span>    }</div>
-<div class="line"><a id="l02071" name="l02071"></a><span class="lineno"> 2071</span>    <span class="keywordflow">if</span> (dated) {</div>
-<div class="line"><a id="l02072" name="l02072"></a><span class="lineno"> 2072</span>      query.from_ = range.first;</div>
-<div class="line"><a id="l02073" name="l02073"></a><span class="lineno"> 2073</span>      query.to_ = range.second;</div>
-<div class="line"><a id="l02074" name="l02074"></a><span class="lineno"> 2074</span>    }</div>
-<div class="line"><a id="l02075" name="l02075"></a><span class="lineno"> 2075</span> </div>
-<div class="line"><a id="l02076" name="l02076"></a><span class="lineno"> 2076</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> page = 0; page &lt; maximum_history_pages_; ++page) {</div>
-<div class="line"><a id="l02077" name="l02077"></a><span class="lineno"> 2077</span>      <span class="keyword">auto</span> result = session_-&gt;order_history(query);</div>
-<div class="line"><a id="l02078" name="l02078"></a><span class="lineno"> 2078</span>      <span class="keywordflow">if</span> (!result) {</div>
-<div class="line"><a id="l02079" name="l02079"></a><span class="lineno"> 2079</span>        last_error_ = result.error();</div>
-<div class="line"><a id="l02080" name="l02080"></a><span class="lineno"> 2080</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02081" name="l02081"></a><span class="lineno"> 2081</span>      }</div>
-<div class="line"><a id="l02082" name="l02082"></a><span class="lineno"> 2082</span>      <span class="comment">// A row already read is dropped only as an exact copy (`same_history_row`): a range spans days,</span></div>
-<div class="line"><a id="l02083" name="l02083"></a><span class="lineno"> 2083</span>      <span class="comment">// and two days&#39; orders can share a number.</span></div>
-<div class="line"><a id="l02084" name="l02084"></a><span class="lineno"> 2084</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : result.value().orders_) {</div>
-<div class="line"><a id="l02085" name="l02085"></a><span class="lineno"> 2085</span>        <span class="keywordtype">bool</span> copy = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02086" name="l02086"></a><span class="lineno"> 2086</span>        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; held : into) {</div>
-<div class="line"><a id="l02087" name="l02087"></a><span class="lineno"> 2087</span>          <span class="keywordflow">if</span> (same_history_row(held, row)) {</div>
-<div class="line"><a id="l02088" name="l02088"></a><span class="lineno"> 2088</span>            copy = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l02089" name="l02089"></a><span class="lineno"> 2089</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l02090" name="l02090"></a><span class="lineno"> 2090</span>          }</div>
-<div class="line"><a id="l02091" name="l02091"></a><span class="lineno"> 2091</span>        }</div>
-<div class="line"><a id="l02092" name="l02092"></a><span class="lineno"> 2092</span>        <span class="keywordflow">if</span> (!copy) {</div>
-<div class="line"><a id="l02093" name="l02093"></a><span class="lineno"> 2093</span>          into.push_back(row);</div>
-<div class="line"><a id="l02094" name="l02094"></a><span class="lineno"> 2094</span>        }</div>
-<div class="line"><a id="l02095" name="l02095"></a><span class="lineno"> 2095</span>      }</div>
-<div class="line"><a id="l02096" name="l02096"></a><span class="lineno"> 2096</span>      <span class="keyword">const</span> <span class="keywordtype">bool</span> more = result.value().next_cursor_ &amp;&amp; !result.value().next_cursor_-&gt;empty();</div>
-<div class="line"><a id="l02097" name="l02097"></a><span class="lineno"> 2097</span>      <span class="keywordflow">if</span> (!more) {</div>
-<div class="line"><a id="l02098" name="l02098"></a><span class="lineno"> 2098</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l02099" name="l02099"></a><span class="lineno"> 2099</span>      }</div>
-<div class="line"><a id="l02100" name="l02100"></a><span class="lineno"> 2100</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::has_history_cursor) {</div>
-<div class="line"><a id="l02101" name="l02101"></a><span class="lineno"> 2101</span>        query.cursor_ = result.value().next_cursor_;</div>
-<div class="line"><a id="l02102" name="l02102"></a><span class="lineno"> 2102</span>      } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l02103" name="l02103"></a><span class="lineno"> 2103</span>        <span class="comment">// The page says there is more and this adapter cannot ask for it. Reading what arrived as the</span></div>
-<div class="line"><a id="l02104" name="l02104"></a><span class="lineno"> 2104</span>        <span class="comment">// whole history would conclude an order absent that may be on the next page.</span></div>
-<div class="line"><a id="l02105" name="l02105"></a><span class="lineno"> 2105</span>        last_error_ = <a class="code hl_function" href="namespacealgotradelib_1_1live.html#a931682d712de6be0bc314892fb61ab39">history_not_continued</a>();</div>
-<div class="line"><a id="l02106" name="l02106"></a><span class="lineno"> 2106</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02107" name="l02107"></a><span class="lineno"> 2107</span>      }</div>
-<div class="line"><a id="l02108" name="l02108"></a><span class="lineno"> 2108</span>    }</div>
-<div class="line"><a id="l02109" name="l02109"></a><span class="lineno"> 2109</span>    <span class="comment">// Every `false` carries an error about this read: a caller reports `*last_error_`.</span></div>
-<div class="line"><a id="l02110" name="l02110"></a><span class="lineno"> 2110</span>    last_error_ = <a class="code hl_function" href="namespacealgotradelib_1_1live.html#ad1fd89924cbff633a3d41f39ff591b2e">history_page_limit</a>(maximum_history_pages_);</div>
-<div class="line"><a id="l02111" name="l02111"></a><span class="lineno"> 2111</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02112" name="l02112"></a><span class="lineno"> 2112</span>  }</div>
-<div class="line"><a id="l02113" name="l02113"></a><span class="lineno"> 2113</span> </div>
-<div class="line"><a id="l02114" name="l02114"></a><span class="lineno"> 2114</span>  <span class="comment">// Whether two history rows are the same report of one order: `runner::exact_copy`, and the same status</span></div>
-<div class="line"><a id="l02115" name="l02115"></a><span class="lineno"> 2115</span>  <span class="comment">// and filled quantity. Two reads that disagree about an order are both kept, so whoever reads them</span></div>
-<div class="line"><a id="l02116" name="l02116"></a><span class="lineno"> 2116</span>  <span class="comment">// sees the disagreement rather than whichever came first.</span></div>
-<div class="line"><a id="l02117" name="l02117"></a><span class="lineno"> 2117</span>  <span class="keyword">static</span> <span class="keywordtype">bool</span> same_history_row(<span class="keyword">const</span> OrderSnapshot&amp; a, <span class="keyword">const</span> OrderSnapshot&amp; b) {</div>
-<div class="line"><a id="l02118" name="l02118"></a><span class="lineno"> 2118</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#accae0540571dece75dde586f8e7e96c5">runner::exact_copy</a>(a, b) &amp;&amp; a.status_ == b.status_ &amp;&amp;</div>
-<div class="line"><a id="l02119" name="l02119"></a><span class="lineno"> 2119</span>      !<a class="code hl_function" href="namespacealgotradelib.html#ace991d9e44e819f903e27056d3f1affe">decimal_less</a>(a.execution_.filled_quantity_, b.execution_.filled_quantity_) &amp;&amp;</div>
-<div class="line"><a id="l02120" name="l02120"></a><span class="lineno"> 2120</span>      !<a class="code hl_function" href="namespacealgotradelib.html#ace991d9e44e819f903e27056d3f1affe">decimal_less</a>(b.execution_.filled_quantity_, a.execution_.filled_quantity_);</div>
-<div class="line"><a id="l02121" name="l02121"></a><span class="lineno"> 2121</span>  }</div>
-<div class="line"><a id="l02122" name="l02122"></a><span class="lineno"> 2122</span> </div>
-<div class="line"><a id="l02123" name="l02123"></a><span class="lineno"> 2123</span>  Session* session_;</div>
-<div class="line"><a id="l02124" name="l02124"></a><span class="lineno"> 2124</span>  MarketData* market_data_;</div>
-<div class="line"><a id="l02125" name="l02125"></a><span class="lineno"> 2125</span>  std::vector&lt;InstrumentId&gt; universe_;</div>
-<div class="line"><a id="l02126" name="l02126"></a><span class="lineno"> 2126</span>  std::vector&lt;Currency&gt; currencies_;</div>
-<div class="line"><a id="l02127" name="l02127"></a><span class="lineno"> 2127</span>  <span class="comment">// What the broker has stated it charged, across every run made against this source.</span></div>
-<div class="line"><a id="l02128" name="l02128"></a><span class="lineno"> 2128</span>  runner::ChargedCosts charged_;</div>
-<div class="line"><a id="l02129" name="l02129"></a><span class="lineno"> 2129</span>  <span class="comment">// The last accepted reading per order id, so a cumulative figure is not added twice.</span></div>
-<div class="line"><a id="l02130" name="l02130"></a><span class="lineno"> 2130</span>  std::map&lt;std::string, ObservedCharge&gt; charged_seen_;</div>
-<div class="line"><a id="l02131" name="l02131"></a><span class="lineno"> 2131</span>  <span class="comment">// The order ids in the previous working-order listing, for the disappearance diagnostic.</span></div>
-<div class="line"><a id="l02132" name="l02132"></a><span class="lineno"> 2132</span>  std::vector&lt;std::string&gt; charged_listing_;</div>
-<div class="line"><a id="l02133" name="l02133"></a><span class="lineno"> 2133</span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> calendar_country_{Country::KR};</div>
-<div class="line"><a id="l02134" name="l02134"></a><span class="lineno"> 2134</span>  <span class="comment">// The journal a budgeted runner&#39;s sweep appends through: it refuses every append once the runner&#39;s writes are</span></div>
-<div class="line"><a id="l02135" name="l02135"></a><span class="lineno"> 2135</span>  <span class="comment">// closed, and closes them at a failed one, so the sweep writes nothing after it (`Runner::run_writes_closed`).</span></div>
-<div class="line"><a id="l02136" name="l02136"></a><span class="lineno"> 2136</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
-<div class="line"><a id="l02137" name="l02137"></a><span class="lineno"> 2137</span>  <span class="keyword">struct </span>RunJournalWrites {</div>
-<div class="line"><a id="l02138" name="l02138"></a><span class="lineno"> 2138</span>    Journal* journal_;</div>
-<div class="line"><a id="l02139" name="l02139"></a><span class="lineno"> 2139</span>    Runner* runner_;</div>
-<div class="line"><a id="l02140" name="l02140"></a><span class="lineno"> 2140</span>    <span class="keywordtype">bool</span> append(<span class="keyword">const</span> runner::JournalEntry&amp; entry) {</div>
-<div class="line"><a id="l02141" name="l02141"></a><span class="lineno"> 2141</span>      <span class="keywordflow">if</span> (runner_-&gt;run_writes_closed()) {</div>
-<div class="line"><a id="l02142" name="l02142"></a><span class="lineno"> 2142</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02143" name="l02143"></a><span class="lineno"> 2143</span>      }</div>
-<div class="line"><a id="l02144" name="l02144"></a><span class="lineno"> 2144</span>      <span class="keywordflow">if</span> (journal_-&gt;append(entry)) {</div>
-<div class="line"><a id="l02145" name="l02145"></a><span class="lineno"> 2145</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l02146" name="l02146"></a><span class="lineno"> 2146</span>      }</div>
-<div class="line"><a id="l02147" name="l02147"></a><span class="lineno"> 2147</span>      runner_-&gt;note_run_journal_write_failed();</div>
-<div class="line"><a id="l02148" name="l02148"></a><span class="lineno"> 2148</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01708" name="l01708"></a><span class="lineno"> 1708</span>        <span class="keywordflow">if</span> (unconfirmed_since) {</div>
+<div class="line"><a id="l01709" name="l01709"></a><span class="lineno"> 1709</span>          runner_instance.confirm_from_history(evidence);</div>
+<div class="line"><a id="l01710" name="l01710"></a><span class="lineno"> 1710</span>        }</div>
+<div class="line"><a id="l01711" name="l01711"></a><span class="lineno"> 1711</span>        <span class="keywordflow">if</span> (deferred_since) {</div>
+<div class="line"><a id="l01712" name="l01712"></a><span class="lineno"> 1712</span>          runner_instance.retry_deferred(evidence);</div>
+<div class="line"><a id="l01713" name="l01713"></a><span class="lineno"> 1713</span>        }</div>
+<div class="line"><a id="l01714" name="l01714"></a><span class="lineno"> 1714</span>      }</div>
+<div class="line"><a id="l01715" name="l01715"></a><span class="lineno"> 1715</span>      <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860ddaac5d66c61a88f1b214933a91fda1e13f5">runner::PollOutcome::UPDATED</a>;</div>
+<div class="line"><a id="l01716" name="l01716"></a><span class="lineno"> 1716</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l01717" name="l01717"></a><span class="lineno"> 1717</span>      (void)publish;</div>
+<div class="line"><a id="l01718" name="l01718"></a><span class="lineno"> 1718</span>      <span class="comment">// Unreachable through the loop, which never schedules a kind the caller left unset, and a</span></div>
+<div class="line"><a id="l01719" name="l01719"></a><span class="lineno"> 1719</span>      <span class="comment">// caller who sets a cadence for an inquiry this broker lacks gets a poll that does nothing</span></div>
+<div class="line"><a id="l01720" name="l01720"></a><span class="lineno"> 1720</span>      <span class="comment">// rather than a compile error -- the cadence is data, not a capability claim.</span></div>
+<div class="line"><a id="l01721" name="l01721"></a><span class="lineno"> 1721</span>      (void)runner_instance;</div>
+<div class="line"><a id="l01722" name="l01722"></a><span class="lineno"> 1722</span>      <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860ddaa46335765005ff44b1fe1e38e5d2ddfcc">runner::PollOutcome::UNCHANGED</a>;</div>
+<div class="line"><a id="l01723" name="l01723"></a><span class="lineno"> 1723</span>    }</div>
+<div class="line"><a id="l01724" name="l01724"></a><span class="lineno"> 1724</span>  }</div>
+<div class="line"><a id="l01725" name="l01725"></a><span class="lineno"> 1725</span> </div>
+<div class="line"><a id="l01726" name="l01726"></a><span class="lineno"> 1726</span>  <span class="comment">// Resolves what `rows` settle, leaving withheld whatever they do not.</span></div>
+<div class="line"><a id="l01727" name="l01727"></a><span class="lineno"> 1727</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l01728" name="l01728"></a><span class="lineno"> 1728</span>  <span class="comment">// Does nothing at all without a journal, which is what keeps the pre-existing behaviour exactly</span></div>
+<div class="line"><a id="l01729" name="l01729"></a><span class="lineno"> 1729</span>  <span class="comment">// as it was: a source with no journal reads the list, lifts the gate, and matches nothing.</span></div>
+<div class="line"><a id="l01730" name="l01730"></a><span class="lineno"> 1730</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l01731" name="l01731"></a><span class="lineno"> 1731</span>  <span class="comment">// `now` comes from the runner&#39;s own context rather than from the page&#39;s `received_at_`. The two</span></div>
+<div class="line"><a id="l01732" name="l01732"></a><span class="lineno"> 1732</span>  <span class="comment">// are different clocks -- the context&#39;s is local, like the journal&#39;s stamps, and the page&#39;s is the</span></div>
+<div class="line"><a id="l01733" name="l01733"></a><span class="lineno"> 1733</span>  <span class="comment">// broker&#39;s -- and the matcher already widens for that difference in one place. Measuring the</span></div>
+<div class="line"><a id="l01734" name="l01734"></a><span class="lineno"> 1734</span>  <span class="comment">// window against the broker&#39;s clock as well would apply the allowance twice.</span></div>
+<div class="line"><a id="l01735" name="l01735"></a><span class="lineno"> 1735</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l01736" name="l01736"></a><span class="lineno"> 1736</span>  <span class="comment">// A budgeted runner&#39;s stopped journal (`Runner::run_writes_closed`) is not written either.</span></div>
+<div class="line"><a id="l01737" name="l01737"></a><span class="lineno"> 1737</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
+<div class="line"><a id="l01738" name="l01738"></a><span class="lineno"> 1738</span>  <span class="keywordtype">void</span> reconcile(Runner&amp; runner_instance, <span class="keyword">const</span> std::vector&lt;OrderSnapshot&gt;&amp; rows) {</div>
+<div class="line"><a id="l01739" name="l01739"></a><span class="lineno"> 1739</span>    <span class="keywordflow">if</span> (journal_ == <span class="keyword">nullptr</span> || runner_instance.run_writes_closed()) {</div>
+<div class="line"><a id="l01740" name="l01740"></a><span class="lineno"> 1740</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01741" name="l01741"></a><span class="lineno"> 1741</span>    }</div>
+<div class="line"><a id="l01742" name="l01742"></a><span class="lineno"> 1742</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; replay = journal_-&gt;replay();</div>
+<div class="line"><a id="l01743" name="l01743"></a><span class="lineno"> 1743</span>    <span class="keyword">const</span> <span class="keyword">auto</span> open = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#abe75759c1f7351fcc6b793f2beac3198">runner::unresolved_instructions</a>(replay);</div>
+<div class="line"><a id="l01744" name="l01744"></a><span class="lineno"> 1744</span>    <span class="keywordflow">if</span> (open.empty()) {</div>
+<div class="line"><a id="l01745" name="l01745"></a><span class="lineno"> 1745</span>      reconcile_ = runner::ReconcileReport{};</div>
+<div class="line"><a id="l01746" name="l01746"></a><span class="lineno"> 1746</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!sweep(runner_instance, replay, open, rows)) {</div>
+<div class="line"><a id="l01747" name="l01747"></a><span class="lineno"> 1747</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01748" name="l01748"></a><span class="lineno"> 1748</span>    }</div>
+<div class="line"><a id="l01749" name="l01749"></a><span class="lineno"> 1749</span>    search_again(runner_instance, replay, open, rows);</div>
+<div class="line"><a id="l01750" name="l01750"></a><span class="lineno"> 1750</span>  }</div>
+<div class="line"><a id="l01751" name="l01751"></a><span class="lineno"> 1751</span> </div>
+<div class="line"><a id="l01752" name="l01752"></a><span class="lineno"> 1752</span>  <span class="comment">// The instant a sweep measures the matching window against.</span></div>
+<div class="line"><a id="l01753" name="l01753"></a><span class="lineno"> 1753</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l01754" name="l01754"></a><span class="lineno"> 1754</span>  <span class="comment">// The later of the decision instant and the loop&#39;s last reading of the wall clock. The decision</span></div>
+<div class="line"><a id="l01755" name="l01755"></a><span class="lineno"> 1755</span>  <span class="comment">// instant alone moves only with bars, quotes and phase changes: on daily bars, or with a stop</span></div>
+<div class="line"><a id="l01756" name="l01756"></a><span class="lineno"> 1756</span>  <span class="comment">// pending, an order that is plainly absent from every listing stayed &quot;not enough time has passed&quot;</span></div>
+<div class="line"><a id="l01757" name="l01757"></a><span class="lineno"> 1757</span>  <span class="comment">// until the next bar, and its instrument stayed withheld. Both have to be wall time on the journal&#39;s</span></div>
+<div class="line"><a id="l01758" name="l01758"></a><span class="lineno"> 1758</span>  <span class="comment">// clock: the decision instant comes from a bar&#39;s or quote&#39;s own time or from the caller, the other</span></div>
+<div class="line"><a id="l01759" name="l01759"></a><span class="lineno"> 1759</span>  <span class="comment">// from whoever drives the runner. One that runs ahead of the journal, or a wall clock set forward,</span></div>
+<div class="line"><a id="l01760" name="l01760"></a><span class="lineno"> 1760</span>  <span class="comment">// shortens the window; nothing here makes the sweep safe against a clock that is wrong.</span></div>
+<div class="line"><a id="l01761" name="l01761"></a><span class="lineno"> 1761</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l01762" name="l01762"></a><span class="lineno"> 1762</span>  <span class="comment">// Before anything was fed and without a loop both are the epoch, as at the startup read after a</span></div>
+<div class="line"><a id="l01763" name="l01763"></a><span class="lineno"> 1763</span>  <span class="comment">// restart. A resolution stamped there reads back as damage and halts the next start, so the wall</span></div>
+<div class="line"><a id="l01764" name="l01764"></a><span class="lineno"> 1764</span>  <span class="comment">// clock stands in.</span></div>
+<div class="line"><a id="l01765" name="l01765"></a><span class="lineno"> 1765</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
+<div class="line"><a id="l01766" name="l01766"></a><span class="lineno"> 1766</span>  <span class="keyword">static</span> std::chrono::system_clock::time_point sweep_instant(<span class="keyword">const</span> Runner&amp; runner_instance) {</div>
+<div class="line"><a id="l01767" name="l01767"></a><span class="lineno"> 1767</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = std::max(runner_instance.context().now(), runner_instance.observed_at());</div>
+<div class="line"><a id="l01768" name="l01768"></a><span class="lineno"> 1768</span>    <span class="keywordflow">return</span> now == std::chrono::system_clock::time_point{} ? std::chrono::system_clock::now() : now;</div>
+<div class="line"><a id="l01769" name="l01769"></a><span class="lineno"> 1769</span>  }</div>
+<div class="line"><a id="l01770" name="l01770"></a><span class="lineno"> 1770</span> </div>
+<div class="line"><a id="l01771" name="l01771"></a><span class="lineno"> 1771</span>  <span class="comment">// The journal&#39;s own sweep: decides what `rows` settle of `open`. Returns `false` where nothing</span></div>
+<div class="line"><a id="l01772" name="l01772"></a><span class="lineno"> 1772</span>  <span class="comment">// further may be concluded from this read (the history did not arrive, or a resolution could not be</span></div>
+<div class="line"><a id="l01773" name="l01773"></a><span class="lineno"> 1773</span>  <span class="comment">// written).</span></div>
+<div class="line"><a id="l01774" name="l01774"></a><span class="lineno"> 1774</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
+<div class="line"><a id="l01775" name="l01775"></a><span class="lineno"> 1775</span>  <span class="keywordtype">bool</span> sweep(</div>
+<div class="line"><a id="l01776" name="l01776"></a><span class="lineno"> 1776</span>    Runner&amp; runner_instance, <span class="keyword">const</span> runner::JournalReplay&amp; replay, <span class="keyword">const</span> std::vector&lt;runner::OpenInstruction&gt;&amp; open,</div>
+<div class="line"><a id="l01777" name="l01777"></a><span class="lineno"> 1777</span>    <span class="keyword">const</span> std::vector&lt;OrderSnapshot&gt;&amp; rows</div>
+<div class="line"><a id="l01778" name="l01778"></a><span class="lineno"> 1778</span>  ) {</div>
+<div class="line"><a id="l01779" name="l01779"></a><span class="lineno"> 1779</span>    <span class="keyword">auto</span> candidates = rows;</div>
+<div class="line"><a id="l01780" name="l01780"></a><span class="lineno"> 1780</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a1931daae388f0dde909f7cf685a36b16">runner::any_placement</a>(open)) {</div>
+<div class="line"><a id="l01781" name="l01781"></a><span class="lineno"> 1781</span>      <span class="comment">// **An open-orders listing cannot answer the placement question.** Each broker&#39;s working-order</span></div>
+<div class="line"><a id="l01782" name="l01782"></a><span class="lineno"> 1782</span>      <span class="comment">// inquiry returns only what is still resting -- Toss maps it to its `OPEN` scope, KIS to the</span></div>
+<div class="line"><a id="l01783" name="l01783"></a><span class="lineno"> 1783</span>      <span class="comment">// modifiable set, Kiwoom to its unfilled-order list -- and a market or aggressive limit order can fill and leave that listing</span></div>
+<div class="line"><a id="l01784" name="l01784"></a><span class="lineno"> 1784</span>      <span class="comment">// before the first sweep. Matching against it alone would then find nothing, and after the</span></div>
+<div class="line"><a id="l01785" name="l01785"></a><span class="lineno"> 1785</span>      <span class="comment">// window closed would report `NOT_PLACED` and clear the ledger for an order that existed and</span></div>
+<div class="line"><a id="l01786" name="l01786"></a><span class="lineno"> 1786</span>      <span class="comment">// executed. So a sweep with any placement owed reads the history as well.</span></div>
+<div class="line"><a id="l01787" name="l01787"></a><span class="lineno"> 1787</span>      <span class="comment">//</span></div>
+<div class="line"><a id="l01788" name="l01788"></a><span class="lineno"> 1788</span>      <span class="comment">// Paid for only when something is actually owed, which is rare: the normal sweep still costs</span></div>
+<div class="line"><a id="l01789" name="l01789"></a><span class="lineno"> 1789</span>      <span class="comment">// no request of its own.</span></div>
+<div class="line"><a id="l01790" name="l01790"></a><span class="lineno"> 1790</span>      std::vector&lt;OrderSnapshot&gt; history;</div>
+<div class="line"><a id="l01791" name="l01791"></a><span class="lineno"> 1791</span>      <span class="keywordflow">if</span> (!read_history(open, history)) {</div>
+<div class="line"><a id="l01792" name="l01792"></a><span class="lineno"> 1792</span>        <span class="comment">// Seeing part of the picture is worse than seeing none. `NOT_PLACED` is a conclusion drawn</span></div>
+<div class="line"><a id="l01793" name="l01793"></a><span class="lineno"> 1793</span>        <span class="comment">// from absence, and absence from a listing that failed to arrive is not evidence.</span></div>
+<div class="line"><a id="l01794" name="l01794"></a><span class="lineno"> 1794</span>        reconcile_ = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a23de9e32a77abe4c93e53c2971a569cd">runner::decide_nothing</a>(</div>
+<div class="line"><a id="l01795" name="l01795"></a><span class="lineno"> 1795</span>          open, <span class="stringliteral">&quot;the order history could not be read, so nothing could be concluded from absence&quot;</span></div>
+<div class="line"><a id="l01796" name="l01796"></a><span class="lineno"> 1796</span>        );</div>
+<div class="line"><a id="l01797" name="l01797"></a><span class="lineno"> 1797</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01798" name="l01798"></a><span class="lineno"> 1798</span>      }</div>
+<div class="line"><a id="l01799" name="l01799"></a><span class="lineno"> 1799</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_range) {</div>
+<div class="line"><a id="l01800" name="l01800"></a><span class="lineno"> 1800</span>        <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a046e5e74089001e9ef33b696ddb6f79a">runner::merge_rows</a>(candidates, history);</div>
+<div class="line"><a id="l01801" name="l01801"></a><span class="lineno"> 1801</span>      } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l01802" name="l01802"></a><span class="lineno"> 1802</span>        <span class="comment">// A history that takes no range (Kiwoom reads one date at a time, Toss a cursor); see</span></div>
+<div class="line"><a id="l01803" name="l01803"></a><span class="lineno"> 1803</span>        <span class="comment">// `runner::merge_dated_history`.</span></div>
+<div class="line"><a id="l01804" name="l01804"></a><span class="lineno"> 1804</span>        <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a1a4303eeb962820b40a64e2248246f4f">runner::merge_dated_history</a>(candidates, history);</div>
+<div class="line"><a id="l01805" name="l01805"></a><span class="lineno"> 1805</span>      }</div>
+<div class="line"><a id="l01806" name="l01806"></a><span class="lineno"> 1806</span>    }</div>
+<div class="line"><a id="l01807" name="l01807"></a><span class="lineno"> 1807</span> </div>
+<div class="line"><a id="l01808" name="l01808"></a><span class="lineno"> 1808</span>    <span class="comment">// The line says what was found; this says what was read, and what the runner then does about it.</span></div>
+<div class="line"><a id="l01809" name="l01809"></a><span class="lineno"> 1809</span>    <span class="keyword">const</span> <span class="keyword">auto</span> note = runner_instance.serialized() ?</div>
+<div class="line"><a id="l01810" name="l01810"></a><span class="lineno"> 1810</span>      std::string_view(</div>
+<div class="line"><a id="l01811" name="l01811"></a><span class="lineno"> 1811</span>        <span class="stringliteral">&quot; (the order list and the order history of its send); that does not establish that no order was &quot;</span></div>
+<div class="line"><a id="l01812" name="l01812"></a><span class="lineno"> 1812</span>        <span class="stringliteral">&quot;placed, and a serialized runner keeps the order owed until dated evidence accounts for it or an &quot;</span></div>
+<div class="line"><a id="l01813" name="l01813"></a><span class="lineno"> 1813</span>        <span class="stringliteral">&quot;operator releases it (Runner::release_obligations)&quot;</span></div>
+<div class="line"><a id="l01814" name="l01814"></a><span class="lineno"> 1814</span>      ) :</div>
+<div class="line"><a id="l01815" name="l01815"></a><span class="lineno"> 1815</span>      std::string_view(</div>
+<div class="line"><a id="l01816" name="l01816"></a><span class="lineno"> 1816</span>        <span class="stringliteral">&quot; (the order list and the order history of its send); that does not establish that no order was &quot;</span></div>
+<div class="line"><a id="l01817" name="l01817"></a><span class="lineno"> 1817</span>        <span class="stringliteral">&quot;placed&quot;</span></div>
+<div class="line"><a id="l01818" name="l01818"></a><span class="lineno"> 1818</span>      );</div>
+<div class="line"><a id="l01819" name="l01819"></a><span class="lineno"> 1819</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = sweep_instant(runner_instance);</div>
+<div class="line"><a id="l01820" name="l01820"></a><span class="lineno"> 1820</span>    <span class="keywordflow">if</span> (runner_instance.guard().limits().run_budget_) {</div>
+<div class="line"><a id="l01821" name="l01821"></a><span class="lineno"> 1821</span>      <span class="comment">// A budgeted run&#39;s sweep stops at its first failed append, which stops the runner&#39;s writes too.</span></div>
+<div class="line"><a id="l01822" name="l01822"></a><span class="lineno"> 1822</span>      RunJournalWrites&lt;Runner&gt; writes{journal_, &amp;runner_instance};</div>
+<div class="line"><a id="l01823" name="l01823"></a><span class="lineno"> 1823</span>      reconcile_ =</div>
+<div class="line"><a id="l01824" name="l01824"></a><span class="lineno"> 1824</span>        <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#aa5f22f2f266d334cd2a07c8d8ddacf16">runner::reconcile_against</a>(open, candidates, replay, now, runner_instance.ledger(), writes, window_, note);</div>
+<div class="line"><a id="l01825" name="l01825"></a><span class="lineno"> 1825</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l01826" name="l01826"></a><span class="lineno"> 1826</span>      reconcile_ =</div>
+<div class="line"><a id="l01827" name="l01827"></a><span class="lineno"> 1827</span>        <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#aa5f22f2f266d334cd2a07c8d8ddacf16">runner::reconcile_against</a>(open, candidates, replay, now, runner_instance.ledger(), *journal_, window_, note);</div>
+<div class="line"><a id="l01828" name="l01828"></a><span class="lineno"> 1828</span>    }</div>
+<div class="line"><a id="l01829" name="l01829"></a><span class="lineno"> 1829</span>    <span class="keywordflow">if</span> (reconcile_.unrecorded_) {</div>
+<div class="line"><a id="l01830" name="l01830"></a><span class="lineno"> 1830</span>      <span class="comment">// The sweep decided, and the decision could not be written down. Trading on a resolution that</span></div>
+<div class="line"><a id="l01831" name="l01831"></a><span class="lineno"> 1831</span>      <span class="comment">// exists only in memory is how a restart re-opens a question that was already answered -- and</span></div>
+<div class="line"><a id="l01832" name="l01832"></a><span class="lineno"> 1832</span>      <span class="comment">// a journal that cannot be written will not manage the next order either.</span></div>
+<div class="line"><a id="l01833" name="l01833"></a><span class="lineno"> 1833</span>      runner_instance.halt_locally(<span class="stringliteral">&quot;the order journal could not record a reconciliation, so the hold stands&quot;</span>);</div>
+<div class="line"><a id="l01834" name="l01834"></a><span class="lineno"> 1834</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01835" name="l01835"></a><span class="lineno"> 1835</span>    }</div>
+<div class="line"><a id="l01836" name="l01836"></a><span class="lineno"> 1836</span>    <span class="comment">// **A placement whose reply was lost, now answered**: the runner has counted it since the</span></div>
+<div class="line"><a id="l01837" name="l01837"></a><span class="lineno"> 1837</span>    <span class="comment">// send, and keeps counting a matched one until holdings show it -- the ledger, just cleared, no</span></div>
+<div class="line"><a id="l01838" name="l01838"></a><span class="lineno"> 1838</span>    <span class="comment">// longer withholds the instrument, and a filled market order is in no listing.</span></div>
+<div class="line"><a id="l01839" name="l01839"></a><span class="lineno"> 1839</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; match : reconcile_.matches_) {</div>
+<div class="line"><a id="l01840" name="l01840"></a><span class="lineno"> 1840</span>      <span class="keywordflow">if</span> (match.verdict_ != <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6ac568b03df166c70fa975411ac9400645">runner::MatchVerdict::MATCHED</a> &amp;&amp; match.verdict_ != <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6a42ddb795b78f1b508dae792c2b100c2e">runner::MatchVerdict::NOT_PLACED</a>) {</div>
+<div class="line"><a id="l01841" name="l01841"></a><span class="lineno"> 1841</span>        <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01842" name="l01842"></a><span class="lineno"> 1842</span>      }</div>
+<div class="line"><a id="l01843" name="l01843"></a><span class="lineno"> 1843</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : open) {</div>
+<div class="line"><a id="l01844" name="l01844"></a><span class="lineno"> 1844</span>        <span class="keywordflow">if</span> (instruction.entry_.id_ != match.entry_id_ || instruction.entry_.action_ != <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#ac6ce2dd3ddcfc9bddc4a003a65ad5835a8c756b7e3daff6db3808a377b05a148f">runner::JournalAction::PLACE</a>) {</div>
+<div class="line"><a id="l01845" name="l01845"></a><span class="lineno"> 1845</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01846" name="l01846"></a><span class="lineno"> 1846</span>        }</div>
+<div class="line"><a id="l01847" name="l01847"></a><span class="lineno"> 1847</span>        runner_instance.resolve_indeterminate_placement(</div>
+<div class="line"><a id="l01848" name="l01848"></a><span class="lineno"> 1848</span>          instruction.entry_.instrument_, instruction.entry_.side_,</div>
+<div class="line"><a id="l01849" name="l01849"></a><span class="lineno"> 1849</span>          match.verdict_ == <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6ac568b03df166c70fa975411ac9400645">runner::MatchVerdict::MATCHED</a> ? std::optional&lt;std::string&gt;(match.order_id_) : std::nullopt,</div>
+<div class="line"><a id="l01850" name="l01850"></a><span class="lineno"> 1850</span>          instruction.entry_.id_</div>
+<div class="line"><a id="l01851" name="l01851"></a><span class="lineno"> 1851</span>        );</div>
+<div class="line"><a id="l01852" name="l01852"></a><span class="lineno"> 1852</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l01853" name="l01853"></a><span class="lineno"> 1853</span>      }</div>
+<div class="line"><a id="l01854" name="l01854"></a><span class="lineno"> 1854</span>    }</div>
+<div class="line"><a id="l01855" name="l01855"></a><span class="lineno"> 1855</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01856" name="l01856"></a><span class="lineno"> 1856</span>  }</div>
+<div class="line"><a id="l01857" name="l01857"></a><span class="lineno"> 1857</span> </div>
+<div class="line"><a id="l01858" name="l01858"></a><span class="lineno"> 1858</span>  <span class="comment">// Looks again for the placements a serialized runner still owes without a name after a sweep closed</span></div>
+<div class="line"><a id="l01859" name="l01859"></a><span class="lineno"> 1859</span>  <span class="comment">// the journal&#39;s question about them (`Runner::serialized`): a row can reach the broker&#39;s lists after</span></div>
+<div class="line"><a id="l01860" name="l01860"></a><span class="lineno"> 1860</span>  <span class="comment">// that sweep, and nothing else would ever name the order.</span></div>
+<div class="line"><a id="l01861" name="l01861"></a><span class="lineno"> 1861</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l01862" name="l01862"></a><span class="lineno"> 1862</span>  <span class="comment">// Positive evidence only. A row must be dated inside the send&#39;s window to count, since this runs for</span></div>
+<div class="line"><a id="l01863" name="l01863"></a><span class="lineno"> 1863</span>  <span class="comment">// as long as the order is owed and an undated row of the same shape may be another day&#39;s order; and a</span></div>
+<div class="line"><a id="l01864" name="l01864"></a><span class="lineno"> 1864</span>  <span class="comment">// row that could be another placement&#39;s as well (an order of the same shape sent just before or after,</span></div>
+<div class="line"><a id="l01865" name="l01865"></a><span class="lineno"> 1865</span>  <span class="comment">// whatever number the journal has for it) is nobody&#39;s here. Anything but one row left changes nothing</span></div>
+<div class="line"><a id="l01866" name="l01866"></a><span class="lineno"> 1866</span>  <span class="comment">// and writes nothing: no order is forgotten here.</span></div>
+<div class="line"><a id="l01867" name="l01867"></a><span class="lineno"> 1867</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
+<div class="line"><a id="l01868" name="l01868"></a><span class="lineno"> 1868</span>  <span class="keywordtype">void</span> search_again(</div>
+<div class="line"><a id="l01869" name="l01869"></a><span class="lineno"> 1869</span>    Runner&amp; runner_instance, <span class="keyword">const</span> runner::JournalReplay&amp; replay, <span class="keyword">const</span> std::vector&lt;runner::OpenInstruction&gt;&amp; open,</div>
+<div class="line"><a id="l01870" name="l01870"></a><span class="lineno"> 1870</span>    <span class="keyword">const</span> std::vector&lt;OrderSnapshot&gt;&amp; rows</div>
+<div class="line"><a id="l01871" name="l01871"></a><span class="lineno"> 1871</span>  ) {</div>
+<div class="line"><a id="l01872" name="l01872"></a><span class="lineno"> 1872</span>    <span class="keywordflow">if</span> (!runner_instance.serialized()) {</div>
+<div class="line"><a id="l01873" name="l01873"></a><span class="lineno"> 1873</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01874" name="l01874"></a><span class="lineno"> 1874</span>    }</div>
+<div class="line"><a id="l01875" name="l01875"></a><span class="lineno"> 1875</span>    std::vector&lt;std::string&gt; ids;</div>
+<div class="line"><a id="l01876" name="l01876"></a><span class="lineno"> 1876</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; owed : runner_instance.obligations()) {</div>
+<div class="line"><a id="l01877" name="l01877"></a><span class="lineno"> 1877</span>      <span class="keyword">const</span> <span class="keywordtype">bool</span> still_open = std::any_of(open.begin(), open.end(), [&amp;](<span class="keyword">const</span> runner::OpenInstruction&amp; instruction) {</div>
+<div class="line"><a id="l01878" name="l01878"></a><span class="lineno"> 1878</span>        return instruction.entry_.id_ == owed.journal_id_;</div>
+<div class="line"><a id="l01879" name="l01879"></a><span class="lineno"> 1879</span>      });</div>
+<div class="line"><a id="l01880" name="l01880"></a><span class="lineno"> 1880</span>      <span class="keywordflow">if</span> (owed.state_ == <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#acf9bb5d24156a671ddad6f45253135c7ae1aa4ed51b22a39ce1649671f6b68268">runner::ObligationState::UNNAMED</a> &amp;&amp; !owed.journal_id_.empty() &amp;&amp; !still_open) {</div>
+<div class="line"><a id="l01881" name="l01881"></a><span class="lineno"> 1881</span>        ids.push_back(owed.journal_id_);</div>
+<div class="line"><a id="l01882" name="l01882"></a><span class="lineno"> 1882</span>      }</div>
+<div class="line"><a id="l01883" name="l01883"></a><span class="lineno"> 1883</span>    }</div>
+<div class="line"><a id="l01884" name="l01884"></a><span class="lineno"> 1884</span>    <span class="keyword">const</span> <span class="keyword">auto</span> late = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#ab496cf32bce914a61f97eeb78e2f4829">runner::placements_of</a>(replay, ids);</div>
+<div class="line"><a id="l01885" name="l01885"></a><span class="lineno"> 1885</span>    <span class="keywordflow">if</span> (late.empty()) {</div>
+<div class="line"><a id="l01886" name="l01886"></a><span class="lineno"> 1886</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01887" name="l01887"></a><span class="lineno"> 1887</span>    }</div>
+<div class="line"><a id="l01888" name="l01888"></a><span class="lineno"> 1888</span>    std::vector&lt;OrderSnapshot&gt; history;</div>
+<div class="line"><a id="l01889" name="l01889"></a><span class="lineno"> 1889</span>    <span class="keywordflow">if</span> (!read_history(late, history)) {</div>
+<div class="line"><a id="l01890" name="l01890"></a><span class="lineno"> 1890</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01891" name="l01891"></a><span class="lineno"> 1891</span>    }</div>
+<div class="line"><a id="l01892" name="l01892"></a><span class="lineno"> 1892</span>    <span class="comment">// Undated rows go before the two lists are merged: a listing row with no date (KIS real dates none)</span></div>
+<div class="line"><a id="l01893" name="l01893"></a><span class="lineno"> 1893</span>    <span class="comment">// would otherwise stand in for the dated history row of the same order, and then be set aside.</span></div>
+<div class="line"><a id="l01894" name="l01894"></a><span class="lineno"> 1894</span>    <span class="keyword">const</span> <span class="keyword">auto</span> dated = [](std::vector&lt;OrderSnapshot&gt; all) {</div>
+<div class="line"><a id="l01895" name="l01895"></a><span class="lineno"> 1895</span>      all.erase(</div>
+<div class="line"><a id="l01896" name="l01896"></a><span class="lineno"> 1896</span>        std::remove_if(</div>
+<div class="line"><a id="l01897" name="l01897"></a><span class="lineno"> 1897</span>          all.begin(), all.end(),</div>
+<div class="line"><a id="l01898" name="l01898"></a><span class="lineno"> 1898</span>          [](<span class="keyword">const</span> OrderSnapshot&amp; row) {</div>
+<div class="line"><a id="l01899" name="l01899"></a><span class="lineno"> 1899</span>            return !row.ordered_at_;</div>
+<div class="line"><a id="l01900" name="l01900"></a><span class="lineno"> 1900</span>          }</div>
+<div class="line"><a id="l01901" name="l01901"></a><span class="lineno"> 1901</span>        ),</div>
+<div class="line"><a id="l01902" name="l01902"></a><span class="lineno"> 1902</span>        all.end()</div>
+<div class="line"><a id="l01903" name="l01903"></a><span class="lineno"> 1903</span>      );</div>
+<div class="line"><a id="l01904" name="l01904"></a><span class="lineno"> 1904</span>      <span class="keywordflow">return</span> all;</div>
+<div class="line"><a id="l01905" name="l01905"></a><span class="lineno"> 1905</span>    };</div>
+<div class="line"><a id="l01906" name="l01906"></a><span class="lineno"> 1906</span>    <span class="keyword">auto</span> candidates = dated(rows);</div>
+<div class="line"><a id="l01907" name="l01907"></a><span class="lineno"> 1907</span>    <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a1a4303eeb962820b40a64e2248246f4f">runner::merge_dated_history</a>(candidates, dated(history));</div>
+<div class="line"><a id="l01908" name="l01908"></a><span class="lineno"> 1908</span>    <span class="comment">// A listing row whose day the history did not establish is undated here too.</span></div>
+<div class="line"><a id="l01909" name="l01909"></a><span class="lineno"> 1909</span>    candidates.erase(</div>
+<div class="line"><a id="l01910" name="l01910"></a><span class="lineno"> 1910</span>      std::remove_if(</div>
+<div class="line"><a id="l01911" name="l01911"></a><span class="lineno"> 1911</span>        candidates.begin(), candidates.end(),</div>
+<div class="line"><a id="l01912" name="l01912"></a><span class="lineno"> 1912</span>        [](<span class="keyword">const</span> OrderSnapshot&amp; row) {</div>
+<div class="line"><a id="l01913" name="l01913"></a><span class="lineno"> 1913</span>          return row.ordered_date_assumed_;</div>
+<div class="line"><a id="l01914" name="l01914"></a><span class="lineno"> 1914</span>        }</div>
+<div class="line"><a id="l01915" name="l01915"></a><span class="lineno"> 1915</span>      ),</div>
+<div class="line"><a id="l01916" name="l01916"></a><span class="lineno"> 1916</span>      candidates.end()</div>
+<div class="line"><a id="l01917" name="l01917"></a><span class="lineno"> 1917</span>    );</div>
+<div class="line"><a id="l01918" name="l01918"></a><span class="lineno"> 1918</span>    <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a9e12231f9fce1400dd2554f9dee1b669">runner::drop_rows_fitting_another_placement</a>(candidates, replay, late, window_);</div>
+<div class="line"><a id="l01919" name="l01919"></a><span class="lineno"> 1919</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = sweep_instant(runner_instance);</div>
+<div class="line"><a id="l01920" name="l01920"></a><span class="lineno"> 1920</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : late) {</div>
+<div class="line"><a id="l01921" name="l01921"></a><span class="lineno"> 1921</span>      <span class="keyword">const</span> <span class="keyword">auto</span> match = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#aa394dc4435e3533c5fd6305c2fb90255">runner::match_against</a>(instruction, candidates, now, window_);</div>
+<div class="line"><a id="l01922" name="l01922"></a><span class="lineno"> 1922</span>      <span class="keywordflow">if</span> (match.verdict_ != <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6ac568b03df166c70fa975411ac9400645">runner::MatchVerdict::MATCHED</a>) {</div>
+<div class="line"><a id="l01923" name="l01923"></a><span class="lineno"> 1923</span>        <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01924" name="l01924"></a><span class="lineno"> 1924</span>      }</div>
+<div class="line"><a id="l01925" name="l01925"></a><span class="lineno"> 1925</span>      <span class="comment">// Written before the runner hears of it, as every resolution is: a restart restores the name.</span></div>
+<div class="line"><a id="l01926" name="l01926"></a><span class="lineno"> 1926</span>      <span class="keywordflow">if</span> (runner_instance.run_writes_closed()) {</div>
+<div class="line"><a id="l01927" name="l01927"></a><span class="lineno"> 1927</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01928" name="l01928"></a><span class="lineno"> 1928</span>      }</div>
+<div class="line"><a id="l01929" name="l01929"></a><span class="lineno"> 1929</span>      <span class="keywordflow">if</span> (!journal_-&gt;append(<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#aaa95a67e08ee0d98ecad38ba9d94bcf2">runner::resolution_entry</a>(instruction, match, now))) {</div>
+<div class="line"><a id="l01930" name="l01930"></a><span class="lineno"> 1930</span>        runner_instance.note_run_journal_write_failed();</div>
+<div class="line"><a id="l01931" name="l01931"></a><span class="lineno"> 1931</span>        runner_instance.halt_locally(<span class="stringliteral">&quot;the order journal could not record a reconciliation, so the hold stands&quot;</span>);</div>
+<div class="line"><a id="l01932" name="l01932"></a><span class="lineno"> 1932</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01933" name="l01933"></a><span class="lineno"> 1933</span>      }</div>
+<div class="line"><a id="l01934" name="l01934"></a><span class="lineno"> 1934</span>      runner_instance.resolve_indeterminate_placement(</div>
+<div class="line"><a id="l01935" name="l01935"></a><span class="lineno"> 1935</span>        instruction.entry_.instrument_, instruction.entry_.side_, std::optional&lt;std::string&gt;(match.order_id_),</div>
+<div class="line"><a id="l01936" name="l01936"></a><span class="lineno"> 1936</span>        instruction.entry_.id_</div>
+<div class="line"><a id="l01937" name="l01937"></a><span class="lineno"> 1937</span>      );</div>
+<div class="line"><a id="l01938" name="l01938"></a><span class="lineno"> 1938</span>      <span class="comment">// The ledger: what may have marked the instrument meanwhile is this order&#39;s own timeout, which a</span></div>
+<div class="line"><a id="l01939" name="l01939"></a><span class="lineno"> 1939</span>      <span class="comment">// named order does not carry. Lifted unless this sweep left something undecided on the instrument,</span></div>
+<div class="line"><a id="l01940" name="l01940"></a><span class="lineno"> 1940</span>      <span class="comment">// or the runner still owes there an order no sweep named or one held for an operator.</span></div>
+<div class="line"><a id="l01941" name="l01941"></a><span class="lineno"> 1941</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; withheld = reconcile_.withheld_;</div>
+<div class="line"><a id="l01942" name="l01942"></a><span class="lineno"> 1942</span>      <span class="keywordflow">if</span> (</div>
+<div class="line"><a id="l01943" name="l01943"></a><span class="lineno"> 1943</span>        std::find(withheld.begin(), withheld.end(), match.instrument_) == withheld.end() &amp;&amp;</div>
+<div class="line"><a id="l01944" name="l01944"></a><span class="lineno"> 1944</span>        runner_instance.obligation_state(match.instrument_) == <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#acf9bb5d24156a671ddad6f45253135c7a76fb73ba78ce9cd3159dd3ce315223be">runner::ObligationState::NAMED</a></div>
+<div class="line"><a id="l01945" name="l01945"></a><span class="lineno"> 1945</span>      ) {</div>
+<div class="line"><a id="l01946" name="l01946"></a><span class="lineno"> 1946</span>        runner_instance.ledger().resolve_after_reading_orders(match.instrument_);</div>
+<div class="line"><a id="l01947" name="l01947"></a><span class="lineno"> 1947</span>      }</div>
+<div class="line"><a id="l01948" name="l01948"></a><span class="lineno"> 1948</span>    }</div>
+<div class="line"><a id="l01949" name="l01949"></a><span class="lineno"> 1949</span>  }</div>
+<div class="line"><a id="l01950" name="l01950"></a><span class="lineno"> 1950</span> </div>
+<div class="line"><a id="l01951" name="l01951"></a><span class="lineno"> 1951</span>  <span class="comment">// Fills `into` with the order history covering everything `open` could have reached the broker in.</span></div>
+<div class="line"><a id="l01952" name="l01952"></a><span class="lineno"> 1952</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l01953" name="l01953"></a><span class="lineno"> 1953</span>  <span class="comment">// Returns whether the whole range was read. A partial read is a failure, not a smaller success,</span></div>
+<div class="line"><a id="l01954" name="l01954"></a><span class="lineno"> 1954</span>  <span class="comment">// because every row this misses is one the matcher will count as absent.</span></div>
+<div class="line"><a id="l01955" name="l01955"></a><span class="lineno"> 1955</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l01956" name="l01956"></a><span class="lineno"> 1956</span>  <span class="comment">// Both broker differences are handled here rather than pushed onto the caller: a calendar range</span></div>
+<div class="line"><a id="l01957" name="l01957"></a><span class="lineno"> 1957</span>  <span class="comment">// where the broker requires one, and cursor paging where the broker offers one. The page cap is a</span></div>
+<div class="line"><a id="l01958" name="l01958"></a><span class="lineno"> 1958</span>  <span class="comment">// guard against a cursor that never terminates, and exhausting it is reported as a failure for the</span></div>
+<div class="line"><a id="l01959" name="l01959"></a><span class="lineno"> 1959</span>  <span class="comment">// same reason -- a truncated listing is a listing with holes in it.</span></div>
+<div class="line"><a id="l01960" name="l01960"></a><span class="lineno"> 1960</span>  <span class="keywordtype">bool</span> read_history(<span class="keyword">const</span> std::vector&lt;runner::OpenInstruction&gt;&amp; all, std::vector&lt;OrderSnapshot&gt;&amp; into) {</div>
+<div class="line"><a id="l01961" name="l01961"></a><span class="lineno"> 1961</span>    <span class="comment">// **An operator-only instruction sets no bound.** A sweep cannot resolve it, and one salvaged from a</span></div>
+<div class="line"><a id="l01962" name="l01962"></a><span class="lineno"> 1962</span>    <span class="comment">// torn line carries no time, which reads as the epoch: counted, it would ask for every day since 1970.</span></div>
+<div class="line"><a id="l01963" name="l01963"></a><span class="lineno"> 1963</span>    std::vector&lt;runner::OpenInstruction&gt; open;</div>
+<div class="line"><a id="l01964" name="l01964"></a><span class="lineno"> 1964</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : all) {</div>
+<div class="line"><a id="l01965" name="l01965"></a><span class="lineno"> 1965</span>      <span class="keywordflow">if</span> (!instruction.entry_.requires_operator_) {</div>
+<div class="line"><a id="l01966" name="l01966"></a><span class="lineno"> 1966</span>        open.push_back(instruction);</div>
+<div class="line"><a id="l01967" name="l01967"></a><span class="lineno"> 1967</span>      }</div>
+<div class="line"><a id="l01968" name="l01968"></a><span class="lineno"> 1968</span>    }</div>
+<div class="line"><a id="l01969" name="l01969"></a><span class="lineno"> 1969</span>    <span class="keywordflow">if</span> (open.empty()) {</div>
+<div class="line"><a id="l01970" name="l01970"></a><span class="lineno"> 1970</span>      <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01971" name="l01971"></a><span class="lineno"> 1971</span>    }</div>
+<div class="line"><a id="l01972" name="l01972"></a><span class="lineno"> 1972</span>    std::vector&lt;std::string&gt; symbols;</div>
+<div class="line"><a id="l01973" name="l01973"></a><span class="lineno"> 1973</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_symbol) {</div>
+<div class="line"><a id="l01974" name="l01974"></a><span class="lineno"> 1974</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : open) {</div>
+<div class="line"><a id="l01975" name="l01975"></a><span class="lineno"> 1975</span>        add_symbol(symbols, instruction.entry_.instrument_);</div>
+<div class="line"><a id="l01976" name="l01976"></a><span class="lineno"> 1976</span>      }</div>
+<div class="line"><a id="l01977" name="l01977"></a><span class="lineno"> 1977</span>    }</div>
+<div class="line"><a id="l01978" name="l01978"></a><span class="lineno"> 1978</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_range) {</div>
+<div class="line"><a id="l01979" name="l01979"></a><span class="lineno"> 1979</span>      <span class="keywordflow">return</span> read_history_in(<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a24c509fb2bfdb36d7e80a13545957620">runner::history_range_for</a>(open, window_), into, <span class="keyword">true</span>, symbols);</div>
+<div class="line"><a id="l01980" name="l01980"></a><span class="lineno"> 1980</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l01981" name="l01981"></a><span class="lineno"> 1981</span>      <span class="comment">// **One stated date at a time** for a broker whose history takes a single date -- Kiwoom&#39;s</span></div>
+<div class="line"><a id="l01982" name="l01982"></a><span class="lineno"> 1982</span>      <span class="comment">// `kt00007` requires it and refuses a range, so an undated sweep failed every time and a journalled</span></div>
+<div class="line"><a id="l01983" name="l01983"></a><span class="lineno"> 1983</span>      <span class="comment">// Kiwoom runner could resolve nothing. The days are the ones `history_range_for` spans: a day</span></div>
+<div class="line"><a id="l01984" name="l01984"></a><span class="lineno"> 1984</span>      <span class="comment">// either side of the instructions&#39; own window, in UTC, which contains every market-local day.</span></div>
+<div class="line"><a id="l01985" name="l01985"></a><span class="lineno"> 1985</span>      <span class="keyword">auto</span> earliest = open.front().opened_at_;</div>
+<div class="line"><a id="l01986" name="l01986"></a><span class="lineno"> 1986</span>      <span class="keyword">auto</span> latest = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a257f1281f988d2de88f50f7fc5a5af18">runner::instruction_sent_by</a>(open.front(), window_);</div>
+<div class="line"><a id="l01987" name="l01987"></a><span class="lineno"> 1987</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; instruction : open) {</div>
+<div class="line"><a id="l01988" name="l01988"></a><span class="lineno"> 1988</span>        <span class="keywordflow">if</span> (instruction.opened_at_ &lt; earliest) {</div>
+<div class="line"><a id="l01989" name="l01989"></a><span class="lineno"> 1989</span>          earliest = instruction.opened_at_;</div>
+<div class="line"><a id="l01990" name="l01990"></a><span class="lineno"> 1990</span>        }</div>
+<div class="line"><a id="l01991" name="l01991"></a><span class="lineno"> 1991</span>        <span class="keyword">const</span> <span class="keyword">auto</span> sent_by = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a257f1281f988d2de88f50f7fc5a5af18">runner::instruction_sent_by</a>(instruction, window_);</div>
+<div class="line"><a id="l01992" name="l01992"></a><span class="lineno"> 1992</span>        <span class="keywordflow">if</span> (sent_by &gt; latest) {</div>
+<div class="line"><a id="l01993" name="l01993"></a><span class="lineno"> 1993</span>          latest = sent_by;</div>
+<div class="line"><a id="l01994" name="l01994"></a><span class="lineno"> 1994</span>        }</div>
+<div class="line"><a id="l01995" name="l01995"></a><span class="lineno"> 1995</span>      }</div>
+<div class="line"><a id="l01996" name="l01996"></a><span class="lineno"> 1996</span>      <span class="keywordflow">return</span> read_history_days(earliest, latest, into, symbols);</div>
+<div class="line"><a id="l01997" name="l01997"></a><span class="lineno"> 1997</span>    }</div>
+<div class="line"><a id="l01998" name="l01998"></a><span class="lineno"> 1998</span>  }</div>
+<div class="line"><a id="l01999" name="l01999"></a><span class="lineno"> 1999</span> </div>
+<div class="line"><a id="l02000" name="l02000"></a><span class="lineno"> 2000</span>  <span class="comment">// Adds `instrument`&#39;s symbol to `symbols` unless it is there; see `BrokerCaps::history_requires_symbol`.</span></div>
+<div class="line"><a id="l02001" name="l02001"></a><span class="lineno"> 2001</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> add_symbol(std::vector&lt;std::string&gt;&amp; symbols, <span class="keyword">const</span> InstrumentId&amp; instrument) {</div>
+<div class="line"><a id="l02002" name="l02002"></a><span class="lineno"> 2002</span>    <span class="keywordflow">if</span> (std::find(symbols.begin(), symbols.end(), instrument.symbol_) == symbols.end()) {</div>
+<div class="line"><a id="l02003" name="l02003"></a><span class="lineno"> 2003</span>      symbols.push_back(instrument.symbol_);</div>
+<div class="line"><a id="l02004" name="l02004"></a><span class="lineno"> 2004</span>    }</div>
+<div class="line"><a id="l02005" name="l02005"></a><span class="lineno"> 2005</span>  }</div>
+<div class="line"><a id="l02006" name="l02006"></a><span class="lineno"> 2006</span> </div>
+<div class="line"><a id="l02007" name="l02007"></a><span class="lineno"> 2007</span>  <span class="comment">// Reads the history one stated date at a time, for every UTC day from the day before `from` to the</span></div>
+<div class="line"><a id="l02008" name="l02008"></a><span class="lineno"> 2008</span>  <span class="comment">// day after `to`: a broker&#39;s order date is its own market&#39;s, and that span contains it.</span></div>
+<div class="line"><a id="l02009" name="l02009"></a><span class="lineno"> 2009</span>  <span class="keywordtype">bool</span> read_history_days(</div>
+<div class="line"><a id="l02010" name="l02010"></a><span class="lineno"> 2010</span>    std::chrono::system_clock::time_point from, std::chrono::system_clock::time_point to,</div>
+<div class="line"><a id="l02011" name="l02011"></a><span class="lineno"> 2011</span>    std::vector&lt;OrderSnapshot&gt;&amp; into, <span class="keyword">const</span> std::vector&lt;std::string&gt;&amp; symbols = {}</div>
+<div class="line"><a id="l02012" name="l02012"></a><span class="lineno"> 2012</span>  ) {</div>
+<div class="line"><a id="l02013" name="l02013"></a><span class="lineno"> 2013</span>    std::vector&lt;Date&gt; days;</div>
+<div class="line"><a id="l02014" name="l02014"></a><span class="lineno"> 2014</span>    <span class="keyword">const</span> <span class="keyword">auto</span> add = [&amp;days](<span class="keyword">const</span> Date&amp; day) {</div>
+<div class="line"><a id="l02015" name="l02015"></a><span class="lineno"> 2015</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; seen : days) {</div>
+<div class="line"><a id="l02016" name="l02016"></a><span class="lineno"> 2016</span>        <span class="keywordflow">if</span> (seen.year_ == day.year_ &amp;&amp; seen.month_ == day.month_ &amp;&amp; seen.day_ == day.day_) {</div>
+<div class="line"><a id="l02017" name="l02017"></a><span class="lineno"> 2017</span>          <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l02018" name="l02018"></a><span class="lineno"> 2018</span>        }</div>
+<div class="line"><a id="l02019" name="l02019"></a><span class="lineno"> 2019</span>      }</div>
+<div class="line"><a id="l02020" name="l02020"></a><span class="lineno"> 2020</span>      days.push_back(day);</div>
+<div class="line"><a id="l02021" name="l02021"></a><span class="lineno"> 2021</span>    };</div>
+<div class="line"><a id="l02022" name="l02022"></a><span class="lineno"> 2022</span>    <span class="keyword">const</span> <span class="keyword">auto</span> until = to + std::chrono::hours(24);</div>
+<div class="line"><a id="l02023" name="l02023"></a><span class="lineno"> 2023</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> at = from - std::chrono::hours(24); at &lt; until; at += std::chrono::hours(24)) {</div>
+<div class="line"><a id="l02024" name="l02024"></a><span class="lineno"> 2024</span>      add(<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6">runner::date_of</a>(at));</div>
+<div class="line"><a id="l02025" name="l02025"></a><span class="lineno"> 2025</span>    }</div>
+<div class="line"><a id="l02026" name="l02026"></a><span class="lineno"> 2026</span>    add(<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6">runner::date_of</a>(until));</div>
+<div class="line"><a id="l02027" name="l02027"></a><span class="lineno"> 2027</span>    <span class="comment">// Pages are concatenated, dropping only an **exact** copy -- the same id and instrument with the</span></div>
+<div class="line"><a id="l02028" name="l02028"></a><span class="lineno"> 2028</span>    <span class="comment">// same order time stated on both. Two days&#39; orders can share a number, so the id alone is not</span></div>
+<div class="line"><a id="l02029" name="l02029"></a><span class="lineno"> 2029</span>    <span class="comment">// identity, and a row with no time is never assumed to be another&#39;s copy. See</span></div>
+<div class="line"><a id="l02030" name="l02030"></a><span class="lineno"> 2030</span>    <span class="comment">// `runner::merge_dated_history`.</span></div>
+<div class="line"><a id="l02031" name="l02031"></a><span class="lineno"> 2031</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; day : days) {</div>
+<div class="line"><a id="l02032" name="l02032"></a><span class="lineno"> 2032</span>      std::vector&lt;OrderSnapshot&gt; page;</div>
+<div class="line"><a id="l02033" name="l02033"></a><span class="lineno"> 2033</span>      <span class="keywordflow">if</span> (!read_history_in({day, day}, page, <span class="keyword">true</span>, symbols)) {</div>
+<div class="line"><a id="l02034" name="l02034"></a><span class="lineno"> 2034</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02035" name="l02035"></a><span class="lineno"> 2035</span>      }</div>
+<div class="line"><a id="l02036" name="l02036"></a><span class="lineno"> 2036</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : page) {</div>
+<div class="line"><a id="l02037" name="l02037"></a><span class="lineno"> 2037</span>        <span class="keywordtype">bool</span> copy = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02038" name="l02038"></a><span class="lineno"> 2038</span>        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; held : into) {</div>
+<div class="line"><a id="l02039" name="l02039"></a><span class="lineno"> 2039</span>          <span class="keywordflow">if</span> (same_history_row(held, row)) {</div>
+<div class="line"><a id="l02040" name="l02040"></a><span class="lineno"> 2040</span>            copy = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l02041" name="l02041"></a><span class="lineno"> 2041</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l02042" name="l02042"></a><span class="lineno"> 2042</span>          }</div>
+<div class="line"><a id="l02043" name="l02043"></a><span class="lineno"> 2043</span>        }</div>
+<div class="line"><a id="l02044" name="l02044"></a><span class="lineno"> 2044</span>        <span class="keywordflow">if</span> (!copy) {</div>
+<div class="line"><a id="l02045" name="l02045"></a><span class="lineno"> 2045</span>          into.push_back(row);</div>
+<div class="line"><a id="l02046" name="l02046"></a><span class="lineno"> 2046</span>        }</div>
+<div class="line"><a id="l02047" name="l02047"></a><span class="lineno"> 2047</span>      }</div>
+<div class="line"><a id="l02048" name="l02048"></a><span class="lineno"> 2048</span>    }</div>
+<div class="line"><a id="l02049" name="l02049"></a><span class="lineno"> 2049</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l02050" name="l02050"></a><span class="lineno"> 2050</span>  }</div>
+<div class="line"><a id="l02051" name="l02051"></a><span class="lineno"> 2051</span> </div>
+<div class="line"><a id="l02052" name="l02052"></a><span class="lineno"> 2052</span>  <span class="comment">// Fills `into` with the history a deferred target&#39;s stops can appear in: from the day before it was</span></div>
+<div class="line"><a id="l02053" name="l02053"></a><span class="lineno"> 2053</span>  <span class="comment">// deferred to today.</span></div>
+<div class="line"><a id="l02054" name="l02054"></a><span class="lineno"> 2054</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l02055" name="l02055"></a><span class="lineno"> 2055</span>  <span class="comment">// **Two query shapes, because the brokers that hold stops disagree.** KIS takes a range</span></div>
+<div class="line"><a id="l02056" name="l02056"></a><span class="lineno"> 2056</span>  <span class="comment">// (`history_requires_range`), so one query covers it. Kiwoom&#39;s `kt00007` takes **one** date, which it</span></div>
+<div class="line"><a id="l02057" name="l02057"></a><span class="lineno"> 2057</span>  <span class="comment">// requires, and refuses a range -- so each day is asked for on its own, from the day before the</span></div>
+<div class="line"><a id="l02058" name="l02058"></a><span class="lineno"> 2058</span>  <span class="comment">// deferral (or the send) to the day after now, both in UTC so the market-local day is always inside:</span></div>
+<div class="line"><a id="l02059" name="l02059"></a><span class="lineno"> 2059</span>  <span class="comment">// three or four requests within a week, six across a weekend on daily bars, repeated on each listing</span></div>
+<div class="line"><a id="l02060" name="l02060"></a><span class="lineno"> 2060</span>  <span class="comment">// poll while an entry waits. A broker taking neither shape is asked each day as well, which states a</span></div>
+<div class="line"><a id="l02061" name="l02061"></a><span class="lineno"> 2061</span>  <span class="comment">// date it may ignore rather than omitting one it may need.</span></div>
+<div class="line"><a id="l02062" name="l02062"></a><span class="lineno"> 2062</span>  <span class="keywordtype">bool</span> read_evidence(</div>
+<div class="line"><a id="l02063" name="l02063"></a><span class="lineno"> 2063</span>    std::chrono::system_clock::time_point since, std::chrono::system_clock::time_point now,</div>
+<div class="line"><a id="l02064" name="l02064"></a><span class="lineno"> 2064</span>    std::vector&lt;OrderSnapshot&gt;&amp; into, <span class="keyword">const</span> std::vector&lt;std::string&gt;&amp; symbols</div>
+<div class="line"><a id="l02065" name="l02065"></a><span class="lineno"> 2065</span>  ) {</div>
+<div class="line"><a id="l02066" name="l02066"></a><span class="lineno"> 2066</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_range) {</div>
+<div class="line"><a id="l02067" name="l02067"></a><span class="lineno"> 2067</span>      <span class="keywordflow">return</span> read_history_in(</div>
+<div class="line"><a id="l02068" name="l02068"></a><span class="lineno"> 2068</span>        {<a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6">runner::date_of</a>(since - std::chrono::hours(24)), <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a06a95d163084c548a74408697cc0c2b6">runner::date_of</a>(now + std::chrono::hours(24))}, into, <span class="keyword">true</span>,</div>
+<div class="line"><a id="l02069" name="l02069"></a><span class="lineno"> 2069</span>        symbols</div>
+<div class="line"><a id="l02070" name="l02070"></a><span class="lineno"> 2070</span>      );</div>
+<div class="line"><a id="l02071" name="l02071"></a><span class="lineno"> 2071</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l02072" name="l02072"></a><span class="lineno"> 2072</span>      <span class="comment">// **Through the day after `now` in UTC**, the same upper bound as the ranged query. `date_of` is a</span></div>
+<div class="line"><a id="l02073" name="l02073"></a><span class="lineno"> 2073</span>      <span class="comment">// UTC date and a broker&#39;s order date is its own market&#39;s: at 08:45 KST it is still the previous</span></div>
+<div class="line"><a id="l02074" name="l02074"></a><span class="lineno"> 2074</span>      <span class="comment">// day in UTC, and stopping at `date_of(now)` never asked for the Korean day the stop was on.</span></div>
+<div class="line"><a id="l02075" name="l02075"></a><span class="lineno"> 2075</span>      <span class="keywordflow">return</span> read_history_days(since, now, into, symbols);</div>
+<div class="line"><a id="l02076" name="l02076"></a><span class="lineno"> 2076</span>    }</div>
+<div class="line"><a id="l02077" name="l02077"></a><span class="lineno"> 2077</span>  }</div>
+<div class="line"><a id="l02078" name="l02078"></a><span class="lineno"> 2078</span> </div>
+<div class="line"><a id="l02079" name="l02079"></a><span class="lineno"> 2079</span>  <span class="comment">// Fills `into` with the order history over `range` where the broker takes one, or wherever `dated`</span></div>
+<div class="line"><a id="l02080" name="l02080"></a><span class="lineno"> 2080</span>  <span class="comment">// asks for the dates to be stated regardless; see `read_history`. Where the broker requires a symbol</span></div>
+<div class="line"><a id="l02081" name="l02081"></a><span class="lineno"> 2081</span>  <span class="comment">// (`history_requires_symbol`), asks once per one of `symbols`, and nothing without one.</span></div>
+<div class="line"><a id="l02082" name="l02082"></a><span class="lineno"> 2082</span>  <span class="keywordtype">bool</span> read_history_in(</div>
+<div class="line"><a id="l02083" name="l02083"></a><span class="lineno"> 2083</span>    <span class="keyword">const</span> std::pair&lt;Date, Date&gt;&amp; range, std::vector&lt;OrderSnapshot&gt;&amp; into, <span class="keywordtype">bool</span> dated = Caps::history_requires_range,</div>
+<div class="line"><a id="l02084" name="l02084"></a><span class="lineno"> 2084</span>    <span class="keyword">const</span> std::vector&lt;std::string&gt;&amp; symbols = {}</div>
+<div class="line"><a id="l02085" name="l02085"></a><span class="lineno"> 2085</span>  ) {</div>
+<div class="line"><a id="l02086" name="l02086"></a><span class="lineno"> 2086</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::history_requires_symbol) {</div>
+<div class="line"><a id="l02087" name="l02087"></a><span class="lineno"> 2087</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; symbol : symbols) {</div>
+<div class="line"><a id="l02088" name="l02088"></a><span class="lineno"> 2088</span>        <span class="keywordflow">if</span> (!read_history_pages(range, into, dated, symbol)) {</div>
+<div class="line"><a id="l02089" name="l02089"></a><span class="lineno"> 2089</span>          <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02090" name="l02090"></a><span class="lineno"> 2090</span>        }</div>
+<div class="line"><a id="l02091" name="l02091"></a><span class="lineno"> 2091</span>      }</div>
+<div class="line"><a id="l02092" name="l02092"></a><span class="lineno"> 2092</span>      <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l02093" name="l02093"></a><span class="lineno"> 2093</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l02094" name="l02094"></a><span class="lineno"> 2094</span>      (void)symbols;</div>
+<div class="line"><a id="l02095" name="l02095"></a><span class="lineno"> 2095</span>      <span class="keywordflow">return</span> read_history_pages(range, into, dated, std::nullopt);</div>
+<div class="line"><a id="l02096" name="l02096"></a><span class="lineno"> 2096</span>    }</div>
+<div class="line"><a id="l02097" name="l02097"></a><span class="lineno"> 2097</span>  }</div>
+<div class="line"><a id="l02098" name="l02098"></a><span class="lineno"> 2098</span> </div>
+<div class="line"><a id="l02099" name="l02099"></a><span class="lineno"> 2099</span>  <span class="comment">// One inquiry of `read_history_in`, page after page, for `symbol` where it names one.</span></div>
+<div class="line"><a id="l02100" name="l02100"></a><span class="lineno"> 2100</span>  <span class="keywordtype">bool</span> read_history_pages(</div>
+<div class="line"><a id="l02101" name="l02101"></a><span class="lineno"> 2101</span>    <span class="keyword">const</span> std::pair&lt;Date, Date&gt;&amp; range, std::vector&lt;OrderSnapshot&gt;&amp; into, <span class="keywordtype">bool</span> dated,</div>
+<div class="line"><a id="l02102" name="l02102"></a><span class="lineno"> 2102</span>    <span class="keyword">const</span> std::optional&lt;std::string&gt;&amp; symbol</div>
+<div class="line"><a id="l02103" name="l02103"></a><span class="lineno"> 2103</span>  ) {</div>
+<div class="line"><a id="l02104" name="l02104"></a><span class="lineno"> 2104</span>    OrderHistoryQuery query;</div>
+<div class="line"><a id="l02105" name="l02105"></a><span class="lineno"> 2105</span>    query.symbol_ = symbol;</div>
+<div class="line"><a id="l02106" name="l02106"></a><span class="lineno"> 2106</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::has_history_limit) {</div>
+<div class="line"><a id="l02107" name="l02107"></a><span class="lineno"> 2107</span>      <span class="comment">// Gated, because KIS does not ignore a limit it cannot honour -- it refuses the whole inquiry</span></div>
+<div class="line"><a id="l02108" name="l02108"></a><span class="lineno"> 2108</span>      <span class="comment">// with `limit_unsupported`. An ungated assignment here made every KIS placement sweep take the</span></div>
+<div class="line"><a id="l02109" name="l02109"></a><span class="lineno"> 2109</span>      <span class="comment">// history-failure branch, so a KIS runner recovered nothing and withheld forever.</span></div>
+<div class="line"><a id="l02110" name="l02110"></a><span class="lineno"> 2110</span>      query.limit_ = history_limit_;</div>
+<div class="line"><a id="l02111" name="l02111"></a><span class="lineno"> 2111</span>    }</div>
+<div class="line"><a id="l02112" name="l02112"></a><span class="lineno"> 2112</span>    <span class="keywordflow">if</span> (dated) {</div>
+<div class="line"><a id="l02113" name="l02113"></a><span class="lineno"> 2113</span>      query.from_ = range.first;</div>
+<div class="line"><a id="l02114" name="l02114"></a><span class="lineno"> 2114</span>      query.to_ = range.second;</div>
+<div class="line"><a id="l02115" name="l02115"></a><span class="lineno"> 2115</span>    }</div>
+<div class="line"><a id="l02116" name="l02116"></a><span class="lineno"> 2116</span> </div>
+<div class="line"><a id="l02117" name="l02117"></a><span class="lineno"> 2117</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> page = 0; page &lt; maximum_history_pages_; ++page) {</div>
+<div class="line"><a id="l02118" name="l02118"></a><span class="lineno"> 2118</span>      <span class="keyword">auto</span> result = session_-&gt;order_history(query);</div>
+<div class="line"><a id="l02119" name="l02119"></a><span class="lineno"> 2119</span>      <span class="keywordflow">if</span> (!result) {</div>
+<div class="line"><a id="l02120" name="l02120"></a><span class="lineno"> 2120</span>        last_error_ = result.error();</div>
+<div class="line"><a id="l02121" name="l02121"></a><span class="lineno"> 2121</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02122" name="l02122"></a><span class="lineno"> 2122</span>      }</div>
+<div class="line"><a id="l02123" name="l02123"></a><span class="lineno"> 2123</span>      <span class="comment">// A row already read is dropped only as an exact copy (`same_history_row`): a range spans days,</span></div>
+<div class="line"><a id="l02124" name="l02124"></a><span class="lineno"> 2124</span>      <span class="comment">// and two days&#39; orders can share a number.</span></div>
+<div class="line"><a id="l02125" name="l02125"></a><span class="lineno"> 2125</span>      <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : result.value().orders_) {</div>
+<div class="line"><a id="l02126" name="l02126"></a><span class="lineno"> 2126</span>        <span class="keywordtype">bool</span> copy = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02127" name="l02127"></a><span class="lineno"> 2127</span>        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; held : into) {</div>
+<div class="line"><a id="l02128" name="l02128"></a><span class="lineno"> 2128</span>          <span class="keywordflow">if</span> (same_history_row(held, row)) {</div>
+<div class="line"><a id="l02129" name="l02129"></a><span class="lineno"> 2129</span>            copy = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l02130" name="l02130"></a><span class="lineno"> 2130</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l02131" name="l02131"></a><span class="lineno"> 2131</span>          }</div>
+<div class="line"><a id="l02132" name="l02132"></a><span class="lineno"> 2132</span>        }</div>
+<div class="line"><a id="l02133" name="l02133"></a><span class="lineno"> 2133</span>        <span class="keywordflow">if</span> (!copy) {</div>
+<div class="line"><a id="l02134" name="l02134"></a><span class="lineno"> 2134</span>          into.push_back(row);</div>
+<div class="line"><a id="l02135" name="l02135"></a><span class="lineno"> 2135</span>        }</div>
+<div class="line"><a id="l02136" name="l02136"></a><span class="lineno"> 2136</span>      }</div>
+<div class="line"><a id="l02137" name="l02137"></a><span class="lineno"> 2137</span>      <span class="keyword">const</span> <span class="keywordtype">bool</span> more = result.value().next_cursor_ &amp;&amp; !result.value().next_cursor_-&gt;empty();</div>
+<div class="line"><a id="l02138" name="l02138"></a><span class="lineno"> 2138</span>      <span class="keywordflow">if</span> (!more) {</div>
+<div class="line"><a id="l02139" name="l02139"></a><span class="lineno"> 2139</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l02140" name="l02140"></a><span class="lineno"> 2140</span>      }</div>
+<div class="line"><a id="l02141" name="l02141"></a><span class="lineno"> 2141</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Caps::has_history_cursor) {</div>
+<div class="line"><a id="l02142" name="l02142"></a><span class="lineno"> 2142</span>        query.cursor_ = result.value().next_cursor_;</div>
+<div class="line"><a id="l02143" name="l02143"></a><span class="lineno"> 2143</span>      } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l02144" name="l02144"></a><span class="lineno"> 2144</span>        <span class="comment">// The page says there is more and this adapter cannot ask for it. Reading what arrived as the</span></div>
+<div class="line"><a id="l02145" name="l02145"></a><span class="lineno"> 2145</span>        <span class="comment">// whole history would conclude an order absent that may be on the next page.</span></div>
+<div class="line"><a id="l02146" name="l02146"></a><span class="lineno"> 2146</span>        last_error_ = <a class="code hl_function" href="namespacealgotradelib_1_1live.html#a931682d712de6be0bc314892fb61ab39">history_not_continued</a>();</div>
+<div class="line"><a id="l02147" name="l02147"></a><span class="lineno"> 2147</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02148" name="l02148"></a><span class="lineno"> 2148</span>      }</div>
 <div class="line"><a id="l02149" name="l02149"></a><span class="lineno"> 2149</span>    }</div>
-<div class="line"><a id="l02150" name="l02150"></a><span class="lineno"> 2150</span>  };</div>
-<div class="line"><a id="l02151" name="l02151"></a><span class="lineno"> 2151</span> </div>
-<div class="line"><a id="l02152" name="l02152"></a><span class="lineno"> 2152</span>  Journal* journal_{<span class="keyword">nullptr</span>};</div>
-<div class="line"><a id="l02153" name="l02153"></a><span class="lineno"> 2153</span>  <span class="keywordtype">int</span> maximum_history_pages_{20};</div>
-<div class="line"><a id="l02154" name="l02154"></a><span class="lineno"> 2154</span>  runner::MatchWindow window_;</div>
-<div class="line"><a id="l02155" name="l02155"></a><span class="lineno"> 2155</span>  runner::ReconcileReport reconcile_;</div>
-<div class="line"><a id="l02156" name="l02156"></a><span class="lineno"> 2156</span>  <span class="comment">// Turns successive working-order listings into `on_order_update` events.</span></div>
-<div class="line"><a id="l02157" name="l02157"></a><span class="lineno"> 2157</span>  runner::OrderUpdateWatch&lt;BrokerTag&gt; updates_;</div>
-<div class="line"><a id="l02158" name="l02158"></a><span class="lineno"> 2158</span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval_{BarInterval::ONE_DAY};</div>
-<div class="line"><a id="l02159" name="l02159"></a><span class="lineno"> 2159</span>  <span class="keywordtype">int</span> count_{100};</div>
-<div class="line"><a id="l02160" name="l02160"></a><span class="lineno"> 2160</span>  std::size_t bars_not_yet_closed_{0};</div>
-<div class="line"><a id="l02161" name="l02161"></a><span class="lineno"> 2161</span>  std::size_t bars_without_session_feed_{0};</div>
-<div class="line"><a id="l02162" name="l02162"></a><span class="lineno"> 2162</span>  std::size_t bars_fed_as_warmup_{0};</div>
-<div class="line"><a id="l02163" name="l02163"></a><span class="lineno"> 2163</span>  <span class="comment">// For a strategy declaring `on_bars`: bars not delivered (a period already delivered, or a second bar</span></div>
-<div class="line"><a id="l02164" name="l02164"></a><span class="lineno"> 2164</span>  <span class="comment">// of one instrument in a period), and the last period end delivered, over the source&#39;s life.</span></div>
-<div class="line"><a id="l02165" name="l02165"></a><span class="lineno"> 2165</span>  std::size_t bars_not_delivered_{0};</div>
-<div class="line"><a id="l02166" name="l02166"></a><span class="lineno"> 2166</span>  <span class="comment">// Intraday bars delivered live with and without a top, and the first without; with a depth stream only.</span></div>
-<div class="line"><a id="l02167" name="l02167"></a><span class="lineno"> 2167</span>  std::size_t tops_attached_{0};</div>
-<div class="line"><a id="l02168" name="l02168"></a><span class="lineno"> 2168</span>  std::size_t tops_missing_{0};</div>
-<div class="line"><a id="l02169" name="l02169"></a><span class="lineno"> 2169</span>  std::optional&lt;MissingTop&gt; first_missing_;</div>
-<div class="line"><a id="l02170" name="l02170"></a><span class="lineno"> 2170</span>  std::optional&lt;std::chrono::system_clock::time_point&gt; delivered_through_;</div>
-<div class="line"><a id="l02171" name="l02171"></a><span class="lineno"> 2171</span>  <span class="comment">// Set by an exception during a bar poll for `on_bars`; every later bar poll then throws.</span></div>
-<div class="line"><a id="l02172" name="l02172"></a><span class="lineno"> 2172</span>  std::optional&lt;std::string&gt; interrupted_;</div>
-<div class="line"><a id="l02173" name="l02173"></a><span class="lineno"> 2173</span>  std::map&lt;std::string, std::optional&lt;std::chrono::system_clock::time_point&gt;&gt; held_bar_;</div>
-<div class="line"><a id="l02174" name="l02174"></a><span class="lineno"> 2174</span>  <span class="keywordtype">int</span> history_limit_{100};</div>
-<div class="line"><a id="l02175" name="l02175"></a><span class="lineno"> 2175</span>  std::map&lt;std::string, std::optional&lt;std::chrono::system_clock::time_point&gt;&gt; last_bar_;</div>
-<div class="line"><a id="l02176" name="l02176"></a><span class="lineno"> 2176</span>  std::optional&lt;BrokerError&gt; last_error_;</div>
-<div class="line"><a id="l02177" name="l02177"></a><span class="lineno"> 2177</span>};</div>
+<div class="line"><a id="l02150" name="l02150"></a><span class="lineno"> 2150</span>    <span class="comment">// Every `false` carries an error about this read: a caller reports `*last_error_`.</span></div>
+<div class="line"><a id="l02151" name="l02151"></a><span class="lineno"> 2151</span>    last_error_ = <a class="code hl_function" href="namespacealgotradelib_1_1live.html#ad1fd89924cbff633a3d41f39ff591b2e">history_page_limit</a>(maximum_history_pages_);</div>
+<div class="line"><a id="l02152" name="l02152"></a><span class="lineno"> 2152</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02153" name="l02153"></a><span class="lineno"> 2153</span>  }</div>
+<div class="line"><a id="l02154" name="l02154"></a><span class="lineno"> 2154</span> </div>
+<div class="line"><a id="l02155" name="l02155"></a><span class="lineno"> 2155</span>  <span class="comment">// Whether two history rows are the same report of one order: `runner::exact_copy`, and the same status</span></div>
+<div class="line"><a id="l02156" name="l02156"></a><span class="lineno"> 2156</span>  <span class="comment">// and filled quantity. Two reads that disagree about an order are both kept, so whoever reads them</span></div>
+<div class="line"><a id="l02157" name="l02157"></a><span class="lineno"> 2157</span>  <span class="comment">// sees the disagreement rather than whichever came first.</span></div>
+<div class="line"><a id="l02158" name="l02158"></a><span class="lineno"> 2158</span>  <span class="keyword">static</span> <span class="keywordtype">bool</span> same_history_row(<span class="keyword">const</span> OrderSnapshot&amp; a, <span class="keyword">const</span> OrderSnapshot&amp; b) {</div>
+<div class="line"><a id="l02159" name="l02159"></a><span class="lineno"> 2159</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#accae0540571dece75dde586f8e7e96c5">runner::exact_copy</a>(a, b) &amp;&amp; a.status_ == b.status_ &amp;&amp;</div>
+<div class="line"><a id="l02160" name="l02160"></a><span class="lineno"> 2160</span>      !<a class="code hl_function" href="namespacealgotradelib.html#ace991d9e44e819f903e27056d3f1affe">decimal_less</a>(a.execution_.filled_quantity_, b.execution_.filled_quantity_) &amp;&amp;</div>
+<div class="line"><a id="l02161" name="l02161"></a><span class="lineno"> 2161</span>      !<a class="code hl_function" href="namespacealgotradelib.html#ace991d9e44e819f903e27056d3f1affe">decimal_less</a>(b.execution_.filled_quantity_, a.execution_.filled_quantity_);</div>
+<div class="line"><a id="l02162" name="l02162"></a><span class="lineno"> 2162</span>  }</div>
+<div class="line"><a id="l02163" name="l02163"></a><span class="lineno"> 2163</span> </div>
+<div class="line"><a id="l02164" name="l02164"></a><span class="lineno"> 2164</span>  Session* session_;</div>
+<div class="line"><a id="l02165" name="l02165"></a><span class="lineno"> 2165</span>  MarketData* market_data_;</div>
+<div class="line"><a id="l02166" name="l02166"></a><span class="lineno"> 2166</span>  std::vector&lt;InstrumentId&gt; universe_;</div>
+<div class="line"><a id="l02167" name="l02167"></a><span class="lineno"> 2167</span>  std::vector&lt;Currency&gt; currencies_;</div>
+<div class="line"><a id="l02168" name="l02168"></a><span class="lineno"> 2168</span>  <span class="comment">// What the broker has stated it charged, across every run made against this source.</span></div>
+<div class="line"><a id="l02169" name="l02169"></a><span class="lineno"> 2169</span>  runner::ChargedCosts charged_;</div>
+<div class="line"><a id="l02170" name="l02170"></a><span class="lineno"> 2170</span>  <span class="comment">// The last accepted reading per order id, so a cumulative figure is not added twice.</span></div>
+<div class="line"><a id="l02171" name="l02171"></a><span class="lineno"> 2171</span>  std::map&lt;std::string, ObservedCharge&gt; charged_seen_;</div>
+<div class="line"><a id="l02172" name="l02172"></a><span class="lineno"> 2172</span>  <span class="comment">// The order ids in the previous working-order listing, for the disappearance diagnostic.</span></div>
+<div class="line"><a id="l02173" name="l02173"></a><span class="lineno"> 2173</span>  std::vector&lt;std::string&gt; charged_listing_;</div>
+<div class="line"><a id="l02174" name="l02174"></a><span class="lineno"> 2174</span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> calendar_country_{Country::KR};</div>
+<div class="line"><a id="l02175" name="l02175"></a><span class="lineno"> 2175</span>  <span class="comment">// The journal a budgeted runner&#39;s sweep appends through: it refuses every append once the runner&#39;s writes are</span></div>
+<div class="line"><a id="l02176" name="l02176"></a><span class="lineno"> 2176</span>  <span class="comment">// closed, and closes them at a failed one, so the sweep writes nothing after it (`Runner::run_writes_closed`).</span></div>
+<div class="line"><a id="l02177" name="l02177"></a><span class="lineno"> 2177</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Runner&gt;</div>
+<div class="line"><a id="l02178" name="l02178"></a><span class="lineno"> 2178</span>  <span class="keyword">struct </span>RunJournalWrites {</div>
+<div class="line"><a id="l02179" name="l02179"></a><span class="lineno"> 2179</span>    Journal* journal_;</div>
+<div class="line"><a id="l02180" name="l02180"></a><span class="lineno"> 2180</span>    Runner* runner_;</div>
+<div class="line"><a id="l02181" name="l02181"></a><span class="lineno"> 2181</span>    <span class="keywordtype">bool</span> append(<span class="keyword">const</span> runner::JournalEntry&amp; entry) {</div>
+<div class="line"><a id="l02182" name="l02182"></a><span class="lineno"> 2182</span>      <span class="keywordflow">if</span> (runner_-&gt;run_writes_closed()) {</div>
+<div class="line"><a id="l02183" name="l02183"></a><span class="lineno"> 2183</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02184" name="l02184"></a><span class="lineno"> 2184</span>      }</div>
+<div class="line"><a id="l02185" name="l02185"></a><span class="lineno"> 2185</span>      <span class="keywordflow">if</span> (journal_-&gt;append(entry)) {</div>
+<div class="line"><a id="l02186" name="l02186"></a><span class="lineno"> 2186</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l02187" name="l02187"></a><span class="lineno"> 2187</span>      }</div>
+<div class="line"><a id="l02188" name="l02188"></a><span class="lineno"> 2188</span>      runner_-&gt;note_run_journal_write_failed();</div>
+<div class="line"><a id="l02189" name="l02189"></a><span class="lineno"> 2189</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02190" name="l02190"></a><span class="lineno"> 2190</span>    }</div>
+<div class="line"><a id="l02191" name="l02191"></a><span class="lineno"> 2191</span>  };</div>
+<div class="line"><a id="l02192" name="l02192"></a><span class="lineno"> 2192</span> </div>
+<div class="line"><a id="l02193" name="l02193"></a><span class="lineno"> 2193</span>  Journal* journal_{<span class="keyword">nullptr</span>};</div>
+<div class="line"><a id="l02194" name="l02194"></a><span class="lineno"> 2194</span>  <span class="keywordtype">int</span> maximum_history_pages_{20};</div>
+<div class="line"><a id="l02195" name="l02195"></a><span class="lineno"> 2195</span>  runner::MatchWindow window_;</div>
+<div class="line"><a id="l02196" name="l02196"></a><span class="lineno"> 2196</span>  runner::ReconcileReport reconcile_;</div>
+<div class="line"><a id="l02197" name="l02197"></a><span class="lineno"> 2197</span>  <span class="comment">// Turns successive working-order listings into `on_order_update` events.</span></div>
+<div class="line"><a id="l02198" name="l02198"></a><span class="lineno"> 2198</span>  runner::OrderUpdateWatch&lt;BrokerTag&gt; updates_;</div>
+<div class="line"><a id="l02199" name="l02199"></a><span class="lineno"> 2199</span>  <a class="code hl_enumeration" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval_{BarInterval::ONE_DAY};</div>
+<div class="line"><a id="l02200" name="l02200"></a><span class="lineno"> 2200</span>  <span class="keywordtype">int</span> count_{100};</div>
+<div class="line"><a id="l02201" name="l02201"></a><span class="lineno"> 2201</span>  std::size_t bars_not_yet_closed_{0};</div>
+<div class="line"><a id="l02202" name="l02202"></a><span class="lineno"> 2202</span>  std::size_t bars_without_session_feed_{0};</div>
+<div class="line"><a id="l02203" name="l02203"></a><span class="lineno"> 2203</span>  std::size_t bars_fed_as_warmup_{0};</div>
+<div class="line"><a id="l02204" name="l02204"></a><span class="lineno"> 2204</span>  <span class="comment">// For a strategy declaring `on_bars`: bars not delivered (a period already delivered, or a second bar</span></div>
+<div class="line"><a id="l02205" name="l02205"></a><span class="lineno"> 2205</span>  <span class="comment">// of one instrument in a period), and the last period end delivered, over the source&#39;s life.</span></div>
+<div class="line"><a id="l02206" name="l02206"></a><span class="lineno"> 2206</span>  std::size_t bars_not_delivered_{0};</div>
+<div class="line"><a id="l02207" name="l02207"></a><span class="lineno"> 2207</span>  <span class="comment">// Intraday bars delivered live with and without a top, and the first without; with a depth stream only.</span></div>
+<div class="line"><a id="l02208" name="l02208"></a><span class="lineno"> 2208</span>  std::size_t tops_attached_{0};</div>
+<div class="line"><a id="l02209" name="l02209"></a><span class="lineno"> 2209</span>  std::size_t tops_missing_{0};</div>
+<div class="line"><a id="l02210" name="l02210"></a><span class="lineno"> 2210</span>  std::optional&lt;MissingTop&gt; first_missing_;</div>
+<div class="line"><a id="l02211" name="l02211"></a><span class="lineno"> 2211</span>  std::optional&lt;std::chrono::system_clock::time_point&gt; delivered_through_;</div>
+<div class="line"><a id="l02212" name="l02212"></a><span class="lineno"> 2212</span>  <span class="comment">// Set by an exception during a bar poll for `on_bars`; every later bar poll then throws.</span></div>
+<div class="line"><a id="l02213" name="l02213"></a><span class="lineno"> 2213</span>  std::optional&lt;std::string&gt; interrupted_;</div>
+<div class="line"><a id="l02214" name="l02214"></a><span class="lineno"> 2214</span>  std::map&lt;std::string, std::optional&lt;std::chrono::system_clock::time_point&gt;&gt; held_bar_;</div>
+<div class="line"><a id="l02215" name="l02215"></a><span class="lineno"> 2215</span>  <span class="keywordtype">int</span> history_limit_{100};</div>
+<div class="line"><a id="l02216" name="l02216"></a><span class="lineno"> 2216</span>  std::map&lt;std::string, std::optional&lt;std::chrono::system_clock::time_point&gt;&gt; last_bar_;</div>
+<div class="line"><a id="l02217" name="l02217"></a><span class="lineno"> 2217</span>  std::optional&lt;BrokerError&gt; last_error_;</div>
+<div class="line"><a id="l02218" name="l02218"></a><span class="lineno"> 2218</span>};</div>
 </div>
-<div class="line"><a id="l02178" name="l02178"></a><span class="lineno"> 2178</span> </div>
-<div class="line"><a id="l02179" name="l02179"></a><span class="lineno"> 2179</span>} <span class="comment">// namespace live</span></div>
-<div class="line"><a id="l02180" name="l02180"></a><span class="lineno"> 2180</span>} <span class="comment">// namespace algotradelib</span></div>
-<div class="ttc" id="aclassalgotradelib_1_1Decimal64_html"><div class="ttname"><a href="classalgotradelib_1_1Decimal64.html">algotradelib::Decimal64</a></div><div class="ttdoc">An exact signed decimal: an int64 coefficient times 10^-scale.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00443">types.hpp:443</a></div></div>
+<div class="line"><a id="l02219" name="l02219"></a><span class="lineno"> 2219</span> </div>
+<div class="line"><a id="l02220" name="l02220"></a><span class="lineno"> 2220</span>} <span class="comment">// namespace live</span></div>
+<div class="line"><a id="l02221" name="l02221"></a><span class="lineno"> 2221</span>} <span class="comment">// namespace algotradelib</span></div>
+<div class="ttc" id="aclassalgotradelib_1_1Decimal64_html"><div class="ttname"><a href="classalgotradelib_1_1Decimal64.html">algotradelib::Decimal64</a></div><div class="ttdoc">An exact signed decimal: an int64 coefficient times 10^-scale.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00448">types.hpp:448</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1FlowBuckets_html_ab0085ec617424c009119990ca005d657"><div class="ttname"><a href="classalgotradelib_1_1FlowBuckets.html#ab0085ec617424c009119990ca005d657">algotradelib::FlowBuckets::ring_minutes</a></div><div class="ttdeci">static constexpr std::size_t ring_minutes</div><div class="ttdoc">How many minutes each lane keeps, ending with the newest stamped.</div><div class="ttdef"><b>Definition</b> <a href="trade__flow_8hpp_source.html#l00147">trade_flow.hpp:147</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1live_1_1SessionSource_html_a07cd15e92a9e548ceb2fce098e8b17ba"><div class="ttname"><a href="classalgotradelib_1_1live_1_1SessionSource.html#a07cd15e92a9e548ceb2fce098e8b17ba">algotradelib::live::SessionSource::set_match_window</a></div><div class="ttdeci">void set_match_window(runner::MatchWindow window)</div><div class="ttdoc">Sets the tolerance used to match listed orders to journal entries without a broker reference.</div><div class="ttdef"><b>Definition</b> <a href="#l00450">session_source.hpp:450</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1live_1_1SessionSource_html_a14f251feb75854f4cee53512ad850881"><div class="ttname"><a href="classalgotradelib_1_1live_1_1SessionSource.html#a14f251feb75854f4cee53512ad850881">algotradelib::live::SessionSource::SessionSource</a></div><div class="ttdeci">SessionSource(Session &amp;session, MarketData &amp;market_data, std::vector&lt; InstrumentId &gt; universe)</div><div class="ttdoc">Constructs a source that reads market data from a second session.</div><div class="ttdef"><b>Definition</b> <a href="#l00362">session_source.hpp:362</a></div></div>
@@ -2152,25 +2193,23 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('session__sourc
 <div class="ttc" id="anamespacealgotradelib_html_a1dd725ec0b70f45a92e755cb1a9b6d8d"><div class="ttname"><a href="namespacealgotradelib.html#a1dd725ec0b70f45a92e755cb1a9b6d8d">algotradelib::is_notice_stream</a></div><div class="ttdeci">constexpr bool is_notice_stream</div><div class="ttdoc">true for a stream type that carries order notices: a stream (is_order_stream) whose stream_order_noti...</div><div class="ttdef"><b>Definition</b> <a href="order__stream_8hpp_source.html#l00184">order_stream.hpp:184</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a21cb3a43b8a386c0ebe3206f3094dadb"><div class="ttname"><a href="namespacealgotradelib.html#a21cb3a43b8a386c0ebe3206f3094dadb">algotradelib::is_trade_stream</a></div><div class="ttdeci">constexpr bool is_trade_stream</div><div class="ttdoc">true for a stream that carries trades, and order notices where is_notice_stream: it provides FlowBuck...</div><div class="ttdef"><b>Definition</b> <a href="order__stream_8hpp_source.html#l00208">order_stream.hpp:208</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a34fcc9016cdec94ede586049ee65d123"><div class="ttname"><a href="namespacealgotradelib.html#a34fcc9016cdec94ede586049ee65d123">algotradelib::is_order_stream</a></div><div class="ttdeci">constexpr bool is_order_stream</div><div class="ttdoc">true for any stream type in a source&#39;s stream slot, false for NoStream; whether it carries order noti...</div><div class="ttdef"><b>Definition</b> <a href="order__stream_8hpp_source.html#l00163">order_stream.hpp:163</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a42bd74ca6739874d057d515b40a6e6d6a83a59f4531c50a35ebc414248499e7df"><div class="ttname"><a href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6a83a59f4531c50a35ebc414248499e7df">algotradelib::ErrorCategory::PROTOCOL</a></div><div class="ttdeci">@ PROTOCOL</div><div class="ttdoc">The reply could not be read, or the broker declared a failure this client does not classify further: ...</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00965">types.hpp:965</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a89dc21954c13b11e8531839278d0df33"><div class="ttname"><a href="namespacealgotradelib.html#a89dc21954c13b11e8531839278d0df33">algotradelib::error_category_is_rate_limit</a></div><div class="ttdeci">constexpr bool error_category_is_rate_limit(ErrorCategory category) noexcept</div><div class="ttdoc">Tests whether an error of this category is a broker asking the caller to slow down,...</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00985">types.hpp:985</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a42bd74ca6739874d057d515b40a6e6d6a83a59f4531c50a35ebc414248499e7df"><div class="ttname"><a href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6a83a59f4531c50a35ebc414248499e7df">algotradelib::ErrorCategory::PROTOCOL</a></div><div class="ttdeci">@ PROTOCOL</div><div class="ttdoc">The reply could not be read, or the broker declared a failure this client does not classify further: ...</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00970">types.hpp:970</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a89dc21954c13b11e8531839278d0df33"><div class="ttname"><a href="namespacealgotradelib.html#a89dc21954c13b11e8531839278d0df33">algotradelib::error_category_is_rate_limit</a></div><div class="ttdeci">constexpr bool error_category_is_rate_limit(ErrorCategory category) noexcept</div><div class="ttdoc">Tests whether an error of this category is a broker asking the caller to slow down,...</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00990">types.hpp:990</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a8b4250159702f894c4c7541faac08b45"><div class="ttname"><a href="namespacealgotradelib.html#a8b4250159702f894c4c7541faac08b45">algotradelib::trade_flow_matches</a></div><div class="ttdeci">bool trade_flow_matches(const TradeFlow &amp;flow, const Decimal64 &amp;volume)</div><div class="ttdoc">Tests whether a flow&#39;s buy, sell and unknown volume sum to a bar&#39;s volume.</div><div class="ttdef"><b>Definition</b> <a href="trade__flow_8hpp_source.html#l00112">trade_flow.hpp:112</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a8b45b57062265d1a82cce790929007f9ab50339a10e1de285ac99d4c3990b8693"><div class="ttname"><a href="namespacealgotradelib.html#a8b45b57062265d1a82cce790929007f9ab50339a10e1de285ac99d4c3990b8693">algotradelib::FlowGap::NONE</a></div><div class="ttdeci">@ NONE</div><div class="ttdoc">The minute has flow.</div><div class="ttdef"><b>Definition</b> <a href="trade__flow_8hpp_source.html#l00069">trade_flow.hpp:69</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a9ac772587aa2f4d74513bfcb82bd6fe9"><div class="ttname"><a href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">algotradelib::Country</a></div><div class="ttdeci">Country</div><div class="ttdoc">A country (market) the library supports.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00032">types.hpp:32</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_abe3d9c4a1548c2630799f32df94b2b91"><div class="ttname"><a href="namespacealgotradelib.html#abe3d9c4a1548c2630799f32df94b2b91">algotradelib::decimal_subtract</a></div><div class="ttdeci">std::optional&lt; Decimal64 &gt; decimal_subtract(const Decimal64 &amp;lhs, const Decimal64 &amp;rhs)</div><div class="ttdoc">Subtracts two decimals exactly.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00783">types.hpp:783</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_ace991d9e44e819f903e27056d3f1affe"><div class="ttname"><a href="namespacealgotradelib.html#ace991d9e44e819f903e27056d3f1affe">algotradelib::decimal_less</a></div><div class="ttdeci">bool decimal_less(const Decimal64 &amp;lhs, const Decimal64 &amp;rhs)</div><div class="ttdoc">Compares two decimals numerically, whatever their scales.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00926">types.hpp:926</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_abe3d9c4a1548c2630799f32df94b2b91"><div class="ttname"><a href="namespacealgotradelib.html#abe3d9c4a1548c2630799f32df94b2b91">algotradelib::decimal_subtract</a></div><div class="ttdeci">std::optional&lt; Decimal64 &gt; decimal_subtract(const Decimal64 &amp;lhs, const Decimal64 &amp;rhs)</div><div class="ttdoc">Subtracts two decimals exactly.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00788">types.hpp:788</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_ace991d9e44e819f903e27056d3f1affe"><div class="ttname"><a href="namespacealgotradelib.html#ace991d9e44e819f903e27056d3f1affe">algotradelib::decimal_less</a></div><div class="ttdeci">bool decimal_less(const Decimal64 &amp;lhs, const Decimal64 &amp;rhs)</div><div class="ttdoc">Compares two decimals numerically, whatever their scales.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00931">types.hpp:931</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_ad23ae884f360a751298b8460bebb64ca"><div class="ttname"><a href="namespacealgotradelib.html#ad23ae884f360a751298b8460bebb64ca">algotradelib::is_depth_stream</a></div><div class="ttdeci">constexpr bool is_depth_stream</div><div class="ttdoc">true for a stream that carries books, and order notices where is_notice_stream: it provides BookSlots...</div><div class="ttdef"><b>Definition</b> <a href="order__stream_8hpp_source.html#l00254">order_stream.hpp:254</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_ad822be21460535bed6354950db4e7dc4"><div class="ttname"><a href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">algotradelib::BarInterval</a></div><div class="ttdeci">BarInterval</div><div class="ttdoc">The period one bar covers.</div><div class="ttdef"><b>Definition</b> <a href="market__data_8hpp_source.html#l00021">market_data.hpp:21</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1Bar_html_a26b7321beb6b0d0b2e2f16e9abb30e1c"><div class="ttname"><a href="structalgotradelib_1_1Bar.html#a26b7321beb6b0d0b2e2f16e9abb30e1c">algotradelib::Bar::volume_</a></div><div class="ttdeci">Decimal64 volume_</div><div class="ttdoc">The shares traded.</div><div class="ttdef"><b>Definition</b> <a href="market__data_8hpp_source.html#l00169">market_data.hpp:169</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1BrokerError_html"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html">algotradelib::BrokerError</a></div><div class="ttdoc">The error a broker or transport operation returns.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01005">types.hpp:1005</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1BrokerError_html_a335cd4caaccda2f043e104afdb455cde"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html#a335cd4caaccda2f043e104afdb455cde">algotradelib::BrokerError::message_</a></div><div class="ttdeci">std::string message_</div><div class="ttdoc">A human-readable description, for logs; do not parse it.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01043">types.hpp:1043</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1BrokerError_html_a5f424b9ecf0d553b4ca5a5638798b711"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html#a5f424b9ecf0d553b4ca5a5638798b711">algotradelib::BrokerError::category_</a></div><div class="ttdeci">ErrorCategory category_</div><div class="ttdoc">The kind of failure; the field to branch on.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01007">types.hpp:1007</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1BrokerError_html_a6b7151878fd6189540a6225c4d49557b"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html#a6b7151878fd6189540a6225c4d49557b">algotradelib::BrokerError::broker_code_</a></div><div class="ttdeci">std::string broker_code_</div><div class="ttdoc">The broker&#39;s own error code, verbatim (for example KIS&#39;s EGW00201).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01032">types.hpp:1032</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1BrokerError_html_af95e300c32dbafe752bed7c7ea0a23ac"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html#af95e300c32dbafe752bed7c7ea0a23ac">algotradelib::BrokerError::reached_broker_</a></div><div class="ttdeci">bool reached_broker_</div><div class="ttdoc">Whether a request was sent before this error.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01016">types.hpp:1016</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1BrokerError_html"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html">algotradelib::BrokerError</a></div><div class="ttdoc">The error a broker or transport operation returns.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01010">types.hpp:1010</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1BrokerError_html_a335cd4caaccda2f043e104afdb455cde"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html#a335cd4caaccda2f043e104afdb455cde">algotradelib::BrokerError::message_</a></div><div class="ttdeci">std::string message_</div><div class="ttdoc">A human-readable description, for logs; do not parse it.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01048">types.hpp:1048</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1BrokerError_html_a5f424b9ecf0d553b4ca5a5638798b711"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html#a5f424b9ecf0d553b4ca5a5638798b711">algotradelib::BrokerError::category_</a></div><div class="ttdeci">ErrorCategory category_</div><div class="ttdoc">The kind of failure; the field to branch on.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01012">types.hpp:1012</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1BrokerError_html_a6b7151878fd6189540a6225c4d49557b"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html#a6b7151878fd6189540a6225c4d49557b">algotradelib::BrokerError::broker_code_</a></div><div class="ttdeci">std::string broker_code_</div><div class="ttdoc">The broker&#39;s own error code, verbatim (for example KIS&#39;s EGW00201).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01037">types.hpp:1037</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1BrokerError_html_af95e300c32dbafe752bed7c7ea0a23ac"><div class="ttname"><a href="structalgotradelib_1_1BrokerError.html#af95e300c32dbafe752bed7c7ea0a23ac">algotradelib::BrokerError::reached_broker_</a></div><div class="ttdeci">bool reached_broker_</div><div class="ttdoc">Whether a request was sent before this error.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01021">types.hpp:1021</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1InstrumentId_html"><div class="ttname"><a href="structalgotradelib_1_1InstrumentId.html">algotradelib::InstrumentId</a></div><div class="ttdoc">Identifies an instrument: its country, venue and symbol.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00085">types.hpp:85</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1OrderHistoryQuery_html"><div class="ttname"><a href="structalgotradelib_1_1OrderHistoryQuery.html">algotradelib::OrderHistoryQuery</a></div><div class="ttdoc">The filter for an order-history inquiry.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02636">types.hpp:2636</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1OrderHistoryQuery_html_a7b57cde192e18978773e68ddb5af68fb"><div class="ttname"><a href="structalgotradelib_1_1OrderHistoryQuery.html#a7b57cde192e18978773e68ddb5af68fb">algotradelib::OrderHistoryQuery::limit_</a></div><div class="ttdeci">std::optional&lt; int &gt; limit_</div><div class="ttdoc">The most rows to return, where the broker supports a limit.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02646">types.hpp:2646</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1OrderHistoryQuery_html_ac6b30fd7eee0f7c4c98255b7dcca2532"><div class="ttname"><a href="structalgotradelib_1_1OrderHistoryQuery.html#ac6b30fd7eee0f7c4c98255b7dcca2532">algotradelib::OrderHistoryQuery::cursor_</a></div><div class="ttdeci">std::optional&lt; std::string &gt; cursor_</div><div class="ttdoc">A previous page&#39;s next_cursor_, passed back unchanged.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02644">types.hpp:2644</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1OrderHistoryQuery_html"><div class="ttname"><a href="structalgotradelib_1_1OrderHistoryQuery.html">algotradelib::OrderHistoryQuery</a></div><div class="ttdoc">The filter for an order-history inquiry.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l02641">types.hpp:2641</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1live_1_1SessionSource_1_1MissingTop_html"><div class="ttname"><a href="structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html">algotradelib::live::SessionSource::MissingTop</a></div><div class="ttdoc">An intraday bar delivered live without a top of the book.</div><div class="ttdef"><b>Definition</b> <a href="#l00293">session_source.hpp:293</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1live_1_1SessionSource_1_1MissingTop_html_a382d50a03c02b051cc8db6261c3e8752"><div class="ttname"><a href="structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html#a382d50a03c02b051cc8db6261c3e8752">algotradelib::live::SessionSource::MissingTop::instrument_</a></div><div class="ttdeci">InstrumentId instrument_</div><div class="ttdoc">The instrument subscribed.</div><div class="ttdef"><b>Definition</b> <a href="#l00295">session_source.hpp:295</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1live_1_1SessionSource_1_1MissingTop_html_aa6f35a0874a87e64895a96350c4007e6"><div class="ttname"><a href="structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html#aa6f35a0874a87e64895a96350c4007e6">algotradelib::live::SessionSource::MissingTop::period_end_</a></div><div class="ttdeci">std::chrono::system_clock::time_point period_end_</div><div class="ttdoc">The bar&#39;s period end.</div><div class="ttdef"><b>Definition</b> <a href="#l00297">session_source.hpp:297</a></div></div>
