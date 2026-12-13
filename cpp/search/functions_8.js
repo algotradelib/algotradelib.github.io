@@ -22,12 +22,13 @@ var searchData=
   ['intraday_5flive_19',['intraday_live',['../classalgotradelib_1_1runner_1_1Runner.html#abe98d61f3481da5c942afd9841c94bcc',1,'algotradelib::runner::Runner']]],
   ['invalid_5ftrigger_20',['invalid_trigger',['../namespacealgotradelib_1_1kiwoom.html#a8eb1ba4f3663475806ef5525223f76c0',1,'algotradelib::kiwoom']]],
   ['is_5fany_21',['is_any',['../classalgotradelib_1_1VenueKey.html#a81177dd48cb70bf3316dce693c3b1e33',1,'algotradelib::VenueKey']]],
-  ['is_5fenforceable_22',['is_enforceable',['../structalgotradelib_1_1SellableBasis.html#a4ed6009b28f59fe8021c2c96598e9b1f',1,'algotradelib::SellableBasis']]],
-  ['is_5fready_23',['is_ready',['../classalgotradelib_1_1OrderNoticeInbox.html#ae3bc5e73f9faf52e6645cdc7358c11b7',1,'algotradelib::OrderNoticeInbox']]],
-  ['is_5fscheduled_24',['is_scheduled',['../classalgotradelib_1_1backtest_1_1CommissionPolicy.html#adf3dd8f7c9efef6e5140daa999d31502',1,'algotradelib::backtest::CommissionPolicy']]],
-  ['is_5fstop_5forder_25',['is_stop_order',['../namespacealgotradelib_1_1strategy.html#ac721589ebf85b2415505c8f7079ff1ff',1,'algotradelib::strategy']]],
-  ['is_5ftrading_5fday_26',['is_trading_day',['../structalgotradelib_1_1TradingCalendar.html#a45f91eb94f4349df3d2313f5f2b0c156',1,'algotradelib::TradingCalendar']]],
-  ['is_5fundefined_27',['is_undefined',['../namespacealgotradelib_1_1math.html#a113dc01ca9017f58f13b6b78193a8caa',1,'algotradelib::math']]],
-  ['is_5fvalid_5fdate_28',['is_valid_date',['../namespacealgotradelib.html#adc00701f34eddadb68c0adf22704eaea',1,'algotradelib']]],
-  ['issued_29',['issued',['../classalgotradelib_1_1backtest_1_1QueueingExecutor.html#a9edab8f8492fedbfe27c58d06e63c270',1,'algotradelib::backtest::QueueingExecutor']]]
+  ['is_5fdemo_5flogin_22',['is_demo_login',['../namespacealgotradelib.html#a047574a509f6d2c588c885860a7a54bf',1,'algotradelib']]],
+  ['is_5fenforceable_23',['is_enforceable',['../structalgotradelib_1_1SellableBasis.html#a4ed6009b28f59fe8021c2c96598e9b1f',1,'algotradelib::SellableBasis']]],
+  ['is_5fready_24',['is_ready',['../classalgotradelib_1_1OrderNoticeInbox.html#ae3bc5e73f9faf52e6645cdc7358c11b7',1,'algotradelib::OrderNoticeInbox']]],
+  ['is_5fscheduled_25',['is_scheduled',['../classalgotradelib_1_1backtest_1_1CommissionPolicy.html#adf3dd8f7c9efef6e5140daa999d31502',1,'algotradelib::backtest::CommissionPolicy']]],
+  ['is_5fstop_5forder_26',['is_stop_order',['../namespacealgotradelib_1_1strategy.html#ac721589ebf85b2415505c8f7079ff1ff',1,'algotradelib::strategy']]],
+  ['is_5ftrading_5fday_27',['is_trading_day',['../structalgotradelib_1_1TradingCalendar.html#a45f91eb94f4349df3d2313f5f2b0c156',1,'algotradelib::TradingCalendar']]],
+  ['is_5fundefined_28',['is_undefined',['../namespacealgotradelib_1_1math.html#a113dc01ca9017f58f13b6b78193a8caa',1,'algotradelib::math']]],
+  ['is_5fvalid_5fdate_29',['is_valid_date',['../namespacealgotradelib.html#adc00701f34eddadb68c0adf22704eaea',1,'algotradelib']]],
+  ['issued_30',['issued',['../classalgotradelib_1_1backtest_1_1QueueingExecutor.html#a9edab8f8492fedbfe27c58d06e63c270',1,'algotradelib::backtest::QueueingExecutor']]]
 ];

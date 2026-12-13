@@ -184,6 +184,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What one broker client implements, as compile-time constants.  <a href="structalgotradelib_1_1BrokerCaps.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BrokerError" id="r_BrokerError"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The error a broker or transport operation returns.  <a href="structalgotradelib_1_1BrokerError.html#details">More...</a><br /></td></tr>
+<tr class="memitem:BrokerMarket" id="r_BrokerMarket"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1BrokerMarket.html">BrokerMarket</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The market a broker's account trades; without hours, the whole UTC day.  <a href="structalgotradelib_1_1BrokerMarket.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BrokerSession" id="r_BrokerSession"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1BrokerSession.html">BrokerSession</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An asynchronous broker client bound to one account, with broker-neutral operations.  <a href="classalgotradelib_1_1BrokerSession.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BrokerSetup" id="r_BrokerSetup"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1BrokerSetup.html">BrokerSetup</a></td></tr>
@@ -244,6 +246,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference data for one instrument.  <a href="structalgotradelib_1_1Instrument.html#details">More...</a><br /></td></tr>
 <tr class="memitem:InstrumentId" id="r_InstrumentId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identifies an instrument: its country, venue and symbol.  <a href="structalgotradelib_1_1InstrumentId.html#details">More...</a><br /></td></tr>
+<tr class="memitem:LoginField" id="r_LoginField"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1LoginField.html">LoginField</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One field of the JSON document a broker's config and account are read from (<span class="tt">from_json_text</span>).  <a href="structalgotradelib_1_1LoginField.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MarketSegment" id="r_MarketSegment"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1MarketSegment.html">MarketSegment</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The market segment an instrument is listed on, such as KOSPI or NASDAQ.  <a href="structalgotradelib_1_1MarketSegment.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Money" id="r_Money"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1Money.html">Money</a></td></tr>
@@ -534,6 +538,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a4d621fda4d9d1d8f6d4fa0a23350146c" id="r_a4d621fda4d9d1d8f6d4fa0a23350146c"><td class="memTemplParams" colspan="2">template&lt;typename Client&gt; </td></tr>
 <tr class="memitem:a4d621fda4d9d1d8f6d4fa0a23350146c template"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1AccountInfo.html">AccountInfo</a>&lt; Client &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4d621fda4d9d1d8f6d4fa0a23350146c">resolve_account</a> (Client &amp;client, std::optional&lt; typename <a class="el" href="structalgotradelib_1_1BrokerTraits.html">BrokerTraits</a>&lt; Client &gt;::Account &gt; configured, std::string_view number={})</td></tr>
 <tr class="memdesc:a4d621fda4d9d1d8f6d4fa0a23350146c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Names the one account a session should bind, or refuses; never guesses.  <br /></td></tr>
+<tr class="memitem:a047574a509f6d2c588c885860a7a54bf" id="r_a047574a509f6d2c588c885860a7a54bf"><td class="memTemplParams" colspan="2">template&lt;typename Config&gt; </td></tr>
+<tr class="memitem:a047574a509f6d2c588c885860a7a54bf template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a047574a509f6d2c588c885860a7a54bf">is_demo_login</a> (const Config &amp;config)</td></tr>
+<tr class="memdesc:a047574a509f6d2c588c885860a7a54bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a config is a demo login's.  <br /></td></tr>
 <tr class="memitem:a33578d53c14c1cdf3c62eb42a2780996" id="r_a33578d53c14c1cdf3c62eb42a2780996"><td class="memTemplParams" colspan="2">template&lt;typename Enum, std::size_t N, typename IsEnumerator&gt; </td></tr>
 <tr class="memitem:a33578d53c14c1cdf3c62eb42a2780996 template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a33578d53c14c1cdf3c62eb42a2780996">lists_every_value</a> (const std::array&lt; Enum, N &gt; &amp;values, IsEnumerator is_enumerator) noexcept</td></tr>
 <tr class="memdesc:a33578d53c14c1cdf3c62eb42a2780996"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether a list holds every value of an enum exactly once, in any order.  <br /></td></tr>
@@ -2341,7 +2348,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l00788">788</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00797">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="fill_8hpp_source.html#l00404">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00788">decimal_subtract()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market_8hpp_source.html#l00373">algotradelib::mock::Market::holdings()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00244">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::normalize_working_orders()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="runner_8hpp_source.html#l01606">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, <a class="el" href="instrument_8hpp_source.html#l00236">algotradelib::PriceRule::round_to_tick()</a>, <a class="el" href="loop_8hpp_source.html#l00614">algotradelib::runner::ChargedCosts::since()</a>, and <a class="el" href="market__data_8hpp_source.html#l00304">algotradelib::DepthSnapshot::spread()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade__flow_8hpp_source.html#l00168">algotradelib::FlowBuckets::add()</a>, <a class="el" href="ledger_8hpp_source.html#l00282">algotradelib::backtest::ReplayLedger::apply()</a>, <a class="el" href="cost_8hpp_source.html#l00494">algotradelib::backtest::SlippageModel::apply()</a>, <a class="el" href="risk_8hpp_source.html#l00797">algotradelib::strategy::closes_toward_flat()</a>, <a class="el" href="fill_8hpp_source.html#l00404">algotradelib::backtest::NextBarFillModel::decide()</a>, <a class="el" href="types_8hpp_source.html#l00788">decimal_subtract()</a>, <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, <a class="el" href="market_8hpp_source.html#l00373">algotradelib::mock::Market::holdings()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00251">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::normalize_working_orders()</a>, <a class="el" href="market_8hpp_source.html#l00459">algotradelib::mock::Market::place()</a>, <a class="el" href="risk_8hpp_source.html#l00620">algotradelib::strategy::projected_gross_exposure()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, <a class="el" href="runner_8hpp_source.html#l01606">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, <a class="el" href="instrument_8hpp_source.html#l00236">algotradelib::PriceRule::round_to_tick()</a>, <a class="el" href="loop_8hpp_source.html#l00614">algotradelib::runner::ChargedCosts::since()</a>, and <a class="el" href="market__data_8hpp_source.html#l00304">algotradelib::DepthSnapshot::spread()</a>.</p>
 
 </div>
 </div>
@@ -2421,6 +2428,38 @@ template&lt;typename Broker&gt; </div>
 
 </div>
 </div>
+<a id="a047574a509f6d2c588c885860a7a54bf" name="a047574a509f6d2c588c885860a7a54bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a047574a509f6d2c588c885860a7a54bf">&#9670;&#160;</a></span>is_demo_login()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Config&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::is_demo_login </td>
+          <td>(</td>
+          <td class="paramtype">const Config &amp;</td>          <td class="paramname"><span class="paramname"><em>config</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Whether a config is a demo login's. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">config</td><td>The config, after <span class="tt">from_json_text</span>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Its <span class="tt">is_demo_</span>; <span class="tt">false</span> for a broker whose config has none. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00177">177</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="broker__sessions_8hpp_source.html#l00061">algotradelib::live::BrokerSessions&lt; Client &gt;::BrokerSessions()</a>, and <a class="el" href="broker__traits_8hpp_source.html#l00177">is_demo_login()</a>.</p>
+
+</div>
+</div>
 <a id="adc00701f34eddadb68c0adf22704eaea" name="adc00701f34eddadb68c0adf22704eaea"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adc00701f34eddadb68c0adf22704eaea">&#9670;&#160;</a></span>is_valid_date()</h2>
 
@@ -2455,7 +2494,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="types_8hpp_source.html#l01495">1495</a> of file <a class="el" href="types_8hpp_source.html">types.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l00919">algotradelib::kis::KisClient::adopt_calendar()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00889">algotradelib::alpaca::AlpacaBlockingClient::calendar()</a>, <a class="el" href="binance_2client_8hpp_source.html#l01071">algotradelib::binance::Client&lt; binance::Rest &gt;::calendar()</a>, <a class="el" href="kis_2client_8hpp_source.html#l04350">algotradelib::kis::KisBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01328">algotradelib::upbit::UpbitBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01562">algotradelib::upbit::UpbitBlockingClient::history_refusal()</a>, <a class="el" href="types_8hpp_source.html#l01495">is_valid_date()</a>, <a class="el" href="types_8hpp_source.html#l02790">parse_iso8601_timestamp()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00294">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::to_history_query()</a>, <a class="el" href="upbit_2traits_8hpp_source.html#l00223">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::to_history_query()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00202">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::validate_calendar()</a>, <a class="el" href="binance_2traits_8hpp_source.html#l00145">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::validate_calendar()</a>, and <a class="el" href="upbit_2traits_8hpp_source.html#l00145">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::validate_calendar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2client_8hpp_source.html#l00919">algotradelib::kis::KisClient::adopt_calendar()</a>, <a class="el" href="alpaca_2client_8hpp_source.html#l00889">algotradelib::alpaca::AlpacaBlockingClient::calendar()</a>, <a class="el" href="binance_2client_8hpp_source.html#l01071">algotradelib::binance::Client&lt; binance::Rest &gt;::calendar()</a>, <a class="el" href="kis_2client_8hpp_source.html#l04350">algotradelib::kis::KisBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01328">algotradelib::upbit::UpbitBlockingClient::calendar()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01562">algotradelib::upbit::UpbitBlockingClient::history_refusal()</a>, <a class="el" href="types_8hpp_source.html#l01495">is_valid_date()</a>, <a class="el" href="types_8hpp_source.html#l02790">parse_iso8601_timestamp()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00301">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::to_history_query()</a>, <a class="el" href="upbit_2traits_8hpp_source.html#l00230">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::to_history_query()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00209">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::validate_calendar()</a>, <a class="el" href="binance_2traits_8hpp_source.html#l00150">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::validate_calendar()</a>, and <a class="el" href="upbit_2traits_8hpp_source.html#l00152">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::validate_calendar()</a>.</p>
 
 </div>
 </div>
@@ -2491,9 +2530,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">KRX</span> if <span class="tt">asked</span> is <span class="tt">UNSPECIFIED</span> (KIS's documented default), otherwise <span class="tt">asked</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kis_2traits_8hpp_source.html#l00411">411</a> of file <a class="el" href="kis_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kis_2traits_8hpp_source.html#l00422">422</a> of file <a class="el" href="kis_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00664">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::effective_route()</a>, <a class="el" href="kis_2traits_8hpp_source.html#l00423">algotradelib::BrokerTraits&lt; kis::KisClient &gt;::effective_route()</a>, and <a class="el" href="kis_2traits_8hpp_source.html#l00411">kis_effective_route()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2traits_8hpp_source.html#l00675">algotradelib::BrokerTraits&lt; kis::KisBlockingClient &gt;::effective_route()</a>, <a class="el" href="kis_2traits_8hpp_source.html#l00434">algotradelib::BrokerTraits&lt; kis::KisClient &gt;::effective_route()</a>, and <a class="el" href="kis_2traits_8hpp_source.html#l00422">kis_effective_route()</a>.</p>
 
 </div>
 </div>
@@ -2529,9 +2568,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">asked</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2traits_8hpp_source.html#l00577">577</a> of file <a class="el" href="kiwoom_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2traits_8hpp_source.html#l00582">582</a> of file <a class="el" href="kiwoom_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00850">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::effective_route()</a>, <a class="el" href="kiwoom_2traits_8hpp_source.html#l00589">algotradelib::BrokerTraits&lt; kiwoom::KiwoomClient &gt;::effective_route()</a>, and <a class="el" href="kiwoom_2traits_8hpp_source.html#l00577">kiwoom_route()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00855">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::effective_route()</a>, <a class="el" href="kiwoom_2traits_8hpp_source.html#l00594">algotradelib::BrokerTraits&lt; kiwoom::KiwoomClient &gt;::effective_route()</a>, and <a class="el" href="kiwoom_2traits_8hpp_source.html#l00582">kiwoom_route()</a>.</p>
 
 </div>
 </div>

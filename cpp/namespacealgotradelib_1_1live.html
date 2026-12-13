@@ -127,6 +127,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacealgot
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:BrokerSessions" id="r_BrokerSessions"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1live_1_1BrokerSessions.html">BrokerSessions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The two sessions a run on a broker needs: one trades, one reads market data.  <a href="classalgotradelib_1_1live_1_1BrokerSessions.html#details">More...</a><br /></td></tr>
 <tr class="memitem:LiveRun" id="r_LiveRun"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1live_1_1LiveRun.html">LiveRun</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The steps of one live run, for a program with its own code between them; <span class="tt"><a class="el" href="#abc67e7c7071a0c6ca24573b74bec3681" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> shows their order.  <a href="classalgotradelib_1_1live_1_1LiveRun.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ProvesTradingDay" id="r_ProvesTradingDay"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1ProvesTradingDay.html">ProvesTradingDay</a></td></tr>
@@ -187,6 +189,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a4277e01edb971953e079b47f1e587440" id="r_a4277e01edb971953e079b47f1e587440"><td class="memTemplParams" colspan="2">template&lt;typename Strategy, typename Session&gt; </td></tr>
 <tr class="memitem:a4277e01edb971953e079b47f1e587440 template"><td class="memItemLeft"><a class="el" href="#aa65a45f1be7c7de25e2c730873c987c0">ObservingRunner</a>&lt; Strategy, Session &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4277e01edb971953e079b47f1e587440">bind_observer</a> (Session &amp;session, Strategy strategy, <a class="el" href="structalgotradelib_1_1strategy_1_1RiskLimits.html">strategy::RiskLimits</a> limits={}, std::size_t series_capacity=<a class="el" href="#a0e6118e139f9432f3c304e86936ca95d">default_series_capacity</a>)</td></tr>
 <tr class="memdesc:a4277e01edb971953e079b47f1e587440"><td class="mdescLeft">&#160;</td><td class="mdescRight">Binds a strategy for observation: the session's capabilities and broker tag, and nothing to send through.  <br /></td></tr>
+<tr class="memitem:a16c96a094163a4db64c9f17fbe691bef" id="r_a16c96a094163a4db64c9f17fbe691bef"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">strategy::SessionWindow</a>&#160;</td><td class="memItemRight"><a class="el" href="#a16c96a094163a4db64c9f17fbe691bef">session_window</a> (const <a class="el" href="structalgotradelib_1_1BrokerMarket.html">BrokerMarket</a> &amp;market)</td></tr>
+<tr class="memdesc:a16c96a094163a4db64c9f17fbe691bef"><td class="mdescLeft">&#160;</td><td class="mdescRight">A market's regular session as a strategy's window.  <br /></td></tr>
 <tr class="memitem:af8333a5ed01da35b7f1b1f27b0da3647" id="r_af8333a5ed01da35b7f1b1f27b0da3647"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a4b0650e6d65e9dcd541dd9e63f860dda">runner::PollOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#af8333a5ed01da35b7f1b1f27b0da3647">poll_outcome_of</a> (const <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &amp;error) noexcept</td></tr>
 <tr class="memdesc:af8333a5ed01da35b7f1b1f27b0da3647"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classifies a failed inquiry for a poll.  <br /></td></tr>
 <tr class="memitem:a993cfb46b597519bf150ae570e50e043" id="r_a993cfb46b597519bf150ae570e50e043"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a>&#160;</td><td class="memItemRight"><a class="el" href="#a993cfb46b597519bf150ae570e50e043">incomplete_history</a> (std::string code, std::string message)</td></tr>
@@ -747,6 +751,44 @@ template&lt;typename Strategy, typename Session&gt; </div>
 <p class="definition">Definition at line <a class="el" href="session__source_8hpp_source.html#l00039">39</a> of file <a class="el" href="session__source_8hpp_source.html">session_source.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="session__source_8hpp_source.html#l00039">poll_outcome_of()</a>, and <a class="el" href="session__source_8hpp_source.html#l00675">algotradelib::live::SessionSource&lt; Session, Journal, MarketData, Stream &gt;::read_order_list()</a>.</p>
+
+</div>
+</div>
+<a id="a16c96a094163a4db64c9f17fbe691bef" name="a16c96a094163a4db64c9f17fbe691bef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16c96a094163a4db64c9f17fbe691bef">&#9670;&#160;</a></span>session_window()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">strategy::SessionWindow</a> algotradelib::live::session_window </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1BrokerMarket.html">BrokerMarket</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>market</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A market's regular session as a strategy's window. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">market</td><td>The market (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerSetup.html#a59f8f9d73f96b44afe0e6262a7c3138a" title="The market an account trades; empty if not stated.">BrokerSetup::market</a></span>). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The window. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="broker__sessions_8hpp_source.html#l00025">25</a> of file <a class="el" href="broker__sessions_8hpp_source.html">broker_sessions.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="broker__sessions_8hpp_source.html#l00094">algotradelib::live::BrokerSessions&lt; Client &gt;::bind()</a>, and <a class="el" href="broker__sessions_8hpp_source.html#l00025">session_window()</a>.</p>
 
 </div>
 </div>

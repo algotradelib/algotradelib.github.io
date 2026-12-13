@@ -1,5 +1,6 @@
 var namespacealgotradelib_1_1live =
 [
+    [ "BrokerSessions", "classalgotradelib_1_1live_1_1BrokerSessions.html", "classalgotradelib_1_1live_1_1BrokerSessions" ],
     [ "LiveRun", "classalgotradelib_1_1live_1_1LiveRun.html", "classalgotradelib_1_1live_1_1LiveRun" ],
     [ "ProvesTradingDay", "structalgotradelib_1_1live_1_1ProvesTradingDay.html", null ],
     [ "ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;", "structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html", null ],
@@ -32,6 +33,7 @@ var namespacealgotradelib_1_1live =
     [ "history_page_limit", "namespacealgotradelib_1_1live.html#ad1fd89924cbff633a3d41f39ff591b2e", null ],
     [ "incomplete_history", "namespacealgotradelib_1_1live.html#a993cfb46b597519bf150ae570e50e043", null ],
     [ "poll_outcome_of", "namespacealgotradelib_1_1live.html#af8333a5ed01da35b7f1b1f27b0da3647", null ],
+    [ "session_window", "namespacealgotradelib_1_1live.html#a16c96a094163a4db64c9f17fbe691bef", null ],
     [ "trade", "namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681", null ],
     [ "default_series_capacity", "namespacealgotradelib_1_1live.html#a0e6118e139f9432f3c304e86936ca95d", null ]
 ];

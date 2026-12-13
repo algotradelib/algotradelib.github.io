@@ -133,8 +133,16 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:a3adbc75b1c156407b96c6184b91bbc4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a demo account reads reference data and the calendar with a real login; <span class="tt">false</span> if not stated.  <br /></td></tr>
 <tr class="memitem:a0fd8d9fda236443ef47db3b11b8d4bf6" id="r_a0fd8d9fda236443ef47db3b11b8d4bf6"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a0fd8d9fda236443ef47db3b11b8d4bf6">requires_order_venue</a> = port_detail::RequiresOrderVenue&lt;Traits&gt;::value</td></tr>
 <tr class="memdesc:a0fd8d9fda236443ef47db3b11b8d4bf6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the broker refuses an order that names no venue; <span class="tt">false</span> if not stated.  <br /></td></tr>
+<tr class="memitem:a9b42ff2154a086d70939ac8c0824366e" id="r_a9b42ff2154a086d70939ac8c0824366e"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a9b42ff2154a086d70939ac8c0824366e">unique_order_references</a> = port_detail::UniqueOrderReferences&lt;Traits&gt;::value</td></tr>
+<tr class="memdesc:a9b42ff2154a086d70939ac8c0824366e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the broker never gives an order's reference to another order; <span class="tt">false</span> if not stated.  <br /></td></tr>
 <tr class="memitem:a16f2164b602ab54ad66e086bd749ae08" id="r_a16f2164b602ab54ad66e086bd749ae08"><td class="memItemLeft">static constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a16f2164b602ab54ad66e086bd749ae08">token_minute_code</a> = port_detail::TokenMinuteCode&lt;Traits&gt;::value</td></tr>
 <tr class="memdesc:a16f2164b602ab54ad66e086bd749ae08"><td class="mdescLeft">&#160;</td><td class="mdescRight">The broker's code for a second access token asked within a minute; empty if not stated.  <br /></td></tr>
+<tr class="memitem:a607d6db777b826bfad28ff3d9ce4e8d1" id="r_a607d6db777b826bfad28ff3d9ce4e8d1"><td class="memItemLeft">static constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a607d6db777b826bfad28ff3d9ce4e8d1">login_fields</a> = port_detail::LoginFields&lt;Traits&gt;::value</td></tr>
+<tr class="memdesc:a607d6db777b826bfad28ff3d9ce4e8d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The login's fields, an array of <span class="tt"><a class="el" href="structalgotradelib_1_1LoginField.html" title="One field of the JSON document a broker&#39;s config and account are read from (from_json_text).">LoginField</a></span>; empty if not stated.  <br /></td></tr>
+<tr class="memitem:a59f8f9d73f96b44afe0e6262a7c3138a" id="r_a59f8f9d73f96b44afe0e6262a7c3138a"><td class="memItemLeft">static constexpr std::optional&lt; <a class="el" href="structalgotradelib_1_1BrokerMarket.html">BrokerMarket</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a59f8f9d73f96b44afe0e6262a7c3138a">market</a> = port_detail::StatedMarket&lt;Traits&gt;::value</td></tr>
+<tr class="memdesc:a59f8f9d73f96b44afe0e6262a7c3138a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The market an account trades; empty if not stated.  <br /></td></tr>
+<tr class="memitem:afc477965a489993497fbe86a9288bd31" id="r_afc477965a489993497fbe86a9288bd31"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#afc477965a489993497fbe86a9288bd31">has_demo</a> = port_detail::HasDemo&lt;typename Traits::Config&gt;::value</td></tr>
+<tr class="memdesc:afc477965a489993497fbe86a9288bd31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the broker's config has a demo environment.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename Traits&gt;<br />
@@ -146,7 +154,7 @@ struct algotradelib::BrokerSetup&lt; Traits &gt;</div><p>What a program must kno
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00106">106</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00191">191</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a3adbc75b1c156407b96c6184b91bbc4d" name="a3adbc75b1c156407b96c6184b91bbc4d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3adbc75b1c156407b96c6184b91bbc4d">&#9670;&#160;</a></span>demo_needs_real_market_data</h2>
@@ -172,7 +180,95 @@ template&lt;typename Traits&gt; </div>
 
 <p>Whether a demo account reads reference data and the calendar with a real login; <span class="tt">false</span> if not stated. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00108">108</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00193">193</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="broker__sessions_8hpp_source.html#l00061">algotradelib::live::BrokerSessions&lt; Client &gt;::BrokerSessions()</a>.</p>
+
+</div>
+</div>
+<a id="afc477965a489993497fbe86a9288bd31" name="afc477965a489993497fbe86a9288bd31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc477965a489993497fbe86a9288bd31">&#9670;&#160;</a></span>has_demo</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Traits&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerSetup.html">algotradelib::BrokerSetup</a>&lt; Traits &gt;::has_demo = port_detail::HasDemo&lt;typename Traits::Config&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the broker's config has a demo environment. </p>
+
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00205">205</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a607d6db777b826bfad28ff3d9ce4e8d1" name="a607d6db777b826bfad28ff3d9ce4e8d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a607d6db777b826bfad28ff3d9ce4e8d1">&#9670;&#160;</a></span>login_fields</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Traits&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto <a class="el" href="structalgotradelib_1_1BrokerSetup.html">algotradelib::BrokerSetup</a>&lt; Traits &gt;::login_fields = port_detail::LoginFields&lt;Traits&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The login's fields, an array of <span class="tt"><a class="el" href="structalgotradelib_1_1LoginField.html" title="One field of the JSON document a broker&#39;s config and account are read from (from_json_text).">LoginField</a></span>; empty if not stated. </p>
+
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00201">201</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a59f8f9d73f96b44afe0e6262a7c3138a" name="a59f8f9d73f96b44afe0e6262a7c3138a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59f8f9d73f96b44afe0e6262a7c3138a">&#9670;&#160;</a></span>market</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Traits&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;<a class="el" href="structalgotradelib_1_1BrokerMarket.html">BrokerMarket</a>&gt; <a class="el" href="structalgotradelib_1_1BrokerSetup.html">algotradelib::BrokerSetup</a>&lt; Traits &gt;::market = port_detail::StatedMarket&lt;Traits&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The market an account trades; empty if not stated. </p>
+
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00203">203</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="broker__sessions_8hpp_source.html#l00094">algotradelib::live::BrokerSessions&lt; Client &gt;::bind()</a>.</p>
 
 </div>
 </div>
@@ -200,7 +296,7 @@ template&lt;typename Traits&gt; </div>
 
 <p>Whether the broker refuses an order that names no venue; <span class="tt">false</span> if not stated. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00110">110</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00195">195</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -228,7 +324,35 @@ template&lt;typename Traits&gt; </div>
 
 <p>The broker's code for a second access token asked within a minute; empty if not stated. </p>
 
-<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00112">112</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00199">199</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a9b42ff2154a086d70939ac8c0824366e" name="a9b42ff2154a086d70939ac8c0824366e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b42ff2154a086d70939ac8c0824366e">&#9670;&#160;</a></span>unique_order_references</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Traits&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerSetup.html">algotradelib::BrokerSetup</a>&lt; Traits &gt;::unique_order_references = port_detail::UniqueOrderReferences&lt;Traits&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the broker never gives an order's reference to another order; <span class="tt">false</span> if not stated. </p>
+
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00197">197</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
 
 </div>
 </div>

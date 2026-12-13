@@ -198,6 +198,8 @@ Enumerations</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:ab77606b91c006595fb6a445dd0d9e1dc" id="r_ab77606b91c006595fb6a445dd0d9e1dc"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab77606b91c006595fb6a445dd0d9e1dc">calendar_cache_error</a> (std::string_view reason)</td></tr>
 <tr class="memdesc:ab77606b91c006595fb6a445dd0d9e1dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a calendar cache's error: <span class="tt">TRANSPORT</span>, not sent to the broker, code <span class="tt">calendar_cache</span>.  <br /></td></tr>
+<tr class="memitem:a95ff2796cddd12ddcf8d381c2d2e5f2d" id="r_a95ff2796cddd12ddcf8d381c2d2e5f2d"><td class="memItemLeft">std::unique_ptr&lt; ssl::context &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a95ff2796cddd12ddcf8d381c2d2e5f2d">verified_tls</a> ()</td></tr>
+<tr class="memdesc:a95ff2796cddd12ddcf8d381c2d2e5f2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a TLS context for brokers' clients that verifies certificates with the system's roots.  <br /></td></tr>
 <tr class="memitem:ab500f94a106d4b7ad9b4b58efbd1e315" id="r_ab500f94a106d4b7ad9b4b58efbd1e315"><td class="memTemplParams" colspan="2">template&lt;typename Client, typename Config&gt; </td></tr>
 <tr class="memitem:ab500f94a106d4b7ad9b4b58efbd1e315 template"><td class="memItemLeft">std::shared_ptr&lt; Client &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab500f94a106d4b7ad9b4b58efbd1e315">make_client</a> (ssl::context &amp;context, Config config, <a class="el" href="structalgotradelib_1_1network_1_1HttpClientOptions.html">HttpClientOptions</a> options, const <a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a> &amp;stores)</td></tr>
 <tr class="memdesc:ab500f94a106d4b7ad9b4b58efbd1e315"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a blocking client with the run's stores; sends nothing.  <br /></td></tr>
@@ -455,9 +457,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The client. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00041">41</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00052">52</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00041">make_client()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00052">make_client()</a>.</p>
 
 </div>
 </div>
@@ -864,6 +866,38 @@ template&lt;typename Client, typename Config&gt; </div>
 <p class="definition">Definition at line <a class="el" href="rate__limit_8hpp_source.html#l00146">146</a> of file <a class="el" href="rate__limit_8hpp_source.html">rate_limit.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="rate__limit_8hpp_source.html#l00442">algotradelib::network::RateLimitController::acquire()</a>, <a class="el" href="rate__limit_8hpp_source.html#l00433">algotradelib::network::RateLimitController::delay_until()</a>, and <a class="el" href="rate__limit_8hpp_source.html#l00146">usable_burst()</a>.</p>
+
+</div>
+</div>
+<a id="a95ff2796cddd12ddcf8d381c2d2e5f2d" name="a95ff2796cddd12ddcf8d381c2d2e5f2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95ff2796cddd12ddcf8d381c2d2e5f2d">&#9670;&#160;</a></span>verified_tls()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt; ssl::context &gt; algotradelib::network::verified_tls </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns a TLS context for brokers' clients that verifies certificates with the system's roots. </p>
+<dl class="section return"><dt>Returns</dt><dd>The context; clients borrow it, so it outlives them. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00026">26</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00026">verified_tls()</a>.</p>
 
 </div>
 </div>

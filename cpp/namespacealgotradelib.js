@@ -9,12 +9,15 @@ var namespacealgotradelib =
     [ "kis", "namespacealgotradelib_1_1kis.html", "namespacealgotradelib_1_1kis" ],
     [ "kiwoom", "namespacealgotradelib_1_1kiwoom.html", "namespacealgotradelib_1_1kiwoom" ],
     [ "krx", "namespacealgotradelib_1_1krx.html", [
+      [ "assume_whole_holdings", "namespacealgotradelib_1_1krx.html#a77f3b780a66cd40640640a1669f46f50", null ],
       [ "equity_price_rule", "namespacealgotradelib_1_1krx.html#acba6ce332b84338604c007dc68033c12", null ],
       [ "fund_price_rule", "namespacealgotradelib_1_1krx.html#ab4deaa6f17b8d801761be2c48cecd1cd", null ],
       [ "in_auction_window", "namespacealgotradelib_1_1krx.html#aa8d586a915f08ce6ccc9727739403cf6", null ],
       [ "next_auction_start", "namespacealgotradelib_1_1krx.html#a4f957275fec6d3334df029a7060e8619", null ],
       [ "price_rule_for", "namespacealgotradelib_1_1krx.html#a22f73dc909f7696fbf753e596c27d25f", null ],
-      [ "use_krx_tape", "namespacealgotradelib_1_1krx.html#aea02db3817324c1c7fdfabd9c0b50ea5", null ]
+      [ "use_krx_tape", "namespacealgotradelib_1_1krx.html#aea02db3817324c1c7fdfabd9c0b50ea5", null ],
+      [ "MARKET", "namespacealgotradelib_1_1krx.html#a3261f03bc0ff2654bb4fe7542d79bab9", null ],
+      [ "needs_holdings_scope", "namespacealgotradelib_1_1krx.html#a711f85d8f899306a33793b16fd86d09d", null ]
     ] ],
     [ "live", "namespacealgotradelib_1_1live.html", "namespacealgotradelib_1_1live" ],
     [ "math", "namespacealgotradelib_1_1math.html", "namespacealgotradelib_1_1math" ],
@@ -25,7 +28,8 @@ var namespacealgotradelib =
     [ "tossinvest", "namespacealgotradelib_1_1tossinvest.html", "namespacealgotradelib_1_1tossinvest" ],
     [ "upbit", "namespacealgotradelib_1_1upbit.html", "namespacealgotradelib_1_1upbit" ],
     [ "us", "namespacealgotradelib_1_1us.html", [
-      [ "equity_price_rule", "namespacealgotradelib_1_1us.html#ace766a700d3eddc00bd051fd92fe9cee", null ]
+      [ "equity_price_rule", "namespacealgotradelib_1_1us.html#ace766a700d3eddc00bd051fd92fe9cee", null ],
+      [ "MARKET", "namespacealgotradelib_1_1us.html#a73382a5e91678218d09bfd81ba316c48", null ]
     ] ],
     [ "AccountInfo", "structalgotradelib_1_1AccountInfo.html", "structalgotradelib_1_1AccountInfo" ],
     [ "AmendInstruction", "structalgotradelib_1_1AmendInstruction.html", "structalgotradelib_1_1AmendInstruction" ],
@@ -36,6 +40,7 @@ var namespacealgotradelib =
     [ "BookSlots", "classalgotradelib_1_1BookSlots.html", "classalgotradelib_1_1BookSlots" ],
     [ "BrokerCaps", "structalgotradelib_1_1BrokerCaps.html", "structalgotradelib_1_1BrokerCaps" ],
     [ "BrokerError", "structalgotradelib_1_1BrokerError.html", "structalgotradelib_1_1BrokerError" ],
+    [ "BrokerMarket", "structalgotradelib_1_1BrokerMarket.html", "structalgotradelib_1_1BrokerMarket" ],
     [ "BrokerSession", "classalgotradelib_1_1BrokerSession.html", "classalgotradelib_1_1BrokerSession" ],
     [ "BrokerSetup", "structalgotradelib_1_1BrokerSetup.html", "structalgotradelib_1_1BrokerSetup" ],
     [ "BrokerTraits", "structalgotradelib_1_1BrokerTraits.html", null ],
@@ -66,6 +71,7 @@ var namespacealgotradelib =
     [ "HoldingsTotals", "structalgotradelib_1_1HoldingsTotals.html", "structalgotradelib_1_1HoldingsTotals" ],
     [ "Instrument", "structalgotradelib_1_1Instrument.html", "structalgotradelib_1_1Instrument" ],
     [ "InstrumentId", "structalgotradelib_1_1InstrumentId.html", "structalgotradelib_1_1InstrumentId" ],
+    [ "LoginField", "structalgotradelib_1_1LoginField.html", "structalgotradelib_1_1LoginField" ],
     [ "MarketSegment", "structalgotradelib_1_1MarketSegment.html", "structalgotradelib_1_1MarketSegment" ],
     [ "Money", "structalgotradelib_1_1Money.html", "structalgotradelib_1_1Money" ],
     [ "NoStream", "structalgotradelib_1_1NoStream.html", "structalgotradelib_1_1NoStream" ],
@@ -228,6 +234,7 @@ var namespacealgotradelib =
     [ "decimal_subtract", "namespacealgotradelib.html#abe3d9c4a1548c2630799f32df94b2b91", null ],
     [ "error_category_is_rate_limit", "namespacealgotradelib.html#a89dc21954c13b11e8531839278d0df33", null ],
     [ "format_iso8601_utc", "namespacealgotradelib.html#af4b441ce3e349ea7e5bd7e5c80eea53c", null ],
+    [ "is_demo_login", "namespacealgotradelib.html#a047574a509f6d2c588c885860a7a54bf", null ],
     [ "is_valid_date", "namespacealgotradelib.html#adc00701f34eddadb68c0adf22704eaea", null ],
     [ "kis_effective_route", "namespacealgotradelib.html#adf0e087bc27ed5c3b5f65333b09c9bf5", null ],
     [ "kiwoom_route", "namespacealgotradelib.html#aba1fa39a1bf49ab9f92e280ec6fbbbe0", null ],

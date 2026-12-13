@@ -15,6 +15,7 @@ var searchData=
   ['venue_5fname_12',['venue_name',['../namespacealgotradelib.html#aa49b19dede2f29ad86b989492cebb3fa',1,'algotradelib']]],
   ['venuekey_13',['VenueKey',['../classalgotradelib_1_1VenueKey.html#a9515542d26ae5c6353db7fbf92a9715b',1,'algotradelib::VenueKey']]],
   ['verdict_14',['verdict',['../structalgotradelib_1_1strategy_1_1SellableEvidence.html#a4a407d7c84133939da3bc62d2049df10',1,'algotradelib::strategy::SellableEvidence::verdict()'],['../classalgotradelib_1_1strategy_1_1SellableConventionProbe.html#a2067662381d3309b87109977eed7f33c',1,'algotradelib::strategy::SellableConventionProbe::verdict()']]],
-  ['view_15',['view',['../classalgotradelib_1_1Code.html#aed1d56891d887e4b4adba0aa9984528c',1,'algotradelib::Code']]],
-  ['volume_16',['volume',['../classalgotradelib_1_1analytics_1_1SeriesFrame.html#a681fcd1f57c242a0a2af36d541f05ff9',1,'algotradelib::analytics::SeriesFrame']]]
+  ['verified_5ftls_15',['verified_tls',['../namespacealgotradelib_1_1network.html#a95ff2796cddd12ddcf8d381c2d2e5f2d',1,'algotradelib::network']]],
+  ['view_16',['view',['../classalgotradelib_1_1Code.html#aed1d56891d887e4b4adba0aa9984528c',1,'algotradelib::Code']]],
+  ['volume_17',['volume',['../classalgotradelib_1_1analytics_1_1SeriesFrame.html#a681fcd1f57c242a0a2af36d541f05ff9',1,'algotradelib::analytics::SeriesFrame']]]
 ];

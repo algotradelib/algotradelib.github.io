@@ -130,6 +130,7 @@ var annotated_dup =
         [ "KiwoomTradeStream", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream.html", "classalgotradelib_1_1kiwoom_1_1KiwoomTradeStream" ]
       ] ],
       [ "live", "namespacealgotradelib_1_1live.html", [
+        [ "BrokerSessions", "classalgotradelib_1_1live_1_1BrokerSessions.html", "classalgotradelib_1_1live_1_1BrokerSessions" ],
         [ "LiveRun", "classalgotradelib_1_1live_1_1LiveRun.html", "classalgotradelib_1_1live_1_1LiveRun" ],
         [ "ProvesTradingDay", "structalgotradelib_1_1live_1_1ProvesTradingDay.html", null ],
         [ "ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;", "structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html", null ],
@@ -330,6 +331,7 @@ var annotated_dup =
       [ "BookSlots", "classalgotradelib_1_1BookSlots.html", "classalgotradelib_1_1BookSlots" ],
       [ "BrokerCaps", "structalgotradelib_1_1BrokerCaps.html", "structalgotradelib_1_1BrokerCaps" ],
       [ "BrokerError", "structalgotradelib_1_1BrokerError.html", "structalgotradelib_1_1BrokerError" ],
+      [ "BrokerMarket", "structalgotradelib_1_1BrokerMarket.html", "structalgotradelib_1_1BrokerMarket" ],
       [ "BrokerSession", "classalgotradelib_1_1BrokerSession.html", "classalgotradelib_1_1BrokerSession" ],
       [ "BrokerSetup", "structalgotradelib_1_1BrokerSetup.html", "structalgotradelib_1_1BrokerSetup" ],
       [ "BrokerTraits", "structalgotradelib_1_1BrokerTraits.html", null ],
@@ -360,6 +362,7 @@ var annotated_dup =
       [ "HoldingsTotals", "structalgotradelib_1_1HoldingsTotals.html", "structalgotradelib_1_1HoldingsTotals" ],
       [ "Instrument", "structalgotradelib_1_1Instrument.html", "structalgotradelib_1_1Instrument" ],
       [ "InstrumentId", "structalgotradelib_1_1InstrumentId.html", "structalgotradelib_1_1InstrumentId" ],
+      [ "LoginField", "structalgotradelib_1_1LoginField.html", "structalgotradelib_1_1LoginField" ],
       [ "MarketSegment", "structalgotradelib_1_1MarketSegment.html", "structalgotradelib_1_1MarketSegment" ],
       [ "Money", "structalgotradelib_1_1Money.html", "structalgotradelib_1_1Money" ],
       [ "NoStream", "structalgotradelib_1_1NoStream.html", "structalgotradelib_1_1NoStream" ],

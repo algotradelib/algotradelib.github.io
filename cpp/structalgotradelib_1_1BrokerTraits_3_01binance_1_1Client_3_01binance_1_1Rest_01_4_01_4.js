@@ -61,6 +61,8 @@ var structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest
     [ "history_limit", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#ac05ef0ca8cbc9d0ad4eb64dc433d4cc8", null ],
     [ "history_requires_range", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aecb4a48c4d21869e2fad765a82d02bce", null ],
     [ "history_requires_symbol", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#ac3956635e8f51b293616afbe28fb2d96", null ],
+    [ "login_fields", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#a8e698d1b141c49e657b51d0875efd0a4", null ],
+    [ "market", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#a6b2f8f9f2594105336700bcce8f437ac", null ],
     [ "name", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#a1589be6085516e7f95ab1ef998aef7fe", null ],
     [ "sellable_source", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aa7a25b58d2b313d30ead567ddf8b6a73", null ],
     [ "working_orders_state_terminal", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#acecc14b8d001a6e6c4ec8d353fd06223", null ]
