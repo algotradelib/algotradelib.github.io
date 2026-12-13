@@ -54,6 +54,7 @@ var hierarchy =
     [ "algotradelib::BrokerError", "structalgotradelib_1_1BrokerError.html", null ],
     [ "algotradelib::runner::BrokerRefusal", "structalgotradelib_1_1runner_1_1BrokerRefusal.html", null ],
     [ "algotradelib::BrokerSession&lt; Client &gt;", "classalgotradelib_1_1BrokerSession.html", null ],
+    [ "algotradelib::BrokerSetup&lt; Traits &gt;", "structalgotradelib_1_1BrokerSetup.html", null ],
     [ "algotradelib::BrokerTraits&lt; Client &gt;", "structalgotradelib_1_1BrokerTraits.html", null ],
     [ "algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html", null ],
     [ "algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html", null ],
@@ -77,6 +78,9 @@ var hierarchy =
     [ "algotradelib::tossinvest::traits_detail::Capabilities", null, [
       [ "algotradelib::BrokerTraits< tossinvest::TossBlockingClient >", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html", null ],
       [ "algotradelib::BrokerTraits< tossinvest::TossClient >", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossClient_01_4.html", null ]
+    ] ],
+    [ "Session::Caps", null, [
+      [ "algotradelib::live::TradedToday< Session >::Caps", "structalgotradelib_1_1live_1_1TradedToday_1_1Caps.html", null ]
     ] ],
     [ "algotradelib::runner::ChargedCosts", "structalgotradelib_1_1runner_1_1ChargedCosts.html", null ],
     [ "algotradelib::binance::Client&lt; Transport &gt;", "classalgotradelib_1_1binance_1_1Client.html", null ],
@@ -152,6 +156,7 @@ var hierarchy =
       [ "algotradelib::backtest::is_book_fill_model< BookFillModel >", "structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html", null ],
       [ "algotradelib::backtest::is_price_join< Join, std::enable_if_t< std::is_convertible_v< decltype(std::declval< const Join & >().join(double{}, double{}, double{})), double > > >", "structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html", null ],
       [ "algotradelib::backtest::is_window_scheme< Scheme, std::enable_if_t< std::is_convertible_v< decltype(std::declval< const Scheme & >().train(std::size_t{}, std::declval< const FoldLengths & >())), IndexRange > > >", "structalgotradelib_1_1backtest_1_1is__window__scheme_3_01Scheme_00_01std_1_1enable__if__t_3_01st78dd9823fcdae9fb5106fec7a4ed3015.html", null ],
+      [ "algotradelib::live::ProvesTradingDay< TradedToday< Session > >", "structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html", null ],
       [ "algotradelib::runner::runner_counts_kept_drops< Runner, std::void_t< decltype(std::declval< const Runner & >().kept_intents_dropped())> >", "structalgotradelib_1_1runner_1_1runner__counts__kept__drops_3_01Runner_00_01std_1_1void__t_3_01d39a75f7f3706a263018f7dc31153d800.html", null ],
       [ "algotradelib::runner::runner_counts_warmup< Runner, std::void_t< decltype(std::declval< const Runner & >().warmup_instructions_discarded())> >", "structalgotradelib_1_1runner_1_1runner__counts__warmup_3_01Runner_00_01std_1_1void__t_3_01declty589a3e9bdd8d8dadba342111af057e9e.html", null ],
       [ "algotradelib::runner::runner_feeds_announced_session< Runner, std::void_t< decltype(std::declval< Runner & >().feed(std::declval< strategy::MarketPhase >(), std::declval< const strategy::MarketSession & >()))> >", "structalgotradelib_1_1runner_1_1runner__feeds__announced__session_3_01Runner_00_01std_1_1void__ta1c7f3d9047fc658459803cb48216974.html", null ],
@@ -166,6 +171,7 @@ var hierarchy =
       [ "algotradelib::backtest::is_book_fill_model< T >", "structalgotradelib_1_1backtest_1_1is__book__fill__model.html", null ],
       [ "algotradelib::backtest::is_price_join< Join, typename >", "structalgotradelib_1_1backtest_1_1is__price__join.html", null ],
       [ "algotradelib::backtest::is_window_scheme< Scheme, typename >", "structalgotradelib_1_1backtest_1_1is__window__scheme.html", null ],
+      [ "algotradelib::live::ProvesTradingDay< Market >", "structalgotradelib_1_1live_1_1ProvesTradingDay.html", null ],
       [ "algotradelib::runner::runner_counts_kept_drops< Runner, typename >", "structalgotradelib_1_1runner_1_1runner__counts__kept__drops.html", null ],
       [ "algotradelib::runner::runner_counts_warmup< Runner, typename >", "structalgotradelib_1_1runner_1_1runner__counts__warmup.html", null ],
       [ "algotradelib::runner::runner_feeds_announced_session< Runner, typename >", "structalgotradelib_1_1runner_1_1runner__feeds__announced__session.html", null ],
@@ -414,6 +420,7 @@ var hierarchy =
     [ "algotradelib::tossinvest::TossBlockingClient", "classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html", null ],
     [ "algotradelib::tossinvest::TossDepthStream", "classalgotradelib_1_1tossinvest_1_1TossDepthStream.html", null ],
     [ "algotradelib::tossinvest::TossOrderQuery", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html", null ],
+    [ "algotradelib::live::TradedToday&lt; Session &gt;", "classalgotradelib_1_1live_1_1TradedToday.html", null ],
     [ "algotradelib::TradeFlow", "structalgotradelib_1_1TradeFlow.html", null ],
     [ "algotradelib::TradePrint", "structalgotradelib_1_1TradePrint.html", null ],
     [ "algotradelib::TradeRow", "structalgotradelib_1_1TradeRow.html", null ],
@@ -429,6 +436,7 @@ var hierarchy =
       [ "algotradelib::backtest::is_book_fill_model< BookFillModel >", "structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html", null ],
       [ "algotradelib::backtest::is_price_join< Join, std::enable_if_t< std::is_convertible_v< decltype(std::declval< const Join & >().join(double{}, double{}, double{})), double > > >", "structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html", null ],
       [ "algotradelib::backtest::is_window_scheme< Scheme, std::enable_if_t< std::is_convertible_v< decltype(std::declval< const Scheme & >().train(std::size_t{}, std::declval< const FoldLengths & >())), IndexRange > > >", "structalgotradelib_1_1backtest_1_1is__window__scheme_3_01Scheme_00_01std_1_1enable__if__t_3_01st78dd9823fcdae9fb5106fec7a4ed3015.html", null ],
+      [ "algotradelib::live::ProvesTradingDay< TradedToday< Session > >", "structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html", null ],
       [ "algotradelib::runner::runner_counts_kept_drops< Runner, std::void_t< decltype(std::declval< const Runner & >().kept_intents_dropped())> >", "structalgotradelib_1_1runner_1_1runner__counts__kept__drops_3_01Runner_00_01std_1_1void__t_3_01d39a75f7f3706a263018f7dc31153d800.html", null ],
       [ "algotradelib::runner::runner_counts_warmup< Runner, std::void_t< decltype(std::declval< const Runner & >().warmup_instructions_discarded())> >", "structalgotradelib_1_1runner_1_1runner__counts__warmup_3_01Runner_00_01std_1_1void__t_3_01declty589a3e9bdd8d8dadba342111af057e9e.html", null ],
       [ "algotradelib::runner::runner_feeds_announced_session< Runner, std::void_t< decltype(std::declval< Runner & >().feed(std::declval< strategy::MarketPhase >(), std::declval< const strategy::MarketSession & >()))> >", "structalgotradelib_1_1runner_1_1runner__feeds__announced__session_3_01Runner_00_01std_1_1void__ta1c7f3d9047fc658459803cb48216974.html", null ],

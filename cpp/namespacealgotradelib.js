@@ -13,7 +13,8 @@ var namespacealgotradelib =
       [ "fund_price_rule", "namespacealgotradelib_1_1krx.html#ab4deaa6f17b8d801761be2c48cecd1cd", null ],
       [ "in_auction_window", "namespacealgotradelib_1_1krx.html#aa8d586a915f08ce6ccc9727739403cf6", null ],
       [ "next_auction_start", "namespacealgotradelib_1_1krx.html#a4f957275fec6d3334df029a7060e8619", null ],
-      [ "price_rule_for", "namespacealgotradelib_1_1krx.html#a22f73dc909f7696fbf753e596c27d25f", null ]
+      [ "price_rule_for", "namespacealgotradelib_1_1krx.html#a22f73dc909f7696fbf753e596c27d25f", null ],
+      [ "use_krx_tape", "namespacealgotradelib_1_1krx.html#aea02db3817324c1c7fdfabd9c0b50ea5", null ]
     ] ],
     [ "live", "namespacealgotradelib_1_1live.html", "namespacealgotradelib_1_1live" ],
     [ "math", "namespacealgotradelib_1_1math.html", "namespacealgotradelib_1_1math" ],
@@ -36,6 +37,7 @@ var namespacealgotradelib =
     [ "BrokerCaps", "structalgotradelib_1_1BrokerCaps.html", "structalgotradelib_1_1BrokerCaps" ],
     [ "BrokerError", "structalgotradelib_1_1BrokerError.html", "structalgotradelib_1_1BrokerError" ],
     [ "BrokerSession", "classalgotradelib_1_1BrokerSession.html", "classalgotradelib_1_1BrokerSession" ],
+    [ "BrokerSetup", "structalgotradelib_1_1BrokerSetup.html", "structalgotradelib_1_1BrokerSetup" ],
     [ "BrokerTraits", "structalgotradelib_1_1BrokerTraits.html", null ],
     [ "BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4" ],
     [ "BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4" ],

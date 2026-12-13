@@ -21,5 +21,7 @@ var searchData=
   ['probebroker_18',['ProbeBroker',['../structalgotradelib_1_1strategy_1_1ProbeBroker.html',1,'algotradelib::strategy']]],
   ['probecontextt_19',['ProbeContextT',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
   ['probecontextt_3c_20allcaps_20_3e_20',['ProbeContextT&lt; AllCaps &gt;',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
-  ['probecontextt_3c_20nocaps_20_3e_21',['ProbeContextT&lt; NoCaps &gt;',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]]
+  ['probecontextt_3c_20nocaps_20_3e_21',['ProbeContextT&lt; NoCaps &gt;',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
+  ['provestradingday_22',['ProvesTradingDay',['../structalgotradelib_1_1live_1_1ProvesTradingDay.html',1,'algotradelib::live']]],
+  ['provestradingday_3c_20tradedtoday_3c_20session_20_3e_20_3e_23',['ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;',['../structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html',1,'algotradelib::live']]]
 ];

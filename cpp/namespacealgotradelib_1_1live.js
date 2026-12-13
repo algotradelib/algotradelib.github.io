@@ -1,10 +1,13 @@
 var namespacealgotradelib_1_1live =
 [
     [ "LiveRun", "classalgotradelib_1_1live_1_1LiveRun.html", "classalgotradelib_1_1live_1_1LiveRun" ],
+    [ "ProvesTradingDay", "structalgotradelib_1_1live_1_1ProvesTradingDay.html", null ],
+    [ "ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;", "structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html", null ],
     [ "RunResult", "structalgotradelib_1_1live_1_1RunResult.html", "structalgotradelib_1_1live_1_1RunResult" ],
     [ "RunSettings", "structalgotradelib_1_1live_1_1RunSettings.html", "structalgotradelib_1_1live_1_1RunSettings" ],
     [ "SessionExecutor", "classalgotradelib_1_1live_1_1SessionExecutor.html", "classalgotradelib_1_1live_1_1SessionExecutor" ],
     [ "SessionSource", "classalgotradelib_1_1live_1_1SessionSource.html", "classalgotradelib_1_1live_1_1SessionSource" ],
+    [ "TradedToday", "classalgotradelib_1_1live_1_1TradedToday.html", "classalgotradelib_1_1live_1_1TradedToday" ],
     [ "BoundRunner", "namespacealgotradelib_1_1live.html#ac4f8c120794b9394f371bc416b2dc8ea", null ],
     [ "JournaledRunner", "namespacealgotradelib_1_1live.html#a22273fb3e687a1037b43875f4367026a", null ],
     [ "ObservingRunner", "namespacealgotradelib_1_1live.html#aa65a45f1be7c7de25e2c730873c987c0", null ],

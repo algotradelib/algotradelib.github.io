@@ -131,10 +131,13 @@ var annotated_dup =
       ] ],
       [ "live", "namespacealgotradelib_1_1live.html", [
         [ "LiveRun", "classalgotradelib_1_1live_1_1LiveRun.html", "classalgotradelib_1_1live_1_1LiveRun" ],
+        [ "ProvesTradingDay", "structalgotradelib_1_1live_1_1ProvesTradingDay.html", null ],
+        [ "ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;", "structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html", null ],
         [ "RunResult", "structalgotradelib_1_1live_1_1RunResult.html", "structalgotradelib_1_1live_1_1RunResult" ],
         [ "RunSettings", "structalgotradelib_1_1live_1_1RunSettings.html", "structalgotradelib_1_1live_1_1RunSettings" ],
         [ "SessionExecutor", "classalgotradelib_1_1live_1_1SessionExecutor.html", "classalgotradelib_1_1live_1_1SessionExecutor" ],
-        [ "SessionSource", "classalgotradelib_1_1live_1_1SessionSource.html", "classalgotradelib_1_1live_1_1SessionSource" ]
+        [ "SessionSource", "classalgotradelib_1_1live_1_1SessionSource.html", "classalgotradelib_1_1live_1_1SessionSource" ],
+        [ "TradedToday", "classalgotradelib_1_1live_1_1TradedToday.html", "classalgotradelib_1_1live_1_1TradedToday" ]
       ] ],
       [ "math", "namespacealgotradelib_1_1math.html", [
         [ "ColMajorMatrix", "classalgotradelib_1_1math_1_1ColMajorMatrix.html", "classalgotradelib_1_1math_1_1ColMajorMatrix" ],
@@ -328,6 +331,7 @@ var annotated_dup =
       [ "BrokerCaps", "structalgotradelib_1_1BrokerCaps.html", "structalgotradelib_1_1BrokerCaps" ],
       [ "BrokerError", "structalgotradelib_1_1BrokerError.html", "structalgotradelib_1_1BrokerError" ],
       [ "BrokerSession", "classalgotradelib_1_1BrokerSession.html", "classalgotradelib_1_1BrokerSession" ],
+      [ "BrokerSetup", "structalgotradelib_1_1BrokerSetup.html", "structalgotradelib_1_1BrokerSetup" ],
       [ "BrokerTraits", "structalgotradelib_1_1BrokerTraits.html", null ],
       [ "BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4" ],
       [ "BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4" ],

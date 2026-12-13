@@ -78,8 +78,9 @@ var searchData=
   ['usable_5fburst_75',['usable_burst',['../namespacealgotradelib_1_1network.html#a3acbcbad72597790e84e409ed51ff185',1,'algotradelib::network']]],
   ['usd_76',['usd',['../classalgotradelib_1_1Currency.html#a13193725796b2649f3789b616fa6d53b',1,'algotradelib::Currency']]],
   ['use_5fkey_77',['use_key',['../classalgotradelib_1_1kis_1_1KisNoticeSession.html#ac185943396c40d61ed350a039e37cb2e',1,'algotradelib::kis::KisNoticeSession']]],
-  ['use_5ftoken_78',['use_token',['../classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession.html#a4fe06f9d1d61bafe0d9e0c6f8ad2794a',1,'algotradelib::tossinvest::detail::BookSession']]],
-  ['user_20guide_79',['User guide',['../guide.html',1,'']]],
-  ['using_20it_80',['Using it',['../index.html#autotoc_md8',1,'']]],
-  ['utc_5foffset_5f_81',['utc_offset_',['../structalgotradelib_1_1strategy_1_1SessionWindow.html#a2a917ccf962074809ea13f130a52c6a0',1,'algotradelib::strategy::SessionWindow::utc_offset_'],['../structalgotradelib_1_1runner_1_1SessionWindow.html#a2a917ccf962074809ea13f130a52c6a0',1,'algotradelib::runner::SessionWindow::utc_offset_']]]
+  ['use_5fkrx_5ftape_78',['use_krx_tape',['../namespacealgotradelib_1_1krx.html#aea02db3817324c1c7fdfabd9c0b50ea5',1,'algotradelib::krx']]],
+  ['use_5ftoken_79',['use_token',['../classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession.html#a4fe06f9d1d61bafe0d9e0c6f8ad2794a',1,'algotradelib::tossinvest::detail::BookSession']]],
+  ['user_20guide_80',['User guide',['../guide.html',1,'']]],
+  ['using_20it_81',['Using it',['../index.html#autotoc_md8',1,'']]],
+  ['utc_5foffset_5f_82',['utc_offset_',['../structalgotradelib_1_1strategy_1_1SessionWindow.html#a2a917ccf962074809ea13f130a52c6a0',1,'algotradelib::strategy::SessionWindow::utc_offset_'],['../structalgotradelib_1_1runner_1_1SessionWindow.html#a2a917ccf962074809ea13f130a52c6a0',1,'algotradelib::runner::SessionWindow::utc_offset_']]]
 ];

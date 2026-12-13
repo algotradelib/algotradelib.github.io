@@ -14,13 +14,14 @@ var searchData=
   ['tossdepthstream_11',['TossDepthStream',['../classalgotradelib_1_1tossinvest_1_1TossDepthStream.html',1,'algotradelib::tossinvest']]],
   ['tossorderquery_12',['TossOrderQuery',['../structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html',1,'algotradelib::tossinvest']]],
   ['tossrest_13',['TossRest',['../structalgotradelib_1_1tossinvest_1_1TossRest.html',1,'algotradelib::tossinvest']]],
-  ['tradeflow_14',['TradeFlow',['../structalgotradelib_1_1TradeFlow.html',1,'algotradelib']]],
-  ['tradeprint_15',['TradePrint',['../structalgotradelib_1_1TradePrint.html',1,'algotradelib']]],
-  ['traderow_16',['TradeRow',['../structalgotradelib_1_1TradeRow.html',1,'algotradelib']]],
-  ['tradetolerance_17',['TradeTolerance',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html',1,'algotradelib::strategy']]],
-  ['tradingcalendar_18',['TradingCalendar',['../structalgotradelib_1_1TradingCalendar.html',1,'algotradelib']]],
-  ['tradingday_19',['TradingDay',['../structalgotradelib_1_1TradingDay.html',1,'algotradelib']]],
-  ['type_5flist_20',['type_list',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
-  ['type_5flist_3c_20kis_3a_3akisblockingclient_2c_20kiwoom_3a_3akiwoomblockingclient_2c_20tossinvest_3a_3atossblockingclient_2c_20alpaca_3a_3aalpacablockingclient_2c_20upbit_3a_3aupbitblockingclient_2c_20binance_3a_3aclient_3c_3e_20_3e_21',['type_list&lt; kis::KisBlockingClient, kiwoom::KiwoomBlockingClient, tossinvest::TossBlockingClient, alpaca::AlpacaBlockingClient, upbit::UpbitBlockingClient, binance::Client&lt;&gt; &gt;',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
-  ['type_5ftag_22',['type_tag',['../structalgotradelib_1_1type__tag.html',1,'algotradelib']]]
+  ['tradedtoday_14',['TradedToday',['../classalgotradelib_1_1live_1_1TradedToday.html',1,'algotradelib::live']]],
+  ['tradeflow_15',['TradeFlow',['../structalgotradelib_1_1TradeFlow.html',1,'algotradelib']]],
+  ['tradeprint_16',['TradePrint',['../structalgotradelib_1_1TradePrint.html',1,'algotradelib']]],
+  ['traderow_17',['TradeRow',['../structalgotradelib_1_1TradeRow.html',1,'algotradelib']]],
+  ['tradetolerance_18',['TradeTolerance',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html',1,'algotradelib::strategy']]],
+  ['tradingcalendar_19',['TradingCalendar',['../structalgotradelib_1_1TradingCalendar.html',1,'algotradelib']]],
+  ['tradingday_20',['TradingDay',['../structalgotradelib_1_1TradingDay.html',1,'algotradelib']]],
+  ['type_5flist_21',['type_list',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
+  ['type_5flist_3c_20kis_3a_3akisblockingclient_2c_20kiwoom_3a_3akiwoomblockingclient_2c_20tossinvest_3a_3atossblockingclient_2c_20alpaca_3a_3aalpacablockingclient_2c_20upbit_3a_3aupbitblockingclient_2c_20binance_3a_3aclient_3c_3e_20_3e_22',['type_list&lt; kis::KisBlockingClient, kiwoom::KiwoomBlockingClient, tossinvest::TossBlockingClient, alpaca::AlpacaBlockingClient, upbit::UpbitBlockingClient, binance::Client&lt;&gt; &gt;',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
+  ['type_5ftag_23',['type_tag',['../structalgotradelib_1_1type__tag.html',1,'algotradelib']]]
 ];

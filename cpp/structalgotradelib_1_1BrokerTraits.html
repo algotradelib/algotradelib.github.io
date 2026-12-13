@@ -162,6 +162,10 @@ struct algotradelib::BrokerTraits&lt; Client &gt;</div><p>Describes one broker c
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">no_account()</span>, an <span class="tt">Account</span> for a session that reads market data only  </td><td class="markdownTableBodyNone">optional: only where every account path refuses that value before I/O  </td></tr>
 <tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">effective_route(Venue)</span>, the venue an order naming the given one reaches  </td><td class="markdownTableBodyNone">optional: without it, the venue asked for is taken as the route  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">demo_needs_real_market_data</span>, <span class="tt">requires_order_venue</span>, <span class="tt">token_minute_code</span>  </td><td class="markdownTableBodyNone">optional: read them through <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerSetup.html" title="What a program must know to set up a broker, from the optional members of its traits.">BrokerSetup</a></span>, which gives each a default  </td></tr>
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">OrderStream</span>, the broker's order-notice stream (<span class="tt"><a class="el" href="order__stream_8hpp_source.html">core/order_stream.hpp</a></span>)  </td><td class="markdownTableBodyNone">optional: without it, <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span> is <span class="tt"><a class="el" href="structalgotradelib_1_1NoStream.html" title="The order stream of a broker without one: a live::SessionSource over it polls exactly as before.">NoStream</a></span>  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">TradeStream</span>, the broker's stream that carries trades (<span class="tt"><a class="el" href="order__stream_8hpp_source.html">core/order_stream.hpp</a></span>)  </td><td class="markdownTableBodyNone">optional: without it, <span class="tt"><a class="el" href="namespacealgotradelib.html#af7945ff0ae9c8653807bcd8680f85275" title="The stream type of a session&#39;s broker that carries trades, and order notices where is_notice_stream: ...">trade_stream_t</a></span> is <span class="tt"><a class="el" href="structalgotradelib_1_1NoStream.html" title="The order stream of a broker without one: a live::SessionSource over it polls exactly as before.">NoStream</a></span>  </td></tr>
@@ -176,7 +180,7 @@ struct algotradelib::BrokerTraits&lt; Client &gt;</div><p>Describes one broker c
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00046">46</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="broker__traits_8hpp_source.html#l00050">50</a> of file <a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a>.</p>
 </div><hr/>The documentation for this struct was generated from the following file:<ul>
 <li>algotradelib/src/core/<a class="el" href="broker__traits_8hpp_source.html">broker_traits.hpp</a></li>
 </ul>
