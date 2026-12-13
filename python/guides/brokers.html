@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-147836aa028000c8f43acaefe04f05ef.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-070834da161db6b393bc45cff3f62a2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-248d7cf01e7ab24d6e899a0d861072e3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-070834da161db6b393bc45cff3f62a2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-041b4c8b7e0b111ac3cb94595dd958aa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -425,7 +425,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> pyatl.trade(Hold(), [<span class="st">"005930"</span>], broker<span class="op">=</span><span class="st">"kis"</span>, interval<span class="op">=</span><span class="st">"1m"</span>, journal<span class="op">=</span><span class="st">"kis-demo.jsonl"</span>, limit_offset<span class="op">=</span><span class="fl">0.01</span>)</span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(result.ending, result.open_orders)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>A run at a broker needs an intraday <code>interval</code>, such as “1m”. <code>env</code> is “demo” where the broker has one. A broker without a demo trades real money, and only with <code>env="real"</code> written out. <code>limit_offset</code> sends each target as a limit that far from the last close; without it a target is a market order. <code>fills</code>, <code>orders</code> and <code>positions</code> are None at a broker, and <code>cash</code> too unless the run has <code>cash=</code>; <code>open_orders</code> lists the others’ orders left on the symbols.</p>
+<p><code>interval</code> is one the broker gives bars for, such as “1m” or “1d”. <code>env</code> is “demo” where the broker has one. A broker without a demo trades real money, and only with <code>env="real"</code> written out. <code>limit_offset</code> sends each target as a limit that far from the last close; without it a target is a market order. <code>fills</code>, <code>orders</code> and <code>positions</code> are None at a broker, and <code>cash</code> too unless the run has <code>cash=</code>; <code>open_orders</code> lists the others’ orders left on the symbols.</p>
 </section>
 <section id="what-every-run-does" class="level2">
 <h2 class="anchored" data-anchor-id="what-every-run-does">What every run does</h2>
@@ -438,6 +438,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>A journal belongs to one broker, environment, key and account. Give the same file again after a stop or a crash, and settle what it still waits for before changing the key.</li>
 <li><code>target(symbol, 0)</code> sells the whole holding, fractions included.</li>
 <li><code>max_order_value</code> values a market order at the last price; it may fill above it.</li>
+<li>A read at the start refused for the broker’s rate is tried twice more, as cmdatl does.</li>
 <li>Access tokens and market calendars are kept where cmdatl keeps them (<code>$XDG_CACHE_HOME/cmdatl</code>, else <code>~/.cache/cmdatl</code>), so pyatl and cmdatl share one token per key.</li>
 </ul>
 </section>
@@ -447,7 +448,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h3 class="anchored" data-anchor-id="kis-kis">KIS (<code>kis</code>)</h3>
 <ul>
 <li>The demo reads market data with a real login: store both, <code>pyatl.login("kis")</code> and <code>pyatl.login("kis", env="real")</code>.</li>
-<li>KIS gives one access token a minute: a start right after another may be refused; start again a minute later.</li>
+<li>KIS gives one access token a minute: a start right after another waits that minute once.</li>
 </ul>
 </section>
 <section id="kiwoom-kiwoom" class="level3">
