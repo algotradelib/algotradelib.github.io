@@ -307,6 +307,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="dropdown-item" href="../guides/measures.html">
  <span class="dropdown-text">Measures of your own</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../guides/brokers.html">
+ <span class="dropdown-text">Trading at a broker</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
@@ -341,7 +345,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#reference" id="toc-reference" class="nav-link active" data-scroll-target="#reference">Reference</a>
   <ul class="collapse">
   <li><a href="#backtest" id="toc-backtest" class="nav-link" data-scroll-target="#backtest">Backtest</a></li>
-  <li><a href="#mock-run" id="toc-mock-run" class="nav-link" data-scroll-target="#mock-run">Mock run</a></li>
+  <li><a href="#live-run" id="toc-live-run" class="nav-link" data-scroll-target="#live-run">Live run</a></li>
   <li><a href="#strategy-interface" id="toc-strategy-interface" class="nav-link" data-scroll-target="#strategy-interface">Strategy interface</a></li>
   </ul></li>
   </ul>
@@ -376,18 +380,22 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
-<section id="mock-run" class="level2">
-<h2 class="anchored" data-anchor-id="mock-run">Mock run</h2>
-<p>Run a strategy through the live trading loop on a mock broker; no real order is sent.</p>
+<section id="live-run" class="level2">
+<h2 class="anchored" data-anchor-id="live-run">Live run</h2>
+<p>Run a strategy through the live trading loop, on a mock broker or at a real one.</p>
 <table class="caption-top table">
 <tbody>
 <tr class="odd">
 <td><a href="../reference/trade.html#pyatl.trade">trade</a></td>
-<td>Runs <code>strategy</code> through the live trading loop on a mock broker; no real order is sent.</td>
+<td>Runs <code>strategy</code> through the live trading loop, on a mock broker or at a real one.</td>
 </tr>
 <tr class="even">
 <td><a href="../reference/TradeResult.html#pyatl.TradeResult">TradeResult</a></td>
-<td>What one mock run left.</td>
+<td>What one run left.</td>
+</tr>
+<tr class="odd">
+<td><a href="../reference/login.html#pyatl.login">login</a></td>
+<td>Asks for a broker’s login and stores it in the system’s key store, where <code>trade()</code> reads it.</td>
 </tr>
 </tbody>
 </table>

@@ -342,6 +342,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="dropdown-item" href="../guides/measures.html">
  <span class="dropdown-text">Measures of your own</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../guides/brokers.html">
+ <span class="dropdown-text">Trading at a broker</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
@@ -398,26 +402,33 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="op">*</span>,</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    journal,</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    broker<span class="op">=</span><span class="st">'mock'</span>,</span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    warmup<span class="op">=</span><span class="dv">0</span>,</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    interval<span class="op">=</span><span class="st">'1d'</span>,</span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    stamp<span class="op">=</span><span class="st">'open'</span>,</span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    cash<span class="op">=</span><span class="dv">100000000</span>,</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    commission<span class="op">=</span><span class="dv">0</span>,</span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    min_commission<span class="op">=</span><span class="dv">0</span>,</span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    sell_tax<span class="op">=</span><span class="dv">0</span>,</span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    slippage_ticks<span class="op">=</span><span class="dv">0</span>,</span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    scale<span class="op">=</span><span class="dv">4</span>,</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Runs <code>strategy</code> through the live trading loop on a mock broker; no real order is sent.</p>
-<p>The mock market moves through <code>data</code> in 15-minute steps without waiting. When the data ends, open orders are withdrawn and positions are kept.</p>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    env<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    warmup<span class="op">=</span><span class="dv">0</span>,</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    interval<span class="op">=</span><span class="st">'1d'</span>,</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    stamp<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    cash<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    commission<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    min_commission<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    sell_tax<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    slippage_ticks<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    scale<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    limit_offset<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    max_order_value<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    max_position<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    max_gross_exposure<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    max_orders_per_minute<span class="op">=</span><span class="va">None</span>,</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Runs <code>strategy</code> through the live trading loop, on a mock broker or at a real one.</p>
+<p>On the mock no real order is sent: the market moves through <code>data</code> in 15-minute steps without waiting. When the data ends, open orders are withdrawn and positions are kept.</p>
+<p><strong>At a broker this places orders.</strong> It runs until Ctrl-C, then withdraws its open orders and returns once the broker shows them gone. The guide’s page on brokers says what each one adds.</p>
 <section id="parameters" class="level2 doc-section doc-section-parameters">
 <h2 class="doc-section doc-section-parameters anchored" data-anchor-id="parameters">Parameters</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 6%">
 <col style="width: 10%">
-<col style="width: 77%">
-<col style="width: 5%">
+<col style="width: 79%">
+<col style="width: 3%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -431,80 +442,116 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td>strategy</td>
 <td>object</td>
-<td>As for <code>backtest()</code>. Its targets and orders are sent once the handler has returned. <code>ctx.cash()</code> is what may still be spent (cash less what open buys reserve), and None in <code>on_start</code>.</td>
+<td>As for <code>backtest()</code>. Its targets and orders are sent once the handler has returned. <code>ctx.cash()</code> is what may still be spent, and None in <code>on_start</code>; at a broker that states no buying power, None on every bar.</td>
 <td><em>required</em></td>
 </tr>
 <tr class="even">
 <td>data</td>
-<td>mapping of str to frame</td>
-<td>Symbol to daily bars, as <code>backtest()</code> takes them.</td>
+<td>mapping of str to frame, or list of str</td>
+<td>On the mock, symbol to daily bars, as <code>backtest()</code> takes them. At a broker, the symbols.</td>
 <td><em>required</em></td>
 </tr>
 <tr class="odd">
 <td>journal</td>
 <td>str or path</td>
-<td>The file the run writes its orders to; one that holds an earlier run’s orders is refused.</td>
+<td>The file the run writes its orders to. On the mock, one that holds an earlier run’s orders is refused. At a broker, give the same file again after a stop or a crash; it belongs to one broker, environment, key and account, so settle what it still waits for before changing the key.</td>
 <td><em>required</em></td>
 </tr>
 <tr class="even">
 <td>broker</td>
 <td>str</td>
-<td>“mock”, the only broker supported yet.</td>
+<td>“mock”, or one of the library’s brokers, such as “kis” or “upbit”. <code>pyatl.login()</code> stores a broker’s login. Without one, where one login is enough, the variables <code>&lt;BROKER&gt;_&lt;FIELD&gt;</code> are read, such as <code>UPBIT_ACCESS_KEY</code>.</td>
 <td><code>'mock'</code></td>
 </tr>
 <tr class="odd">
+<td>env</td>
+<td>str</td>
+<td>At a broker, “demo”, the default where it has one. A broker without a demo trades real money: write <code>env="real"</code>.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="even">
 <td>warmup</td>
 <td>int</td>
 <td>How many periods the strategy is shown first, as history: its targets and orders on them are not sent.</td>
 <td><code>0</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>interval</td>
 <td>str</td>
-<td>“1d”, the only interval supported yet.</td>
+<td>“1d” on the mock. A run at a broker needs an intraday interval, such as “1m”.</td>
 <td><code>'1d'</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>stamp</td>
-<td>str</td>
-<td>As for <code>backtest()</code>.</td>
-<td><code>'open'</code></td>
-</tr>
-<tr class="even">
-<td>cash</td>
-<td>str</td>
-<td>As for <code>backtest()</code>.</td>
-<td><code>'open'</code></td>
+<td>str | None</td>
+<td>As for <code>backtest()</code>; the mock only.</td>
+<td><code>None</code></td>
 </tr>
 <tr class="odd">
-<td>commission</td>
-<td>str</td>
-<td>As for <code>backtest()</code>.</td>
-<td><code>'open'</code></td>
-</tr>
-<tr class="even">
-<td>min_commission</td>
-<td>str</td>
-<td>As for <code>backtest()</code>.</td>
-<td><code>'open'</code></td>
-</tr>
-<tr class="odd">
-<td>sell_tax</td>
-<td>str</td>
-<td>As for <code>backtest()</code>.</td>
-<td><code>'open'</code></td>
-</tr>
-<tr class="even">
 <td>slippage_ticks</td>
-<td>str</td>
-<td>As for <code>backtest()</code>.</td>
-<td><code>'open'</code></td>
+<td>str | None</td>
+<td>As for <code>backtest()</code>; the mock only.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="even">
+<td>scale</td>
+<td>str | None</td>
+<td>As for <code>backtest()</code>; the mock only.</td>
+<td><code>None</code></td>
 </tr>
 <tr class="odd">
-<td>scale</td>
-<td>str</td>
-<td>As for <code>backtest()</code>.</td>
-<td><code>'open'</code></td>
+<td>cash</td>
+<td>int | str | Decimal | None</td>
+<td>As for <code>backtest()</code> on the mock. At a broker that states no buying power <code>cash</code> is required: what a new run may spend, its fees from the other three. A journal that holds a run goes on with that run’s own balance.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="even">
+<td>commission</td>
+<td>int | str | Decimal | None</td>
+<td>As for <code>backtest()</code> on the mock. At a broker that states no buying power <code>cash</code> is required: what a new run may spend, its fees from the other three. A journal that holds a run goes on with that run’s own balance.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="odd">
+<td>min_commission</td>
+<td>int | str | Decimal | None</td>
+<td>As for <code>backtest()</code> on the mock. At a broker that states no buying power <code>cash</code> is required: what a new run may spend, its fees from the other three. A journal that holds a run goes on with that run’s own balance.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="even">
+<td>sell_tax</td>
+<td>int | str | Decimal | None</td>
+<td>As for <code>backtest()</code> on the mock. At a broker that states no buying power <code>cash</code> is required: what a new run may spend, its fees from the other three. A journal that holds a run goes on with that run’s own balance.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="odd">
+<td>limit_offset</td>
+<td>(float, str or Decimal)</td>
+<td>Sends a target as a limit this far from its symbol’s last close: 0.01 is 1 % above it for a buy and 1 % below for a sell, on the price grid on the safe side. At least 0 and below 0.3. A target equal to the position is sent without a price, and one without a close yet is refused. None: a market order.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="even">
+<td>max_order_value</td>
+<td>(float, str or Decimal)</td>
+<td>Limits at a broker: an order’s value, a symbol’s quantity, and the value of everything held and on order. An order over one is refused, not made smaller. A market order is valued at the last price and may fill above it.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="odd">
+<td>max_position</td>
+<td>(float, str or Decimal)</td>
+<td>Limits at a broker: an order’s value, a symbol’s quantity, and the value of everything held and on order. An order over one is refused, not made smaller. A market order is valued at the last price and may fill above it.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="even">
+<td>max_gross_exposure</td>
+<td>(float, str or Decimal)</td>
+<td>Limits at a broker: an order’s value, a symbol’s quantity, and the value of everything held and on order. An order over one is refused, not made smaller. A market order is valued at the last price and may fill above it.</td>
+<td><code>None</code></td>
+</tr>
+<tr class="odd">
+<td>max_orders_per_minute</td>
+<td>int</td>
+<td>A limit at a broker.</td>
+<td><code>None</code></td>
 </tr>
 </tbody>
 </table>
@@ -513,9 +560,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="doc-section doc-section-returns anchored" data-anchor-id="returns">Returns</h2>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 6%">
 <col style="width: 9%">
-<col style="width: 15%">
-<col style="width: 75%">
+<col style="width: 84%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -528,7 +575,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td></td>
 <td>TradeResult</td>
-<td>The fills, the orders, and the cash and positions at the end.</td>
+<td>The mock’s orders, fills, cash and positions at the end; at a broker, the others’ orders left on the symbols.</td>
 </tr>
 </tbody>
 </table>
@@ -536,6 +583,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="raises" class="level2 doc-section doc-section-raises">
 <h2 class="doc-section doc-section-raises anchored" data-anchor-id="raises">Raises</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 7%">
+<col style="width: 88%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Name</th>
@@ -547,16 +599,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td></td>
 <td>RuntimeError</td>
-<td>If the run did not end cleanly.</td>
+<td>If the run did not end cleanly, such as an order of the run’s not shown gone, which the message names, or at a broker if an order rests on one of the symbols at the start.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="notes" class="level2 doc-section doc-section-notes">
 <h2 class="doc-section doc-section-notes anchored" data-anchor-id="notes">Notes</h2>
-<p>If a handler raises, or on Ctrl-C, open orders are withdrawn, no handler is called again and the exception is raised. Python delivers Ctrl-C to the main thread only.</p>
-<p>An order refused by the run’s checks or the mock broker, such as a buy above the cash left, is counted in <code>refused</code> and not listed in <code>orders</code>. So is a target, <code>buy</code> or <code>sell</code> in <code>on_stop</code>: the run is already stopping, and it is not sent.</p>
-<p>One order per symbol is sent until it is accounted for. A target waits for that; a <code>buy</code> or <code>sell</code> is dropped, as is one in <code>on_start</code>, and is not counted in <code>refused</code>.</p>
+<p>If a handler raises, or on Ctrl-C, the run’s open orders are withdrawn and no handler is called again, <code>on_stop</code> included; the exception is raised, but at a broker Ctrl-C is the normal stop and the result is returned. Python delivers Ctrl-C to the main thread only.</p>
+<p>An order refused by the run’s checks or the broker, such as a buy above the cash left, is counted in <code>refused</code>. So is a target, <code>buy</code> or <code>sell</code> in <code>on_stop</code> when the mock’s data ends: the run is already stopping, and it is not sent.</p>
+<p>One order per symbol is sent until it is accounted for. A target waits for that; a <code>buy</code> or <code>sell</code> is dropped, as is one in <code>on_start</code>, and is not counted in <code>refused</code>. <code>target(symbol, 0)</code> sells the whole holding, fractions included.</p>
+<p>At a broker:</p>
+<ul>
+<li>Only a bar that ends after the start may trade; ask for orders in a bar handler, not in <code>on_start</code>.</li>
+<li>Any order resting on the symbols refuses the start, one of an earlier run too: cancel it by hand. The run may cancel only the orders the broker acknowledged to it: for the run’s life where the broker never gives an order’s number to another, else only one both sent and acknowledged on the market day it is cancelled on; one it may no longer cancel makes the stop raise. Another’s order is never cancelled: it, and an order whose cancel was refused or failed, keeps the run from placing on that symbol while the broker lists it.</li>
+<li>The run sees only listed orders, so its symbols are its alone: no order by hand, by cmdatl or in an app on them meanwhile. One pyatl run of a user trades at a broker and environment on a computer at a time.</li>
+<li>With <code>cash=</code>, an order shown “accepted” may still need booking on the same journal, even when no order is open.</li>
+<li>Not available on Windows.</li>
+</ul>
 
 
 </section>
