@@ -133,6 +133,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a77f3b780a66cd40640640a1669f46f50" id="r_a77f3b780a66cd40640640a1669f46f50"><td class="memTemplParams" colspan="2">template&lt;typename Config&gt; </td></tr>
 <tr class="memitem:a77f3b780a66cd40640640a1669f46f50 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a77f3b780a66cd40640640a1669f46f50">assume_whole_holdings</a> (Config &amp;config)</td></tr>
 <tr class="memdesc:a77f3b780a66cd40640640a1669f46f50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asserts, for a config that asks, what Kiwoom does not document: a KRX holdings request lists every position, and a row's tradable quantity covers the whole holding.  <br /></td></tr>
+<tr class="memitem:aaeee41b2f5192884a14d90650607bfcb" id="r_aaeee41b2f5192884a14d90650607bfcb"><td class="memTemplParams" colspan="2">template&lt;typename Config&gt; </td></tr>
+<tr class="memitem:aaeee41b2f5192884a14d90650607bfcb template"><td class="memItemLeft">Config&#160;</td><td class="memItemRight"><a class="el" href="#aaeee41b2f5192884a14d90650607bfcb">login_config</a> (const std::string &amp;document, const std::string &amp;origin, bool trading)</td></tr>
+<tr class="memdesc:aaeee41b2f5192884a14d90650607bfcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a login's config: KRX's tape where it chooses one, and on a trading login whole holdings.  <br /></td></tr>
 <tr class="memitem:acba6ce332b84338604c007dc68033c12" id="r_acba6ce332b84338604c007dc68033c12"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1PriceRule.html">PriceRule</a>&#160;</td><td class="memItemRight"><a class="el" href="#acba6ce332b84338604c007dc68033c12">equity_price_rule</a> ()</td></tr>
 <tr class="memdesc:acba6ce332b84338604c007dc68033c12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the KRX stock tick table (January 2023 revision).  <br /></td></tr>
 <tr class="memitem:ab4deaa6f17b8d801761be2c48cecd1cd" id="r_ab4deaa6f17b8d801761be2c48cecd1cd"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1PriceRule.html">PriceRule</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab4deaa6f17b8d801761be2c48cecd1cd">fund_price_rule</a> ()</td></tr>
@@ -180,9 +183,9 @@ template&lt;typename Config&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00060">60</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00061">61</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00060">assume_whole_holdings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00061">assume_whole_holdings()</a>, and <a class="el" href="krx_8hpp_source.html#l00081">login_config()</a>.</p>
 
 </div>
 </div>
@@ -212,9 +215,9 @@ template&lt;typename Config&gt; </div>
 <p>Returns the KRX stock tick table (January 2023 revision). </p>
 <dl class="section return"><dt>Returns</dt><dd>The rule. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00080">80</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00101">101</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00080">equity_price_rule()</a>, and <a class="el" href="krx_8hpp_source.html#l00120">price_rule_for()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00101">equity_price_rule()</a>, and <a class="el" href="krx_8hpp_source.html#l00141">price_rule_for()</a>.</p>
 
 </div>
 </div>
@@ -244,9 +247,9 @@ template&lt;typename Config&gt; </div>
 <p>Returns the KRX tick table for ETFs and ETNs (December 2023 revision). </p>
 <dl class="section return"><dt>Returns</dt><dd>The rule. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00100">100</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00121">121</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00100">fund_price_rule()</a>, and <a class="el" href="krx_8hpp_source.html#l00120">price_rule_for()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00121">fund_price_rule()</a>, and <a class="el" href="krx_8hpp_source.html#l00141">price_rule_for()</a>.</p>
 
 </div>
 </div>
@@ -283,9 +286,64 @@ template&lt;typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> inside a window. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00152">152</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00173">173</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00152">in_auction_window()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00173">in_auction_window()</a>.</p>
+
+</div>
+</div>
+<a id="aaeee41b2f5192884a14d90650607bfcb" name="aaeee41b2f5192884a14d90650607bfcb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaeee41b2f5192884a14d90650607bfcb">&#9670;&#160;</a></span>login_config()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Config&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">Config algotradelib::krx::login_config </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>document</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>origin</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>trading</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reads a login's config: KRX's tape where it chooses one, and on a trading login whole holdings. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Config</td><td>The broker's config. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">document</td><td>The login. </td></tr>
+    <tr><td class="paramname">origin</td><td>Names it in messages. </td></tr>
+    <tr><td class="paramname">trading</td><td>Whether the login trades, rather than only reads market data. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The config. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">What</td><td><span class="tt">Config::from_json_text</span> throws. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00081">81</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00081">login_config()</a>.</p>
 
 </div>
 </div>
@@ -321,9 +379,9 @@ template&lt;typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The window's start. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00170">170</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00191">191</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00170">next_auction_start()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00191">next_auction_start()</a>.</p>
 
 </div>
 </div>
@@ -360,9 +418,9 @@ template&lt;typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The rule. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00120">120</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00141">141</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00120">price_rule_for()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00141">price_rule_for()</a>.</p>
 
 </div>
 </div>
@@ -391,9 +449,9 @@ template&lt;typename Config&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00040">40</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00041">41</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00040">use_krx_tape()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00081">login_config()</a>, and <a class="el" href="krx_8hpp_source.html#l00041">use_krx_tape()</a>.</p>
 
 </div>
 </div>
@@ -424,7 +482,7 @@ template&lt;typename Config&gt; </div>
 </div><!-- fragment -->
 <p>Korean shares in won: KRX and NXT as one instrument, orders to KRX, 09:00-15:30 KST. </p>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00071">71</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00092">92</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
 </div>
 </div>
@@ -452,9 +510,9 @@ template&lt;typename Config&gt; </div>
 
 <p>Whether a config asks for the holdings settings <span class="tt"><a class="el" href="#a77f3b780a66cd40640640a1669f46f50" title="Asserts, for a config that asks, what Kiwoom does not document: a KRX holdings request lists every po...">assume_whole_holdings</a></span> makes (Kiwoom). </p>
 
-<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00050">50</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="krx_8hpp_source.html#l00051">51</a> of file <a class="el" href="krx_8hpp_source.html">krx.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00060">assume_whole_holdings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="krx_8hpp_source.html#l00061">assume_whole_holdings()</a>.</p>
 
 </div>
 </div>

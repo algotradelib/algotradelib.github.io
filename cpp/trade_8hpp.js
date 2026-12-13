@@ -3,6 +3,7 @@ var trade_8hpp =
     [ "algotradelib::live::RunSettings", "structalgotradelib_1_1live_1_1RunSettings.html", "structalgotradelib_1_1live_1_1RunSettings" ],
     [ "algotradelib::live::RunResult", "structalgotradelib_1_1live_1_1RunResult.html", "structalgotradelib_1_1live_1_1RunResult" ],
     [ "algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;", "classalgotradelib_1_1live_1_1LiveRun.html", "classalgotradelib_1_1live_1_1LiveRun" ],
+    [ "algotradelib::live::RunHooks", "structalgotradelib_1_1live_1_1RunHooks.html", "structalgotradelib_1_1live_1_1RunHooks" ],
     [ "algotradelib::live::RunEnd", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78", [
       [ "algotradelib::live::RunEnd::NOT_FINISHED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a6fedf13483ec820962d5b88967564dae", null ],
       [ "algotradelib::live::RunEnd::CLEAN", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aa88a6a0c276fd853999a1faedf19c00e", null ],
@@ -14,8 +15,10 @@ var trade_8hpp =
       [ "algotradelib::live::RunEnd::LOOP_ABANDONED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a08e9e99d525ccf84cb8315a14e786892", null ],
       [ "algotradelib::live::RunEnd::CLOSING_INCOMPLETE", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a15b9eeaed29a8a439f39cb486b04ac50", null ],
       [ "algotradelib::live::RunEnd::OWED_ORDER", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a916276e8fb86ace892417e861bf90f4e", null ],
-      [ "algotradelib::live::RunEnd::OWED_AT_END", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb", null ]
+      [ "algotradelib::live::RunEnd::OWED_AT_END", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb", null ],
+      [ "algotradelib::live::RunEnd::NOT_STARTED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73", null ]
     ] ],
     [ "algotradelib::live::closing_complete_beside", "namespacealgotradelib_1_1live.html#a89e7cd6772415243312de27f2c35711a", null ],
-    [ "algotradelib::live::trade", "namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681", null ]
+    [ "algotradelib::live::trade", "namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681", null ],
+    [ "algotradelib::live::trade", "namespacealgotradelib_1_1live.html#a6c2dea64a8130d8d17580b348f2ff3f7", null ]
 ];

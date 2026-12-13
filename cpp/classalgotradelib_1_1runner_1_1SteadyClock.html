@@ -140,7 +140,7 @@ Public Member Functions</h2></td></tr>
 <div class="textblock"><p>The real clock a live loop uses: wall-clock time to stamp events, monotonic time to wait and to measure how long something took. </p>
 <p><span class="tt"><a class="el" href="#af705a631286ce66526d4a93c83212bf9" title="Returns the current wall-clock time.">now()</a></span> is wall-clock time (it can jump when NTP or an operator sets the clock), because events are stamped with it and must agree with brokers' timestamps. <span class="tt"><a class="el" href="#a749d402bcfe646da52c4e08470a676a7" title="Blocks for a duration, measured on the monotonic clock.">wait_for()</a></span> is measured on <span class="tt">steady_clock</span>, so a sleep is as long as it was asked to be whatever happens to the wall clock, and <span class="tt"><a class="el" href="#a6e0da7fc801ce14c9a45c3b09f6df131" title="Returns a reading that only moves forward, for measuring elapsed time.">monotonic_now()</a></span> reads that clock, which is what a bounded wait is measured on (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html#a6e65fb1f5a48029b390c12c5f19d0571" title="Sets how long a WITHDRAW or FLATTEN may wait before its closing pass (30 seconds by default).">PollingLoop::set_closing_wait</a></span>). When a poll is next due is still a wall-clock time. A custom clock for a loop needs the same three calls; <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1ManualClock.html" title="A clock for tests: wait_for advances it instead of sleeping.">ManualClock</a></span> is the test version. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_2clock_8hpp_source.html#l00020">20</a> of file <a class="el" href="runner_2clock_8hpp_source.html">clock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_2clock_8hpp_source.html#l00024">24</a> of file <a class="el" href="runner_2clock_8hpp_source.html">clock.hpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a6e0da7fc801ce14c9a45c3b09f6df131" name="a6e0da7fc801ce14c9a45c3b09f6df131"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6e0da7fc801ce14c9a45c3b09f6df131">&#9670;&#160;</a></span>monotonic_now()</h2>
@@ -168,7 +168,7 @@ Public Member Functions</h2></td></tr>
 <p>Returns a reading that only moves forward, for measuring elapsed time. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">std::chrono::steady_clock::now()</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_2clock_8hpp_source.html#l00034">34</a> of file <a class="el" href="runner_2clock_8hpp_source.html">clock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_2clock_8hpp_source.html#l00038">38</a> of file <a class="el" href="runner_2clock_8hpp_source.html">clock.hpp</a>.</p>
 
 </div>
 </div>
@@ -198,7 +198,7 @@ Public Member Functions</h2></td></tr>
 <p>Returns the current wall-clock time. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">std::chrono::system_clock::now()</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_2clock_8hpp_source.html#l00026">26</a> of file <a class="el" href="runner_2clock_8hpp_source.html">clock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_2clock_8hpp_source.html#l00030">30</a> of file <a class="el" href="runner_2clock_8hpp_source.html">clock.hpp</a>.</p>
 
 </div>
 </div>
@@ -233,7 +233,7 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_2clock_8hpp_source.html#l00042">42</a> of file <a class="el" href="runner_2clock_8hpp_source.html">clock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_2clock_8hpp_source.html#l00046">46</a> of file <a class="el" href="runner_2clock_8hpp_source.html">clock.hpp</a>.</p>
 
 </div>
 </div>

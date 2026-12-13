@@ -158,6 +158,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which market session an instant belongs to: its phase, its market date and, under stated session hours, whether it lies in the gap after a day's span. Two instants of one session compare equal.  <a href="structalgotradelib_1_1strategy_1_1MarketSession.html#details">More...</a><br /></td></tr>
 <tr class="memitem:NoCaps" id="r_NoCaps"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1NoCaps.html">NoCaps</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A capability set in which the broker implements nothing optional.  <a href="structalgotradelib_1_1strategy_1_1NoCaps.html#details">More...</a><br /></td></tr>
+<tr class="memitem:OffsetPricing" id="r_OffsetPricing"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1strategy_1_1OffsetPricing.html">OffsetPricing</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A limit <span class="tt">basis × (1 ± offset)</span> put on the grid on the order's side: a buy rounded down, a sell up.  <a href="classalgotradelib_1_1strategy_1_1OffsetPricing.html#details">More...</a><br /></td></tr>
 <tr class="memitem:OrderIntent" id="r_OrderIntent"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html">OrderIntent</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One order a strategy asks the runner to place.  <a href="classalgotradelib_1_1strategy_1_1OrderIntent.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Plan" id="r_Plan"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1Plan.html">Plan</a></td></tr>
@@ -231,6 +233,16 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#ad706c8d4f2f53a5249d5968937ddf10baffe9ade900a768359ccb3217205ec61e">TARGET_WEIGHT</a>
  }</td></tr>
 <tr class="memdesc:ad706c8d4f2f53a5249d5968937ddf10b"><td class="mdescLeft">&#160;</td><td class="mdescRight">How an order's size is expressed.  <a href="#ad706c8d4f2f53a5249d5968937ddf10b">More...</a><br /></td></tr>
+<tr class="memitem:a456d94a8ec6487202fab2871393f450f" id="r_a456d94a8ec6487202fab2871393f450f"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a456d94a8ec6487202fab2871393f450f">PricingRefusal</a> { <br />
+&#160;&#160;<a class="el" href="#a456d94a8ec6487202fab2871393f450fab50339a10e1de285ac99d4c3990b8693">NONE</a>
+, <a class="el" href="#a456d94a8ec6487202fab2871393f450fabd666c59d4c927fafda38e4e074d0c96">NO_BASIS_PRICE</a>
+, <a class="el" href="#a456d94a8ec6487202fab2871393f450fa3a080c8b4ec36690ee994abff2defb6c">NO_PRICE_GRID</a>
+, <a class="el" href="#a456d94a8ec6487202fab2871393f450fa4c786ffea7d608153f2ededf8eab455b">NOT_REPRESENTABLE</a>
+, <br />
+&#160;&#160;<a class="el" href="#a456d94a8ec6487202fab2871393f450fad80d60fe6d4811ada5280be55443c29e">NOT_POSITIVE</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a456d94a8ec6487202fab2871393f450f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Why <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OffsetPricing.html#a4883d3bbe3aa5660017c0797241dec91" title="Prices a limit.">OffsetPricing::limit</a></span> gave no price.  <a href="#a456d94a8ec6487202fab2871393f450f">More...</a><br /></td></tr>
 <tr class="memitem:aae377ebdae21b45a09b6e1132773163f" id="r_aae377ebdae21b45a09b6e1132773163f"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#aae377ebdae21b45a09b6e1132773163f">RejectReason</a> { <br />
 &#160;&#160;<a class="el" href="#aae377ebdae21b45a09b6e1132773163fa457af48f971b58ec1b8447b0598df4de">NO_REFERENCE_DATA</a>
 , <a class="el" href="#aae377ebdae21b45a09b6e1132773163fae3a8a57dd6c03815e2ed326f679b3908">UNKNOWN_PRICE_GRID</a>
@@ -623,6 +635,44 @@ Variables</h2></td></tr>
 </table>
 
 <p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00033">33</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a456d94a8ec6487202fab2871393f450f" name="a456d94a8ec6487202fab2871393f450f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a456d94a8ec6487202fab2871393f450f">&#9670;&#160;</a></span>PricingRefusal</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a456d94a8ec6487202fab2871393f450f">algotradelib::strategy::PricingRefusal</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Why <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OffsetPricing.html#a4883d3bbe3aa5660017c0797241dec91" title="Prices a limit.">OffsetPricing::limit</a></span> gave no price. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a456d94a8ec6487202fab2871393f450fab50339a10e1de285ac99d4c3990b8693" name="a456d94a8ec6487202fab2871393f450fab50339a10e1de285ac99d4c3990b8693"></a>NONE&#160;</td><td class="fielddoc"><p>It gave one. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a456d94a8ec6487202fab2871393f450fabd666c59d4c927fafda38e4e074d0c96" name="a456d94a8ec6487202fab2871393f450fabd666c59d4c927fafda38e4e074d0c96"></a>NO_BASIS_PRICE&#160;</td><td class="fielddoc"><p>The basis price was not positive. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a456d94a8ec6487202fab2871393f450fa3a080c8b4ec36690ee994abff2defb6c" name="a456d94a8ec6487202fab2871393f450fa3a080c8b4ec36690ee994abff2defb6c"></a>NO_PRICE_GRID&#160;</td><td class="fielddoc"><p>The instrument's price grid is unknown. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a456d94a8ec6487202fab2871393f450fa4c786ffea7d608153f2ededf8eab455b" name="a456d94a8ec6487202fab2871393f450fa4c786ffea7d608153f2ededf8eab455b"></a>NOT_REPRESENTABLE&#160;</td><td class="fielddoc"><p>The limit, or its rounding onto the grid, did not fit a decimal. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a456d94a8ec6487202fab2871393f450fad80d60fe6d4811ada5280be55443c29e" name="a456d94a8ec6487202fab2871393f450fad80d60fe6d4811ada5280be55443c29e"></a>NOT_POSITIVE&#160;</td><td class="fielddoc"><p>The limit on the grid was not positive. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="offset__pricing_8hpp_source.html#l00011">11</a> of file <a class="el" href="offset__pricing_8hpp_source.html">offset_pricing.hpp</a>.</p>
 
 </div>
 </div>

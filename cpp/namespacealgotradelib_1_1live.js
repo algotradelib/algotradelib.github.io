@@ -4,10 +4,15 @@ var namespacealgotradelib_1_1live =
     [ "LiveRun", "classalgotradelib_1_1live_1_1LiveRun.html", "classalgotradelib_1_1live_1_1LiveRun" ],
     [ "ProvesTradingDay", "structalgotradelib_1_1live_1_1ProvesTradingDay.html", null ],
     [ "ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;", "structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html", null ],
+    [ "RunHooks", "structalgotradelib_1_1live_1_1RunHooks.html", "structalgotradelib_1_1live_1_1RunHooks" ],
     [ "RunResult", "structalgotradelib_1_1live_1_1RunResult.html", "structalgotradelib_1_1live_1_1RunResult" ],
     [ "RunSettings", "structalgotradelib_1_1live_1_1RunSettings.html", "structalgotradelib_1_1live_1_1RunSettings" ],
     [ "SessionExecutor", "classalgotradelib_1_1live_1_1SessionExecutor.html", "classalgotradelib_1_1live_1_1SessionExecutor" ],
     [ "SessionSource", "classalgotradelib_1_1live_1_1SessionSource.html", "classalgotradelib_1_1live_1_1SessionSource" ],
+    [ "StartAnswer", "structalgotradelib_1_1live_1_1StartAnswer.html", "structalgotradelib_1_1live_1_1StartAnswer" ],
+    [ "StartBudget", "structalgotradelib_1_1live_1_1StartBudget.html", "structalgotradelib_1_1live_1_1StartBudget" ],
+    [ "StartRetries", "structalgotradelib_1_1live_1_1StartRetries.html", "structalgotradelib_1_1live_1_1StartRetries" ],
+    [ "StartWait", "structalgotradelib_1_1live_1_1StartWait.html", "structalgotradelib_1_1live_1_1StartWait" ],
     [ "TradedToday", "classalgotradelib_1_1live_1_1TradedToday.html", "classalgotradelib_1_1live_1_1TradedToday" ],
     [ "BoundRunner", "namespacealgotradelib_1_1live.html#ac4f8c120794b9394f371bc416b2dc8ea", null ],
     [ "JournaledRunner", "namespacealgotradelib_1_1live.html#a22273fb3e687a1037b43875f4367026a", null ],
@@ -23,7 +28,15 @@ var namespacealgotradelib_1_1live =
       [ "LOOP_ABANDONED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a08e9e99d525ccf84cb8315a14e786892", null ],
       [ "CLOSING_INCOMPLETE", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a15b9eeaed29a8a439f39cb486b04ac50", null ],
       [ "OWED_ORDER", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a916276e8fb86ace892417e861bf90f4e", null ],
-      [ "OWED_AT_END", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb", null ]
+      [ "OWED_AT_END", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb", null ],
+      [ "NOT_STARTED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73", null ]
+    ] ],
+    [ "StartRead", "namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2", [
+      [ "NONE", "namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2ab50339a10e1de285ac99d4c3990b8693", null ],
+      [ "RATE", "namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a79521cdea3eff83f517d31c49f9082f5", null ],
+      [ "TOKEN", "namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a94c8aa2452bccd82ee129b46f7c4be79", null ],
+      [ "INTERRUPTED", "namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a658f2cadfdf09b6046246e9314f7cd43", null ],
+      [ "LONG_WAIT", "namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a22aa2c50a6a97b9ef9a032a39a2780af", null ]
     ] ],
     [ "bind", "namespacealgotradelib_1_1live.html#af531075724b5c38aa848c5d8bbec48ed", null ],
     [ "bind_journaled", "namespacealgotradelib_1_1live.html#a3ce65f98a5517b9dfdb8502d798508d7", null ],
@@ -33,7 +46,9 @@ var namespacealgotradelib_1_1live =
     [ "history_page_limit", "namespacealgotradelib_1_1live.html#ad1fd89924cbff633a3d41f39ff591b2e", null ],
     [ "incomplete_history", "namespacealgotradelib_1_1live.html#a993cfb46b597519bf150ae570e50e043", null ],
     [ "poll_outcome_of", "namespacealgotradelib_1_1live.html#af8333a5ed01da35b7f1b1f27b0da3647", null ],
+    [ "read_at_start", "namespacealgotradelib_1_1live.html#afb0ea15cffbe5a012c96a273a92fb500", null ],
     [ "session_window", "namespacealgotradelib_1_1live.html#a16c96a094163a4db64c9f17fbe691bef", null ],
     [ "trade", "namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681", null ],
+    [ "trade", "namespacealgotradelib_1_1live.html#a6c2dea64a8130d8d17580b348f2ff3f7", null ],
     [ "default_series_capacity", "namespacealgotradelib_1_1live.html#a0e6118e139f9432f3c304e86936ca95d", null ]
 ];

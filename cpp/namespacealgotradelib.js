@@ -13,6 +13,7 @@ var namespacealgotradelib =
       [ "equity_price_rule", "namespacealgotradelib_1_1krx.html#acba6ce332b84338604c007dc68033c12", null ],
       [ "fund_price_rule", "namespacealgotradelib_1_1krx.html#ab4deaa6f17b8d801761be2c48cecd1cd", null ],
       [ "in_auction_window", "namespacealgotradelib_1_1krx.html#aa8d586a915f08ce6ccc9727739403cf6", null ],
+      [ "login_config", "namespacealgotradelib_1_1krx.html#aaeee41b2f5192884a14d90650607bfcb", null ],
       [ "next_auction_start", "namespacealgotradelib_1_1krx.html#a4f957275fec6d3334df029a7060e8619", null ],
       [ "price_rule_for", "namespacealgotradelib_1_1krx.html#a22f73dc909f7696fbf753e596c27d25f", null ],
       [ "use_krx_tape", "namespacealgotradelib_1_1krx.html#aea02db3817324c1c7fdfabd9c0b50ea5", null ],

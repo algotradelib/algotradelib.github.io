@@ -151,6 +151,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> responds to polls that keep failing.  <a href="structalgotradelib_1_1runner_1_1FailurePolicy.html#details">More...</a><br /></td></tr>
 <tr class="memitem:FileJournal" id="r_FileJournal"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1runner_1_1FileJournal.html">FileJournal</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The order journal on disk: one JSON object per line, appended and flushed to disk (<span class="tt">fsync</span>) before <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1FileJournal.html#a36458d76e312e78ad44c6810cefbcb50" title="Appends one entry and flushes it to disk.">append</a></span> returns.  <a href="classalgotradelib_1_1runner_1_1FileJournal.html#details">More...</a><br /></td></tr>
+<tr class="memitem:FileLock" id="r_FileLock"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1runner_1_1FileLock.html">FileLock</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An exclusive <span class="tt">flock</span> on a file, held until destroyed; the file stays.  <a href="classalgotradelib_1_1runner_1_1FileLock.html#details">More...</a><br /></td></tr>
 <tr class="memitem:FileStopChannel" id="r_FileStopChannel"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1runner_1_1FileStopChannel.html">FileStopChannel</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A control file an operator writes to stop a running loop with a given intent.  <a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Fill" id="r_Fill"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1Fill.html">Fill</a></td></tr>
@@ -167,6 +169,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An executor wrapper that records each instruction in a journal before sending it.  <a href="classalgotradelib_1_1runner_1_1JournalingExecutor.html#details">More...</a><br /></td></tr>
 <tr class="memitem:JournalReplay" id="r_JournalReplay"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1JournalReplay.html">JournalReplay</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The contents of a journal, including what could not be read.  <a href="structalgotradelib_1_1runner_1_1JournalReplay.html#details">More...</a><br /></td></tr>
+<tr class="memitem:LockIdentity" id="r_LockIdentity"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1LockIdentity.html">LockIdentity</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The file a held lock is on, by device and inode, so a check needs no descriptor of its own.  <a href="structalgotradelib_1_1runner_1_1LockIdentity.html#details">More...</a><br /></td></tr>
 <tr class="memitem:LoopReport" id="r_LoopReport"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1LoopReport.html">LoopReport</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a whole <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html#ac7114c02284c4f3ccf3c83a9259a4394" title="Runs until a stop is requested, a poll kind exhausts its failure budget, or max_iterations iterations...">PollingLoop::run</a></span> did, and why it ended.  <a href="structalgotradelib_1_1runner_1_1LoopReport.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ManualClock" id="r_ManualClock"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1runner_1_1ManualClock.html">ManualClock</a></td></tr>
@@ -193,6 +197,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How often a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> polls each kind; an unset interval disables that poll.  <a href="structalgotradelib_1_1runner_1_1PollSchedule.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Portfolio" id="r_Portfolio"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1Portfolio.html">Portfolio</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the account holds and which orders are still working, as a strategy sees it.  <a href="structalgotradelib_1_1runner_1_1Portfolio.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PosixLockCalls" id="r_PosixLockCalls"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html">PosixLockCalls</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The calls a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1FileLock.html" title="An exclusive flock on a file, held until destroyed; the file stays.">FileLock</a></span> makes: <span class="tt">::open</span> and <span class="tt">::fstat</span>.  <a href="structalgotradelib_1_1runner_1_1PosixLockCalls.html#details">More...</a><br /></td></tr>
 <tr class="memitem:QuoteEvent" id="r_QuoteEvent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1QuoteEvent.html">QuoteEvent</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A quote the runner has just read, delivered to <span class="tt">on_quote</span>.  <a href="structalgotradelib_1_1runner_1_1QuoteEvent.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ReconcileReport" id="r_ReconcileReport"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1ReconcileReport.html">ReconcileReport</a></td></tr>
@@ -243,6 +249,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The intraday session of a market, as the operator states it.  <a href="structalgotradelib_1_1runner_1_1SessionWindow.html#details">More...</a><br /></td></tr>
 <tr class="memitem:SignalStop" id="r_SignalStop"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1runner_1_1SignalStop.html">SignalStop</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Routes <span class="tt">SIGINT</span> and <span class="tt">SIGTERM</span> to a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1StopSource.html" title="A stop request the loop polls; safe to set from a signal handler.">StopSource</a></span> as a quiesce, and ignores <span class="tt">SIGHUP</span> where it exists (POSIX); only when <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1SignalStop.html#a5692aa8e544d3f7ccefbafb70e83df76" title="Installs the handlers: SIGINT and SIGTERM request a quiesce on source; SIGHUP, where it exists,...">install</a></span> is called.  <a href="classalgotradelib_1_1runner_1_1SignalStop.html#details">More...</a><br /></td></tr>
+<tr class="memitem:SlicedClock" id="r_SlicedClock"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1runner_1_1SlicedClock.html">SlicedClock</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The real clock, waiting in slices: after each, <span class="tt">Slice</span> says whether the wait ends early.  <a href="classalgotradelib_1_1runner_1_1SlicedClock.html#details">More...</a><br /></td></tr>
 <tr class="memitem:source_5Fnames_5Fbuying_5Fpower_5Fcurrencies" id="r_source_5Fnames_5Fbuying_5Fpower_5Fcurrencies"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1source__names__buying__power__currencies.html">source_names_buying_power_currencies</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detects whether a source provides <span class="tt">const std::vector&lt;<a class="el" href="classalgotradelib_1_1Currency.html" title="A currency or asset code of 1 to 8 characters, such as KRW, USD or USDT.">Currency</a>&gt;&amp; buying_power_currencies()
   const</span>.  <a href="structalgotradelib_1_1runner_1_1source__names__buying__power__currencies.html#details">More...</a><br /></td></tr>
@@ -268,6 +276,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A stop request the loop polls; safe to set from a signal handler.  <a href="classalgotradelib_1_1runner_1_1StopSource.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TargetPosition" id="r_TargetPosition"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1TargetPosition.html">TargetPosition</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The position a strategy wants to hold in one instrument.  <a href="structalgotradelib_1_1runner_1_1TargetPosition.html#details">More...</a><br /></td></tr>
+<tr class="memitem:WakeOnce" id="r_WakeOnce"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1WakeOnce.html">WakeOnce</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1SlicedClock.html" title="The real clock, waiting in slices: after each, Slice says whether the wait ends early.">SlicedClock</a></span> slice: calls <span class="tt">Signalled</span> after every slice, and ends the first wait in which it says so.  <a href="structalgotradelib_1_1runner_1_1WakeOnce.html#details">More...</a><br /></td></tr>
 <tr class="memitem:WithheldOrder" id="r_WithheldOrder"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1WithheldOrder.html">WithheldOrder</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One order the runner held back without sending, and why.  <a href="structalgotradelib_1_1runner_1_1WithheldOrder.html#details">More...</a><br /></td></tr>
 <tr class="memitem:WithheldPlan" id="r_WithheldPlan"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1runner_1_1WithheldPlan.html">WithheldPlan</a></td></tr>
@@ -574,6 +584,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a9567fb795a6007cb144a1a6665352dc4" id="r_a9567fb795a6007cb144a1a6665352dc4"><td class="memTemplParams" colspan="2">template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">Runner</a>, typename Journal&gt; </td></tr>
 <tr class="memitem:a9567fb795a6007cb144a1a6665352dc4 template"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1runner_1_1RecoveryReport.html">RecoveryReport</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9567fb795a6007cb144a1a6665352dc4">recover_runner</a> (<a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">Runner</a> &amp;runner_instance, const Journal &amp;journal)</td></tr>
 <tr class="memdesc:a9567fb795a6007cb144a1a6665352dc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recovers a journal into a runner at startup: marks each instrument left owed, restores a serialized runner's orders not yet accounted for (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a9c383390777bf03c293996c08e048ca0" title="Restores the orders a previous process left unaccounted for; runner::recover_runner calls it,...">Runner::restore_obligations</a></span>), opens a budgeted runner's run from it, and halts the runner when damage names no instrument.  <br /></td></tr>
+<tr class="memitem:a29dfa5eb1ee7e9baec70055736edb3c6" id="r_a29dfa5eb1ee7e9baec70055736edb3c6"><td class="memItemLeft">std::optional&lt; std::size_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a29dfa5eb1ee7e9baec70055736edb3c6">latest_run_opening</a> (const <a class="el" href="structalgotradelib_1_1runner_1_1JournalReplay.html">JournalReplay</a> &amp;replay)</td></tr>
+<tr class="memdesc:a29dfa5eb1ee7e9baec70055736edb3c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds a journal's latest run opening, read under its lock: whether a run can be resumed.  <br /></td></tr>
 <tr class="memitem:afd891a31046cdaea9e1674bb35e1523e" id="r_afd891a31046cdaea9e1674bb35e1523e"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#afd891a31046cdaea9e1674bb35e1523e">stop_intent_name</a> (<a class="el" href="#a9e46bc656c462267adcfa957a041d677">StopIntent</a> intent) noexcept</td></tr>
 <tr class="memdesc:afd891a31046cdaea9e1674bb35e1523e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a lowercase name for an intent, as written in the control file (<span class="tt">"withdraw"</span>).  <br /></td></tr>
 <tr class="memitem:a5870237f71f9b4b9f6657b476a59668e" id="r_a5870237f71f9b4b9f6657b476a59668e"><td class="memItemLeft">std::optional&lt; <a class="el" href="#a9e46bc656c462267adcfa957a041d677">StopIntent</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5870237f71f9b4b9f6657b476a59668e">stop_intent_from</a> (std::string_view text) noexcept</td></tr>
@@ -2774,6 +2786,44 @@ template&lt;typename Enum&gt; </div>
 
 </div>
 </div>
+<a id="a29dfa5eb1ee7e9baec70055736edb3c6" name="a29dfa5eb1ee7e9baec70055736edb3c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29dfa5eb1ee7e9baec70055736edb3c6">&#9670;&#160;</a></span>latest_run_opening()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; std::size_t &gt; algotradelib::runner::latest_run_opening </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1runner_1_1JournalReplay.html">JournalReplay</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>replay</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Finds a journal's latest run opening, read under its lock: whether a run can be resumed. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">replay</td><td>The journal's lines. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The opening's index in <span class="tt">replay.entries_</span>, or none. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00117">117</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="run__ledger_8hpp_source.html#l00117">latest_run_opening()</a>.</p>
+
+</div>
+</div>
 <a id="aa394dc4435e3533c5fd6305c2fb90255" name="aa394dc4435e3533c5fd6305c2fb90255"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa394dc4435e3533c5fd6305c2fb90255">&#9670;&#160;</a></span>match_against() <span class="overload">[1/2]</span></h2>
 
@@ -3905,7 +3955,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 
 <p class="definition">Definition at line <a class="el" href="reconcile__orders_8hpp_source.html#l01317">1317</a> of file <a class="el" href="reconcile__orders_8hpp_source.html">reconcile_orders.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00184">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::recover()</a>, and <a class="el" href="reconcile__orders_8hpp_source.html#l01317">recover_runner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00186">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::recover()</a>, and <a class="el" href="reconcile__orders_8hpp_source.html#l01317">recover_runner()</a>.</p>
 
 </div>
 </div>
@@ -4409,7 +4459,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 
 <p class="definition">Definition at line <a class="el" href="stop_8hpp_source.html#l00119">119</a> of file <a class="el" href="stop_8hpp_source.html">stop.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00290">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::ending()</a>, and <a class="el" href="stop_8hpp_source.html#l00119">stop_intent_closes()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00292">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::ending()</a>, and <a class="el" href="stop_8hpp_source.html#l00119">stop_intent_closes()</a>.</p>
 
 </div>
 </div>

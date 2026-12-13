@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 </div><!--header-->
 <div class="contents">
 
-<p>The steps of one live run, for a program with its own code between them; <span class="tt"><a class="el" href="namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> shows their order.  
+<p>The steps of one live run, for a program with its own code between them; <span class="tt"><a class="el" href="namespacealgotradelib_1_1live.html#a6c2dea64a8130d8d17580b348f2ff3f7" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> shows their order.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="trade_8hpp_source.html">algotradelib/src/live/trade.hpp</a>&gt;</code></p>
@@ -177,10 +177,10 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename Strategy, typename Session, typename MarketData, typename Journal, typename Clock&gt;<br />
-class algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;</div><p>The steps of one live run, for a program with its own code between them; <span class="tt"><a class="el" href="namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> shows their order. </p>
+class algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;</div><p>The steps of one live run, for a program with its own code between them; <span class="tt"><a class="el" href="namespacealgotradelib_1_1live.html#a6c2dea64a8130d8d17580b348f2ff3f7" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> shows their order. </p>
 <p>A step returning <span class="tt">false</span> ended the run. One out of order throws <span class="tt">std::logic_error</span>, but <span class="tt"><a class="el" href="#a7d1521fded0fd96121d018a1e33565c4" title="Builds the source.">source</a></span> and <span class="tt"><a class="el" href="#aa657814ad73104447e8031e35cbf1941" title="Builds the loop.">loop</a></span> may be early. All but the strategy and the settings are borrowed. A throw from <span class="tt"><a class="el" href="#a99fc5711d61531911b92ce2c8ba3f1a8" title="Runs the loop until a stop or until it gives up. This places orders..">run</a></span> on leaves the broker's state unknown. </p>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00133">133</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00135">135</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a45160230b686ca30d569b76f54897865" name="a45160230b686ca30d569b76f54897865"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a45160230b686ca30d569b76f54897865">&#9670;&#160;</a></span>Runner</h2>
@@ -198,7 +198,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 
 <p>The runner type. </p>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00138">138</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00140">140</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -218,7 +218,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 
 <p>The clock the journal and the loop share. </p>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00136">136</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00138">138</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -285,7 +285,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00149">149</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00151">151</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -318,7 +318,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 <p>The bound runner, for its figures and its strategy. </p>
 <dl class="section return"><dt>Returns</dt><dd>The runner. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00176">176</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00178">178</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -349,9 +349,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 
 <p>Calls the session's <span class="tt"><a class="el" href="#ac4d091271ce5fe20a03de534e35c3fb4" title="Calls the session&#39;s close(), if it has one: it refuses later placements and still answers reads.">close()</a></span>, if it has one: it refuses later placements and still answers reads. </p>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00318">318</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00320">320</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -396,9 +394,7 @@ template&lt;typename Source, typename Rests&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>How many rounds it took. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00333">333</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00335">335</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -430,7 +426,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 <p><span class="tt"><a class="el" href="#ad525f1d3ba435004e0202e2c2a15676a" title="Reads how the loop ended.">ending</a></span> with no order of another owner. </p>
 <dl class="section return"><dt>Returns</dt><dd>As there. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00311">311</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00313">313</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -470,9 +466,9 @@ template&lt;typename Others&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> with <span class="tt">LOCAL_FAILURE</span>, <span class="tt">LOOP_ABANDONED</span>, <span class="tt">CLOSING_INCOMPLETE</span> or <span class="tt">OWED_ORDER</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00290">290</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00292">292</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00311">ending()</a>, and <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00313">ending()</a>.</p>
 
 </div>
 </div>
@@ -512,9 +508,7 @@ template&lt;typename Rests&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> with <span class="tt">CLEAN</span>; <span class="tt">false</span> with <span class="tt">LOCAL_FAILURE</span> or <span class="tt">OWED_AT_END</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00361">361</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00363">363</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -554,9 +548,9 @@ template&lt;typename Source&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The loop, which must not outlive this run. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00254">254</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00256">256</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00272">run()</a>, and <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00274">run()</a>.</p>
 
 </div>
 </div>
@@ -588,9 +582,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 <p>Recovers the journal into the runner. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> with <span class="tt">ON_FILL_UNSUPPORTED</span>, <span class="tt">RUN_REFUSED</span> or <span class="tt">RECOVERY_HALTED</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00184">184</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00186">186</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -641,9 +633,9 @@ template&lt;typename Loop&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00272">272</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00274">274</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00184">recover()</a>, and <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00186">recover()</a>.</p>
 
 </div>
 </div>
@@ -686,9 +678,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> with <span class="tt">REFERENCE_UNREADABLE</span> if it trades in another currency than the account's. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00214">214</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00216">216</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -720,9 +710,9 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 <p>Builds the source. </p>
 <dl class="section return"><dt>Returns</dt><dd>The source, which must not outlive this run. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00230">230</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00232">232</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00333">confirm()</a>, <a class="el" href="trade_8hpp_source.html#l00254">loop()</a>, and <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00335">confirm()</a>, and <a class="el" href="trade_8hpp_source.html#l00256">loop()</a>.</p>
 
 </div>
 </div>
@@ -762,7 +752,7 @@ template&lt;typename Stream&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The source, which must not outlive this run. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00242">242</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00244">244</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -794,9 +784,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 <p>Takes the result, and leaves a <span class="tt">NOT_FINISHED</span> one. </p>
 <dl class="section return"><dt>Returns</dt><dd>The result. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00380">380</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00442">algotradelib::live::trade()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00382">382</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>

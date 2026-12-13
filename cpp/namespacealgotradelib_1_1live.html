@@ -130,11 +130,13 @@ Classes</h2></td></tr>
 <tr class="memitem:BrokerSessions" id="r_BrokerSessions"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1live_1_1BrokerSessions.html">BrokerSessions</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The two sessions a run on a broker needs: one trades, one reads market data.  <a href="classalgotradelib_1_1live_1_1BrokerSessions.html#details">More...</a><br /></td></tr>
 <tr class="memitem:LiveRun" id="r_LiveRun"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1live_1_1LiveRun.html">LiveRun</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The steps of one live run, for a program with its own code between them; <span class="tt"><a class="el" href="#abc67e7c7071a0c6ca24573b74bec3681" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> shows their order.  <a href="classalgotradelib_1_1live_1_1LiveRun.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The steps of one live run, for a program with its own code between them; <span class="tt"><a class="el" href="#a6c2dea64a8130d8d17580b348f2ff3f7" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> shows their order.  <a href="classalgotradelib_1_1live_1_1LiveRun.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ProvesTradingDay" id="r_ProvesTradingDay"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1ProvesTradingDay.html">ProvesTradingDay</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a market-data session proves its trading day from the day's trades (<span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1TradedToday.html" title="A market-data session for a broker without a trading calendar (Kiwoom): its calendar holds today,...">TradedToday</a></span>), so its calendar is read every minute and may hold no day at the start.  <a href="structalgotradelib_1_1live_1_1ProvesTradingDay.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ProvesTradingDay_3C_20TradedToday_3C_20Session_20_3E_20_3E" id="r_ProvesTradingDay_3C_20TradedToday_3C_20Session_20_3E_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html">ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1TradedToday.html" title="A market-data session for a broker without a trading calendar (Kiwoom): its calendar holds today,...">TradedToday</a></span> does.  <a href="structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html#details">More...</a><br /></td></tr>
+<tr class="memitem:RunHooks" id="r_RunHooks"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1RunHooks.html">RunHooks</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <span class="tt"><a class="el" href="#a6c2dea64a8130d8d17580b348f2ff3f7" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> calls between its steps, all doing nothing; a caller's hooks derive from it.  <a href="structalgotradelib_1_1live_1_1RunHooks.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RunResult" id="r_RunResult"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1RunResult.html">RunResult</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a live run ended, and its report.  <a href="structalgotradelib_1_1live_1_1RunResult.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RunSettings" id="r_RunSettings"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html">RunSettings</a></td></tr>
@@ -143,6 +145,14 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The executor that sends a runner's orders and cancellations through a broker session.  <a href="classalgotradelib_1_1live_1_1SessionExecutor.html#details">More...</a><br /></td></tr>
 <tr class="memitem:SessionSource" id="r_SessionSource"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html">SessionSource</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The source a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> polls: reads a broker session and feeds bars, quotes, holdings, orders, buying power, price bands and the calendar to a runner.  <a href="classalgotradelib_1_1live_1_1SessionSource.html#details">More...</a><br /></td></tr>
+<tr class="memitem:StartAnswer" id="r_StartAnswer"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1StartAnswer.html">StartAnswer</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A read's last answer, and the refusal that ended it.  <a href="structalgotradelib_1_1live_1_1StartAnswer.html#details">More...</a><br /></td></tr>
+<tr class="memitem:StartBudget" id="r_StartBudget"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1StartBudget.html">StartBudget</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A session's one wait for its broker's token minute.  <a href="structalgotradelib_1_1live_1_1StartBudget.html#details">More...</a><br /></td></tr>
+<tr class="memitem:StartRetries" id="r_StartRetries"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1StartRetries.html">StartRetries</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a read before the start is tried again.  <a href="structalgotradelib_1_1live_1_1StartRetries.html#details">More...</a><br /></td></tr>
+<tr class="memitem:StartWait" id="r_StartWait"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1live_1_1StartWait.html">StartWait</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A wait before a read is tried again, for the caller to tell.  <a href="structalgotradelib_1_1live_1_1StartWait.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TradedToday" id="r_TradedToday"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1live_1_1TradedToday.html">TradedToday</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A market-data session for a broker without a trading calendar (Kiwoom): its calendar holds today, open, once one of the first instruments has a daily bar dated today with volume, read at or after the window's open.  <a href="classalgotradelib_1_1live_1_1TradedToday.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
@@ -160,6 +170,16 @@ Typedefs</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
+<tr class="memitem:ae1b987e0e898226a3d5e11d3e5810fe2" id="r_ae1b987e0e898226a3d5e11d3e5810fe2"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ae1b987e0e898226a3d5e11d3e5810fe2">StartRead</a> { <br />
+&#160;&#160;<a class="el" href="#ae1b987e0e898226a3d5e11d3e5810fe2ab50339a10e1de285ac99d4c3990b8693">NONE</a>
+, <a class="el" href="#ae1b987e0e898226a3d5e11d3e5810fe2a79521cdea3eff83f517d31c49f9082f5">RATE</a>
+, <a class="el" href="#ae1b987e0e898226a3d5e11d3e5810fe2a94c8aa2452bccd82ee129b46f7c4be79">TOKEN</a>
+, <a class="el" href="#ae1b987e0e898226a3d5e11d3e5810fe2a658f2cadfdf09b6046246e9314f7cd43">INTERRUPTED</a>
+, <br />
+&#160;&#160;<a class="el" href="#ae1b987e0e898226a3d5e11d3e5810fe2a22aa2c50a6a97b9ef9a032a39a2780af">LONG_WAIT</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:ae1b987e0e898226a3d5e11d3e5810fe2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which refusal ended a read before a run's start.  <a href="#ae1b987e0e898226a3d5e11d3e5810fe2">More...</a><br /></td></tr>
 <tr class="memitem:a0b599c39eb44a810e16600a795ae2d78" id="r_a0b599c39eb44a810e16600a795ae2d78"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a0b599c39eb44a810e16600a795ae2d78">RunEnd</a> { <br />
 &#160;&#160;<a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a6fedf13483ec820962d5b88967564dae">NOT_FINISHED</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78aa88a6a0c276fd853999a1faedf19c00e">CLEAN</a>
@@ -174,6 +194,7 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a15b9eeaed29a8a439f39cb486b04ac50">CLOSING_INCOMPLETE</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a916276e8fb86ace892417e861bf90f4e">OWED_ORDER</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb">OWED_AT_END</a>
+, <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73">NOT_STARTED</a>
 <br />
  }</td></tr>
 <tr class="memdesc:a0b599c39eb44a810e16600a795ae2d78"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a live run ended.  <a href="#a0b599c39eb44a810e16600a795ae2d78">More...</a><br /></td></tr>
@@ -199,11 +220,17 @@ Functions</h2></td></tr>
 <tr class="memdesc:a931682d712de6be0bc314892fb61ab39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes the incomplete-history error for a broker whose adapter cannot read a further page (<span class="tt">has_history_cursor</span> is <span class="tt">false</span>).  <br /></td></tr>
 <tr class="memitem:ad1fd89924cbff633a3d41f39ff591b2e" id="r_ad1fd89924cbff633a3d41f39ff591b2e"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad1fd89924cbff633a3d41f39ff591b2e">history_page_limit</a> (int pages)</td></tr>
 <tr class="memdesc:ad1fd89924cbff633a3d41f39ff591b2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes the incomplete-history error for a history longer than the page limit.  <br /></td></tr>
+<tr class="memitem:afb0ea15cffbe5a012c96a273a92fb500" id="r_afb0ea15cffbe5a012c96a273a92fb500"><td class="memTemplParams" colspan="2">template&lt;typename Read, typename Clock, typename Note, typename Stopped&gt; </td></tr>
+<tr class="memitem:afb0ea15cffbe5a012c96a273a92fb500 template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#afb0ea15cffbe5a012c96a273a92fb500">read_at_start</a> (Read &amp;&amp;read, Clock &amp;clock, Note &amp;&amp;note, <a class="el" href="structalgotradelib_1_1live_1_1StartBudget.html">StartBudget</a> &amp;budget, const <a class="el" href="structalgotradelib_1_1live_1_1StartRetries.html">StartRetries</a> &amp;retries, Stopped &amp;&amp;stopped) -&gt; <a class="el" href="structalgotradelib_1_1live_1_1StartAnswer.html">StartAnswer</a>&lt; std::decay_t&lt; decltype(read())&gt; &gt;</td></tr>
+<tr class="memdesc:afb0ea15cffbe5a012c96a273a92fb500"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads, and reads again after a rate or token-minute refusal within <span class="tt">retries</span>, waiting on the clock between.  <br /></td></tr>
 <tr class="memitem:a89e7cd6772415243312de27f2c35711a" id="r_a89e7cd6772415243312de27f2c35711a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a89e7cd6772415243312de27f2c35711a">closing_complete_beside</a> (const <a class="el" href="structalgotradelib_1_1runner_1_1LoopReport.html">runner::LoopReport</a> &amp;report, std::size_t others)</td></tr>
 <tr class="memdesc:a89e7cd6772415243312de27f2c35711a"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">LoopReport::closing_complete()</span> without the rejected cancellations of another owner's orders.  <br /></td></tr>
+<tr class="memitem:a6c2dea64a8130d8d17580b348f2ff3f7" id="r_a6c2dea64a8130d8d17580b348f2ff3f7"><td class="memTemplParams" colspan="2">template&lt;typename Strategy, typename Session, typename MarketData, typename Journal, typename Clock, typename Rests, typename Hooks&gt; </td></tr>
+<tr class="memitem:a6c2dea64a8130d8d17580b348f2ff3f7 template"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1live_1_1RunResult.html">RunResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6c2dea64a8130d8d17580b348f2ff3f7">trade</a> (Session &amp;session, MarketData &amp;market_data, Journal &amp;journal, Strategy strategy, const <a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html">RunSettings</a> &amp;settings, <a class="el" href="classalgotradelib_1_1runner_1_1StopSource.html">runner::StopSource</a> &amp;stop, Clock clock, Rests &amp;&amp;nothing_rests, Hooks &amp;hooks)</td></tr>
+<tr class="memdesc:a6c2dea64a8130d8d17580b348f2ff3f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Trades a strategy from its journal until a stop, then confirms every order it sent. <b>This places orders.</b>.  <br /></td></tr>
 <tr class="memitem:abc67e7c7071a0c6ca24573b74bec3681" id="r_abc67e7c7071a0c6ca24573b74bec3681"><td class="memTemplParams" colspan="2">template&lt;typename Strategy, typename Session, typename MarketData, typename Journal, typename Clock, typename Rests&gt; </td></tr>
 <tr class="memitem:abc67e7c7071a0c6ca24573b74bec3681 template"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1live_1_1RunResult.html">RunResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#abc67e7c7071a0c6ca24573b74bec3681">trade</a> (Session &amp;session, MarketData &amp;market_data, Journal &amp;journal, Strategy strategy, const <a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html">RunSettings</a> &amp;settings, <a class="el" href="classalgotradelib_1_1runner_1_1StopSource.html">runner::StopSource</a> &amp;stop, Clock clock, Rests &amp;&amp;nothing_rests)</td></tr>
-<tr class="memdesc:abc67e7c7071a0c6ca24573b74bec3681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Trades a strategy from its journal until a stop, then confirms every order it sent. <b>This places orders.</b>.  <br /></td></tr>
+<tr class="memdesc:abc67e7c7071a0c6ca24573b74bec3681"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="#a6c2dea64a8130d8d17580b348f2ff3f7" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> with no hooks; <span class="tt">on_data</span> is never called.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -353,9 +380,49 @@ template&lt;typename Strategy, typename Session&gt; </div>
 </td></tr>
 <tr><td class="fieldname"><a id="a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb" name="a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb"></a>OWED_AT_END&#160;</td><td class="fielddoc"><p>The final reads could not show that nothing is owed and nothing rests. </p>
 </td></tr>
+<tr><td class="fieldname"><a id="a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73" name="a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73"></a>NOT_STARTED&#160;</td><td class="fielddoc"><p><span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1RunHooks.html" title="What trade calls between its steps, all doing nothing; a caller&#39;s hooks derive from it.">RunHooks</a></span>' <span class="tt">ready</span> refused the start; nothing was started. </p>
+</td></tr>
 </table>
 
 <p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00072">72</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+
+</div>
+</div>
+<a id="ae1b987e0e898226a3d5e11d3e5810fe2" name="ae1b987e0e898226a3d5e11d3e5810fe2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1b987e0e898226a3d5e11d3e5810fe2">&#9670;&#160;</a></span>StartRead</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ae1b987e0e898226a3d5e11d3e5810fe2">algotradelib::live::StartRead</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Which refusal ended a read before a run's start. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae1b987e0e898226a3d5e11d3e5810fe2ab50339a10e1de285ac99d4c3990b8693" name="ae1b987e0e898226a3d5e11d3e5810fe2ab50339a10e1de285ac99d4c3990b8693"></a>NONE&#160;</td><td class="fielddoc"><p>The read answered, or failed in a way that is not tried again. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ae1b987e0e898226a3d5e11d3e5810fe2a79521cdea3eff83f517d31c49f9082f5" name="ae1b987e0e898226a3d5e11d3e5810fe2a79521cdea3eff83f517d31c49f9082f5"></a>RATE&#160;</td><td class="fielddoc"><p>The broker refused it for its request rate, each time it was tried. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ae1b987e0e898226a3d5e11d3e5810fe2a94c8aa2452bccd82ee129b46f7c4be79" name="ae1b987e0e898226a3d5e11d3e5810fe2a94c8aa2452bccd82ee129b46f7c4be79"></a>TOKEN&#160;</td><td class="fielddoc"><p>The broker refused the session's access token for its one-a-minute rule, after the session's one wait. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ae1b987e0e898226a3d5e11d3e5810fe2a658f2cadfdf09b6046246e9314f7cd43" name="ae1b987e0e898226a3d5e11d3e5810fe2a658f2cadfdf09b6046246e9314f7cd43"></a>INTERRUPTED&#160;</td><td class="fielddoc"><p>The stop check said so after a wait; the read was not tried again. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ae1b987e0e898226a3d5e11d3e5810fe2a22aa2c50a6a97b9ef9a032a39a2780af" name="ae1b987e0e898226a3d5e11d3e5810fe2a22aa2c50a6a97b9ef9a032a39a2780af"></a>LONG_WAIT&#160;</td><td class="fielddoc"><p>The broker asked for a wait above <span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1StartRetries.html#a82ab47142e08e59113a374b94dd62d59" title="The longest retry_after_ waited.">StartRetries::wait_limit_</a></span>; nothing waited. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="start__read_8hpp_source.html#l00014">14</a> of file <a class="el" href="start__read_8hpp_source.html">start_read.hpp</a>.</p>
 
 </div>
 </div>
@@ -497,7 +564,7 @@ template&lt;typename Strategy, typename Session, typename Journal, typename Cloc
 
 <p class="definition">Definition at line <a class="el" href="bind_8hpp_source.html#l00122">122</a> of file <a class="el" href="bind_8hpp_source.html">bind.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="bind_8hpp_source.html#l00122">bind_journaled()</a>, and <a class="el" href="trade_8hpp_source.html#l00149">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::LiveRun()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="bind_8hpp_source.html#l00122">bind_journaled()</a>, and <a class="el" href="trade_8hpp_source.html#l00151">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::LiveRun()</a>.</p>
 
 </div>
 </div>
@@ -595,9 +662,9 @@ template&lt;typename Strategy, typename Session&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether the closing pass is complete. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00117">117</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00119">119</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00117">closing_complete_beside()</a>, and <a class="el" href="trade_8hpp_source.html#l00290">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::ending()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00119">closing_complete_beside()</a>, and <a class="el" href="trade_8hpp_source.html#l00292">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::ending()</a>.</p>
 
 </div>
 </div>
@@ -754,6 +821,76 @@ template&lt;typename Strategy, typename Session&gt; </div>
 
 </div>
 </div>
+<a id="afb0ea15cffbe5a012c96a273a92fb500" name="afb0ea15cffbe5a012c96a273a92fb500"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb0ea15cffbe5a012c96a273a92fb500">&#9670;&#160;</a></span>read_at_start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Read, typename Clock, typename Note, typename Stopped&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">auto algotradelib::live::read_at_start </td>
+          <td>(</td>
+          <td class="paramtype">Read &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>read</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Clock &amp;</td>          <td class="paramname"><span class="paramname"><em>clock</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Note &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>note</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structalgotradelib_1_1live_1_1StartBudget.html">StartBudget</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>budget</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1live_1_1StartRetries.html">StartRetries</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>retries</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Stopped &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>stopped</em></span>&#160;) -&gt; <a class="el" href="structalgotradelib_1_1live_1_1StartAnswer.html">StartAnswer</a>&lt; std::decay_t&lt; decltype(read())&gt; &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reads, and reads again after a rate or token-minute refusal within <span class="tt">retries</span>, waiting on the clock between. </p>
+<p>For reads only, never for a placement or a cancellation. The token wait is used once per <span class="tt">budget</span>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Read</td><td>A callable returning the library's <span class="tt"><a class="el" href="classalgotradelib_1_1Result.html" title="Either a value or a BrokerError.">Result</a></span>. </td></tr>
+    <tr><td class="paramname">Clock</td><td>The clock: <span class="tt">wait_for(duration)</span>. </td></tr>
+    <tr><td class="paramname">Note</td><td>A callable taking a <span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1StartWait.html" title="A wait before a read is tried again, for the caller to tell.">StartWait</a></span>, told before each wait. </td></tr>
+    <tr><td class="paramname">Stopped</td><td>A callable returning whether to stop, checked after each wait. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">read</td><td>The read. </td></tr>
+    <tr><td class="paramname">clock</td><td>The clock. </td></tr>
+    <tr><td class="paramname">note</td><td>Told before each wait. </td></tr>
+    <tr><td class="paramname">budget</td><td>The session's token wait. </td></tr>
+    <tr><td class="paramname">retries</td><td>The bounds. </td></tr>
+    <tr><td class="paramname">stopped</td><td>The stop check. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The last answer and the refusal that ended it. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="start__read_8hpp_source.html#l00088">88</a> of file <a class="el" href="start__read_8hpp_source.html">start_read.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="start__read_8hpp_source.html#l00088">read_at_start()</a>.</p>
+
+</div>
+</div>
 <a id="a16c96a094163a4db64c9f17fbe691bef" name="a16c96a094163a4db64c9f17fbe691bef"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a16c96a094163a4db64c9f17fbe691bef">&#9670;&#160;</a></span>session_window()</h2>
 
@@ -793,7 +930,7 @@ template&lt;typename Strategy, typename Session&gt; </div>
 </div>
 </div>
 <a id="abc67e7c7071a0c6ca24573b74bec3681" name="abc67e7c7071a0c6ca24573b74bec3681"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc67e7c7071a0c6ca24573b74bec3681">&#9670;&#160;</a></span>trade()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abc67e7c7071a0c6ca24573b74bec3681">&#9670;&#160;</a></span>trade() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -843,8 +980,8 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
       </table>
 </div><div class="memdoc">
 
-<p>Trades a strategy from its journal until a stop, then confirms every order it sent. <b>This places orders.</b>. </p>
-<p>After a <span class="tt">QUIESCE</span> it returns only once every order ended or the rounds ran out. <span class="tt">on_data</span> is never called. </p><dl class="params"><dt>Parameters</dt><dd>
+<p><span class="tt"><a class="el" href="#a6c2dea64a8130d8d17580b348f2ff3f7" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> with no hooks; <span class="tt">on_data</span> is never called. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">session</td><td>The session orders go through. </td></tr>
     <tr><td class="paramname">market_data</td><td>The session market data is read from; may be <span class="tt">session</span>. </td></tr>
@@ -859,9 +996,92 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>How it ended. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00442">442</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00592">592</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00442">trade()</a>.</p>
+</div>
+</div>
+<a id="a6c2dea64a8130d8d17580b348f2ff3f7" name="a6c2dea64a8130d8d17580b348f2ff3f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c2dea64a8130d8d17580b348f2ff3f7">&#9670;&#160;</a></span>trade() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Strategy, typename Session, typename MarketData, typename Journal, typename Clock, typename Rests, typename Hooks&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1live_1_1RunResult.html">RunResult</a> algotradelib::live::trade </td>
+          <td>(</td>
+          <td class="paramtype">Session &amp;</td>          <td class="paramname"><span class="paramname"><em>session</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MarketData &amp;</td>          <td class="paramname"><span class="paramname"><em>market_data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Journal &amp;</td>          <td class="paramname"><span class="paramname"><em>journal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Strategy</td>          <td class="paramname"><span class="paramname"><em>strategy</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html">RunSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1runner_1_1StopSource.html">runner::StopSource</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>stop</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Clock</td>          <td class="paramname"><span class="paramname"><em>clock</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Rests &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>nothing_rests</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Hooks &amp;</td>          <td class="paramname"><span class="paramname"><em>hooks</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Trades a strategy from its journal until a stop, then confirms every order it sent. <b>This places orders.</b>. </p>
+<p>After a <span class="tt">QUIESCE</span> it returns only once every order ended or the rounds ran out. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Hooks</td><td><span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1RunHooks.html" title="What trade calls between its steps, all doing nothing; a caller&#39;s hooks derive from it.">RunHooks</a></span>, or hooks derived from it. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">session</td><td>The session orders go through. </td></tr>
+    <tr><td class="paramname">market_data</td><td>The session market data is read from; may be <span class="tt">session</span>. </td></tr>
+    <tr><td class="paramname">journal</td><td>The run's journal, open. </td></tr>
+    <tr><td class="paramname">strategy</td><td>The strategy. </td></tr>
+    <tr><td class="paramname">settings</td><td>The settings. </td></tr>
+    <tr><td class="paramname">stop</td><td>The stop source the loop reads. </td></tr>
+    <tr><td class="paramname">clock</td><td>The clock. </td></tr>
+    <tr><td class="paramname">nothing_rests</td><td>As for <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1LiveRun.html#a12f2030ac468a9a991193c75004f59d0" title="Reads holdings and the order list until nothing is owed or rests: after a QUIESCE,...">LiveRun::confirm</a></span>. </td></tr>
+    <tr><td class="paramname">hooks</td><td>Called between the steps; a strategy with <span class="tt">on_fill</span> calls none. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>How it ended. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00523">523</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00592">trade()</a>, and <a class="el" href="trade_8hpp_source.html#l00523">trade()</a>.</p>
 
 </div>
 </div>
@@ -890,7 +1110,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 
 <p class="definition">Definition at line <a class="el" href="bind_8hpp_source.html#l00024">24</a> of file <a class="el" href="bind_8hpp_source.html">bind.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00149">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::LiveRun()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00151">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::LiveRun()</a>.</p>
 
 </div>
 </div>

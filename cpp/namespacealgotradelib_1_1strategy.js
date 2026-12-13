@@ -25,6 +25,7 @@ var namespacealgotradelib_1_1strategy =
     [ "InstrumentBasis", "structalgotradelib_1_1strategy_1_1InstrumentBasis.html", "structalgotradelib_1_1strategy_1_1InstrumentBasis" ],
     [ "MarketSession", "structalgotradelib_1_1strategy_1_1MarketSession.html", "structalgotradelib_1_1strategy_1_1MarketSession" ],
     [ "NoCaps", "structalgotradelib_1_1strategy_1_1NoCaps.html", "structalgotradelib_1_1strategy_1_1NoCaps" ],
+    [ "OffsetPricing", "classalgotradelib_1_1strategy_1_1OffsetPricing.html", "classalgotradelib_1_1strategy_1_1OffsetPricing" ],
     [ "OrderIntent", "classalgotradelib_1_1strategy_1_1OrderIntent.html", "classalgotradelib_1_1strategy_1_1OrderIntent" ],
     [ "Plan", "structalgotradelib_1_1strategy_1_1Plan.html", "structalgotradelib_1_1strategy_1_1Plan" ],
     [ "PlannedOrder", "structalgotradelib_1_1strategy_1_1PlannedOrder.html", "structalgotradelib_1_1strategy_1_1PlannedOrder" ],
@@ -92,6 +93,13 @@ var namespacealgotradelib_1_1strategy =
       [ "PRE_OPEN", "namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18fa25e019a90065951a0c1a32d81716d6c2", null ],
       [ "OPEN", "namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18faa38bd5138bf35514df41a1795ebbf5c3", null ],
       [ "POST_CLOSE", "namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18fa917f4008c6b50cb43f0e0e66b79361b1", null ]
+    ] ],
+    [ "PricingRefusal", "namespacealgotradelib_1_1strategy.html#a456d94a8ec6487202fab2871393f450f", [
+      [ "NONE", "namespacealgotradelib_1_1strategy.html#a456d94a8ec6487202fab2871393f450fab50339a10e1de285ac99d4c3990b8693", null ],
+      [ "NO_BASIS_PRICE", "namespacealgotradelib_1_1strategy.html#a456d94a8ec6487202fab2871393f450fabd666c59d4c927fafda38e4e074d0c96", null ],
+      [ "NO_PRICE_GRID", "namespacealgotradelib_1_1strategy.html#a456d94a8ec6487202fab2871393f450fa3a080c8b4ec36690ee994abff2defb6c", null ],
+      [ "NOT_REPRESENTABLE", "namespacealgotradelib_1_1strategy.html#a456d94a8ec6487202fab2871393f450fa4c786ffea7d608153f2ededf8eab455b", null ],
+      [ "NOT_POSITIVE", "namespacealgotradelib_1_1strategy.html#a456d94a8ec6487202fab2871393f450fad80d60fe6d4811ada5280be55443c29e", null ]
     ] ],
     [ "RejectReason", "namespacealgotradelib_1_1strategy.html#aae377ebdae21b45a09b6e1132773163f", [
       [ "NO_REFERENCE_DATA", "namespacealgotradelib_1_1strategy.html#aae377ebdae21b45a09b6e1132773163fa457af48f971b58ec1b8447b0598df4de", null ],

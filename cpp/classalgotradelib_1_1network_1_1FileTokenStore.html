@@ -159,7 +159,7 @@ Public Member Functions</h2></td></tr>
 <p>The folder is created (mode <span class="tt">0700</span>) if it does not exist; its parent must. For identity <span class="tt">ID</span> the store keeps <span class="tt">ID.token</span> (JSON: the token and its expiry in nanoseconds since the epoch, replaced by writing <span class="tt">ID.tmp</span>, flushing it and renaming it) and <span class="tt">ID.lock</span> (an <span class="tt">flock</span> lock, never removed). The folder and every file must be owned by the user running the program and give no permission to group or others; a store that finds otherwise refuses and leaves the file as it was. A symbolic link at the folder's path or at a file's is not followed. Descriptors are closed on <span class="tt">exec</span>. A token file that is not well formed reads as no token.</p>
 <p>Keep the folder on a local disk: <span class="tt">flock</span> over a network file system is unreliable. A lock held when the process forks without <span class="tt">exec</span> is held by the child too, until the child closes the descriptor or exits. The token is a bearer credential; the folder is as sensitive as the app secret. </p>
 
-<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00043">43</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00044">44</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aed5c63cad1a976c8cda11d6f821f332e" name="aed5c63cad1a976c8cda11d6f821f332e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aed5c63cad1a976c8cda11d6f821f332e">&#9670;&#160;</a></span>FileTokenStore()</h2>
@@ -197,7 +197,7 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00050">50</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00051">51</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
 
 </div>
 </div>
@@ -241,7 +241,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html#ad4ef91602d37eb9b40a518d0d43a79fc">algotradelib::network::TokenStore</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00133">133</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00134">134</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
 
 </div>
 </div>
@@ -279,7 +279,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html#ae8ca0b5ffa40d9afe106e01da622a792">algotradelib::network::TokenStore</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00092">92</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00093">93</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
 
 </div>
 </div>
@@ -317,7 +317,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html#a71cab5498a638e9148f843e06c6ec932">algotradelib::network::TokenStore</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00059">59</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00060">60</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
 
 </div>
 </div>
@@ -360,7 +360,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html#a0a89afc98c02f3ef7f90390383309a52">algotradelib::network::TokenStore</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00110">110</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00111">111</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
 
 </div>
 </div>
@@ -398,7 +398,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html#ab279e3e5f94a3e58924db30f1058b97e">algotradelib::network::TokenStore</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00156">156</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__token__store_8hpp_source.html#l00157">157</a> of file <a class="el" href="file__token__store_8hpp_source.html">file_token_store.hpp</a>.</p>
 
 </div>
 </div>

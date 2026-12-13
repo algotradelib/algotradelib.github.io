@@ -5,6 +5,7 @@ var dir_3c6d1938d4121c61ff3cbbfbcb6ae67c =
     [ "dispatch.hpp", "dispatch_8hpp_source.html", null ],
     [ "execution.hpp", "execution_8hpp_source.html", null ],
     [ "file_journal.hpp", "file__journal_8hpp_source.html", null ],
+    [ "file_lock.hpp", "file__lock_8hpp_source.html", null ],
     [ "journal.hpp", "journal_8hpp_source.html", null ],
     [ "loop.hpp", "loop_8hpp_source.html", null ],
     [ "order_updates.hpp", "order__updates_8hpp_source.html", null ],

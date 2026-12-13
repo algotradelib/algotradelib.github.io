@@ -203,6 +203,17 @@ Functions</h2></td></tr>
 <tr class="memitem:ab500f94a106d4b7ad9b4b58efbd1e315" id="r_ab500f94a106d4b7ad9b4b58efbd1e315"><td class="memTemplParams" colspan="2">template&lt;typename Client, typename Config&gt; </td></tr>
 <tr class="memitem:ab500f94a106d4b7ad9b4b58efbd1e315 template"><td class="memItemLeft">std::shared_ptr&lt; Client &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab500f94a106d4b7ad9b4b58efbd1e315">make_client</a> (ssl::context &amp;context, Config config, <a class="el" href="structalgotradelib_1_1network_1_1HttpClientOptions.html">HttpClientOptions</a> options, const <a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a> &amp;stores)</td></tr>
 <tr class="memdesc:ab500f94a106d4b7ad9b4b58efbd1e315"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a blocking client with the run's stores; sends nothing.  <br /></td></tr>
+<tr class="memitem:a6b251336cb52a71ae789640514049daa" id="r_a6b251336cb52a71ae789640514049daa"><td class="memTemplParams" colspan="2">template&lt;typename Client, typename Config&gt; </td></tr>
+<tr class="memitem:a6b251336cb52a71ae789640514049daa template"><td class="memItemLeft">std::shared_ptr&lt; Client &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6b251336cb52a71ae789640514049daa">paced_client</a> (ssl::context &amp;context, Config config, const <a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a> &amp;stores)</td></tr>
+<tr class="memdesc:a6b251336cb52a71ae789640514049daa"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="#ab500f94a106d4b7ad9b4b58efbd1e315" title="Constructs a blocking client with the run&#39;s stores; sends nothing.">make_client</a></span> paced at one request a second, the rate a KIS demo key is refused above; sends nothing.  <br /></td></tr>
+<tr class="memitem:a22ef072c72391b7f4a88c48ae80bada7" id="r_a22ef072c72391b7f4a88c48ae80bada7"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a>&#160;</td><td class="memItemRight"><a class="el" href="#a22ef072c72391b7f4a88c48ae80bada7">file_stores</a> (const std::string &amp;tokens, const std::string &amp;calendars)</td></tr>
+<tr class="memdesc:a22ef072c72391b7f4a88c48ae80bada7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The file stores, their folders made with <span class="tt"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a" title="Creates a folder and its missing parents, each new one 0700.">make_private_folders</a></span>; a folder that fails refuses at the first use.  <br /></td></tr>
+<tr class="memitem:ace30e2a79c9d63884e94092eed41b5d8" id="r_ace30e2a79c9d63884e94092eed41b5d8"><td class="memItemLeft">std::optional&lt; std::string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ace30e2a79c9d63884e94092eed41b5d8">cache_folder</a> (const std::filesystem::path &amp;relative)</td></tr>
+<tr class="memdesc:ace30e2a79c9d63884e94092eed41b5d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">A folder in the user's cache: <span class="tt">$XDG_CACHE_HOME/&lt;relative&gt;</span> when that is absolute, else <span class="tt">$HOME/.cache/&lt;relative&gt;</span>.  <br /></td></tr>
+<tr class="memitem:a95f969e7ffd679be4cf2d1a9d3f5fd5a" id="r_a95f969e7ffd679be4cf2d1a9d3f5fd5a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a">make_private_folders</a> (const std::filesystem::path &amp;folder)</td></tr>
+<tr class="memdesc:a95f969e7ffd679be4cf2d1a9d3f5fd5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a folder and its missing parents, each new one <span class="tt">0700</span>.  <br /></td></tr>
+<tr class="memitem:a8abf1c89c62c10db56968db690063bc5" id="r_a8abf1c89c62c10db56968db690063bc5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8abf1c89c62c10db56968db690063bc5">owned_privately</a> (int descriptor, mode_t type) noexcept</td></tr>
+<tr class="memdesc:a8abf1c89c62c10db56968db690063bc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether an open file is of <span class="tt">type</span>, the user's own, and closed to group and others.  <br /></td></tr>
 <tr class="memitem:a430c9c3332bda042ce8377d013be9b05" id="r_a430c9c3332bda042ce8377d013be9b05"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a>&#160;</td><td class="memItemRight"><a class="el" href="#a430c9c3332bda042ce8377d013be9b05">transport_error</a> (std::string stage, beast::error_code ec)</td></tr>
 <tr class="memdesc:a430c9c3332bda042ce8377d013be9b05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts a transport error into a <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerError.html" title="The error a broker or transport operation returns.">BrokerError</a></span>.  <br /></td></tr>
 <tr class="memitem:ad3e40597b613a8ad74c2f3a5b4c7d53d" id="r_ad3e40597b613a8ad74c2f3a5b4c7d53d"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ad3e40597b613a8ad74c2f3a5b4c7d53d">make_host_header</a> (const std::string &amp;host, const std::string &amp;port)</td></tr>
@@ -330,6 +341,44 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="ace30e2a79c9d63884e94092eed41b5d8" name="ace30e2a79c9d63884e94092eed41b5d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace30e2a79c9d63884e94092eed41b5d8">&#9670;&#160;</a></span>cache_folder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; std::string &gt; algotradelib::network::cache_folder </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>relative</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A folder in the user's cache: <span class="tt">$XDG_CACHE_HOME/&lt;relative&gt;</span> when that is absolute, else <span class="tt">$HOME/.cache/&lt;relative&gt;</span>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">relative</td><td>The folder's path in the cache, such as <span class="tt">cmdatl/tokens</span>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The folder, or none when neither variable is absolute. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00022">22</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00022">cache_folder()</a>.</p>
+
+</div>
+</div>
 <a id="ab77606b91c006595fb6a445dd0d9e1dc" name="ab77606b91c006595fb6a445dd0d9e1dc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab77606b91c006595fb6a445dd0d9e1dc">&#9670;&#160;</a></span>calendar_cache_error()</h2>
 
@@ -362,9 +411,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="calendar__cache_8hpp_source.html#l00048">48</a> of file <a class="el" href="calendar__cache_8hpp_source.html">calendar_cache.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="calendar__cache_8hpp_source.html#l00049">49</a> of file <a class="el" href="calendar__cache_8hpp_source.html">calendar_cache.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="calendar__cache_8hpp_source.html#l00048">calendar_cache_error()</a>, <a class="el" href="calendar__cache_8hpp_source.html#l00109">algotradelib::network::FileCalendarCache::load()</a>, and <a class="el" href="calendar__cache_8hpp_source.html#l00144">algotradelib::network::FileCalendarCache::publish()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="calendar__cache_8hpp_source.html#l00049">calendar_cache_error()</a>, <a class="el" href="calendar__cache_8hpp_source.html#l00110">algotradelib::network::FileCalendarCache::load()</a>, and <a class="el" href="calendar__cache_8hpp_source.html#l00145">algotradelib::network::FileCalendarCache::publish()</a>.</p>
 
 </div>
 </div>
@@ -402,6 +451,49 @@ Variables</h2></td></tr>
 <p class="definition">Definition at line <a class="el" href="http__client_8hpp_source.html#l00171">171</a> of file <a class="el" href="http__client_8hpp_source.html">http_client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="http__client_8hpp_source.html#l00171">close_ssl_stream()</a>.</p>
+
+</div>
+</div>
+<a id="a22ef072c72391b7f4a88c48ae80bada7" name="a22ef072c72391b7f4a88c48ae80bada7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22ef072c72391b7f4a88c48ae80bada7">&#9670;&#160;</a></span>file_stores()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a> algotradelib::network::file_stores </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>tokens</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>calendars</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The file stores, their folders made with <span class="tt"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a" title="Creates a folder and its missing parents, each new one 0700.">make_private_folders</a></span>; a folder that fails refuses at the first use. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tokens</td><td>The token store's folder. </td></tr>
+    <tr><td class="paramname">calendars</td><td>The calendar cache's folder. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The stores. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="file__stores_8hpp_source.html#l00022">22</a> of file <a class="el" href="file__stores_8hpp_source.html">file_stores.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="file__stores_8hpp_source.html#l00022">file_stores()</a>.</p>
 
 </div>
 </div>
@@ -459,7 +551,7 @@ template&lt;typename Client, typename Config&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00052">52</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00052">make_client()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00052">make_client()</a>, and <a class="el" href="client__stores_8hpp_source.html#l00082">paced_client()</a>.</p>
 
 </div>
 </div>
@@ -503,6 +595,137 @@ template&lt;typename Client, typename Config&gt; </div>
 <p class="definition">Definition at line <a class="el" href="http__client_8hpp_source.html#l00145">145</a> of file <a class="el" href="http__client_8hpp_source.html">http_client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="http__client_8hpp_source.html#l00145">make_host_header()</a>.</p>
+
+</div>
+</div>
+<a id="a95f969e7ffd679be4cf2d1a9d3f5fd5a" name="a95f969e7ffd679be4cf2d1a9d3f5fd5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a">&#9670;&#160;</a></span>make_private_folders()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int algotradelib::network::make_private_folders </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>folder</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a folder and its missing parents, each new one <span class="tt">0700</span>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">folder</td><td>The folder. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>0, or the error number. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00040">40</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="file__stores_8hpp_source.html#l00022">file_stores()</a>, and <a class="el" href="folders_8hpp_source.html#l00040">make_private_folders()</a>.</p>
+
+</div>
+</div>
+<a id="a8abf1c89c62c10db56968db690063bc5" name="a8abf1c89c62c10db56968db690063bc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8abf1c89c62c10db56968db690063bc5">&#9670;&#160;</a></span>owned_privately()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::network::owned_privately </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>descriptor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mode_t</td>          <td class="paramname"><span class="paramname"><em>type</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether an open file is of <span class="tt">type</span>, the user's own, and closed to group and others. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">descriptor</td><td>The open file. </td></tr>
+    <tr><td class="paramname">type</td><td><span class="tt">S_IFDIR</span> or <span class="tt">S_IFREG</span>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether it is. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00061">61</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00061">owned_privately()</a>.</p>
+
+</div>
+</div>
+<a id="a6b251336cb52a71ae789640514049daa" name="a6b251336cb52a71ae789640514049daa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b251336cb52a71ae789640514049daa">&#9670;&#160;</a></span>paced_client()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Client, typename Config&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; Client &gt; algotradelib::network::paced_client </td>
+          <td>(</td>
+          <td class="paramtype">ssl::context &amp;</td>          <td class="paramname"><span class="paramname"><em>context</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Config</td>          <td class="paramname"><span class="paramname"><em>config</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>stores</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><span class="tt"><a class="el" href="#ab500f94a106d4b7ad9b4b58efbd1e315" title="Constructs a blocking client with the run&#39;s stores; sends nothing.">make_client</a></span> paced at one request a second, the rate a KIS demo key is refused above; sends nothing. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Client</td><td>The broker's blocking client. </td></tr>
+    <tr><td class="paramname">Config</td><td>Its config. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">context</td><td>The TLS context; borrowed, and must outlive the client. </td></tr>
+    <tr><td class="paramname">config</td><td>The config. </td></tr>
+    <tr><td class="paramname">stores</td><td>The stores. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The client. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00082">82</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00082">paced_client()</a>.</p>
 
 </div>
 </div>
@@ -747,7 +970,7 @@ template&lt;typename Client, typename Config&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="token__store_8hpp_source.html#l00093">93</a> of file <a class="el" href="token__store_8hpp_source.html">token_store.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__token__store_8hpp_source.html#l00059">algotradelib::network::FileTokenStore::lock()</a>, and <a class="el" href="token__store_8hpp_source.html#l00093">token_store_error()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__token__store_8hpp_source.html#l00060">algotradelib::network::FileTokenStore::lock()</a>, and <a class="el" href="token__store_8hpp_source.html#l00093">token_store_error()</a>.</p>
 
 </div>
 </div>

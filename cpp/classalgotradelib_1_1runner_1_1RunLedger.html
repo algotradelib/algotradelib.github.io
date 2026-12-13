@@ -152,7 +152,7 @@ Friends</h2></td></tr>
 <p>A new run opens with the budget as its cash and no shares. Each fill moves both: a buy spends its amount and its fee and adds its quantity, a sell returns its amount less its fee and takes its quantity away. The cash may go below zero only by a fee booked above what was reserved; the shares never do.</p>
 <p><span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">runner::Runner</a></span> keeps one when a budget is set; read it through <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a1b81053b3d23d17e94d7a3d7bf5b39db" title="Returns the run&#39;s cash, with RiskLimits::run_budget_ set.">Runner::run_cash</a></span> and <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a9db3bbd3a22356d270b53342a408a3e4" title="Returns the run&#39;s own shares of an instrument, with RiskLimits::run_budget_ set.">Runner::run_holding</a></span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00128">128</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00144">144</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a23f074f5c0a13574eeb5b2968c951b2f" name="a23f074f5c0a13574eeb5b2968c951b2f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a23f074f5c0a13574eeb5b2968c951b2f">&#9670;&#160;</a></span>RunLedger()</h2>
@@ -185,7 +185,7 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00134">134</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00150">150</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
 
 </div>
 </div>
@@ -245,7 +245,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if booked; <span class="tt">false</span>, with nothing changed, if <span class="tt">amount</span> is in another currency than the run's, a figure is negative, a sell is more than the run's shares, or the arithmetic does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00181">181</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00197">197</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
 
 </div>
 </div>
@@ -275,7 +275,7 @@ Friends</h2></td></tr>
 <p>Returns the run's cash. </p>
 <dl class="section return"><dt>Returns</dt><dd>The cash, in the run's currency. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00148">148</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00164">164</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
 
 </div>
 </div>
@@ -305,7 +305,7 @@ Friends</h2></td></tr>
 <p>Returns the run's currency. </p>
 <dl class="section return"><dt>Returns</dt><dd>The currency every amount the run books must be in. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00156">156</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00172">172</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
 
 </div>
 </div>
@@ -341,7 +341,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The shares; zero for an instrument the run never traded. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00165">165</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00181">181</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
 
 </div>
 </div>
@@ -371,7 +371,7 @@ Friends</h2></td></tr>
 <p>Returns the run's id. </p>
 <dl class="section return"><dt>Returns</dt><dd>The id of its opening line; empty for a run kept only in memory. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00140">140</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00156">156</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
 
 </div>
 </div>
@@ -398,7 +398,7 @@ template&lt;typename, typename, typename, typename&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00201">201</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="run__ledger_8hpp_source.html#l00217">217</a> of file <a class="el" href="run__ledger_8hpp_source.html">run_ledger.hpp</a>.</p>
 
 </div>
 </div>

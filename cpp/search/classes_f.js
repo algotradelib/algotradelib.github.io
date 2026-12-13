@@ -15,13 +15,14 @@ var searchData=
   ['portfolio_3c_20drytag_20_3e_12',['Portfolio&lt; DryTag &gt;',['../structalgotradelib_1_1strategy_1_1Portfolio.html',1,'algotradelib::strategy']]],
   ['portfolio_3c_20tag_20_3e_13',['Portfolio&lt; Tag &gt;',['../structalgotradelib_1_1strategy_1_1Portfolio.html',1,'algotradelib::strategy']]],
   ['portfoliorows_14',['PortfolioRows',['../classalgotradelib_1_1strategy_1_1PortfolioRows.html',1,'algotradelib::strategy']]],
-  ['price_15',['Price',['../classalgotradelib_1_1strategy_1_1Price.html',1,'algotradelib::strategy']]],
-  ['pricelimits_16',['PriceLimits',['../structalgotradelib_1_1PriceLimits.html',1,'algotradelib']]],
-  ['pricerule_17',['PriceRule',['../structalgotradelib_1_1PriceRule.html',1,'algotradelib']]],
-  ['probebroker_18',['ProbeBroker',['../structalgotradelib_1_1strategy_1_1ProbeBroker.html',1,'algotradelib::strategy']]],
-  ['probecontextt_19',['ProbeContextT',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
-  ['probecontextt_3c_20allcaps_20_3e_20',['ProbeContextT&lt; AllCaps &gt;',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
-  ['probecontextt_3c_20nocaps_20_3e_21',['ProbeContextT&lt; NoCaps &gt;',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
-  ['provestradingday_22',['ProvesTradingDay',['../structalgotradelib_1_1live_1_1ProvesTradingDay.html',1,'algotradelib::live']]],
-  ['provestradingday_3c_20tradedtoday_3c_20session_20_3e_20_3e_23',['ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;',['../structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html',1,'algotradelib::live']]]
+  ['posixlockcalls_15',['PosixLockCalls',['../structalgotradelib_1_1runner_1_1PosixLockCalls.html',1,'algotradelib::runner']]],
+  ['price_16',['Price',['../classalgotradelib_1_1strategy_1_1Price.html',1,'algotradelib::strategy']]],
+  ['pricelimits_17',['PriceLimits',['../structalgotradelib_1_1PriceLimits.html',1,'algotradelib']]],
+  ['pricerule_18',['PriceRule',['../structalgotradelib_1_1PriceRule.html',1,'algotradelib']]],
+  ['probebroker_19',['ProbeBroker',['../structalgotradelib_1_1strategy_1_1ProbeBroker.html',1,'algotradelib::strategy']]],
+  ['probecontextt_20',['ProbeContextT',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
+  ['probecontextt_3c_20allcaps_20_3e_21',['ProbeContextT&lt; AllCaps &gt;',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
+  ['probecontextt_3c_20nocaps_20_3e_22',['ProbeContextT&lt; NoCaps &gt;',['../classalgotradelib_1_1strategy_1_1ProbeContextT.html',1,'algotradelib::strategy']]],
+  ['provestradingday_23',['ProvesTradingDay',['../structalgotradelib_1_1live_1_1ProvesTradingDay.html',1,'algotradelib::live']]],
+  ['provestradingday_3c_20tradedtoday_3c_20session_20_3e_20_3e_24',['ProvesTradingDay&lt; TradedToday&lt; Session &gt; &gt;',['../structalgotradelib_1_1live_1_1ProvesTradingDay_3_01TradedToday_3_01Session_01_4_01_4.html',1,'algotradelib::live']]]
 ];
