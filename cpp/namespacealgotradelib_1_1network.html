@@ -149,6 +149,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deadlines, size limits and pacing for an HTTP client.  <a href="structalgotradelib_1_1network_1_1HttpClientOptions.html#details">More...</a><br /></td></tr>
 <tr class="memitem:HttpRequest" id="r_HttpRequest"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1network_1_1HttpRequest.html">HttpRequest</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An HTTP request for <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1AsyncHttpClient.html" title="An asynchronous HTTP/1.1 client over TLS that keeps one connection to one host, used by the broker cl...">AsyncHttpClient</a></span>.  <a href="structalgotradelib_1_1network_1_1HttpRequest.html#details">More...</a><br /></td></tr>
+<tr class="memitem:OrderStreamSession" id="r_OrderStreamSession"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html">OrderStreamSession</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The connection of an order stream that carries notices only: it keeps the connection alive, says when the subscription is confirmed or lost, and gives up for the run at the reconnect cap.  <a href="classalgotradelib_1_1network_1_1OrderStreamSession.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RateLimitBudget" id="r_RateLimitBudget"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1network_1_1RateLimitBudget.html">RateLimitBudget</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The request rate a connection may use.  <a href="structalgotradelib_1_1network_1_1RateLimitBudget.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RateLimitController" id="r_RateLimitController"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1RateLimitController.html">RateLimitController</a></td></tr>
@@ -157,6 +159,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A rate limiter's counters for one traffic class.  <a href="structalgotradelib_1_1network_1_1RateLimitGroupStats.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RateLimitStats" id="r_RateLimitStats"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1network_1_1RateLimitStats.html">RateLimitStats</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A rate limiter's counters per traffic class, its current budget, and the broker's refusals (from <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1RateLimitController.html#a936a464832d76aaece4e4cce665e30a2" title="Returns the counters.">RateLimitController::stats</a></span>).  <a href="structalgotradelib_1_1network_1_1RateLimitStats.html#details">More...</a><br /></td></tr>
+<tr class="memitem:SessionOrderStream" id="r_SessionOrderStream"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html">SessionOrderStream</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An order stream that carries notices only: the inbox, the session and the thread it runs on.  <a href="classalgotradelib_1_1network_1_1SessionOrderStream.html#details">More...</a><br /></td></tr>
 <tr class="memitem:StoredToken" id="r_StoredToken"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1network_1_1StoredToken.html">StoredToken</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An access token as a <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html" title="Where blocking broker clients on one key share its access token, across threads and processes.">TokenStore</a></span> keeps it.  <a href="structalgotradelib_1_1network_1_1StoredToken.html#details">More...</a><br /></td></tr>
 <tr class="memitem:StreamThread" id="r_StreamThread"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html">StreamThread</a></td></tr>
@@ -222,6 +226,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a7034ecd750c3f7f76570acfc2b488ae9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shuts a TLS stream down (best effort) and closes its socket.  <br /></td></tr>
 <tr class="memitem:a89ab64ee4c611c19a0d43fe6f3167e28" id="r_a89ab64ee4c611c19a0d43fe6f3167e28"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a89ab64ee4c611c19a0d43fe6f3167e28">close_ssl_stream</a> (beast::ssl_stream&lt; beast::tcp_stream &gt; &amp;stream) noexcept</td></tr>
 <tr class="memdesc:a89ab64ee4c611c19a0d43fe6f3167e28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancels a TLS stream's operations and closes its socket, without waiting for the TLS shutdown.  <br /></td></tr>
+<tr class="memitem:a6d2717038b9a35e37a91ccf279912edc" id="r_a6d2717038b9a35e37a91ccf279912edc"><td class="memItemLeft"><a class="el" href="#a97049b2204eff6da5e12ffcec1c921b6">WssSessionOptions</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6d2717038b9a35e37a91ccf279912edc">order_stream_options</a> (std::string target)</td></tr>
+<tr class="memdesc:a6d2717038b9a35e37a91ccf279912edc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The transport options of an order stream: path <span class="tt">target</span>, 8 reconnects with backoff 1-30 s, 15 s to the subscription's confirmation, 64 KiB frames, and no write carried across a reconnect.  <br /></td></tr>
 <tr class="memitem:a367cb5eea53458acd032fc4ddb8dd12b" id="r_a367cb5eea53458acd032fc4ddb8dd12b"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a367cb5eea53458acd032fc4ddb8dd12b">rate_limit_priority</a> (<a class="el" href="#a083ad43ca671110d78741e3c5b113940">RateLimitGroup</a> group) noexcept</td></tr>
 <tr class="memdesc:a367cb5eea53458acd032fc4ddb8dd12b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a traffic class's queue priority.  <br /></td></tr>
 <tr class="memitem:afddb9280cc63249a44e9fea1032111e2" id="r_afddb9280cc63249a44e9fea1032111e2"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#afddb9280cc63249a44e9fea1032111e2">rate_limit_group_name</a> (<a class="el" href="#a083ad43ca671110d78741e3c5b113940">RateLimitGroup</a> group) noexcept</td></tr>
@@ -633,6 +639,44 @@ template&lt;typename Client, typename Config&gt; </div>
 <p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00040">40</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="file__stores_8hpp_source.html#l00022">file_stores()</a>, and <a class="el" href="folders_8hpp_source.html#l00040">make_private_folders()</a>.</p>
+
+</div>
+</div>
+<a id="a6d2717038b9a35e37a91ccf279912edc" name="a6d2717038b9a35e37a91ccf279912edc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d2717038b9a35e37a91ccf279912edc">&#9670;&#160;</a></span>order_stream_options()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a97049b2204eff6da5e12ffcec1c921b6">WssSessionOptions</a> algotradelib::network::order_stream_options </td>
+          <td>(</td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>target</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The transport options of an order stream: path <span class="tt">target</span>, 8 reconnects with backoff 1-30 s, 15 s to the subscription's confirmation, 64 KiB frames, and no write carried across a reconnect. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">target</td><td>The path. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The options. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00235">235</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00235">order_stream_options()</a>.</p>
 
 </div>
 </div>

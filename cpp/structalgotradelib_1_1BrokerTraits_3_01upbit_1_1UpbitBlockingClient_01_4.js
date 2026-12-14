@@ -6,6 +6,7 @@ var structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4 =
     [ "Client", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a6a2b8f3d0b73ac1772886db18b015a2e", null ],
     [ "Config", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a11201c8be88fdbe48c50c006720344ca", null ],
     [ "HistoryQuery", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a281859441daadea5b92a26c74c0309f4", null ],
+    [ "OrderStream", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a8c5dad58cfc23540e08a3fc570e7a277", null ],
     [ "PlaceAck", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#ae4862f6bcec2d05d93c3a82f7bd9dcfa", null ],
     [ "WorkingOrdersResult", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a26ecc5ebb76aa59a497ee46eb7634d76", null ],
     [ "bars", "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#abe534a1da11b898ca6291c7656aa5b65", null ],

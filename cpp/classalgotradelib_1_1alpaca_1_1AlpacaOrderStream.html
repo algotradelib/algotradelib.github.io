@@ -126,233 +126,48 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="alpaca_2stream_8hpp_source.html">algotradelib/src/brokers/alpaca/stream.hpp</a>&gt;</code></p>
+<div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Inheritance diagram for algotradelib::alpaca::AlpacaOrderStream:</div>
+<div id="dynsection-0-summary" class="dynsummary">
+</div>
+<div id="dynsection-0-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1alpaca_1_1AlpacaOrderStream__inherit__graph.svg" width="100%" height="390"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
+<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for algotradelib::alpaca::AlpacaOrderStream:</div>
+<div id="dynsection-1-summary" class="dynsummary">
+</div>
+<div id="dynsection-1-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1alpaca_1_1AlpacaOrderStream__coll__graph.svg" width="100%" height="390"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
-Public Member Functions</h2></td></tr>
-<tr class="memitem:aafe8972dc1503f9e51791e7cf3f6eb76" id="r_aafe8972dc1503f9e51791e7cf3f6eb76"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aafe8972dc1503f9e51791e7cf3f6eb76">AlpacaOrderStream</a> (ssl::context &amp;context, std::shared_ptr&lt; <a class="el" href="classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html">AlpacaBlockingClient</a> &gt; client, const <a class="el" href="structalgotradelib_1_1alpaca_1_1AlpacaAccount.html">AlpacaAccount</a> &amp;account)</td></tr>
-<tr class="memdesc:aafe8972dc1503f9e51791e7cf3f6eb76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a stream that connects nothing until <span class="tt"><a class="el" href="#a35858a11975d6d86b82fd220ef9e7740" title="Connects on the stream&#39;s thread, once; refuses (gives up) without a client or a paced one.">start()</a></span>.  <br /></td></tr>
-<tr class="memitem:a412f39ab8ea4e11aada4aeed89eb73ff" id="r_a412f39ab8ea4e11aada4aeed89eb73ff"><td class="memItemLeft"><a id="a412f39ab8ea4e11aada4aeed89eb73ff" name="a412f39ab8ea4e11aada4aeed89eb73ff"></a>
-&#160;</td><td class="memItemRight"><b>AlpacaOrderStream</b> (const AlpacaOrderStream &amp;)=delete</td></tr>
-<tr class="memitem:a58c5a8c8d338909dfeec0a53383eb7af" id="r_a58c5a8c8d338909dfeec0a53383eb7af"><td class="memItemLeft"><a id="a58c5a8c8d338909dfeec0a53383eb7af" name="a58c5a8c8d338909dfeec0a53383eb7af"></a>
-<a class="el" href="#aafe8972dc1503f9e51791e7cf3f6eb76">AlpacaOrderStream</a> &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const <a class="el" href="#aafe8972dc1503f9e51791e7cf3f6eb76">AlpacaOrderStream</a> &amp;)=delete</td></tr>
-<tr class="memitem:ab198cd2738cbd86838b926c90b6c0d32" id="r_ab198cd2738cbd86838b926c90b6c0d32"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab198cd2738cbd86838b926c90b6c0d32">~AlpacaOrderStream</a> ()</td></tr>
-<tr class="memdesc:ab198cd2738cbd86838b926c90b6c0d32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the stream.  <br /></td></tr>
-<tr class="memitem:a35858a11975d6d86b82fd220ef9e7740" id="r_a35858a11975d6d86b82fd220ef9e7740"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a35858a11975d6d86b82fd220ef9e7740">start</a> ()</td></tr>
-<tr class="memdesc:a35858a11975d6d86b82fd220ef9e7740"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connects on the stream's thread, once; refuses (gives up) without a client or a paced one.  <br /></td></tr>
-<tr class="memitem:a7e9a170c04d904ce473e126915aff666" id="r_a7e9a170c04d904ce473e126915aff666"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7e9a170c04d904ce473e126915aff666">stop</a> ()</td></tr>
-<tr class="memdesc:a7e9a170c04d904ce473e126915aff666"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes (waiting at most 2 s), joins the thread and drops the session; also when never started.  <br /></td></tr>
-<tr class="memitem:a980613aa6ee6febfb1ff260920a05f2c" id="r_a980613aa6ee6febfb1ff260920a05f2c"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a980613aa6ee6febfb1ff260920a05f2c">inbox</a> () noexcept</td></tr>
-<tr class="memdesc:a980613aa6ee6febfb1ff260920a05f2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the inbox the loop takes notices from.  <br /></td></tr>
-<tr class="memitem:a131cdc52298fb7416ee92602f569b0f9" id="r_a131cdc52298fb7416ee92602f569b0f9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a131cdc52298fb7416ee92602f569b0f9">prepare</a> ()</td></tr>
-<tr class="memdesc:a131cdc52298fb7416ee92602f569b0f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nothing to hand over: the keys do not change during a run.  <br /></td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
 <tr class="memitem:af141b684ffb212d7a2bae34706bd81f7" id="r_af141b684ffb212d7a2bae34706bd81f7"><td class="memItemLeft">static constexpr std::chrono::seconds&#160;</td><td class="memItemRight"><a class="el" href="#af141b684ffb212d7a2bae34706bd81f7">settle</a> {1}</td></tr>
 <tr class="memdesc:af141b684ffb212d7a2bae34706bd81f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">How long after a notice Alpaca's REST reads show it.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html">algotradelib::network::SessionOrderStream&lt; AlpacaOrderStream, AlpacaBlockingClient, AlpacaAccount &gt;</a></td></tr>
+<tr class="memitem:a57ccdad3eaedb1837320423288b8763c inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream" id="r_a57ccdad3eaedb1837320423288b8763c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#a57ccdad3eaedb1837320423288b8763c">SessionOrderStream</a> (ssl::context &amp;context, std::shared_ptr&lt; AlpacaBlockingClient &gt; client, const AlpacaAccount &amp;account)</td></tr>
+<tr class="memdesc:a57ccdad3eaedb1837320423288b8763c inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a stream that connects nothing until <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#afb4f2bd6f5d75d42a9a41bba6dbf70d1">start()</a></span>.  <br /></td></tr>
+<tr class="memitem:a0b2b862410c701b1b96e4900d4381f8b inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream" id="r_a0b2b862410c701b1b96e4900d4381f8b"><td class="memItemLeft">
+<a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#a57ccdad3eaedb1837320423288b8763c">SessionOrderStream</a> &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const <a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#a57ccdad3eaedb1837320423288b8763c">SessionOrderStream</a> &amp;)=delete</td></tr>
+<tr class="memitem:a9078c45a8944a7ecb998fefabfad6003 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream" id="r_a9078c45a8944a7ecb998fefabfad6003"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#a9078c45a8944a7ecb998fefabfad6003">~SessionOrderStream</a> ()</td></tr>
+<tr class="memdesc:a9078c45a8944a7ecb998fefabfad6003 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the stream.  <br /></td></tr>
+<tr class="memitem:afb4f2bd6f5d75d42a9a41bba6dbf70d1 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream" id="r_afb4f2bd6f5d75d42a9a41bba6dbf70d1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#afb4f2bd6f5d75d42a9a41bba6dbf70d1">start</a> ()</td></tr>
+<tr class="memdesc:afb4f2bd6f5d75d42a9a41bba6dbf70d1 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connects on the stream's thread, once; refuses (gives up) without a client or a paced one.  <br /></td></tr>
+<tr class="memitem:a215ed1ca428be00d8ca9b30c84225015 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream" id="r_a215ed1ca428be00d8ca9b30c84225015"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#a215ed1ca428be00d8ca9b30c84225015">stop</a> ()</td></tr>
+<tr class="memdesc:a215ed1ca428be00d8ca9b30c84225015 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes (waiting at most 2 s), joins the thread and drops the session; also when never started.  <br /></td></tr>
+<tr class="memitem:ad66281cb51e17834e808e7afcf9d68a9 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream" id="r_ad66281cb51e17834e808e7afcf9d68a9"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#ad66281cb51e17834e808e7afcf9d68a9">inbox</a> () noexcept</td></tr>
+<tr class="memdesc:ad66281cb51e17834e808e7afcf9d68a9 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the inbox the loop takes notices from.  <br /></td></tr>
+<tr class="memitem:aebf341c97918e3986c45ffcebecd5315 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream" id="r_aebf341c97918e3986c45ffcebecd5315"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1SessionOrderStream.html#aebf341c97918e3986c45ffcebecd5315">prepare</a> ()</td></tr>
+<tr class="memdesc:aebf341c97918e3986c45ffcebecd5315 inherit pub_methods_classalgotradelib_1_1network_1_1SessionOrderStream"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nothing to hand over: the keys do not change during a run.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Alpaca's order stream (<span class="tt">trade_updates</span> on the trading host's <span class="tt">/stream</span>): an order event tells the live loop to read the account now. It carries nothing else; see <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span>. </p>
-<p>Paper or live follows the client's config. The keys are read from the client in <span class="tt"><a class="el" href="#a35858a11975d6d86b82fd220ef9e7740" title="Connects on the stream&#39;s thread, once; refuses (gives up) without a client or a paced one.">start()</a></span>, on the loop's thread; <span class="tt"><a class="el" href="#a131cdc52298fb7416ee92602f569b0f9" title="Nothing to hand over: the keys do not change during a run.">prepare()</a></span> has nothing to hand over. Paper's REST reads showed a fill within 1 s of its notice. </p>
+<p>Paper or live follows the client's config. Paper's REST reads showed a fill within 1 s of its notice. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00200">200</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="aafe8972dc1503f9e51791e7cf3f6eb76" name="aafe8972dc1503f9e51791e7cf3f6eb76"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aafe8972dc1503f9e51791e7cf3f6eb76">&#9670;&#160;</a></span>AlpacaOrderStream()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">algotradelib::alpaca::AlpacaOrderStream::AlpacaOrderStream </td>
-          <td>(</td>
-          <td class="paramtype">ssl::context &amp;</td>          <td class="paramname"><span class="paramname"><em>context</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html">AlpacaBlockingClient</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>client</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1alpaca_1_1AlpacaAccount.html">AlpacaAccount</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>account</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Constructs a stream that connects nothing until <span class="tt"><a class="el" href="#a35858a11975d6d86b82fd220ef9e7740" title="Connects on the stream&#39;s thread, once; refuses (gives up) without a client or a paced one.">start()</a></span>. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">context</td><td>The TLS context; borrowed, must outlive the stream and not change after <span class="tt"><a class="el" href="#a35858a11975d6d86b82fd220ef9e7740" title="Connects on the stream&#39;s thread, once; refuses (gives up) without a client or a paced one.">start()</a></span>. </td></tr>
-    <tr><td class="paramname">client</td><td>The trading client the stream is bound to. </td></tr>
-    <tr><td class="paramname">account</td><td>The bound account (not used: the keys are the account). </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00211">211</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
-<a id="ab198cd2738cbd86838b926c90b6c0d32" name="ab198cd2738cbd86838b926c90b6c0d32"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab198cd2738cbd86838b926c90b6c0d32">&#9670;&#160;</a></span>~AlpacaOrderStream()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">algotradelib::alpaca::AlpacaOrderStream::~AlpacaOrderStream </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Stops the stream. </p>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00220">220</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
-<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a980613aa6ee6febfb1ff260920a05f2c" name="a980613aa6ee6febfb1ff260920a05f2c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a980613aa6ee6febfb1ff260920a05f2c">&#9670;&#160;</a></span>inbox()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp; algotradelib::alpaca::AlpacaOrderStream::inbox </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Returns the inbox the loop takes notices from. </p>
-<dl class="section return"><dt>Returns</dt><dd>The inbox. </dd></dl>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00252">252</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
-<a id="a131cdc52298fb7416ee92602f569b0f9" name="a131cdc52298fb7416ee92602f569b0f9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a131cdc52298fb7416ee92602f569b0f9">&#9670;&#160;</a></span>prepare()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void algotradelib::alpaca::AlpacaOrderStream::prepare </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Nothing to hand over: the keys do not change during a run. </p>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00257">257</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
-<a id="a35858a11975d6d86b82fd220ef9e7740" name="a35858a11975d6d86b82fd220ef9e7740"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a35858a11975d6d86b82fd220ef9e7740">&#9670;&#160;</a></span>start()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void algotradelib::alpaca::AlpacaOrderStream::start </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Connects on the stream's thread, once; refuses (gives up) without a client or a paced one. </p>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00225">225</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
-<a id="a7e9a170c04d904ce473e126915aff666" name="a7e9a170c04d904ce473e126915aff666"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7e9a170c04d904ce473e126915aff666">&#9670;&#160;</a></span>stop()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void algotradelib::alpaca::AlpacaOrderStream::stop </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Closes (waiting at most 2 s), joins the thread and drops the session; also when never started. </p>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00241">241</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="alpaca_2stream_8hpp_source.html#l00220">~AlpacaOrderStream()</a>.</p>
-
-</div>
-</div>
-<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00149">149</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
+</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="af141b684ffb212d7a2bae34706bd81f7" name="af141b684ffb212d7a2bae34706bd81f7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af141b684ffb212d7a2bae34706bd81f7">&#9670;&#160;</a></span>settle</h2>
 
@@ -375,7 +190,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>How long after a notice Alpaca's REST reads show it. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00203">203</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00154">154</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>

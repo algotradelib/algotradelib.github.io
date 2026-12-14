@@ -26,5 +26,5 @@ var searchData=
   ['usd_23',['usd',['../classalgotradelib_1_1Currency.html#a13193725796b2649f3789b616fa6d53b',1,'algotradelib::Currency']]],
   ['use_5fkey_24',['use_key',['../classalgotradelib_1_1kis_1_1KisNoticeSession.html#ac185943396c40d61ed350a039e37cb2e',1,'algotradelib::kis::KisNoticeSession']]],
   ['use_5fkrx_5ftape_25',['use_krx_tape',['../namespacealgotradelib_1_1krx.html#aea02db3817324c1c7fdfabd9c0b50ea5',1,'algotradelib::krx']]],
-  ['use_5ftoken_26',['use_token',['../classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession.html#a4fe06f9d1d61bafe0d9e0c6f8ad2794a',1,'algotradelib::tossinvest::detail::BookSession']]]
+  ['use_5ftoken_26',['use_token',['../classalgotradelib_1_1tossinvest_1_1detail_1_1TossSession.html#a29a883022e2fe075baea708e148cbe20',1,'algotradelib::tossinvest::detail::TossSession']]]
 ];

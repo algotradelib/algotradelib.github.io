@@ -202,7 +202,7 @@ var searchData=
   ['retry_5fafter_5f_199',['retry_after_',['../structalgotradelib_1_1BrokerError.html#ad48a7cc106f44c13a9b15cf39b8de523',1,'algotradelib::BrokerError']]],
   ['retry_5fdeferred_200',['retry_deferred',['../classalgotradelib_1_1runner_1_1Runner.html#a505e0605ab453bac5ff1282fdd4d4fa8',1,'algotradelib::runner::Runner']]],
   ['retry_5fdeferred_5fon_5fone_5fsnapshot_201',['retry_deferred_on_one_snapshot',['../classalgotradelib_1_1runner_1_1Runner.html#a84fe5002927f807daa82c78bc6f9d090',1,'algotradelib::runner::Runner']]],
-  ['retry_5fdelay_5f_202',['retry_delay_',['../classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession.html#adee0e681a5a76d5ae7cf46c37b8e62d3',1,'algotradelib::tossinvest::detail::BookSession']]],
+  ['retry_5fdelay_5f_202',['retry_delay_',['../classalgotradelib_1_1tossinvest_1_1detail_1_1TossSession.html#af34f88168f9cd4e174ce5b332597e01d',1,'algotradelib::tossinvest::detail::TossSession']]],
   ['retry_5fretained_5ftargets_203',['retry_retained_targets',['../classalgotradelib_1_1runner_1_1Runner.html#a841a15c9335ae77f562e54d69c5ee0e3',1,'algotradelib::runner::Runner']]],
   ['returns_204',['Returns',['../structalgotradelib_1_1backtest_1_1Returns.html',1,'algotradelib::backtest']]],
   ['returns_5f_205',['returns_',['../structalgotradelib_1_1backtest_1_1MeasureInput.html#a7baf65e7877c172b2a7c080b300ddb7e',1,'algotradelib::backtest::MeasureInput']]],

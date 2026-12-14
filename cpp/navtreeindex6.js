@@ -1,12 +1,5 @@
 var NAVTREEINDEX6 =
 {
-"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a3e6593df0cfbb2de574b1a9dd8df6f86":[1,0,0,10,1,0],
-"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a3e6593df0cfbb2de574b1a9dd8df6f86":[2,0,0,9,0,0],
-"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a4f5bb4477c20597de260ab8ae3630836":[1,0,0,10,1,13],
-"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a4f5bb4477c20597de260ab8ae3630836":[2,0,0,9,0,13],
-"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a5a4e2419244cac8fbe4e67da7a2000c6":[1,0,0,10,1,16],
-"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a5a4e2419244cac8fbe4e67da7a2000c6":[2,0,0,9,0,16],
-"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a5f53b1ef214f0e8620477c1f3580a18f":[1,0,0,10,1,12],
 "classalgotradelib_1_1math_1_1ColMajorMatrix.html#a5f53b1ef214f0e8620477c1f3580a18f":[2,0,0,9,0,12],
 "classalgotradelib_1_1math_1_1ColMajorMatrix.html#a675092626e21654bfba2f059ae3575f3":[1,0,0,10,1,8],
 "classalgotradelib_1_1math_1_1ColMajorMatrix.html#a675092626e21654bfba2f059ae3575f3":[2,0,0,9,0,8],
@@ -249,5 +242,12 @@ var NAVTREEINDEX6 =
 "classalgotradelib_1_1network_1_1FileCalendarCache.html#a4caa9d9e92d2ebc14995adfae1d356f7":[1,0,0,12,6,2],
 "classalgotradelib_1_1network_1_1FileCalendarCache.html#a4caa9d9e92d2ebc14995adfae1d356f7":[2,0,0,11,6,2],
 "classalgotradelib_1_1network_1_1FileTokenStore.html":[1,0,0,12,7],
-"classalgotradelib_1_1network_1_1FileTokenStore.html":[2,0,0,11,7]
+"classalgotradelib_1_1network_1_1FileTokenStore.html":[2,0,0,11,7],
+"classalgotradelib_1_1network_1_1FileTokenStore.html#a2590358f05304e29f8ad51c2d3bc2245":[1,0,0,12,7,2],
+"classalgotradelib_1_1network_1_1FileTokenStore.html#a2590358f05304e29f8ad51c2d3bc2245":[2,0,0,11,7,2],
+"classalgotradelib_1_1network_1_1FileTokenStore.html#a41645992977ccd157a91d3d0120ba74c":[1,0,0,12,7,1],
+"classalgotradelib_1_1network_1_1FileTokenStore.html#a41645992977ccd157a91d3d0120ba74c":[2,0,0,11,7,1],
+"classalgotradelib_1_1network_1_1FileTokenStore.html#ab8e2d7513fd6381842254845461fe939":[1,0,0,12,7,3],
+"classalgotradelib_1_1network_1_1FileTokenStore.html#ab8e2d7513fd6381842254845461fe939":[2,0,0,11,7,3],
+"classalgotradelib_1_1network_1_1FileTokenStore.html#acbae5ad13c8f4bc515e59ba5d69a50fc":[1,0,0,12,7,4]
 };

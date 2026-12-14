@@ -10,7 +10,6 @@ var hierarchy =
     [ "algotradelib::alpaca::AlpacaBlockingClient", "classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html", null ],
     [ "algotradelib::alpaca::AlpacaOpenOrders", "structalgotradelib_1_1alpaca_1_1AlpacaOpenOrders.html", null ],
     [ "algotradelib::alpaca::AlpacaOrderAck", "structalgotradelib_1_1alpaca_1_1AlpacaOrderAck.html", null ],
-    [ "algotradelib::alpaca::AlpacaOrderStream", "classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html", null ],
     [ "algotradelib::AmendInstruction", "structalgotradelib_1_1AmendInstruction.html", null ],
     [ "algotradelib::binance::Amendment", "structalgotradelib_1_1binance_1_1Amendment.html", null ],
     [ "algotradelib::backtest::AppliedRate", "structalgotradelib_1_1backtest_1_1AppliedRate.html", null ],
@@ -140,8 +139,12 @@ var hierarchy =
       ] ],
       [ "algotradelib::network::WebSocketSessionBase< WssSession, websocket::stream< ssl::stream< beast::tcp_stream > > >", "classalgotradelib_1_1network_1_1WebSocketSessionBase.html", [
         [ "algotradelib::network::WssSession", "classalgotradelib_1_1network_1_1WssSession.html", [
-          [ "algotradelib::alpaca::detail::OrderStreamSession", "classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html", null ],
-          [ "algotradelib::tossinvest::detail::BookSession", "classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession.html", null ]
+          [ "algotradelib::network::OrderStreamSession", "classalgotradelib_1_1network_1_1OrderStreamSession.html", [
+            [ "algotradelib::alpaca::detail::OrderStreamSession", "classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html", null ],
+            [ "algotradelib::binance::detail::OrderStreamSession", "classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession.html", null ],
+            [ "algotradelib::upbit::detail::OrderStreamSession", "classalgotradelib_1_1upbit_1_1detail_1_1OrderStreamSession.html", null ]
+          ] ],
+          [ "algotradelib::tossinvest::detail::TossSession", "classalgotradelib_1_1tossinvest_1_1detail_1_1TossSession.html", null ]
         ] ]
       ] ],
       [ "algotradelib::kis::KisClient", "classalgotradelib_1_1kis_1_1KisClient.html", null ],
@@ -184,8 +187,7 @@ var hierarchy =
       [ "algotradelib::runner::source_reports_buying_power< Source, typename >", "structalgotradelib_1_1runner_1_1source__reports__buying__power.html", null ],
       [ "algotradelib::runner::source_states_calendar_sessions< Source, typename >", "structalgotradelib_1_1runner_1_1source__states__calendar__sessions.html", null ],
       [ "algotradelib::runner::source_states_charged_costs< Source, typename >", "structalgotradelib_1_1runner_1_1source__states__charged__costs.html", null ],
-      [ "algotradelib::runner::source_streams_order_notices< Source, typename >", "structalgotradelib_1_1runner_1_1source__streams__order__notices.html", null ],
-      [ "algotradelib::stream_order_notices< tossinvest::TossDepthStream >", "structalgotradelib_1_1stream__order__notices_3_01tossinvest_1_1TossDepthStream_01_4.html", null ]
+      [ "algotradelib::runner::source_streams_order_notices< Source, typename >", "structalgotradelib_1_1runner_1_1source__streams__order__notices.html", null ]
     ] ],
     [ "algotradelib::runner::FileJournal", "classalgotradelib_1_1runner_1_1FileJournal.html", null ],
     [ "algotradelib::runner::FileLock&lt; Calls &gt;", "classalgotradelib_1_1runner_1_1FileLock.html", null ],
@@ -397,6 +399,16 @@ var hierarchy =
     [ "algotradelib::strategy::SessionEdges", "classalgotradelib_1_1strategy_1_1SessionEdges.html", null ],
     [ "algotradelib::live::SessionExecutor&lt; Session &gt;", "classalgotradelib_1_1live_1_1SessionExecutor.html", null ],
     [ "algotradelib::SessionHours", "structalgotradelib_1_1SessionHours.html", null ],
+    [ "algotradelib::network::SessionOrderStream&lt; Derived, Client, Account &gt;", "classalgotradelib_1_1network_1_1SessionOrderStream.html", null ],
+    [ "algotradelib::network::SessionOrderStream&lt; AlpacaOrderStream, AlpacaBlockingClient, AlpacaAccount &gt;", "classalgotradelib_1_1network_1_1SessionOrderStream.html", [
+      [ "algotradelib::alpaca::AlpacaOrderStream", "classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html", null ]
+    ] ],
+    [ "algotradelib::network::SessionOrderStream&lt; OrderStream, Client&lt; Rest &gt;, Account &gt;", "classalgotradelib_1_1network_1_1SessionOrderStream.html", [
+      [ "algotradelib::binance::OrderStream", "classalgotradelib_1_1binance_1_1OrderStream.html", null ]
+    ] ],
+    [ "algotradelib::network::SessionOrderStream&lt; UpbitOrderStream, UpbitBlockingClient, UpbitAccount &gt;", "classalgotradelib_1_1network_1_1SessionOrderStream.html", [
+      [ "algotradelib::upbit::UpbitOrderStream", "classalgotradelib_1_1upbit_1_1UpbitOrderStream.html", null ]
+    ] ],
     [ "algotradelib::runner::SessionWindow", "structalgotradelib_1_1runner_1_1SessionWindow.html", null ],
     [ "algotradelib::strategy::SessionWindow", "structalgotradelib_1_1strategy_1_1SessionWindow.html", null ],
     [ "live_program::Settings", "structlive__program_1_1Settings.html", null ],
@@ -431,8 +443,10 @@ var hierarchy =
     [ "algotradelib::tossinvest::TossAmendment", "structalgotradelib_1_1tossinvest_1_1TossAmendment.html", null ],
     [ "algotradelib::tossinvest::TossAuth", "classalgotradelib_1_1tossinvest_1_1TossAuth.html", null ],
     [ "algotradelib::tossinvest::TossBlockingClient", "classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html", null ],
-    [ "algotradelib::tossinvest::TossDepthStream", "classalgotradelib_1_1tossinvest_1_1TossDepthStream.html", null ],
     [ "algotradelib::tossinvest::TossOrderQuery", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html", null ],
+    [ "algotradelib::tossinvest::TossOrderStream", "classalgotradelib_1_1tossinvest_1_1TossOrderStream.html", [
+      [ "algotradelib::tossinvest::TossDepthStream", "classalgotradelib_1_1tossinvest_1_1TossDepthStream.html", null ]
+    ] ],
     [ "algotradelib::live::TradedToday&lt; Session &gt;", "classalgotradelib_1_1live_1_1TradedToday.html", null ],
     [ "algotradelib::TradeFlow", "structalgotradelib_1_1TradeFlow.html", null ],
     [ "algotradelib::TradePrint", "structalgotradelib_1_1TradePrint.html", null ],
@@ -445,7 +459,6 @@ var hierarchy =
     ] ],
     [ "std::true_type", null, [
       [ "algotradelib::runner::runner_keeps_sent_orders< Runner, std::void_t< decltype(Runner::keeps_sent_orders_until_listed)> >", "structalgotradelib_1_1runner_1_1runner__keeps__sent__orders_3_01Runner_00_01std_1_1void__t_3_01dc42259f5f4ab53d8a5931c691f917354.html", null ],
-      [ "algotradelib::stream_order_notices< tossinvest::TossDepthStream >", "structalgotradelib_1_1stream__order__notices_3_01tossinvest_1_1TossDepthStream_01_4.html", null ],
       [ "algotradelib::backtest::is_book_fill_model< BookFillModel >", "structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html", null ],
       [ "algotradelib::backtest::is_price_join< Join, std::enable_if_t< std::is_convertible_v< decltype(std::declval< const Join & >().join(double{}, double{}, double{})), double > > >", "structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html", null ],
       [ "algotradelib::backtest::is_window_scheme< Scheme, std::enable_if_t< std::is_convertible_v< decltype(std::declval< const Scheme & >().train(std::size_t{}, std::declval< const FoldLengths & >())), IndexRange > > >", "structalgotradelib_1_1backtest_1_1is__window__scheme_3_01Scheme_00_01std_1_1enable__if__t_3_01st78dd9823fcdae9fb5106fec7a4ed3015.html", null ],

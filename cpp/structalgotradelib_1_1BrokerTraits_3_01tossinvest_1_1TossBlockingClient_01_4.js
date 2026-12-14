@@ -8,6 +8,7 @@ var structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4
     [ "Config", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a94dac13878dfa64dbeb979c5a33e500e", null ],
     [ "DepthStream", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#ae22e4322d4216ed2e23eb97ad21d1d02", null ],
     [ "HistoryQuery", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a48a98f8134e924fe05d820ca4c6c3854", null ],
+    [ "OrderStream", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#ac37f8f077eb0b46821284a244de2ebc4", null ],
     [ "PlaceAck", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a526c8a6dbb4065aee00216fd27cd37e9", null ],
     [ "WorkingOrdersResult", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#a4eebd1c4cb444c54a6cc3af31e5fce17", null ],
     [ "accounts", "structalgotradelib_1_1BrokerTraits_3_01tossinvest_1_1TossBlockingClient_01_4.html#aa2fbeecbad9bf21cd8f9f1a6e2a35307", null ],

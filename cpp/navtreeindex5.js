@@ -1,12 +1,5 @@
 var NAVTREEINDEX5 =
 {
-"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a41b6058c4dfec48f045ba9fa520a9b95":[1,0,0,7,9,3],
-"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a41b6058c4dfec48f045ba9fa520a9b95":[2,0,0,7,9,3],
-"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a44ecbdce9f4a5e67df4f63527ca5ae3e":[1,0,0,7,9,0],
-"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a44ecbdce9f4a5e67df4f63527ca5ae3e":[2,0,0,7,9,0],
-"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a46916b4e6c0787775b049b65d9873417":[1,0,0,7,9,4],
-"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a46916b4e6c0787775b049b65d9873417":[2,0,0,7,9,4],
-"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a6d33292d6c64dba871ff6523a2e63916":[1,0,0,7,9,2],
 "classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a6d33292d6c64dba871ff6523a2e63916":[2,0,0,7,9,2],
 "classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a84c3a6db99db12af9ee1a5e6c7b01c61":[1,0,0,7,9,10],
 "classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a84c3a6db99db12af9ee1a5e6c7b01c61":[2,0,0,7,9,10],
@@ -249,5 +242,12 @@ var NAVTREEINDEX5 =
 "classalgotradelib_1_1math_1_1ColMajorMatrix.html#a0c6e07f6ccb6fe6caac68835e0e176a0":[1,0,0,10,1,4],
 "classalgotradelib_1_1math_1_1ColMajorMatrix.html#a0c6e07f6ccb6fe6caac68835e0e176a0":[2,0,0,9,0,4],
 "classalgotradelib_1_1math_1_1ColMajorMatrix.html#a3d1c91cff173eaf510955f54e8e4fc7d":[1,0,0,10,1,1],
-"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a3d1c91cff173eaf510955f54e8e4fc7d":[2,0,0,9,0,1]
+"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a3d1c91cff173eaf510955f54e8e4fc7d":[2,0,0,9,0,1],
+"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a3e6593df0cfbb2de574b1a9dd8df6f86":[1,0,0,10,1,0],
+"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a3e6593df0cfbb2de574b1a9dd8df6f86":[2,0,0,9,0,0],
+"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a4f5bb4477c20597de260ab8ae3630836":[1,0,0,10,1,13],
+"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a4f5bb4477c20597de260ab8ae3630836":[2,0,0,9,0,13],
+"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a5a4e2419244cac8fbe4e67da7a2000c6":[1,0,0,10,1,16],
+"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a5a4e2419244cac8fbe4e67da7a2000c6":[2,0,0,9,0,16],
+"classalgotradelib_1_1math_1_1ColMajorMatrix.html#a5f53b1ef214f0e8620477c1f3580a18f":[1,0,0,10,1,12]
 };

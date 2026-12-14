@@ -140,7 +140,7 @@ var searchData=
   ['alpacaconfig_137',['AlpacaConfig',['../structalgotradelib_1_1alpaca_1_1AlpacaConfig.html',1,'algotradelib::alpaca']]],
   ['alpacaopenorders_138',['AlpacaOpenOrders',['../structalgotradelib_1_1alpaca_1_1AlpacaOpenOrders.html',1,'algotradelib::alpaca']]],
   ['alpacaorderack_139',['AlpacaOrderAck',['../structalgotradelib_1_1alpaca_1_1AlpacaOrderAck.html',1,'algotradelib::alpaca']]],
-  ['alpacaorderstream_140',['AlpacaOrderStream',['../classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html',1,'algotradelib::alpaca::AlpacaOrderStream'],['../classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html#aafe8972dc1503f9e51791e7cf3f6eb76',1,'algotradelib::alpaca::AlpacaOrderStream::AlpacaOrderStream()']]],
+  ['alpacaorderstream_140',['AlpacaOrderStream',['../classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html',1,'algotradelib::alpaca']]],
   ['alternate_5fname_5f_141',['alternate_name_',['../structalgotradelib_1_1kiwoom_1_1KiwoomOrderShapeRow.html#acefd827811acf992473291f59f44822d',1,'algotradelib::kiwoom::KiwoomOrderShapeRow']]],
   ['ambiguous_142',['AMBIGUOUS',['../namespacealgotradelib.html#a8b45b57062265d1a82cce790929007f9a0c5cfe2fb0fcdfbc406958f409f6cf4d',1,'algotradelib::AMBIGUOUS'],['../namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6a0c5cfe2fb0fcdfbc406958f409f6cf4d',1,'algotradelib::runner::AMBIGUOUS']]],
   ['ambiguous_5f_143',['ambiguous_',['../structalgotradelib_1_1runner_1_1ReconcileReport.html#ad147a57d1154b7d1ad7ede3cd033b416',1,'algotradelib::runner::ReconcileReport']]],

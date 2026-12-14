@@ -22,8 +22,9 @@ var searchData=
   ['orderrequest_19',['OrderRequest',['../structalgotradelib_1_1OrderRequest.html',1,'algotradelib']]],
   ['ordershape_20',['OrderShape',['../structalgotradelib_1_1OrderShape.html',1,'algotradelib']]],
   ['ordersnapshot_21',['OrderSnapshot',['../structalgotradelib_1_1OrderSnapshot.html',1,'algotradelib']]],
-  ['orderstreamsession_22',['OrderStreamSession',['../classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::alpaca::detail']]],
-  ['orderupdatewatch_23',['OrderUpdateWatch',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]],
-  ['orderupdatewatch_3c_20algotradelib_3a_3abacktest_3a_3abacktesttag_20_3e_24',['OrderUpdateWatch&lt; algotradelib::backtest::BacktestTag &gt;',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]],
-  ['orderupdatewatch_3c_20brokertag_20_3e_25',['OrderUpdateWatch&lt; BrokerTag &gt;',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]]
+  ['orderstream_22',['OrderStream',['../classalgotradelib_1_1binance_1_1OrderStream.html',1,'algotradelib::binance']]],
+  ['orderstreamsession_23',['OrderStreamSession',['../classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::alpaca::detail::OrderStreamSession'],['../classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::binance::detail::OrderStreamSession'],['../classalgotradelib_1_1network_1_1OrderStreamSession.html',1,'algotradelib::network::OrderStreamSession'],['../classalgotradelib_1_1upbit_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::upbit::detail::OrderStreamSession']]],
+  ['orderupdatewatch_24',['OrderUpdateWatch',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]],
+  ['orderupdatewatch_3c_20algotradelib_3a_3abacktest_3a_3abacktesttag_20_3e_25',['OrderUpdateWatch&lt; algotradelib::backtest::BacktestTag &gt;',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]],
+  ['orderupdatewatch_3c_20brokertag_20_3e_26',['OrderUpdateWatch&lt; BrokerTag &gt;',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]]
 ];

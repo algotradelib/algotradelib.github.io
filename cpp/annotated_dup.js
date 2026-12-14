@@ -65,6 +65,7 @@ var annotated_dup =
       ] ],
       [ "binance", "namespacealgotradelib_1_1binance.html", [
         [ "detail", null, [
+          [ "OrderStreamSession", "classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession.html", "classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession" ],
           [ "Signer", "classalgotradelib_1_1binance_1_1detail_1_1Signer.html", "classalgotradelib_1_1binance_1_1detail_1_1Signer" ]
         ] ],
         [ "Account", "structalgotradelib_1_1binance_1_1Account.html", "structalgotradelib_1_1binance_1_1Account" ],
@@ -73,6 +74,7 @@ var annotated_dup =
         [ "Broker", "structalgotradelib_1_1binance_1_1Broker.html", "structalgotradelib_1_1binance_1_1Broker" ],
         [ "Client", "classalgotradelib_1_1binance_1_1Client.html", "classalgotradelib_1_1binance_1_1Client" ],
         [ "Config", "structalgotradelib_1_1binance_1_1Config.html", "structalgotradelib_1_1binance_1_1Config" ],
+        [ "OrderStream", "classalgotradelib_1_1binance_1_1OrderStream.html", "classalgotradelib_1_1binance_1_1OrderStream" ],
         [ "Rest", "structalgotradelib_1_1binance_1_1Rest.html", null ]
       ] ],
       [ "conformance", "namespacealgotradelib_1_1conformance.html", [
@@ -173,10 +175,12 @@ var annotated_dup =
         [ "HttpClient", "classalgotradelib_1_1network_1_1HttpClient.html", "classalgotradelib_1_1network_1_1HttpClient" ],
         [ "HttpClientOptions", "structalgotradelib_1_1network_1_1HttpClientOptions.html", "structalgotradelib_1_1network_1_1HttpClientOptions" ],
         [ "HttpRequest", "structalgotradelib_1_1network_1_1HttpRequest.html", "structalgotradelib_1_1network_1_1HttpRequest" ],
+        [ "OrderStreamSession", "classalgotradelib_1_1network_1_1OrderStreamSession.html", "classalgotradelib_1_1network_1_1OrderStreamSession" ],
         [ "RateLimitBudget", "structalgotradelib_1_1network_1_1RateLimitBudget.html", "structalgotradelib_1_1network_1_1RateLimitBudget" ],
         [ "RateLimitController", "classalgotradelib_1_1network_1_1RateLimitController.html", "classalgotradelib_1_1network_1_1RateLimitController" ],
         [ "RateLimitGroupStats", "structalgotradelib_1_1network_1_1RateLimitGroupStats.html", "structalgotradelib_1_1network_1_1RateLimitGroupStats" ],
         [ "RateLimitStats", "structalgotradelib_1_1network_1_1RateLimitStats.html", "structalgotradelib_1_1network_1_1RateLimitStats" ],
+        [ "SessionOrderStream", "classalgotradelib_1_1network_1_1SessionOrderStream.html", "classalgotradelib_1_1network_1_1SessionOrderStream" ],
         [ "StoredToken", "structalgotradelib_1_1network_1_1StoredToken.html", "structalgotradelib_1_1network_1_1StoredToken" ],
         [ "StreamThread", "classalgotradelib_1_1network_1_1StreamThread.html", "classalgotradelib_1_1network_1_1StreamThread" ],
         [ "TokenStore", "classalgotradelib_1_1network_1_1TokenStore.html", "classalgotradelib_1_1network_1_1TokenStore" ],
@@ -312,7 +316,7 @@ var annotated_dup =
       ] ],
       [ "tossinvest", "namespacealgotradelib_1_1tossinvest.html", [
         [ "detail", null, [
-          [ "BookSession", "classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession.html", "classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession" ]
+          [ "TossSession", "classalgotradelib_1_1tossinvest_1_1detail_1_1TossSession.html", "classalgotradelib_1_1tossinvest_1_1detail_1_1TossSession" ]
         ] ],
         [ "Broker", "structalgotradelib_1_1tossinvest_1_1Broker.html", "structalgotradelib_1_1tossinvest_1_1Broker" ],
         [ "TossAccount", "structalgotradelib_1_1tossinvest_1_1TossAccount.html", "structalgotradelib_1_1tossinvest_1_1TossAccount" ],
@@ -323,15 +327,20 @@ var annotated_dup =
         [ "TossConfig", "structalgotradelib_1_1tossinvest_1_1TossConfig.html", "structalgotradelib_1_1tossinvest_1_1TossConfig" ],
         [ "TossDepthStream", "classalgotradelib_1_1tossinvest_1_1TossDepthStream.html", "classalgotradelib_1_1tossinvest_1_1TossDepthStream" ],
         [ "TossOrderQuery", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery.html", "structalgotradelib_1_1tossinvest_1_1TossOrderQuery" ],
+        [ "TossOrderStream", "classalgotradelib_1_1tossinvest_1_1TossOrderStream.html", "classalgotradelib_1_1tossinvest_1_1TossOrderStream" ],
         [ "TossRest", "structalgotradelib_1_1tossinvest_1_1TossRest.html", "structalgotradelib_1_1tossinvest_1_1TossRest" ]
       ] ],
       [ "upbit", "namespacealgotradelib_1_1upbit.html", [
+        [ "detail", null, [
+          [ "OrderStreamSession", "classalgotradelib_1_1upbit_1_1detail_1_1OrderStreamSession.html", "classalgotradelib_1_1upbit_1_1detail_1_1OrderStreamSession" ]
+        ] ],
         [ "Broker", "structalgotradelib_1_1upbit_1_1Broker.html", "structalgotradelib_1_1upbit_1_1Broker" ],
         [ "UpbitAccount", "structalgotradelib_1_1upbit_1_1UpbitAccount.html", "structalgotradelib_1_1upbit_1_1UpbitAccount" ],
         [ "UpbitAmendment", "structalgotradelib_1_1upbit_1_1UpbitAmendment.html", "structalgotradelib_1_1upbit_1_1UpbitAmendment" ],
         [ "UpbitBlockingClient", "classalgotradelib_1_1upbit_1_1UpbitBlockingClient.html", "classalgotradelib_1_1upbit_1_1UpbitBlockingClient" ],
         [ "UpbitConfig", "structalgotradelib_1_1upbit_1_1UpbitConfig.html", "structalgotradelib_1_1upbit_1_1UpbitConfig" ],
-        [ "UpbitOrderAck", "structalgotradelib_1_1upbit_1_1UpbitOrderAck.html", "structalgotradelib_1_1upbit_1_1UpbitOrderAck" ]
+        [ "UpbitOrderAck", "structalgotradelib_1_1upbit_1_1UpbitOrderAck.html", "structalgotradelib_1_1upbit_1_1UpbitOrderAck" ],
+        [ "UpbitOrderStream", "classalgotradelib_1_1upbit_1_1UpbitOrderStream.html", "classalgotradelib_1_1upbit_1_1UpbitOrderStream" ]
       ] ],
       [ "AccountInfo", "structalgotradelib_1_1AccountInfo.html", "structalgotradelib_1_1AccountInfo" ],
       [ "AmendInstruction", "structalgotradelib_1_1AmendInstruction.html", "structalgotradelib_1_1AmendInstruction" ],
@@ -395,7 +404,6 @@ var annotated_dup =
       [ "SessionHours", "structalgotradelib_1_1SessionHours.html", "structalgotradelib_1_1SessionHours" ],
       [ "StatedDate", "classalgotradelib_1_1StatedDate.html", "classalgotradelib_1_1StatedDate" ],
       [ "stream_order_notices", "structalgotradelib_1_1stream__order__notices.html", null ],
-      [ "stream_order_notices&lt; tossinvest::TossDepthStream &gt;", "structalgotradelib_1_1stream__order__notices_3_01tossinvest_1_1TossDepthStream_01_4.html", null ],
       [ "TickBand", "structalgotradelib_1_1TickBand.html", "structalgotradelib_1_1TickBand" ],
       [ "TopOfBook", "structalgotradelib_1_1TopOfBook.html", "structalgotradelib_1_1TopOfBook" ],
       [ "TradeFlow", "structalgotradelib_1_1TradeFlow.html", "structalgotradelib_1_1TradeFlow" ],

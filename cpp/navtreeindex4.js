@@ -1,12 +1,5 @@
 var NAVTREEINDEX4 =
 {
-"classalgotradelib_1_1kis_1_1KisClient.html#a8fd9010a28d631603567b8aec9a6451e":[1,0,0,6,5,4],
-"classalgotradelib_1_1kis_1_1KisClient.html#a8fd9010a28d631603567b8aec9a6451e":[2,0,0,6,5,4],
-"classalgotradelib_1_1kis_1_1KisClient.html#a9352a7b6be0e2da2c4b60b242f4bd476":[1,0,0,6,5,8],
-"classalgotradelib_1_1kis_1_1KisClient.html#a9352a7b6be0e2da2c4b60b242f4bd476":[2,0,0,6,5,8],
-"classalgotradelib_1_1kis_1_1KisClient.html#a948f6f8b42a6748d3cecf7a039e904eb":[1,0,0,6,5,26],
-"classalgotradelib_1_1kis_1_1KisClient.html#a948f6f8b42a6748d3cecf7a039e904eb":[2,0,0,6,5,26],
-"classalgotradelib_1_1kis_1_1KisClient.html#a949eb3fe9dc36c112f57d83f7ce50b18":[1,0,0,6,5,5],
 "classalgotradelib_1_1kis_1_1KisClient.html#a949eb3fe9dc36c112f57d83f7ce50b18":[2,0,0,6,5,5],
 "classalgotradelib_1_1kis_1_1KisClient.html#a9622f518815c7c1dcd28334b3fe7680e":[1,0,0,6,5,14],
 "classalgotradelib_1_1kis_1_1KisClient.html#a9622f518815c7c1dcd28334b3fe7680e":[2,0,0,6,5,14],
@@ -249,5 +242,12 @@ var NAVTREEINDEX4 =
 "classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a11c7728f364778bd7227e68f64997b7b":[1,0,0,7,9,11],
 "classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a11c7728f364778bd7227e68f64997b7b":[2,0,0,7,9,11],
 "classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a39b6e5fbb0b7e69384cd68f74783e767":[1,0,0,7,9,7],
-"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a39b6e5fbb0b7e69384cd68f74783e767":[2,0,0,7,9,7]
+"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a39b6e5fbb0b7e69384cd68f74783e767":[2,0,0,7,9,7],
+"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a41b6058c4dfec48f045ba9fa520a9b95":[1,0,0,7,9,3],
+"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a41b6058c4dfec48f045ba9fa520a9b95":[2,0,0,7,9,3],
+"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a44ecbdce9f4a5e67df4f63527ca5ae3e":[1,0,0,7,9,0],
+"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a44ecbdce9f4a5e67df4f63527ca5ae3e":[2,0,0,7,9,0],
+"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a46916b4e6c0787775b049b65d9873417":[1,0,0,7,9,4],
+"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a46916b4e6c0787775b049b65d9873417":[2,0,0,7,9,4],
+"classalgotradelib_1_1kiwoom_1_1KiwoomDepthStream.html#a6d33292d6c64dba871ff6523a2e63916":[1,0,0,7,9,2]
 };

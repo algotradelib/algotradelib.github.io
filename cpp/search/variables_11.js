@@ -50,7 +50,7 @@ var searchData=
   ['resume_5f_47',['resume_',['../structalgotradelib_1_1runner_1_1RunOpening.html#a098099a8febd64d9fd2f5df1215a49db',1,'algotradelib::runner::RunOpening']]],
   ['resumed_5f_48',['resumed_',['../structalgotradelib_1_1runner_1_1RunRecoverySummary.html#a7dd13d612973e3962d31cd94baa6bd34',1,'algotradelib::runner::RunRecoverySummary']]],
   ['retry_5fafter_5f_49',['retry_after_',['../structalgotradelib_1_1BrokerError.html#ad48a7cc106f44c13a9b15cf39b8de523',1,'algotradelib::BrokerError']]],
-  ['retry_5fdelay_5f_50',['retry_delay_',['../classalgotradelib_1_1tossinvest_1_1detail_1_1BookSession.html#adee0e681a5a76d5ae7cf46c37b8e62d3',1,'algotradelib::tossinvest::detail::BookSession']]],
+  ['retry_5fdelay_5f_50',['retry_delay_',['../classalgotradelib_1_1tossinvest_1_1detail_1_1TossSession.html#af34f88168f9cd4e174ce5b332597e01d',1,'algotradelib::tossinvest::detail::TossSession']]],
   ['returns_5f_51',['returns_',['../structalgotradelib_1_1backtest_1_1MeasureInput.html#a7baf65e7877c172b2a7c080b300ddb7e',1,'algotradelib::backtest::MeasureInput']]],
   ['ring_5fminutes_52',['ring_minutes',['../classalgotradelib_1_1BookSlots.html#ade9a820c00e06de2c9ecd6a3db314539',1,'algotradelib::BookSlots::ring_minutes'],['../classalgotradelib_1_1FlowBuckets.html#ab0085ec617424c009119990ca005d657',1,'algotradelib::FlowBuckets::ring_minutes']]],
   ['rows_5f_53',['rows_',['../structalgotradelib_1_1strategy_1_1ReconcileInputs.html#a3e64c9a8e6466e51a96de8f66820785c',1,'algotradelib::strategy::ReconcileInputs']]],

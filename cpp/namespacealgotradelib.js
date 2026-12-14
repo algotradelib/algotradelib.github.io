@@ -94,7 +94,6 @@ var namespacealgotradelib =
     [ "SessionHours", "structalgotradelib_1_1SessionHours.html", "structalgotradelib_1_1SessionHours" ],
     [ "StatedDate", "classalgotradelib_1_1StatedDate.html", "classalgotradelib_1_1StatedDate" ],
     [ "stream_order_notices", "structalgotradelib_1_1stream__order__notices.html", null ],
-    [ "stream_order_notices&lt; tossinvest::TossDepthStream &gt;", "structalgotradelib_1_1stream__order__notices_3_01tossinvest_1_1TossDepthStream_01_4.html", null ],
     [ "TickBand", "structalgotradelib_1_1TickBand.html", "structalgotradelib_1_1TickBand" ],
     [ "TopOfBook", "structalgotradelib_1_1TopOfBook.html", "structalgotradelib_1_1TopOfBook" ],
     [ "TradeFlow", "structalgotradelib_1_1TradeFlow.html", "structalgotradelib_1_1TradeFlow" ],

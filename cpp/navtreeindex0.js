@@ -30,7 +30,8 @@ var NAVTREEINDEX0 =
 "binance_2auth_8hpp_source.html":[3,0,0,0,2,1,0],
 "binance_2client_8hpp_source.html":[3,0,0,0,2,1,1],
 "binance_2config_8hpp_source.html":[3,0,0,0,2,1,2],
-"binance_2traits_8hpp_source.html":[3,0,0,0,2,1,3],
+"binance_2stream_8hpp_source.html":[3,0,0,0,2,1,3],
+"binance_2traits_8hpp_source.html":[3,0,0,0,2,1,4],
 "bind_8hpp.html":[3,0,0,0,4,0],
 "bind_8hpp_source.html":[3,0,0,0,4,0],
 "binding-a-broker.html":[0,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "classalgotradelib_1_1BrokerSession.html#a6687fdfa4ac6eaea2e14067660422c75":[1,0,0,28,15],
 "classalgotradelib_1_1BrokerSession.html#a6687fdfa4ac6eaea2e14067660422c75":[2,0,0,26,15],
 "classalgotradelib_1_1BrokerSession.html#a75b89fd5a3158250575f2f38c434f867":[1,0,0,28,0],
-"classalgotradelib_1_1BrokerSession.html#a75b89fd5a3158250575f2f38c434f867":[2,0,0,26,0],
-"classalgotradelib_1_1BrokerSession.html#a9538942d0a94e815cdb269974ecfb217":[1,0,0,28,18]
+"classalgotradelib_1_1BrokerSession.html#a75b89fd5a3158250575f2f38c434f867":[2,0,0,26,0]
 };

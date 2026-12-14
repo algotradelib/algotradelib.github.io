@@ -143,6 +143,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ad1f604880edde7c78fee06de504e7200" id="r_ad1f604880edde7c78fee06de504e7200"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad1f604880edde7c78fee06de504e7200">OrderStreamSession</a> (net::io_context &amp;ioc, ssl::context &amp;tls, std::string host, std::string port, std::string auth, <a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;inbox, <a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html">network::StreamThread</a> &amp;thread)</td></tr>
 <tr class="memdesc:ad1f604880edde7c78fee06de504e7200"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs the session; nothing connects until <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ac98af983bc232c02a44cda30ffa853dd">connect()</a></span>.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classalgotradelib_1_1network_1_1OrderStreamSession"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html">algotradelib::network::OrderStreamSession</a></td></tr>
+<tr class="memitem:ae99a42de522ab75e0b51abd458996291 inherit pub_methods_classalgotradelib_1_1network_1_1OrderStreamSession" id="r_ae99a42de522ab75e0b51abd458996291"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#ae99a42de522ab75e0b51abd458996291">OrderStreamSession</a> (net::io_context &amp;ioc, ssl::context &amp;tls, std::string host, std::string port, <a class="el" href="namespacealgotradelib_1_1network.html#a97049b2204eff6da5e12ffcec1c921b6">WssSessionOptions</a> options, <a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;inbox, <a class="el" href="classalgotradelib_1_1network_1_1StreamThread.html">StreamThread</a> &amp;thread, std::string cap_reason)</td></tr>
+<tr class="memdesc:ae99a42de522ab75e0b51abd458996291 inherit pub_methods_classalgotradelib_1_1network_1_1OrderStreamSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs the session; nothing connects until <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ac98af983bc232c02a44cda30ffa853dd">connect()</a></span>.  <br /></td></tr>
 <tr class="inherit_header pub_methods_classalgotradelib_1_1network_1_1WssSession"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classalgotradelib_1_1network_1_1WssSession.html">algotradelib::network::WssSession</a></td></tr>
 <tr class="memitem:aa5dabe04c545b125057115a6476f2ff3 inherit pub_methods_classalgotradelib_1_1network_1_1WssSession" id="r_aa5dabe04c545b125057115a6476f2ff3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1WssSession.html#aa5dabe04c545b125057115a6476f2ff3">WssSession</a> (net::io_context &amp;ioc, ssl::context &amp;context, std::string host, std::string port, <a class="el" href="namespacealgotradelib_1_1network.html#a97049b2204eff6da5e12ffcec1c921b6">WssSessionOptions</a> options={})</td></tr>
 <tr class="memdesc:aa5dabe04c545b125057115a6476f2ff3 inherit pub_methods_classalgotradelib_1_1network_1_1WssSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a session.  <br /></td></tr>
@@ -156,23 +159,23 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:adb6704727c717d1744512914f5d18dbc inherit pub_methods_classalgotradelib_1_1network_1_1WebSocketSessionBase" id="r_adb6704727c717d1744512914f5d18dbc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#adb6704727c717d1744512914f5d18dbc">close</a> ()</td></tr>
 <tr class="memdesc:adb6704727c717d1744512914f5d18dbc inherit pub_methods_classalgotradelib_1_1network_1_1WebSocketSessionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes the session asynchronously after any write in progress, and disables reconnection; <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a1ab8d5372a6114321fe220597d2e8ded">on_closed</a></span> is called once when done. A connect in progress ends at once.  <br /></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
-Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a4a6ba879a7e115afe53e302ccb153046" id="r_a4a6ba879a7e115afe53e302ccb153046"><td class="memItemLeft">static <a class="el" href="namespacealgotradelib_1_1network.html#a97049b2204eff6da5e12ffcec1c921b6">network::WssSessionOptions</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4a6ba879a7e115afe53e302ccb153046">options</a> ()</td></tr>
-<tr class="memdesc:a4a6ba879a7e115afe53e302ccb153046"><td class="mdescLeft">&#160;</td><td class="mdescRight">The transport options: path <span class="tt">/stream</span>, 8 reconnects with backoff 1-30 s, 15 s to the listen acknowledgement, 64 KiB frames, and no write carried across a reconnect.  <br /></td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
-<tr class="memitem:a0ab0387679128be7b631b446030e76de" id="r_a0ab0387679128be7b631b446030e76de"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0ab0387679128be7b631b446030e76de">on_open</a> () override</td></tr>
-<tr class="memdesc:a0ab0387679128be7b631b446030e76de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pings after 30 s of silence and fails the read after 60 s, then sends the auth message.  <br /></td></tr>
+<tr class="memitem:a6d520ac6ed9e443b58ac82faebd5afb9" id="r_a6d520ac6ed9e443b58ac82faebd5afb9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6d520ac6ed9e443b58ac82faebd5afb9">subscribe</a> () override</td></tr>
+<tr class="memdesc:a6d520ac6ed9e443b58ac82faebd5afb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends the auth message.  <br /></td></tr>
 <tr class="memitem:ad1631312050ad9386b11f5fe9dc4a8a2" id="r_ad1631312050ad9386b11f5fe9dc4a8a2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad1631312050ad9386b11f5fe9dc4a8a2">on_message</a> (std::string_view frame) override</td></tr>
-<tr class="memdesc:ad1631312050ad9386b11f5fe9dc4a8a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Listens once authorized; confirms on the acknowledgement (a resync from the second subscription on); raises a notice per update; gives up for the run on a refusal.  <br /></td></tr>
-<tr class="memitem:a1049561872d2f940b0a7f8f691c2cb80" id="r_a1049561872d2f940b0a7f8f691c2cb80"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1049561872d2f940b0a7f8f691c2cb80">on_error</a> (std::string_view, beast::error_code) override</td></tr>
-<tr class="memdesc:a1049561872d2f940b0a7f8f691c2cb80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the subscription lost (the arguments are not used).  <br /></td></tr>
-<tr class="memitem:a5ccb0426bcc42342f3176ead04cde2aa" id="r_a5ccb0426bcc42342f3176ead04cde2aa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5ccb0426bcc42342f3176ead04cde2aa">on_closed</a> () override</td></tr>
-<tr class="memdesc:a5ccb0426bcc42342f3176ead04cde2aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the subscription lost and tells the thread host.  <br /></td></tr>
-<tr class="memitem:a4c4926f47c9723073ea4484ef3c3338d" id="r_a4c4926f47c9723073ea4484ef3c3338d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4c4926f47c9723073ea4484ef3c3338d">on_gave_up</a> () override</td></tr>
-<tr class="memdesc:a4c4926f47c9723073ea4484ef3c3338d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives up for the run after the reconnect cap.  <br /></td></tr>
+<tr class="memdesc:ad1631312050ad9386b11f5fe9dc4a8a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Listens once authorized; confirms on the acknowledgement; raises a notice per update; gives up for the run on a refusal.  <br /></td></tr>
+<tr class="inherit_header pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html">algotradelib::network::OrderStreamSession</a></td></tr>
+<tr class="memitem:adb8b647d1194500dc03b3684aa2ed260 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession" id="r_adb8b647d1194500dc03b3684aa2ed260"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#adb8b647d1194500dc03b3684aa2ed260">on_open</a> () override</td></tr>
+<tr class="memdesc:adb8b647d1194500dc03b3684aa2ed260 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pings after 30 s of silence and fails the read after 60 s, then <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#a4c72fea1ad9b7986a8196fad4ad0d83c" title="Sends what asks for the order messages.">subscribe()</a></span>.  <br /></td></tr>
+<tr class="memitem:a99bc97868c8e168dac9f3656f4be70c8 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession" id="r_a99bc97868c8e168dac9f3656f4be70c8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#a99bc97868c8e168dac9f3656f4be70c8">subscribed</a> ()</td></tr>
+<tr class="memdesc:a99bc97868c8e168dac9f3656f4be70c8 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">The subscription is confirmed: the connection is open and ready, a resync from the second time on.  <br /></td></tr>
+<tr class="memitem:a799d94b01457eb257c12950657ff1204 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession" id="r_a799d94b01457eb257c12950657ff1204"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#a799d94b01457eb257c12950657ff1204">on_error</a> (std::string_view, beast::error_code) override</td></tr>
+<tr class="memdesc:a799d94b01457eb257c12950657ff1204 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the subscription lost (the arguments are not used).  <br /></td></tr>
+<tr class="memitem:a318af868bb78900e705273d9ea34b907 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession" id="r_a318af868bb78900e705273d9ea34b907"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#a318af868bb78900e705273d9ea34b907">on_closed</a> () override</td></tr>
+<tr class="memdesc:a318af868bb78900e705273d9ea34b907 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks the subscription lost and tells the thread host.  <br /></td></tr>
+<tr class="memitem:a3ccb2fe2a0b8577d61698eb5a2d3e7f8 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession" id="r_a3ccb2fe2a0b8577d61698eb5a2d3e7f8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#a3ccb2fe2a0b8577d61698eb5a2d3e7f8">on_gave_up</a> () override</td></tr>
+<tr class="memdesc:a3ccb2fe2a0b8577d61698eb5a2d3e7f8 inherit pro_methods_classalgotradelib_1_1network_1_1OrderStreamSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives up for the run after the reconnect cap.  <br /></td></tr>
 <tr class="inherit_header pro_methods_classalgotradelib_1_1network_1_1WebSocketSessionBase"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a></td></tr>
 <tr class="memitem:a7fc84be79a07f3540e1affcf506b98fe inherit pro_methods_classalgotradelib_1_1network_1_1WebSocketSessionBase" id="r_a7fc84be79a07f3540e1affcf506b98fe"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a7fc84be79a07f3540e1affcf506b98fe">WebSocketSessionBase</a> (net::io_context &amp;ioc, std::string host, std::string port, <a class="el" href="structalgotradelib_1_1network_1_1WebSocketSessionOptions.html">WebSocketSessionOptions</a> options)</td></tr>
 <tr class="memdesc:a7fc84be79a07f3540e1affcf506b98fe inherit pro_methods_classalgotradelib_1_1network_1_1WebSocketSessionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs the session; nothing connects until <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ac98af983bc232c02a44cda30ffa853dd">connect()</a></span>.  <br /></td></tr>
@@ -192,6 +195,9 @@ virtual&#160;</td><td class="memItemRight"><b>~WebSocketSessionBase</b> ()=defau
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pro_attribs_classalgotradelib_1_1network_1_1OrderStreamSession"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html">algotradelib::network::OrderStreamSession</a></td></tr>
+<tr class="memitem:ab82a83cddca583c77a8499bf227a9fe1 inherit pro_attribs_classalgotradelib_1_1network_1_1OrderStreamSession" id="r_ab82a83cddca583c77a8499bf227a9fe1"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> *&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#ab82a83cddca583c77a8499bf227a9fe1">inbox_</a></td></tr>
+<tr class="memdesc:ab82a83cddca583c77a8499bf227a9fe1 inherit pro_attribs_classalgotradelib_1_1network_1_1OrderStreamSession"><td class="mdescLeft">&#160;</td><td class="mdescRight">The stream's inbox.  <br /></td></tr>
 <tr class="inherit_header pro_attribs_classalgotradelib_1_1network_1_1WebSocketSessionBase"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a></td></tr>
 <tr class="memitem:ae572073cbf4370d3f5d85c65212a04ae inherit pro_attribs_classalgotradelib_1_1network_1_1WebSocketSessionBase" id="r_ae572073cbf4370d3f5d85c65212a04ae"><td class="memItemLeft">net::strand&lt; net::io_context::executor_type &gt;&#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ae572073cbf4370d3f5d85c65212a04ae">strand_</a></td></tr>
 <tr class="memdesc:ae572073cbf4370d3f5d85c65212a04ae inherit pro_attribs_classalgotradelib_1_1network_1_1WebSocketSessionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">The strand every handler runs on.  <br /></td></tr>
@@ -228,9 +234,8 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The connection behind <span class="tt"><a class="el" href="classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html" title="Alpaca&#39;s order stream (trade_updates on the trading host&#39;s /stream): an order event tells the live lo...">AlpacaOrderStream</a></span>: auth, then listen to <span class="tt">trade_updates</span>, raising a notice per update. </p>
-<p>Runs on the stream's thread and never touches the client; it logs nothing. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00086">86</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00084">84</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ad1f604880edde7c78fee06de504e7200" name="ad1f604880edde7c78fee06de504e7200"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad1f604880edde7c78fee06de504e7200">&#9670;&#160;</a></span>OrderStreamSession()</h2>
@@ -298,108 +303,13 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00098">98</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00096">96</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="alpaca_2stream_8hpp_source.html#l00096">OrderStreamSession()</a>.</p>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a5ccb0426bcc42342f3176ead04cde2aa" name="a5ccb0426bcc42342f3176ead04cde2aa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5ccb0426bcc42342f3176ead04cde2aa">&#9670;&#160;</a></span>on_closed()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void algotradelib::alpaca::detail::OrderStreamSession::on_closed </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Marks the subscription lost and tells the thread host. </p>
-
-<p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a1ab8d5372a6114321fe220597d2e8ded">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00174">174</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
-<a id="a1049561872d2f940b0a7f8f691c2cb80" name="a1049561872d2f940b0a7f8f691c2cb80"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1049561872d2f940b0a7f8f691c2cb80">&#9670;&#160;</a></span>on_error()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void algotradelib::alpaca::detail::OrderStreamSession::on_error </td>
-          <td>(</td>
-          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">beast::error_code</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Marks the subscription lost (the arguments are not used). </p>
-
-<p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#aea5aeb7fe3eb26b045e69101ba5a6fed">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00169">169</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
-<a id="a4c4926f47c9723073ea4484ef3c3338d" name="a4c4926f47c9723073ea4484ef3c3338d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4c4926f47c9723073ea4484ef3c3338d">&#9670;&#160;</a></span>on_gave_up()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void algotradelib::alpaca::detail::OrderStreamSession::on_gave_up </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Gives up for the run after the reconnect cap. </p>
-
-<p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a3df7f40148dc59bdb2049ff062ada5c6">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00180">180</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
 <a id="ad1631312050ad9386b11f5fe9dc4a8a2" name="ad1631312050ad9386b11f5fe9dc4a8a2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad1631312050ad9386b11f5fe9dc4a8a2">&#9670;&#160;</a></span>on_message()</h2>
 
@@ -423,7 +333,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Listens once authorized; confirms on the acknowledgement (a resync from the second subscription on); raises a notice per update; gives up for the run on a refusal. </p>
+<p>Listens once authorized; confirms on the acknowledgement; raises a notice per update; gives up for the run on a refusal. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">frame</td><td>The frame. </td></tr>
@@ -433,12 +343,12 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#ad22a974affb6fc2af4d3ba3a8878da6e">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00141">141</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00117">117</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a0ab0387679128be7b631b446030e76de" name="a0ab0387679128be7b631b446030e76de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0ab0387679128be7b631b446030e76de">&#9670;&#160;</a></span>on_open()</h2>
+<a id="a6d520ac6ed9e443b58ac82faebd5afb9" name="a6d520ac6ed9e443b58ac82faebd5afb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d520ac6ed9e443b58ac82faebd5afb9">&#9670;&#160;</a></span>subscribe()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -447,7 +357,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void algotradelib::alpaca::detail::OrderStreamSession::on_open </td>
+          <td class="memname">void algotradelib::alpaca::detail::OrderStreamSession::subscribe </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -460,43 +370,11 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Pings after 30 s of silence and fails the read after 60 s, then sends the auth message. </p>
+<p>Sends the auth message. </p>
 
-<p>Reimplemented from <a class="el" href="classalgotradelib_1_1network_1_1WebSocketSessionBase.html#a1cd3bbec0e26c9ced8a6d5ae0a3a1b39">algotradelib::network::WebSocketSessionBase&lt; WssSession, websocket::stream&lt; ssl::stream&lt; beast::tcp_stream &gt; &gt; &gt;</a>.</p>
+<p>Implements <a class="el" href="classalgotradelib_1_1network_1_1OrderStreamSession.html#a4c72fea1ad9b7986a8196fad4ad0d83c">algotradelib::network::OrderStreamSession</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00128">128</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-</div>
-</div>
-<a id="a4a6ba879a7e115afe53e302ccb153046" name="a4a6ba879a7e115afe53e302ccb153046"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4a6ba879a7e115afe53e302ccb153046">&#9670;&#160;</a></span>options()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="namespacealgotradelib_1_1network.html#a97049b2204eff6da5e12ffcec1c921b6">network::WssSessionOptions</a> algotradelib::alpaca::detail::OrderStreamSession::options </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>The transport options: path <span class="tt">/stream</span>, 8 reconnects with backoff 1-30 s, 15 s to the listen acknowledgement, 64 KiB frames, and no write carried across a reconnect. </p>
-<dl class="section return"><dt>Returns</dt><dd>The options. </dd></dl>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00112">112</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="alpaca_2stream_8hpp_source.html#l00112">options()</a>, and <a class="el" href="alpaca_2stream_8hpp_source.html#l00098">OrderStreamSession()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2stream_8hpp_source.html#l00108">108</a> of file <a class="el" href="alpaca_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>

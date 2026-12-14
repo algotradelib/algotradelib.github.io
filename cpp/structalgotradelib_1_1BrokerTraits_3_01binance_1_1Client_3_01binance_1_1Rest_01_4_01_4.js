@@ -6,6 +6,7 @@ var structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest
     [ "Client", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aefe8188e25bf1cfae6917fca95101506", null ],
     [ "Config", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#ae9c2788515c1c5fd48e7d439f82f09df", null ],
     [ "HistoryQuery", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#af391b97f4328ef2211cafaa9822448d1", null ],
+    [ "OrderStream", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#a33d2ea82c462a1bab6dd0e2c3bc2c273", null ],
     [ "PlaceAck", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#ad5a98922666d822a4450d993a56068fc", null ],
     [ "WorkingOrdersResult", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#ad90ddc8d5a2e0b96e881f4226485c34b", null ],
     [ "bars", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#a6b14c5df78c035d7965af4c853335b8e", null ],

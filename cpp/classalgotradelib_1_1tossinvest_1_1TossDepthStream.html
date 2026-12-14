@@ -122,31 +122,41 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 </div><!--header-->
 <div class="contents">
 
-<p>Toss's book stream (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html" title="Blocking facade that drives TossClient on a private event loop.">TossBlockingClient</a>&gt;::DepthStream</span>): each subscribed Korean instrument's whole book from <span class="tt">orderbook:kr</span> on <span class="tt">wss://openapi-ws.tossinvest.com/ws/v1</span>, one <span class="tt"><a class="el" href="structalgotradelib_1_1DepthSnapshot.html" title="An instrument&#39;s order book: resting bids and offers.">DepthSnapshot</a></span> per frame, into <span class="tt"><a class="el" href="#a83650e84bb85894717a7412b50e13761" title="Returns the books.">books()</a></span>. It carries no order notices (<span class="tt"><a class="el" href="structalgotradelib_1_1stream__order__notices.html" title="Whether a stream type carries order notices (inbox() and settle): true unless specialized.">stream_order_notices</a></span> is <span class="tt">false</span>), so a live source over it reads the account on its schedule, as without a stream.  
+<p>Toss's order stream with books (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html" title="Blocking facade that drives TossClient on a private event loop.">TossBlockingClient</a>&gt;::DepthStream</span>): beside the notices, each subscribed Korean instrument's whole book from <span class="tt">orderbook:kr</span> on the same connection, one <span class="tt"><a class="el" href="structalgotradelib_1_1DepthSnapshot.html" title="An instrument&#39;s order book: resting bids and offers.">DepthSnapshot</a></span> per frame, into <span class="tt"><a class="el" href="#a83650e84bb85894717a7412b50e13761" title="Returns the books.">books()</a></span>.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="tossinvest_2stream_8hpp_source.html">algotradelib/src/brokers/tossinvest/stream.hpp</a>&gt;</code></p>
+<div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Inheritance diagram for algotradelib::tossinvest::TossDepthStream:</div>
+<div id="dynsection-0-summary" class="dynsummary">
+</div>
+<div id="dynsection-0-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1tossinvest_1_1TossDepthStream__inherit__graph.svg" width="186" height="148"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
+<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Collaboration diagram for algotradelib::tossinvest::TossDepthStream:</div>
+<div id="dynsection-1-summary" class="dynsummary">
+</div>
+<div id="dynsection-1-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classalgotradelib_1_1tossinvest_1_1TossDepthStream__coll__graph.svg" width="186" height="251"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a0aa3cce69344a9318de3a332fbd2a783" id="r_a0aa3cce69344a9318de3a332fbd2a783"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a0aa3cce69344a9318de3a332fbd2a783">TossDepthStream</a> (ssl::context &amp;tls, std::shared_ptr&lt; <a class="el" href="classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html">TossBlockingClient</a> &gt; client, const std::int64_t &amp;account)</td></tr>
-<tr class="memdesc:a0aa3cce69344a9318de3a332fbd2a783"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a stream that does nothing until <span class="tt"><a class="el" href="#ae3e95d65a4bd87aa7a3c35ccc2f64118" title="Starts the thread, once; with no client, no lanes, or a client without a rate-limit budget,...">start()</a></span>.  <br /></td></tr>
-<tr class="memitem:a28c2afdb5cf518bca652812aaad8b82e" id="r_a28c2afdb5cf518bca652812aaad8b82e"><td class="memItemLeft"><a id="a28c2afdb5cf518bca652812aaad8b82e" name="a28c2afdb5cf518bca652812aaad8b82e"></a>
-&#160;</td><td class="memItemRight"><b>TossDepthStream</b> (const TossDepthStream &amp;)=delete</td></tr>
-<tr class="memitem:a59e135e617b1416384ad12fb480b0a3f" id="r_a59e135e617b1416384ad12fb480b0a3f"><td class="memItemLeft"><a id="a59e135e617b1416384ad12fb480b0a3f" name="a59e135e617b1416384ad12fb480b0a3f"></a>
-<a class="el" href="#a0aa3cce69344a9318de3a332fbd2a783">TossDepthStream</a> &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const <a class="el" href="#a0aa3cce69344a9318de3a332fbd2a783">TossDepthStream</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a0aa3cce69344a9318de3a332fbd2a783"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a stream that does nothing until <span class="tt"><a class="el" href="#a2ff53915f681e21df8aedf4eba5c6f9a" title="Starts the thread, once; with no client, or a client without a rate-limit budget, it gives up instead...">start()</a></span>.  <br /></td></tr>
 <tr class="memitem:a02cd95c73bcbc13d0ffddcafaf030b60" id="r_a02cd95c73bcbc13d0ffddcafaf030b60"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a02cd95c73bcbc13d0ffddcafaf030b60">~TossDepthStream</a> ()</td></tr>
-<tr class="memdesc:a02cd95c73bcbc13d0ffddcafaf030b60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the stream.  <br /></td></tr>
+<tr class="memdesc:a02cd95c73bcbc13d0ffddcafaf030b60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the stream before the books are destroyed.  <br /></td></tr>
 <tr class="memitem:aed484e0a516c797f071a672eaa1c4169" id="r_aed484e0a516c797f071a672eaa1c4169"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aed484e0a516c797f071a672eaa1c4169">set_books</a> (const std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt; &amp;universe)</td></tr>
-<tr class="memdesc:aed484e0a516c797f071a672eaa1c4169"><td class="mdescLeft">&#160;</td><td class="mdescRight">Takes the lanes (lane <span class="tt">i</span> is <span class="tt">universe[i]</span>; lanes sharing a code share its books); call once, before <span class="tt"><a class="el" href="#ae3e95d65a4bd87aa7a3c35ccc2f64118" title="Starts the thread, once; with no client, no lanes, or a client without a rate-limit budget,...">start()</a></span>. The books give up instead, and nothing is declared, with no symbols, a lane <span class="tt"><a class="el" href="#aaf8f8b400412a396d6df312d15c37134" title="Returns whether a lane is one Toss streams: a Korean instrument with Toss&#39;s six-character domestic co...">accepts</a></span> refuses, or more than <span class="tt"><a class="el" href="#a49cf1edc77d88e98244b5875eb2f087b" title="The most distinct codes one connection subscribes (&quot;연결당 구독 수 100건&quot;).">max_symbols</a></span> distinct codes.  <br /></td></tr>
+<tr class="memdesc:aed484e0a516c797f071a672eaa1c4169"><td class="mdescLeft">&#160;</td><td class="mdescRight">Takes the lanes (lane <span class="tt">i</span> is <span class="tt">universe[i]</span>; lanes sharing a code share its books); call once, before <span class="tt"><a class="el" href="#a2ff53915f681e21df8aedf4eba5c6f9a" title="Starts the thread, once; with no client, or a client without a rate-limit budget, it gives up instead...">start()</a></span>. The books give up instead, and only the notices are declared, with no symbols, a lane <span class="tt"><a class="el" href="#aaf8f8b400412a396d6df312d15c37134" title="Returns whether a lane is one Toss streams: a Korean instrument with Toss&#39;s six-character domestic co...">accepts</a></span> refuses, or more than <span class="tt"><a class="el" href="#a49cf1edc77d88e98244b5875eb2f087b" title="The most distinct codes one connection subscribes: 100 a connection, the notices&#39; account among them.">max_symbols</a></span> distinct codes.  <br /></td></tr>
 <tr class="memitem:a83650e84bb85894717a7412b50e13761" id="r_a83650e84bb85894717a7412b50e13761"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1BookSlots.html">BookSlots</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a83650e84bb85894717a7412b50e13761">books</a> () noexcept</td></tr>
 <tr class="memdesc:a83650e84bb85894717a7412b50e13761"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the books.  <br /></td></tr>
-<tr class="memitem:ae3e95d65a4bd87aa7a3c35ccc2f64118" id="r_ae3e95d65a4bd87aa7a3c35ccc2f64118"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae3e95d65a4bd87aa7a3c35ccc2f64118">start</a> ()</td></tr>
-<tr class="memdesc:ae3e95d65a4bd87aa7a3c35ccc2f64118"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the thread, once; with no client, no lanes, or a client without a rate-limit budget, the books give up instead.  <br /></td></tr>
-<tr class="memitem:a8d76d194ff23ef0406de08e270e8a3ff" id="r_a8d76d194ff23ef0406de08e270e8a3ff"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8d76d194ff23ef0406de08e270e8a3ff">prepare</a> ()</td></tr>
-<tr class="memdesc:a8d76d194ff23ef0406de08e270e8a3ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hands the client's token to the stream when it has changed; on the loop's thread, between REST calls.  <br /></td></tr>
-<tr class="memitem:a1fb778f26acd0de855dabdc594781006" id="r_a1fb778f26acd0de855dabdc594781006"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1fb778f26acd0de855dabdc594781006">stop</a> ()</td></tr>
-<tr class="memdesc:a1fb778f26acd0de855dabdc594781006"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends the session (waiting at most 2 s for its close), stops the thread and drops the session.  <br /></td></tr>
+<tr class="memitem:ac06cea34a6a1372170fd201d05b183fd" id="r_ac06cea34a6a1372170fd201d05b183fd"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac06cea34a6a1372170fd201d05b183fd">inbox</a> () noexcept</td></tr>
+<tr class="memdesc:ac06cea34a6a1372170fd201d05b183fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the inbox the loop reads.  <br /></td></tr>
+<tr class="memitem:aacae98bf7b4c589713f4b0cbda72c307" id="r_aacae98bf7b4c589713f4b0cbda72c307"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aacae98bf7b4c589713f4b0cbda72c307">prepare</a> ()</td></tr>
+<tr class="memdesc:aacae98bf7b4c589713f4b0cbda72c307"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hands the client's token to the stream when it has changed; on the loop's thread, between REST calls.  <br /></td></tr>
+<tr class="memitem:a2ff53915f681e21df8aedf4eba5c6f9a" id="r_a2ff53915f681e21df8aedf4eba5c6f9a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2ff53915f681e21df8aedf4eba5c6f9a">start</a> ()</td></tr>
+<tr class="memdesc:a2ff53915f681e21df8aedf4eba5c6f9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the thread, once; with no client, or a client without a rate-limit budget, it gives up instead.  <br /></td></tr>
+<tr class="memitem:ab5a251fb46326773cecdc1b84ff76939" id="r_ab5a251fb46326773cecdc1b84ff76939"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab5a251fb46326773cecdc1b84ff76939">stop</a> ()</td></tr>
+<tr class="memdesc:ab5a251fb46326773cecdc1b84ff76939"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends the session (waiting at most 2 s for its close), stops the thread and drops the session.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -155,23 +165,23 @@ Static Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:a49cf1edc77d88e98244b5875eb2f087b" id="r_a49cf1edc77d88e98244b5875eb2f087b"><td class="memItemLeft">static constexpr std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a49cf1edc77d88e98244b5875eb2f087b">max_symbols</a> = 100</td></tr>
-<tr class="memdesc:a49cf1edc77d88e98244b5875eb2f087b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The most distinct codes one connection subscribes ("연결당 구독 수 100건").  <br /></td></tr>
+<tr class="memitem:a49cf1edc77d88e98244b5875eb2f087b" id="r_a49cf1edc77d88e98244b5875eb2f087b"><td class="memItemLeft">static constexpr std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a49cf1edc77d88e98244b5875eb2f087b">max_symbols</a> = 99</td></tr>
+<tr class="memdesc:a49cf1edc77d88e98244b5875eb2f087b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The most distinct codes one connection subscribes: 100 a connection, the notices' account among them.  <br /></td></tr>
+<tr class="memitem:a5496523b0b316742b20376c4b769a796" id="r_a5496523b0b316742b20376c4b769a796"><td class="memItemLeft">static constexpr std::chrono::seconds&#160;</td><td class="memItemRight"><a class="el" href="#a5496523b0b316742b20376c4b769a796">settle</a></td></tr>
+<tr class="memdesc:a5496523b0b316742b20376c4b769a796"><td class="mdescLeft">&#160;</td><td class="mdescRight">How long after a notice the loop waits before reading Toss's REST state.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Toss's book stream (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html" title="Blocking facade that drives TossClient on a private event loop.">TossBlockingClient</a>&gt;::DepthStream</span>): each subscribed Korean instrument's whole book from <span class="tt">orderbook:kr</span> on <span class="tt">wss://openapi-ws.tossinvest.com/ws/v1</span>, one <span class="tt"><a class="el" href="structalgotradelib_1_1DepthSnapshot.html" title="An instrument&#39;s order book: resting bids and offers.">DepthSnapshot</a></span> per frame, into <span class="tt"><a class="el" href="#a83650e84bb85894717a7412b50e13761" title="Returns the books.">books()</a></span>. It carries no order notices (<span class="tt"><a class="el" href="structalgotradelib_1_1stream__order__notices.html" title="Whether a stream type carries order notices (inbox() and settle): true unless specialized.">stream_order_notices</a></span> is <span class="tt">false</span>), so a live source over it reads the account on its schedule, as without a stream. </p>
+<div class="textblock"><p>Toss's order stream with books (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerTraits.html" title="Describes one broker client to the library: its types, capabilities, call thunks and normalizers.">BrokerTraits</a>&lt;<a class="el" href="classalgotradelib_1_1tossinvest_1_1TossBlockingClient.html" title="Blocking facade that drives TossClient on a private event loop.">TossBlockingClient</a>&gt;::DepthStream</span>): beside the notices, each subscribed Korean instrument's whole book from <span class="tt">orderbook:kr</span> on the same connection, one <span class="tt"><a class="el" href="structalgotradelib_1_1DepthSnapshot.html" title="An instrument&#39;s order book: resting bids and offers.">DepthSnapshot</a></span> per frame, into <span class="tt"><a class="el" href="#a83650e84bb85894717a7412b50e13761" title="Returns the books.">books()</a></span>. </p>
 <ul>
-<li>The TLS context must verify the peer against trusted roots (<span class="tt">set_default_verify_paths</span>, <span class="tt">verify_peer</span>).</li>
-<li>Its bearer is the REST token the client already holds, read by <span class="tt"><a class="el" href="#a8d76d194ff23ef0406de08e270e8a3ff" title="Hands the client&#39;s token to the stream when it has changed; on the loop&#39;s thread, between REST calls.">prepare()</a></span>; it never requests one. Toss allows two connections per account and a third closes the oldest, so a run, a recorder and a check on one account evict each other; a new token revokes the old, which costs one reconnect.</li>
 <li>A book is KRX and NXT merged by price (<span class="tt">Venue::COMBINED</span>) and may look crossed or locked (<span class="tt">spread()</span> zero or negative); it is kept as sent. <span class="tt">exchange_time_</span> is when the book last changed, not when the frame was sent.</li>
 <li>Toss sends no book on subscribing: a lane has no book until its book next changes, which may take minutes.</li>
 <li>A book received or stamped inside KRX's auction windows is marked <span class="tt">indicative_</span> (<span class="tt">detail::mark_auction</span>).</li>
 <li>A book serves no bar ending at or after the opening of the next KRX auction window after the earlier of its stamp and its receipt (<span class="tt">valid_until_</span>); a closed connection leaves every lane without a top until its next acknowledgement and book, and a malformed frame its lanes, or every lane when it names none, until their next book.</li>
-<li>Refusal is all or nothing: one refused code gives up every lane for the run.</li>
+<li>One refused code gives up every lane for the run, and never the notices; a refused account gives up the notices and never the books.</li>
 </ul>
 <p>See <span class="tt"><a class="el" href="namespacealgotradelib.html#a65c6d56b78f9ed1746fbffe0fa7e767c" title="The order stream type of a session&#39;s broker: Session::Traits::OrderStream where both exist,...">order_stream_t</a></span> and <span class="tt"><a class="el" href="namespacealgotradelib.html#ad23ae884f360a751298b8460bebb64ca" title="true for a stream that carries books, and order notices where is_notice_stream: it provides BookSlots...">is_depth_stream</a></span> for the contract. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00464">464</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00667">667</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a0aa3cce69344a9318de3a332fbd2a783" name="a0aa3cce69344a9318de3a332fbd2a783"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0aa3cce69344a9318de3a332fbd2a783">&#9670;&#160;</a></span>TossDepthStream()</h2>
@@ -205,17 +215,17 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Constructs a stream that does nothing until <span class="tt"><a class="el" href="#ae3e95d65a4bd87aa7a3c35ccc2f64118" title="Starts the thread, once; with no client, no lanes, or a client without a rate-limit budget,...">start()</a></span>. </p>
+<p>Constructs a stream that does nothing until <span class="tt"><a class="el" href="#a2ff53915f681e21df8aedf4eba5c6f9a" title="Starts the thread, once; with no client, or a client without a rate-limit budget, it gives up instead...">start()</a></span>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">tls</td><td>The TLS context; borrowed, must outlive the stream and must not change after <span class="tt"><a class="el" href="#ae3e95d65a4bd87aa7a3c35ccc2f64118" title="Starts the thread, once; with no client, no lanes, or a client without a rate-limit budget,...">start()</a></span>. </td></tr>
-    <tr><td class="paramname">client</td><td>The trading client; its token is read by <span class="tt"><a class="el" href="#a8d76d194ff23ef0406de08e270e8a3ff" title="Hands the client&#39;s token to the stream when it has changed; on the loop&#39;s thread, between REST calls.">prepare()</a></span> only. </td></tr>
-    <tr><td class="paramname">account</td><td>The account sequence; unused. </td></tr>
+    <tr><td class="paramname">tls</td><td>The TLS context; borrowed, must outlive the stream and must not change after <span class="tt"><a class="el" href="#a2ff53915f681e21df8aedf4eba5c6f9a" title="Starts the thread, once; with no client, or a client without a rate-limit budget, it gives up instead...">start()</a></span>. </td></tr>
+    <tr><td class="paramname">client</td><td>The trading client; its token is read by <span class="tt"><a class="el" href="#aacae98bf7b4c589713f4b0cbda72c307" title="Hands the client&#39;s token to the stream when it has changed; on the loop&#39;s thread, between REST calls.">prepare()</a></span> only. </td></tr>
+    <tr><td class="paramname">account</td><td>The account sequence whose notices are declared. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00475">475</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00684">684</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -242,9 +252,9 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Stops the stream. </p>
+<p>Stops the stream before the books are destroyed. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00485">485</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00690">690</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -281,9 +291,9 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for such a lane. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00495">495</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00700">700</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00505">set_books()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00710">set_books()</a>.</p>
 
 </div>
 </div>
@@ -313,12 +323,12 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the books. </p>
 <dl class="section return"><dt>Returns</dt><dd>The books. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00534">534</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00739">739</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a8d76d194ff23ef0406de08e270e8a3ff" name="a8d76d194ff23ef0406de08e270e8a3ff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8d76d194ff23ef0406de08e270e8a3ff">&#9670;&#160;</a></span>prepare()</h2>
+<a id="ac06cea34a6a1372170fd201d05b183fd" name="ac06cea34a6a1372170fd201d05b183fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac06cea34a6a1372170fd201d05b183fd">&#9670;&#160;</a></span>inbox()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -327,7 +337,37 @@ Static Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void algotradelib::tossinvest::TossDepthStream::prepare </td>
+          <td class="memname"><a class="el" href="classalgotradelib_1_1OrderNoticeInbox.html">OrderNoticeInbox</a> &amp; <a class="el" href="classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#ac06cea34a6a1372170fd201d05b183fd">algotradelib::tossinvest::TossOrderStream::inbox</a> </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the inbox the loop reads. </p>
+<dl class="section return"><dt>Returns</dt><dd>The inbox. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00629">629</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+
+</div>
+</div>
+<a id="aacae98bf7b4c589713f4b0cbda72c307" name="aacae98bf7b4c589713f4b0cbda72c307"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacae98bf7b4c589713f4b0cbda72c307">&#9670;&#160;</a></span>prepare()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#aacae98bf7b4c589713f4b0cbda72c307">algotradelib::tossinvest::TossOrderStream::prepare</a> </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -342,7 +382,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Hands the client's token to the stream when it has changed; on the loop's thread, between REST calls. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00559">559</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00602">602</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
@@ -369,7 +409,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Takes the lanes (lane <span class="tt">i</span> is <span class="tt">universe[i]</span>; lanes sharing a code share its books); call once, before <span class="tt"><a class="el" href="#ae3e95d65a4bd87aa7a3c35ccc2f64118" title="Starts the thread, once; with no client, no lanes, or a client without a rate-limit budget,...">start()</a></span>. The books give up instead, and nothing is declared, with no symbols, a lane <span class="tt"><a class="el" href="#aaf8f8b400412a396d6df312d15c37134" title="Returns whether a lane is one Toss streams: a Korean instrument with Toss&#39;s six-character domestic co...">accepts</a></span> refuses, or more than <span class="tt"><a class="el" href="#a49cf1edc77d88e98244b5875eb2f087b" title="The most distinct codes one connection subscribes (&quot;연결당 구독 수 100건&quot;).">max_symbols</a></span> distinct codes. </p>
+<p>Takes the lanes (lane <span class="tt">i</span> is <span class="tt">universe[i]</span>; lanes sharing a code share its books); call once, before <span class="tt"><a class="el" href="#a2ff53915f681e21df8aedf4eba5c6f9a" title="Starts the thread, once; with no client, or a client without a rate-limit budget, it gives up instead...">start()</a></span>. The books give up instead, and only the notices are declared, with no symbols, a lane <span class="tt"><a class="el" href="#aaf8f8b400412a396d6df312d15c37134" title="Returns whether a lane is one Toss streams: a Korean instrument with Toss&#39;s six-character domestic co...">accepts</a></span> refuses, or more than <span class="tt"><a class="el" href="#a49cf1edc77d88e98244b5875eb2f087b" title="The most distinct codes one connection subscribes: 100 a connection, the notices&#39; account among them.">max_symbols</a></span> distinct codes. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">universe</td><td>The instruments. </td></tr>
@@ -377,12 +417,12 @@ Static Public Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00505">505</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00710">710</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
-<a id="ae3e95d65a4bd87aa7a3c35ccc2f64118" name="ae3e95d65a4bd87aa7a3c35ccc2f64118"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae3e95d65a4bd87aa7a3c35ccc2f64118">&#9670;&#160;</a></span>start()</h2>
+<a id="a2ff53915f681e21df8aedf4eba5c6f9a" name="a2ff53915f681e21df8aedf4eba5c6f9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ff53915f681e21df8aedf4eba5c6f9a">&#9670;&#160;</a></span>start()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -391,7 +431,7 @@ Static Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void algotradelib::tossinvest::TossDepthStream::start </td>
+          <td class="memname">void <a class="el" href="classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#a2ff53915f681e21df8aedf4eba5c6f9a">algotradelib::tossinvest::TossOrderStream::start</a> </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -404,14 +444,14 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Starts the thread, once; with no client, no lanes, or a client without a rate-limit budget, the books give up instead. </p>
+<p>Starts the thread, once; with no client, or a client without a rate-limit budget, it gives up instead. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00542">542</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00583">583</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
-<a id="a1fb778f26acd0de855dabdc594781006" name="a1fb778f26acd0de855dabdc594781006"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1fb778f26acd0de855dabdc594781006">&#9670;&#160;</a></span>stop()</h2>
+<a id="ab5a251fb46326773cecdc1b84ff76939" name="ab5a251fb46326773cecdc1b84ff76939"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5a251fb46326773cecdc1b84ff76939">&#9670;&#160;</a></span>stop()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -420,7 +460,7 @@ Static Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void algotradelib::tossinvest::TossDepthStream::stop </td>
+          <td class="memname">void <a class="el" href="classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#ab5a251fb46326773cecdc1b84ff76939">algotradelib::tossinvest::TossOrderStream::stop</a> </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -435,9 +475,9 @@ Static Public Attributes</h2></td></tr>
 
 <p>Ends the session (waiting at most 2 s for its close), stops the thread and drops the session. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00572">572</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00616">616</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00485">~TossDepthStream()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00690">~TossDepthStream()</a>.</p>
 
 </div>
 </div>
@@ -452,7 +492,7 @@ Static Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::size_t algotradelib::tossinvest::TossDepthStream::max_symbols = 100</td>
+          <td class="memname">std::size_t algotradelib::tossinvest::TossDepthStream::max_symbols = 99</td>
         </tr>
       </table>
   </td>
@@ -462,11 +502,37 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>The most distinct codes one connection subscribes ("연결당 구독 수 100건"). </p>
+<p>The most distinct codes one connection subscribes: 100 a connection, the notices' account among them. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00467">467</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00676">676</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00505">set_books()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2stream_8hpp_source.html#l00710">set_books()</a>.</p>
+
+</div>
+</div>
+<a id="a5496523b0b316742b20376c4b769a796" name="a5496523b0b316742b20376c4b769a796"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5496523b0b316742b20376c4b769a796">&#9670;&#160;</a></span>settle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::chrono::seconds <a class="el" href="classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#a5496523b0b316742b20376c4b769a796">algotradelib::tossinvest::TossOrderStream::settle</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>How long after a notice the loop waits before reading Toss's REST state. </p>
+
+<p class="definition">Definition at line <a class="el" href="tossinvest_2stream_8hpp_source.html#l00559">559</a> of file <a class="el" href="tossinvest_2stream_8hpp_source.html">stream.hpp</a>.</p>
 
 </div>
 </div>
