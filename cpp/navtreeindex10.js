@@ -1,5 +1,7 @@
 var NAVTREEINDEX10 =
 {
+"classalgotradelib_1_1runner_1_1Runner.html#aabeedeed59f5a5b6bb402854e6b85f7b":[2,0,0,12,43,117],
+"classalgotradelib_1_1runner_1_1Runner.html#ab1cec485fef1a9948bd2494ca71e30c4":[1,0,0,13,43,32],
 "classalgotradelib_1_1runner_1_1Runner.html#ab1cec485fef1a9948bd2494ca71e30c4":[2,0,0,12,43,32],
 "classalgotradelib_1_1runner_1_1Runner.html#ab1e4f5d86b704cbbb2ef4ac565b0a20b":[1,0,0,13,43,131],
 "classalgotradelib_1_1runner_1_1Runner.html#ab1e4f5d86b704cbbb2ef4ac565b0a20b":[2,0,0,12,43,131],
@@ -247,7 +249,5 @@ var NAVTREEINDEX10 =
 "classalgotradelib_1_1strategy_1_1RiskGuard.html#a059c6ac4703c5849bf34027905fe852f":[2,0,0,13,25,19],
 "classalgotradelib_1_1strategy_1_1RiskGuard.html#a063f92cb661993758469cf4cca2d7845":[1,0,0,14,26,16],
 "classalgotradelib_1_1strategy_1_1RiskGuard.html#a063f92cb661993758469cf4cca2d7845":[2,0,0,13,25,16],
-"classalgotradelib_1_1strategy_1_1RiskGuard.html#a174ce6fda4e1d1311354f624815250e5":[1,0,0,14,26,2],
-"classalgotradelib_1_1strategy_1_1RiskGuard.html#a174ce6fda4e1d1311354f624815250e5":[2,0,0,13,25,2],
-"classalgotradelib_1_1strategy_1_1RiskGuard.html#a180aca7b518a84c6ea0960a2392c6c68":[1,0,0,14,26,15]
+"classalgotradelib_1_1strategy_1_1RiskGuard.html#a174ce6fda4e1d1311354f624815250e5":[1,0,0,14,26,2]
 };

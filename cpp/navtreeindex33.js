@@ -1,5 +1,11 @@
 var NAVTREEINDEX33 =
 {
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a10788bfff067248760f345def7fcd9f9":[1,0,0,14,37,2],
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a10788bfff067248760f345def7fcd9f9":[2,0,0,13,36,2],
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a58a417e13453237abe5933ef7c075f8c":[1,0,0,14,37,0],
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a58a417e13453237abe5933ef7c075f8c":[2,0,0,13,36,0],
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a7be070489601eeb3d7c12994f363c06b":[1,0,0,14,37,3],
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a7be070489601eeb3d7c12994f363c06b":[2,0,0,13,36,3],
 "structalgotradelib_1_1strategy_1_1TradeTolerance.html#ae29fe30ce6b0196d043875c3b9b75457":[1,0,0,14,37,1],
 "structalgotradelib_1_1strategy_1_1TradeTolerance.html#ae29fe30ce6b0196d043875c3b9b75457":[2,0,0,13,36,1],
 "structalgotradelib_1_1strategy_1_1WeightTarget.html":[1,0,0,14,38],

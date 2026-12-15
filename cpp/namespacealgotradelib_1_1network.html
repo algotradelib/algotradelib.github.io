@@ -210,6 +210,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a6b251336cb52a71ae789640514049daa" id="r_a6b251336cb52a71ae789640514049daa"><td class="memTemplParams" colspan="2">template&lt;typename Client, typename Config&gt; </td></tr>
 <tr class="memitem:a6b251336cb52a71ae789640514049daa template"><td class="memItemLeft">std::shared_ptr&lt; Client &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6b251336cb52a71ae789640514049daa">paced_client</a> (ssl::context &amp;context, Config config, const <a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a> &amp;stores)</td></tr>
 <tr class="memdesc:a6b251336cb52a71ae789640514049daa"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="#ab500f94a106d4b7ad9b4b58efbd1e315" title="Constructs a blocking client with the run&#39;s stores; sends nothing.">make_client</a></span> paced at one request a second, the rate a KIS demo key is refused above; sends nothing.  <br /></td></tr>
+<tr class="memitem:a94c535fd0c245a02a13ddaef88809c67" id="r_a94c535fd0c245a02a13ddaef88809c67"><td class="memTemplParams" colspan="2">template&lt;typename Client, typename Config&gt; </td></tr>
+<tr class="memitem:a94c535fd0c245a02a13ddaef88809c67 template"><td class="memItemLeft">std::shared_ptr&lt; Client &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a94c535fd0c245a02a13ddaef88809c67">run_paced_client</a> (ssl::context &amp;context, Config config, const <a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a> &amp;stores)</td></tr>
+<tr class="memdesc:a94c535fd0c245a02a13ddaef88809c67"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="#ab500f94a106d4b7ad9b4b58efbd1e315" title="Constructs a blocking client with the run&#39;s stores; sends nothing.">make_client</a></span> paced for a long-lived run: the client's own <span class="tt">default_rate_limit()</span> when it has one, else as <span class="tt"><a class="el" href="#a6b251336cb52a71ae789640514049daa" title="make_client paced at one request a second, the rate a KIS demo key is refused above; sends nothing.">paced_client</a></span>; sends nothing.  <br /></td></tr>
 <tr class="memitem:a22ef072c72391b7f4a88c48ae80bada7" id="r_a22ef072c72391b7f4a88c48ae80bada7"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a>&#160;</td><td class="memItemRight"><a class="el" href="#a22ef072c72391b7f4a88c48ae80bada7">file_stores</a> (const std::string &amp;tokens, const std::string &amp;calendars)</td></tr>
 <tr class="memdesc:a22ef072c72391b7f4a88c48ae80bada7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The file stores, their folders made with <span class="tt"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a" title="Creates a folder and its missing parents, each new one 0700.">make_private_folders</a></span>; a folder that fails refuses at the first use.  <br /></td></tr>
 <tr class="memitem:ace30e2a79c9d63884e94092eed41b5d8" id="r_ace30e2a79c9d63884e94092eed41b5d8"><td class="memItemLeft">std::optional&lt; std::string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ace30e2a79c9d63884e94092eed41b5d8">cache_folder</a> (const std::filesystem::path &amp;relative)</td></tr>
@@ -548,7 +551,7 @@ template&lt;typename Client, typename Config&gt; </div>
   <table class="params">
     <tr><td class="paramname">context</td><td>The TLS context; borrowed, and must outlive the client. </td></tr>
     <tr><td class="paramname">config</td><td>The credentials and environment. </td></tr>
-    <tr><td class="paramname">options</td><td>HTTP options, pacing included; nothing is added here, and a client may choose its own pacing when none is set (the Alpaca client does). </td></tr>
+    <tr><td class="paramname">options</td><td>HTTP options, pacing included; nothing is added here, and a client may choose its own pacing when none is set (Alpaca, Upbit and Binance do). </td></tr>
     <tr><td class="paramname">stores</td><td>The run's stores. </td></tr>
   </table>
   </dd>
@@ -557,7 +560,7 @@ template&lt;typename Client, typename Config&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00052">52</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00052">make_client()</a>, and <a class="el" href="client__stores_8hpp_source.html#l00082">paced_client()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00052">make_client()</a>, <a class="el" href="client__stores_8hpp_source.html#l00082">paced_client()</a>, and <a class="el" href="client__stores_8hpp_source.html#l00112">run_paced_client()</a>.</p>
 
 </div>
 </div>
@@ -769,7 +772,7 @@ template&lt;typename Client, typename Config&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00082">82</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00082">paced_client()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00082">paced_client()</a>, and <a class="el" href="client__stores_8hpp_source.html#l00112">run_paced_client()</a>.</p>
 
 </div>
 </div>
@@ -885,6 +888,56 @@ template&lt;typename Client, typename Config&gt; </div>
 <p class="definition">Definition at line <a class="el" href="rate__limit_8hpp_source.html#l00060">60</a> of file <a class="el" href="rate__limit_8hpp_source.html">rate_limit.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="rate__limit_8hpp_source.html#l00060">rate_limit_priority()</a>.</p>
+
+</div>
+</div>
+<a id="a94c535fd0c245a02a13ddaef88809c67" name="a94c535fd0c245a02a13ddaef88809c67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94c535fd0c245a02a13ddaef88809c67">&#9670;&#160;</a></span>run_paced_client()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Client, typename Config&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; Client &gt; algotradelib::network::run_paced_client </td>
+          <td>(</td>
+          <td class="paramtype">ssl::context &amp;</td>          <td class="paramname"><span class="paramname"><em>context</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Config</td>          <td class="paramname"><span class="paramname"><em>config</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1network_1_1ClientStores.html">ClientStores</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>stores</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><span class="tt"><a class="el" href="#ab500f94a106d4b7ad9b4b58efbd1e315" title="Constructs a blocking client with the run&#39;s stores; sends nothing.">make_client</a></span> paced for a long-lived run: the client's own <span class="tt">default_rate_limit()</span> when it has one, else as <span class="tt"><a class="el" href="#a6b251336cb52a71ae789640514049daa" title="make_client paced at one request a second, the rate a KIS demo key is refused above; sends nothing.">paced_client</a></span>; sends nothing. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Client</td><td>The broker's blocking client. </td></tr>
+    <tr><td class="paramname">Config</td><td>Its config. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">context</td><td>The TLS context; borrowed, and must outlive the client. </td></tr>
+    <tr><td class="paramname">config</td><td>The config. </td></tr>
+    <tr><td class="paramname">stores</td><td>The stores. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The client. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00112">112</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="client__stores_8hpp_source.html#l00112">run_paced_client()</a>.</p>
 
 </div>
 </div>

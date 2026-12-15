@@ -20,10 +20,11 @@ var searchData=
   ['tradeflow_17',['TradeFlow',['../structalgotradelib_1_1TradeFlow.html',1,'algotradelib']]],
   ['tradeprint_18',['TradePrint',['../structalgotradelib_1_1TradePrint.html',1,'algotradelib']]],
   ['traderow_19',['TradeRow',['../structalgotradelib_1_1TradeRow.html',1,'algotradelib']]],
-  ['tradetolerance_20',['TradeTolerance',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html',1,'algotradelib::strategy']]],
-  ['tradingcalendar_21',['TradingCalendar',['../structalgotradelib_1_1TradingCalendar.html',1,'algotradelib']]],
-  ['tradingday_22',['TradingDay',['../structalgotradelib_1_1TradingDay.html',1,'algotradelib']]],
-  ['type_5flist_23',['type_list',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
-  ['type_5flist_3c_20kis_3a_3akisblockingclient_2c_20kiwoom_3a_3akiwoomblockingclient_2c_20tossinvest_3a_3atossblockingclient_2c_20alpaca_3a_3aalpacablockingclient_2c_20upbit_3a_3aupbitblockingclient_2c_20binance_3a_3aclient_3c_3e_20_3e_24',['type_list&lt; kis::KisBlockingClient, kiwoom::KiwoomBlockingClient, tossinvest::TossBlockingClient, alpaca::AlpacaBlockingClient, upbit::UpbitBlockingClient, binance::Client&lt;&gt; &gt;',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
-  ['type_5ftag_25',['type_tag',['../structalgotradelib_1_1type__tag.html',1,'algotradelib']]]
+  ['tradesum_20',['TradeSum',['../structalgotradelib_1_1binance_1_1detail_1_1TradeSum.html',1,'algotradelib::binance::detail']]],
+  ['tradetolerance_21',['TradeTolerance',['../structalgotradelib_1_1strategy_1_1TradeTolerance.html',1,'algotradelib::strategy']]],
+  ['tradingcalendar_22',['TradingCalendar',['../structalgotradelib_1_1TradingCalendar.html',1,'algotradelib']]],
+  ['tradingday_23',['TradingDay',['../structalgotradelib_1_1TradingDay.html',1,'algotradelib']]],
+  ['type_5flist_24',['type_list',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
+  ['type_5flist_3c_20kis_3a_3akisblockingclient_2c_20kiwoom_3a_3akiwoomblockingclient_2c_20tossinvest_3a_3atossblockingclient_2c_20alpaca_3a_3aalpacablockingclient_2c_20upbit_3a_3aupbitblockingclient_2c_20binance_3a_3aclient_3c_3e_20_3e_25',['type_list&lt; kis::KisBlockingClient, kiwoom::KiwoomBlockingClient, tossinvest::TossBlockingClient, alpaca::AlpacaBlockingClient, upbit::UpbitBlockingClient, binance::Client&lt;&gt; &gt;',['../structalgotradelib_1_1type__list.html',1,'algotradelib']]],
+  ['type_5ftag_26',['type_tag',['../structalgotradelib_1_1type__tag.html',1,'algotradelib']]]
 ];

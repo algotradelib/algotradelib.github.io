@@ -66,7 +66,8 @@ var annotated_dup =
       [ "binance", "namespacealgotradelib_1_1binance.html", [
         [ "detail", null, [
           [ "OrderStreamSession", "classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession.html", "classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession" ],
-          [ "Signer", "classalgotradelib_1_1binance_1_1detail_1_1Signer.html", "classalgotradelib_1_1binance_1_1detail_1_1Signer" ]
+          [ "Signer", "classalgotradelib_1_1binance_1_1detail_1_1Signer.html", "classalgotradelib_1_1binance_1_1detail_1_1Signer" ],
+          [ "TradeSum", "structalgotradelib_1_1binance_1_1detail_1_1TradeSum.html", "structalgotradelib_1_1binance_1_1detail_1_1TradeSum" ]
         ] ],
         [ "Account", "structalgotradelib_1_1binance_1_1Account.html", "structalgotradelib_1_1binance_1_1Account" ],
         [ "Ack", "structalgotradelib_1_1binance_1_1Ack.html", "structalgotradelib_1_1binance_1_1Ack" ],

@@ -451,6 +451,7 @@ var hierarchy =
     [ "algotradelib::TradeFlow", "structalgotradelib_1_1TradeFlow.html", null ],
     [ "algotradelib::TradePrint", "structalgotradelib_1_1TradePrint.html", null ],
     [ "algotradelib::TradeRow", "structalgotradelib_1_1TradeRow.html", null ],
+    [ "algotradelib::binance::detail::TradeSum", "structalgotradelib_1_1binance_1_1detail_1_1TradeSum.html", null ],
     [ "algotradelib::strategy::TradeTolerance", "structalgotradelib_1_1strategy_1_1TradeTolerance.html", null ],
     [ "algotradelib::TradingCalendar", "structalgotradelib_1_1TradingCalendar.html", null ],
     [ "algotradelib::TradingDay", "structalgotradelib_1_1TradingDay.html", null ],

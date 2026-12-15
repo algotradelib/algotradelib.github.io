@@ -1,5 +1,7 @@
 var NAVTREEINDEX12 =
 {
+"classalgotradelib_1_1tossinvest_1_1TossOrderStream.html":[2,0,0,14,10],
+"classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#a2ff53915f681e21df8aedf4eba5c6f9a":[1,0,0,15,9,4],
 "classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#a2ff53915f681e21df8aedf4eba5c6f9a":[2,0,0,14,10,4],
 "classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#a3c2b82ef538b23358f01435fb54ea661":[1,0,0,15,9,6],
 "classalgotradelib_1_1tossinvest_1_1TossOrderStream.html#a3c2b82ef538b23358f01435fb54ea661":[2,0,0,14,10,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX12 =
 "functions_vars_q.html":[2,3,2,16],
 "functions_vars_r.html":[2,3,2,17],
 "functions_vars_s.html":[2,3,2,18],
-"functions_vars_t.html":[2,3,2,19],
-"functions_vars_u.html":[2,3,2,20],
-"functions_vars_v.html":[2,3,2,21]
+"functions_vars_t.html":[2,3,2,19]
 };

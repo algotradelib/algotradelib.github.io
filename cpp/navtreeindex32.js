@@ -1,5 +1,11 @@
 var NAVTREEINDEX32 =
 {
+"structalgotradelib_1_1strategy_1_1NoCaps.html#a80f7260c38aeb8132bb31f97d51ba722":[1,0,0,14,13,7],
+"structalgotradelib_1_1strategy_1_1NoCaps.html#a80f7260c38aeb8132bb31f97d51ba722":[2,0,0,13,12,7],
+"structalgotradelib_1_1strategy_1_1NoCaps.html#a82e7f84d579224d5af330be248f79d41":[1,0,0,14,13,12],
+"structalgotradelib_1_1strategy_1_1NoCaps.html#a82e7f84d579224d5af330be248f79d41":[2,0,0,13,12,12],
+"structalgotradelib_1_1strategy_1_1NoCaps.html#a8676248c8f59ff4b569e8fcb4f318068":[1,0,0,14,13,0],
+"structalgotradelib_1_1strategy_1_1NoCaps.html#a8676248c8f59ff4b569e8fcb4f318068":[2,0,0,13,12,0],
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a894925fd1bcb9bac14abed49a87dc6f4":[1,0,0,14,13,29],
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a894925fd1bcb9bac14abed49a87dc6f4":[2,0,0,13,12,29],
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a9226b3de91833070964bd15343ccaf79":[1,0,0,14,13,27],
@@ -243,11 +249,5 @@ var NAVTREEINDEX32 =
 "structalgotradelib_1_1strategy_1_1TargetPosition.html#ae5f3b3a292e343fb1aa72d39c6851990":[1,0,0,14,36,1],
 "structalgotradelib_1_1strategy_1_1TargetPosition.html#ae5f3b3a292e343fb1aa72d39c6851990":[2,0,0,13,35,1],
 "structalgotradelib_1_1strategy_1_1TradeTolerance.html":[1,0,0,14,37],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html":[2,0,0,13,36],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a10788bfff067248760f345def7fcd9f9":[1,0,0,14,37,2],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a10788bfff067248760f345def7fcd9f9":[2,0,0,13,36,2],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a58a417e13453237abe5933ef7c075f8c":[1,0,0,14,37,0],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a58a417e13453237abe5933ef7c075f8c":[2,0,0,13,36,0],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a7be070489601eeb3d7c12994f363c06b":[1,0,0,14,37,3],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html#a7be070489601eeb3d7c12994f363c06b":[2,0,0,13,36,3]
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html":[2,0,0,13,36]
 };

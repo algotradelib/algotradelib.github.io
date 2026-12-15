@@ -1,5 +1,11 @@
 var NAVTREEINDEX27 =
 {
+"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a4247284a74baa7b90da4bb64ada524c8":[1,0,0,7,12,0],
+"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a4247284a74baa7b90da4bb64ada524c8":[2,0,0,7,12,0],
+"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a9b1e44e8d329bdab3315c76b52b940cb":[1,0,0,7,12,2],
+"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a9b1e44e8d329bdab3315c76b52b940cb":[2,0,0,7,12,2],
+"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#ad2907d6b788bc41a5fdbb19ff0b68167":[1,0,0,7,12,1],
+"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#ad2907d6b788bc41a5fdbb19ff0b68167":[2,0,0,7,12,1],
 "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#ad4aab0d339eff3be82c8c8359b1a2e03":[1,0,0,7,12,3],
 "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#ad4aab0d339eff3be82c8c8359b1a2e03":[2,0,0,7,12,3],
 "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#ad7fda5efb5fc9f12dd319b949d0912ef":[1,0,0,7,12,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX27 =
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#a0904c7210dc2a1b643aa5bc57d3c4ceb":[1,0,0,12,9,3],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#a0904c7210dc2a1b643aa5bc57d3c4ceb":[2,0,0,11,9,3],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#a3d18dba7ebb53627fa910510786a01b3":[1,0,0,12,9,4],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#a3d18dba7ebb53627fa910510786a01b3":[2,0,0,11,9,4],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#a92a48072c23fdd1328ce9d97d1f62627":[1,0,0,12,9,5],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#a92a48072c23fdd1328ce9d97d1f62627":[2,0,0,11,9,5],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#a97d55457b780be1f80cf1c3cd129aeb3":[1,0,0,12,9,0],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#a97d55457b780be1f80cf1c3cd129aeb3":[2,0,0,11,9,0],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#ac430426960e06a03684321e563decf9e":[1,0,0,12,9,1],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#ac430426960e06a03684321e563decf9e":[2,0,0,11,9,1]
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a3d18dba7ebb53627fa910510786a01b3":[2,0,0,11,9,4]
 };

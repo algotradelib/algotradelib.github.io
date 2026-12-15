@@ -1,5 +1,7 @@
 var NAVTREEINDEX13 =
 {
+"functions_vars_u.html":[2,3,2,20],
+"functions_vars_v.html":[2,3,2,21],
 "functions_vars_w.html":[2,3,2,22],
 "functions_vars_y.html":[2,3,2,23],
 "functions_w.html":[2,3,0,22],
@@ -247,7 +249,5 @@ var NAVTREEINDEX13 =
 "namespacealgotradelib_1_1analytics.html#aa007f4e18852c2ccd6e7a679693c7e6b":[1,0,0,1,9],
 "namespacealgotradelib_1_1analytics.html#aa9b64127b8c9f0d01c99f29abe7efde7":[1,0,0,1,24],
 "namespacealgotradelib_1_1analytics.html#aaee174047c611c00d176217a1ff63d4d":[1,0,0,1,20],
-"namespacealgotradelib_1_1analytics.html#ab19fa55f5c2131a1fc28ab652b43d0e1":[1,0,0,1,10],
-"namespacealgotradelib_1_1analytics.html#ac722704ca00110ea27bd39822382ded7":[1,0,0,1,15],
-"namespacealgotradelib_1_1analytics.html#ac779beb008cac496403576f7f5caaaf1":[1,0,0,1,16]
+"namespacealgotradelib_1_1analytics.html#ab19fa55f5c2131a1fc28ab652b43d0e1":[1,0,0,1,10]
 };

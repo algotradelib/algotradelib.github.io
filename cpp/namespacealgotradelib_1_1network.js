@@ -47,6 +47,7 @@ var namespacealgotradelib_1_1network =
     [ "rate_limit_group_index", "namespacealgotradelib_1_1network.html#aa4013419d865995b72fa61b0373d1b9d", null ],
     [ "rate_limit_group_name", "namespacealgotradelib_1_1network.html#afddb9280cc63249a44e9fea1032111e2", null ],
     [ "rate_limit_priority", "namespacealgotradelib_1_1network.html#a367cb5eea53458acd032fc4ddb8dd12b", null ],
+    [ "run_paced_client", "namespacealgotradelib_1_1network.html#a94c535fd0c245a02a13ddaef88809c67", null ],
     [ "shutdown_ssl_stream", "namespacealgotradelib_1_1network.html#a7034ecd750c3f7f76570acfc2b488ae9", null ],
     [ "token_identity", "namespacealgotradelib_1_1network.html#af17ce4ff5e562bef05e1ccf68f70b9d5", null ],
     [ "token_store_error", "namespacealgotradelib_1_1network.html#a1c24c399fbd813807516d07e394802f5", null ],

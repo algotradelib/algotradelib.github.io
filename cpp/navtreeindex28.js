@@ -1,5 +1,11 @@
 var NAVTREEINDEX28 =
 {
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a92a48072c23fdd1328ce9d97d1f62627":[1,0,0,12,9,5],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a92a48072c23fdd1328ce9d97d1f62627":[2,0,0,11,9,5],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a97d55457b780be1f80cf1c3cd129aeb3":[1,0,0,12,9,0],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a97d55457b780be1f80cf1c3cd129aeb3":[2,0,0,11,9,0],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#ac430426960e06a03684321e563decf9e":[1,0,0,12,9,1],
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#ac430426960e06a03684321e563decf9e":[2,0,0,11,9,1],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#ae5e6044f5c88b18851c323d8f3ca00c7":[1,0,0,12,9,2],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#ae5e6044f5c88b18851c323d8f3ca00c7":[2,0,0,11,9,2],
 "structalgotradelib_1_1network_1_1HttpRequest.html":[1,0,0,12,10],
@@ -243,11 +249,5 @@ var NAVTREEINDEX28 =
 "structalgotradelib_1_1runner_1_1IterationReport.html#a2b5fc30a64932dd8fc11e1bb856739f7":[1,0,0,13,16,0],
 "structalgotradelib_1_1runner_1_1IterationReport.html#a2b5fc30a64932dd8fc11e1bb856739f7":[2,0,0,12,16,0],
 "structalgotradelib_1_1runner_1_1IterationReport.html#a491131388590a598f8ae38fed4b06020":[1,0,0,13,16,3],
-"structalgotradelib_1_1runner_1_1IterationReport.html#a491131388590a598f8ae38fed4b06020":[2,0,0,12,16,3],
-"structalgotradelib_1_1runner_1_1IterationReport.html#aae8fe19fff6920f161cdea64a7c55402":[1,0,0,13,16,2],
-"structalgotradelib_1_1runner_1_1IterationReport.html#aae8fe19fff6920f161cdea64a7c55402":[2,0,0,12,16,2],
-"structalgotradelib_1_1runner_1_1IterationReport.html#ad7e40b1a68a48210d8d993af465045f6":[1,0,0,13,16,6],
-"structalgotradelib_1_1runner_1_1IterationReport.html#ad7e40b1a68a48210d8d993af465045f6":[2,0,0,12,16,6],
-"structalgotradelib_1_1runner_1_1IterationReport.html#af4cc0e75ada51c1c46ba24d1c8e09e5d":[1,0,0,13,16,1],
-"structalgotradelib_1_1runner_1_1IterationReport.html#af4cc0e75ada51c1c46ba24d1c8e09e5d":[2,0,0,12,16,1]
+"structalgotradelib_1_1runner_1_1IterationReport.html#a491131388590a598f8ae38fed4b06020":[2,0,0,12,16,3]
 };

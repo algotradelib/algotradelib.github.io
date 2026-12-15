@@ -98,12 +98,13 @@ var searchData=
   ['run_95',['run',['../classalgotradelib_1_1live_1_1LiveRun.html#a99fc5711d61531911b92ce2c8ba3f1a8',1,'algotradelib::live::LiveRun::run()'],['../classalgotradelib_1_1runner_1_1PollingLoop.html#ac7114c02284c4f3ccf3c83a9259a4394',1,'algotradelib::runner::PollingLoop::run()']]],
   ['run_5fcash_96',['run_cash',['../classalgotradelib_1_1backtest_1_1Backtester.html#a386662ccb89ed10cc2a3baa3fb3e58d4',1,'algotradelib::backtest::Backtester::run_cash()'],['../classalgotradelib_1_1runner_1_1Runner.html#a1b81053b3d23d17e94d7a3d7bf5b39db',1,'algotradelib::runner::Runner::run_cash()']]],
   ['run_5fholding_97',['run_holding',['../classalgotradelib_1_1backtest_1_1Backtester.html#aeab2d7f4ee5614a30db0c734ed567690',1,'algotradelib::backtest::Backtester::run_holding()'],['../classalgotradelib_1_1runner_1_1Runner.html#a9db3bbd3a22356d270b53342a408a3e4',1,'algotradelib::runner::Runner::run_holding()']]],
-  ['run_5frecord_5fkind_5ffrom_98',['run_record_kind_from',['../namespacealgotradelib_1_1runner.html#a089ddc1784f9e5833b047b109b444b65',1,'algotradelib::runner']]],
-  ['run_5frecord_5fkind_5fname_99',['run_record_kind_name',['../namespacealgotradelib_1_1runner.html#a807709e68dd4623c21a6e496e601a222',1,'algotradelib::runner']]],
-  ['run_5frecovery_100',['run_recovery',['../classalgotradelib_1_1runner_1_1Runner.html#a2fa3bd436225c6cd4806edd7c559f9d2',1,'algotradelib::runner::Runner']]],
-  ['run_5funsettled_101',['run_unsettled',['../classalgotradelib_1_1runner_1_1Runner.html#a129dfc14a342e55396346d6d87967b2c',1,'algotradelib::runner::Runner']]],
-  ['run_5fwrites_5fclosed_102',['run_writes_closed',['../classalgotradelib_1_1runner_1_1Runner.html#a08a6b70c5f2065b7425cb0334a8e3b30',1,'algotradelib::runner::Runner']]],
-  ['runledger_103',['RunLedger',['../classalgotradelib_1_1runner_1_1RunLedger.html#a23f074f5c0a13574eeb5b2968c951b2f',1,'algotradelib::runner::RunLedger']]],
-  ['runner_104',['Runner',['../classalgotradelib_1_1runner_1_1Runner.html#a71b17138d83b8f7b23b60780e2911149',1,'algotradelib::runner::Runner']]],
-  ['running_105',['running',['../classalgotradelib_1_1network_1_1StreamThread.html#a7cc5a25e49a7c6013efec3e3946b24c5',1,'algotradelib::network::StreamThread']]]
+  ['run_5fpaced_5fclient_98',['run_paced_client',['../namespacealgotradelib_1_1network.html#a94c535fd0c245a02a13ddaef88809c67',1,'algotradelib::network']]],
+  ['run_5frecord_5fkind_5ffrom_99',['run_record_kind_from',['../namespacealgotradelib_1_1runner.html#a089ddc1784f9e5833b047b109b444b65',1,'algotradelib::runner']]],
+  ['run_5frecord_5fkind_5fname_100',['run_record_kind_name',['../namespacealgotradelib_1_1runner.html#a807709e68dd4623c21a6e496e601a222',1,'algotradelib::runner']]],
+  ['run_5frecovery_101',['run_recovery',['../classalgotradelib_1_1runner_1_1Runner.html#a2fa3bd436225c6cd4806edd7c559f9d2',1,'algotradelib::runner::Runner']]],
+  ['run_5funsettled_102',['run_unsettled',['../classalgotradelib_1_1runner_1_1Runner.html#a129dfc14a342e55396346d6d87967b2c',1,'algotradelib::runner::Runner']]],
+  ['run_5fwrites_5fclosed_103',['run_writes_closed',['../classalgotradelib_1_1runner_1_1Runner.html#a08a6b70c5f2065b7425cb0334a8e3b30',1,'algotradelib::runner::Runner']]],
+  ['runledger_104',['RunLedger',['../classalgotradelib_1_1runner_1_1RunLedger.html#a23f074f5c0a13574eeb5b2968c951b2f',1,'algotradelib::runner::RunLedger']]],
+  ['runner_105',['Runner',['../classalgotradelib_1_1runner_1_1Runner.html#a71b17138d83b8f7b23b60780e2911149',1,'algotradelib::runner::Runner']]],
+  ['running_106',['running',['../classalgotradelib_1_1network_1_1StreamThread.html#a7cc5a25e49a7c6013efec3e3946b24c5',1,'algotradelib::network::StreamThread']]]
 ];

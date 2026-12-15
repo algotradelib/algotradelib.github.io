@@ -1,5 +1,11 @@
 var NAVTREEINDEX31 =
 {
+"structalgotradelib_1_1runner_1_1WithheldPlan.html#ae43fa087fdacab285e6fa8fdf9069dbf":[1,0,0,13,82,0],
+"structalgotradelib_1_1runner_1_1WithheldPlan.html#ae43fa087fdacab285e6fa8fdf9069dbf":[2,0,0,12,82,0],
+"structalgotradelib_1_1runner_1_1runner__counts__kept__drops.html":[1,0,0,13,44],
+"structalgotradelib_1_1runner_1_1runner__counts__kept__drops.html":[2,0,0,12,44],
+"structalgotradelib_1_1runner_1_1runner__counts__kept__drops_3_01Runner_00_01std_1_1void__t_3_01d39a75f7f3706a263018f7dc31153d800.html":[1,0,0,13,45],
+"structalgotradelib_1_1runner_1_1runner__counts__kept__drops_3_01Runner_00_01std_1_1void__t_3_01d39a75f7f3706a263018f7dc31153d800.html":[2,0,0,12,45],
 "structalgotradelib_1_1runner_1_1runner__counts__warmup.html":[1,0,0,13,46],
 "structalgotradelib_1_1runner_1_1runner__counts__warmup.html":[2,0,0,12,46],
 "structalgotradelib_1_1runner_1_1runner__counts__warmup_3_01Runner_00_01std_1_1void__t_3_01declty589a3e9bdd8d8dadba342111af057e9e.html":[1,0,0,13,47],
@@ -243,11 +249,5 @@ var NAVTREEINDEX31 =
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a3f65797e772268532cabb6505669d4ca":[1,0,0,14,13,4],
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a3f65797e772268532cabb6505669d4ca":[2,0,0,13,12,4],
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a711f469f0fa69906fd077895427f2888":[1,0,0,14,13,15],
-"structalgotradelib_1_1strategy_1_1NoCaps.html#a711f469f0fa69906fd077895427f2888":[2,0,0,13,12,15],
-"structalgotradelib_1_1strategy_1_1NoCaps.html#a80f7260c38aeb8132bb31f97d51ba722":[1,0,0,14,13,7],
-"structalgotradelib_1_1strategy_1_1NoCaps.html#a80f7260c38aeb8132bb31f97d51ba722":[2,0,0,13,12,7],
-"structalgotradelib_1_1strategy_1_1NoCaps.html#a82e7f84d579224d5af330be248f79d41":[1,0,0,14,13,12],
-"structalgotradelib_1_1strategy_1_1NoCaps.html#a82e7f84d579224d5af330be248f79d41":[2,0,0,13,12,12],
-"structalgotradelib_1_1strategy_1_1NoCaps.html#a8676248c8f59ff4b569e8fcb4f318068":[1,0,0,14,13,0],
-"structalgotradelib_1_1strategy_1_1NoCaps.html#a8676248c8f59ff4b569e8fcb4f318068":[2,0,0,13,12,0]
+"structalgotradelib_1_1strategy_1_1NoCaps.html#a711f469f0fa69906fd077895427f2888":[2,0,0,13,12,15]
 };

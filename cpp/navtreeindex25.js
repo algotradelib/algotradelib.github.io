@@ -1,5 +1,8 @@
 var NAVTREEINDEX25 =
 {
+"structalgotradelib_1_1backtest_1_1ReplayResult.html#ad7d5b331db453aa5b2d761f4f0abaf98":[2,0,0,2,32,14],
+"structalgotradelib_1_1backtest_1_1ReplayResult.html#ad9818b674e6e002bd0e9ce199a9ef92c":[1,0,0,2,32,1],
+"structalgotradelib_1_1backtest_1_1ReplayResult.html#ad9818b674e6e002bd0e9ce199a9ef92c":[2,0,0,2,32,1],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#adb62f0d984f42cc3d35d35aa9dfa2968":[1,0,0,2,32,10],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#adb62f0d984f42cc3d35d35aa9dfa2968":[2,0,0,2,32,10],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#ae0ef5eac0a874c482516ec508967a68c":[1,0,0,2,32,5],
@@ -240,14 +243,11 @@ var NAVTREEINDEX25 =
 "structalgotradelib_1_1binance_1_1Config.html#adbaea8293926447f7cc86114e5a1a1bd":[2,0,0,3,6,8],
 "structalgotradelib_1_1binance_1_1Rest.html":[1,0,0,3,7],
 "structalgotradelib_1_1binance_1_1Rest.html":[2,0,0,3,8],
+"structalgotradelib_1_1binance_1_1detail_1_1TradeSum.html":[2,0,0,3,0,2],
+"structalgotradelib_1_1binance_1_1detail_1_1TradeSum.html#a70fd13f87be512a776938a09fc47c22f":[2,0,0,3,0,2,0],
+"structalgotradelib_1_1binance_1_1detail_1_1TradeSum.html#aa10432b24dced2e2e739a771e5c5e450":[2,0,0,3,0,2,1],
 "structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html":[1,0,0,4,1],
 "structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html":[2,0,0,4,1],
 "structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a267a9612081bf9fddc0fa8a56e77b2a3":[1,0,0,4,1,2],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a267a9612081bf9fddc0fa8a56e77b2a3":[2,0,0,4,1,2],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a568b1568383f066a56c6cfcfb0fdee51":[1,0,0,4,1,1],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a568b1568383f066a56c6cfcfb0fdee51":[2,0,0,4,1,1],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#aa9bd1bec979b7f621bb5a584935cf2be":[1,0,0,4,1,0],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#aa9bd1bec979b7f621bb5a584935cf2be":[2,0,0,4,1,0],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#adcaacb874f82457c30ef1178f1dd1cc1":[1,0,0,4,1,3],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#adcaacb874f82457c30ef1178f1dd1cc1":[2,0,0,4,1,3]
+"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a267a9612081bf9fddc0fa8a56e77b2a3":[2,0,0,4,1,2]
 };

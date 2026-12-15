@@ -6,6 +6,7 @@ var classalgotradelib_1_1binance_1_1Client =
     [ "calendar", "classalgotradelib_1_1binance_1_1Client.html#afdfe49def56932f3b12daa5cb6427872", null ],
     [ "cancel_order", "classalgotradelib_1_1binance_1_1Client.html#a71bb76eb476095aa1e8eb7255bed0899", null ],
     [ "config", "classalgotradelib_1_1binance_1_1Client.html#a7b413572c5ac1020494780fc87613388", null ],
+    [ "default_rate_limit", "classalgotradelib_1_1binance_1_1Client.html#aaf1e358e22dcf6280dd3fbb5f5b296ad", null ],
     [ "holdings", "classalgotradelib_1_1binance_1_1Client.html#acda4e6468967e96bcafef9c84b3f947e", null ],
     [ "instrument", "classalgotradelib_1_1binance_1_1Client.html#a0c39770a42b0b4af5d16417dc03e0228", null ],
     [ "order_by_id", "classalgotradelib_1_1binance_1_1Client.html#ab440f1b85dedfc96a5a3d64e2680de22", null ],

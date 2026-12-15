@@ -1,5 +1,11 @@
 var NAVTREEINDEX26 =
 {
+"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a568b1568383f066a56c6cfcfb0fdee51":[1,0,0,4,1,1],
+"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a568b1568383f066a56c6cfcfb0fdee51":[2,0,0,4,1,1],
+"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#aa9bd1bec979b7f621bb5a584935cf2be":[1,0,0,4,1,0],
+"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#aa9bd1bec979b7f621bb5a584935cf2be":[2,0,0,4,1,0],
+"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#adcaacb874f82457c30ef1178f1dd1cc1":[1,0,0,4,1,3],
+"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#adcaacb874f82457c30ef1178f1dd1cc1":[2,0,0,4,1,3],
 "structalgotradelib_1_1conformance_1_1PlainCallback.html":[1,0,0,4,0],
 "structalgotradelib_1_1conformance_1_1PlainCallback.html":[2,0,0,4,0],
 "structalgotradelib_1_1conformance_1_1PlainCallback.html#aa026109d5c0352e362231c056efd6a7e":[1,0,0,4,0,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX26 =
 "structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html#aac84a9f10df8fa0774c1c9c849d97757":[1,0,0,7,11,0],
 "structalgotradelib_1_1kiwoom_1_1KiwoomMarginTier.html#aac84a9f10df8fa0774c1c9c849d97757":[2,0,0,7,11,0],
 "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html":[1,0,0,7,12],
-"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html":[2,0,0,7,12],
-"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a4247284a74baa7b90da4bb64ada524c8":[1,0,0,7,12,0],
-"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a4247284a74baa7b90da4bb64ada524c8":[2,0,0,7,12,0],
-"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a9b1e44e8d329bdab3315c76b52b940cb":[1,0,0,7,12,2],
-"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a9b1e44e8d329bdab3315c76b52b940cb":[2,0,0,7,12,2],
-"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#ad2907d6b788bc41a5fdbb19ff0b68167":[1,0,0,7,12,1],
-"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#ad2907d6b788bc41a5fdbb19ff0b68167":[2,0,0,7,12,1]
+"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html":[2,0,0,7,12]
 };
