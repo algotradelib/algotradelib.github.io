@@ -1,5 +1,13 @@
 var namespacealgotradelib =
 [
+    [ "adapter", "namespacealgotradelib_1_1adapter.html", [
+      [ "apply_rate_limit_refusal", "namespacealgotradelib_1_1adapter.html#a910e01843f48e885254ea9b74ce3abd6", null ],
+      [ "attempt", "namespacealgotradelib_1_1adapter.html#a09c7996dac5613edba096938cf451ae3", null ],
+      [ "incomplete_listing", "namespacealgotradelib_1_1adapter.html#aea8822854bd9df935e073629b8f0a692", null ],
+      [ "local_refusal", "namespacealgotradelib_1_1adapter.html#a5a54a267bf615b6f98fe2068b14401ec", null ],
+      [ "local_refusal", "namespacealgotradelib_1_1adapter.html#a202cd00e4f0f59b2a5770ed6cb8889fa", null ],
+      [ "read_credential_file", "namespacealgotradelib_1_1adapter.html#a88b298a1d53bc389b7e567b1819cc2fb", null ]
+    ] ],
     [ "alpaca", "namespacealgotradelib_1_1alpaca.html", "namespacealgotradelib_1_1alpaca" ],
     [ "analytics", "namespacealgotradelib_1_1analytics.html", "namespacealgotradelib_1_1analytics" ],
     [ "backtest", "namespacealgotradelib_1_1backtest.html", "namespacealgotradelib_1_1backtest" ],
