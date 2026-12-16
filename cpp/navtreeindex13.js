@@ -1,5 +1,6 @@
 var NAVTREEINDEX13 =
 {
+"functions_vars_t.html":[2,3,2,19],
 "functions_vars_u.html":[2,3,2,20],
 "functions_vars_v.html":[2,3,2,21],
 "functions_vars_w.html":[2,3,2,22],
@@ -50,7 +51,7 @@ var NAVTREEINDEX13 =
 "kiwoom_2traits_8hpp_source.html":[3,0,0,0,2,4,6],
 "kiwoom__credentials_8hpp.html":[3,0,1,26],
 "kiwoom__credentials_8hpp_source.html":[3,0,1,26],
-"krx_8hpp_source.html":[3,0,0,0,2,2,1],
+"krx_8hpp_source.html":[3,0,0,0,2,2,2],
 "ledger_8hpp.html":[3,0,0,0,1,7],
 "ledger_8hpp_source.html":[3,0,0,0,1,7],
 "live__program_8hpp.html":[3,0,1,27],
@@ -248,6 +249,5 @@ var NAVTREEINDEX13 =
 "namespacealgotradelib_1_1analytics.html#a89ce3336924ce286831cd51ff56fc35f":[1,0,0,1,12],
 "namespacealgotradelib_1_1analytics.html#aa007f4e18852c2ccd6e7a679693c7e6b":[1,0,0,1,9],
 "namespacealgotradelib_1_1analytics.html#aa9b64127b8c9f0d01c99f29abe7efde7":[1,0,0,1,24],
-"namespacealgotradelib_1_1analytics.html#aaee174047c611c00d176217a1ff63d4d":[1,0,0,1,20],
-"namespacealgotradelib_1_1analytics.html#ab19fa55f5c2131a1fc28ab652b43d0e1":[1,0,0,1,10]
+"namespacealgotradelib_1_1analytics.html#aaee174047c611c00d176217a1ff63d4d":[1,0,0,1,20]
 };

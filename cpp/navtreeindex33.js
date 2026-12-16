@@ -1,5 +1,6 @@
 var NAVTREEINDEX33 =
 {
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html":[2,0,0,13,36],
 "structalgotradelib_1_1strategy_1_1TradeTolerance.html#a10788bfff067248760f345def7fcd9f9":[1,0,0,14,37,2],
 "structalgotradelib_1_1strategy_1_1TradeTolerance.html#a10788bfff067248760f345def7fcd9f9":[2,0,0,13,36,2],
 "structalgotradelib_1_1strategy_1_1TradeTolerance.html#a58a417e13453237abe5933ef7c075f8c":[1,0,0,14,37,0],
@@ -160,7 +161,7 @@ var NAVTREEINDEX33 =
 "upbit_2config_8hpp_source.html":[3,0,0,0,2,7,2],
 "upbit_2stream_8hpp_source.html":[3,0,0,0,2,7,3],
 "upbit_2traits_8hpp_source.html":[3,0,0,0,2,7,4],
-"us_8hpp_source.html":[3,0,0,0,2,2,2],
+"us_8hpp_source.html":[3,0,0,0,2,2,3],
 "version_8hpp.html":[3,0,0,0,9],
 "version_8hpp.html#a279d98738ae688bfcf5f310842a82800":[3,0,0,0,9,4],
 "version_8hpp.html#a287993b102002df56e7b112e2b10bfa4":[3,0,0,0,9,7],

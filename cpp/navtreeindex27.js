@@ -1,5 +1,6 @@
 var NAVTREEINDEX27 =
 {
+"structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html":[2,0,0,7,12],
 "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a4247284a74baa7b90da4bb64ada524c8":[1,0,0,7,12,0],
 "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a4247284a74baa7b90da4bb64ada524c8":[2,0,0,7,12,0],
 "structalgotradelib_1_1kiwoom_1_1KiwoomOpenOrder.html#a9b1e44e8d329bdab3315c76b52b940cb":[1,0,0,7,12,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX27 =
 "structalgotradelib_1_1network_1_1HttpClientOptions.html":[2,0,0,11,9],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#a0904c7210dc2a1b643aa5bc57d3c4ceb":[1,0,0,12,9,3],
 "structalgotradelib_1_1network_1_1HttpClientOptions.html#a0904c7210dc2a1b643aa5bc57d3c4ceb":[2,0,0,11,9,3],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#a3d18dba7ebb53627fa910510786a01b3":[1,0,0,12,9,4],
-"structalgotradelib_1_1network_1_1HttpClientOptions.html#a3d18dba7ebb53627fa910510786a01b3":[2,0,0,11,9,4]
+"structalgotradelib_1_1network_1_1HttpClientOptions.html#a3d18dba7ebb53627fa910510786a01b3":[1,0,0,12,9,4]
 };

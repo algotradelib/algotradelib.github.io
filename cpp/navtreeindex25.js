@@ -1,5 +1,6 @@
 var NAVTREEINDEX25 =
 {
+"structalgotradelib_1_1backtest_1_1ReplayResult.html#ad7d5b331db453aa5b2d761f4f0abaf98":[1,0,0,2,32,14],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#ad7d5b331db453aa5b2d761f4f0abaf98":[2,0,0,2,32,14],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#ad9818b674e6e002bd0e9ce199a9ef92c":[1,0,0,2,32,1],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#ad9818b674e6e002bd0e9ce199a9ef92c":[2,0,0,2,32,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX25 =
 "structalgotradelib_1_1binance_1_1detail_1_1TradeSum.html#aa10432b24dced2e2e739a771e5c5e450":[2,0,0,3,0,2,1],
 "structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html":[1,0,0,4,1],
 "structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html":[2,0,0,4,1],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a267a9612081bf9fddc0fa8a56e77b2a3":[1,0,0,4,1,2],
-"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a267a9612081bf9fddc0fa8a56e77b2a3":[2,0,0,4,1,2]
+"structalgotradelib_1_1conformance_1_1MoveOnlyCallback.html#a267a9612081bf9fddc0fa8a56e77b2a3":[1,0,0,4,1,2]
 };

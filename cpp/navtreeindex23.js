@@ -1,5 +1,6 @@
 var NAVTREEINDEX23 =
 {
+"structalgotradelib_1_1PriceRule.html#a82faddcfa34f6b56193a5b8e7756cf62a18da35333fa1e4571d43580c7f7a827c":[1,0,0,73,0,0],
 "structalgotradelib_1_1PriceRule.html#a82faddcfa34f6b56193a5b8e7756cf62a18da35333fa1e4571d43580c7f7a827c":[2,0,0,71,0,0],
 "structalgotradelib_1_1PriceRule.html#a82faddcfa34f6b56193a5b8e7756cf62a2882f30bbca588e5d0e88be217ce75c1":[1,0,0,73,0,1],
 "structalgotradelib_1_1PriceRule.html#a82faddcfa34f6b56193a5b8e7756cf62a2882f30bbca588e5d0e88be217ce75c1":[2,0,0,71,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX23 =
 "structalgotradelib_1_1backtest_1_1CommissionCharge.html#a16884869b88305ab3f6cf063c2535c8c":[1,0,0,2,4,1],
 "structalgotradelib_1_1backtest_1_1CommissionCharge.html#a16884869b88305ab3f6cf063c2535c8c":[2,0,0,2,4,1],
 "structalgotradelib_1_1backtest_1_1CommissionCharge.html#a2c6abf422d606ee7c8a6aaf81db4685b":[1,0,0,2,4,0],
-"structalgotradelib_1_1backtest_1_1CommissionCharge.html#a2c6abf422d606ee7c8a6aaf81db4685b":[2,0,0,2,4,0],
-"structalgotradelib_1_1backtest_1_1CommissionModel.html":[1,0,0,2,5]
+"structalgotradelib_1_1backtest_1_1CommissionCharge.html#a2c6abf422d606ee7c8a6aaf81db4685b":[2,0,0,2,4,0]
 };

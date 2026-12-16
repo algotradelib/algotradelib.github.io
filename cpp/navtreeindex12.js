@@ -89,6 +89,7 @@ var NAVTREEINDEX12 =
 "conversion_8hpp_source.html":[3,0,0,0,0,0],
 "cost_8hpp.html":[3,0,0,0,1,3],
 "cost_8hpp_source.html":[3,0,0,0,1,3],
+"credentials_8hpp_source.html":[3,0,0,0,2,2,1],
 "data_8hpp_source.html":[3,0,0,0,2,5,2],
 "data__only__traits_8hpp_source.html":[3,0,0,0,3,7],
 "dir_0992dfbb829f8f8aa96151e8830478b1.html":[3,0,0,0,2,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "functions_vars_p.html":[2,3,2,15],
 "functions_vars_q.html":[2,3,2,16],
 "functions_vars_r.html":[2,3,2,17],
-"functions_vars_s.html":[2,3,2,18],
-"functions_vars_t.html":[2,3,2,19]
+"functions_vars_s.html":[2,3,2,18]
 };

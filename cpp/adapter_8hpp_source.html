@@ -302,28 +302,154 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('adapter_8hpp_s
 <div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>  }</div>
 <div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="classalgotradelib_1_1Decimal64.html#aa0e0a2d2c73682636161b0403bfb4436">Decimal64</a>(coefficient, scale);</div>
 <div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>}</div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span> </div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span><span class="comment">// Refuses an order sized by a notional amount, for an adapter that sends quantities only.</span></div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span><span class="keyword">inline</span> std::optional&lt;BrokerError&gt; unsupported_notional(<span class="keyword">const</span> OrderRequest&amp; order) {</div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>  <span class="keywordflow">if</span> (!order.notional_) {</div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>    <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>  }</div>
-<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>  BrokerError error;</div>
-<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>  error.category_ = <a class="code hl_enumvalue" href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6af295a0c3e37c94f078e1c5476479132d">ErrorCategory::INVALID_ARGUMENT</a>;</div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>  error.reached_broker_ = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  error.broker_code_ = <span class="stringliteral">&quot;unsupported_notional&quot;</span>;</div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  error.message_ = <span class="stringliteral">&quot;this adapter sends orders sized by quantity only, not by a notional amount&quot;</span>;</div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>  <span class="keywordflow">return</span> error;</div>
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>}</div>
-<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span> </div>
-<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>} <span class="comment">// namespace algotradelib::broker_detail</span></div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span></div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span><span class="keyword">inline</span> BrokerError refusal(std::string code, std::string message) {</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>  BrokerError error;</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  error.category_ = <a class="code hl_enumvalue" href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6af295a0c3e37c94f078e1c5476479132d">ErrorCategory::INVALID_ARGUMENT</a>;</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  error.reached_broker_ = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>  error.broker_code_ = std::move(code);</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>  error.message_ = std::move(message);</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>  <span class="keywordflow">return</span> error;</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>}</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span></div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span><span class="keyword">inline</span> BrokerError refusal(std::string code, std::string_view prefix, std::string_view message) {</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>  BrokerError error;</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  error.category_ = <a class="code hl_enumvalue" href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6af295a0c3e37c94f078e1c5476479132d">ErrorCategory::INVALID_ARGUMENT</a>;</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>  error.reached_broker_ = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>  error.broker_code_ = std::move(code);</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>  error.message_.reserve(prefix.size() + message.size());</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>  error.message_.append(prefix);</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>  error.message_.append(message);</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>  <span class="keywordflow">return</span> error;</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>}</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span></div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span><span class="keyword">inline</span> BrokerError incomplete_listing(std::string message) {</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>  BrokerError error;</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>  error.category_ = <a class="code hl_enumvalue" href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6a83a59f4531c50a35ebc414248499e7df">ErrorCategory::PROTOCOL</a>;</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>  error.reached_broker_ = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>  error.broker_code_ = <span class="stringliteral">&quot;incomplete_listing&quot;</span>;</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>  error.message_ = std::move(message);</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>  <span class="keywordflow">return</span> error;</div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>}</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span></div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span><span class="keyword">struct </span>ResultSink {</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>  std::optional&lt;Result&lt;T&gt;&gt;* result_;</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span> </div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>  <span class="keywordtype">void</span> operator()(Result&lt;T&gt; value)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    result_-&gt;emplace(std::move(value));</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>  }</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>};</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span></div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> Start, <span class="keyword">typename</span> StoppedMessage&gt;</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>Result&lt;T&gt; run_until_complete(net::io_context&amp; ioc, Start start, StoppedMessage stopped_message) {</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>  std::optional&lt;Result&lt;T&gt;&gt; result;</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>  ioc.restart();</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>  <a class="code hl_function" href="namespacealgotradelib_1_1strategy_1_1dispatch.html#a1ad6a77a750832f4416311dc4baeabc8">start</a>(ResultSink&lt;T&gt;{&amp;result});</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>  ioc.run();</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>  <span class="keywordflow">if</span> (!result) {</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>    BrokerError error;</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>    error.category_ = <a class="code hl_enumvalue" href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6ad0225a30587585d811a81f04d503e637">ErrorCategory::TRANSPORT</a>;</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    error.broker_code_ = <span class="stringliteral">&quot;event_loop_stopped&quot;</span>;</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    error.message_ = stopped_message();</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classalgotradelib_1_1Result.html#a17d6e931af614f0b25bdbd75b8c1a778">Result&lt;T&gt;</a>(std::move(error));</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>  }</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>  <span class="keywordflow">return</span> std::move(*result);</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>}</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span></div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> Failure, <span class="keyword">typename</span> Make&gt;</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>Result&lt;T&gt; attempt(Make make, std::string_view prefix, <span class="keyword">const</span> <span class="keywordtype">char</span>* code) {</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>  <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classalgotradelib_1_1Result.html#a17d6e931af614f0b25bdbd75b8c1a778">Result&lt;T&gt;</a>(make());</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>  } <span class="keywordflow">catch</span> (<span class="keyword">const</span> Failure&amp; failure) {</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classalgotradelib_1_1Result.html#a17d6e931af614f0b25bdbd75b8c1a778">Result&lt;T&gt;</a>(failure.error_);</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>  } <span class="keywordflow">catch</span> (<span class="keyword">const</span> std::exception&amp; exception) {</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>    BrokerError error;</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>    error.category_ = <a class="code hl_enumvalue" href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6a83a59f4531c50a35ebc414248499e7df">ErrorCategory::PROTOCOL</a>;</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>    error.reached_broker_ = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>    error.broker_code_ = code;</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>    error.message_ = std::string(prefix) + exception.what();</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classalgotradelib_1_1Result.html#a17d6e931af614f0b25bdbd75b8c1a778">Result&lt;T&gt;</a>(std::move(error));</div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>  }</div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>}</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span></div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span><span class="keyword">inline</span> std::string stopped_before(std::string_view operation) {</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>  <span class="keywordflow">return</span> <span class="stringliteral">&quot;event loop stopped before &quot;</span> + std::string(operation) + <span class="stringliteral">&quot; completion&quot;</span>;</div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>}</div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span></div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span> Client, <span class="keyword">typename</span> Start&gt;</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>Result&lt;T&gt; run_with_store(</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>  net::io_context&amp; ioc, network::TokenStore* store, <span class="keyword">const</span> std::string&amp; identity, Client&amp; client, Start start,</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>  std::string_view operation</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>) {</div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>  <span class="keyword">const</span> <span class="keyword">auto</span> stopped = [operation] {</div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>    <span class="keywordflow">return</span> stopped_before(operation);</div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>  };</div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>  <span class="keywordflow">if</span> (!store) {</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>    <span class="keywordflow">return</span> run_until_complete&lt;T&gt;(ioc, std::move(start), stopped);</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>  }</div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>  <span class="keyword">const</span> <span class="keyword">auto</span> request = [&amp;ioc, &amp;client] {</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>    <span class="keywordflow">return</span> run_until_complete&lt;<span class="keyword">decltype</span>(client.token())&gt;(</div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>      ioc,</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>      [&amp;client](<span class="keyword">auto</span>&amp;&amp; sink) {</div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>        client.async_ensure_token(std::move(sink));</div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>      },</div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>      [] {</div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>        <span class="keywordflow">return</span> stopped_before(<span class="stringliteral">&quot;token request&quot;</span>);</div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>      }</div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>    );</div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>  };</div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>  <span class="keywordflow">if</span> (<span class="keyword">auto</span> error = network::token_store_detail::prepare(*store, identity, client, request)) {</div>
+<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classalgotradelib_1_1Result.html#a17d6e931af614f0b25bdbd75b8c1a778">Result&lt;T&gt;</a>(std::move(*error));</div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>  }</div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>  <span class="keyword">const</span> <span class="keyword">auto</span> carried = client.token();</div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>  <span class="keyword">auto</span> result = run_until_complete&lt;T&gt;(ioc, std::move(start), stopped);</div>
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>  network::token_store_detail::discard_refused(*store, identity, carried, client.token());</div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>  <span class="keywordflow">return</span> result;</div>
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>}</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span></div>
+<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span><span class="keyword">inline</span> <span class="keywordtype">void</span> apply_rate_limit_refusal(network::RateLimitController* limiter, <span class="keyword">const</span> BrokerError&amp; error) {</div>
+<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>  <span class="keywordflow">if</span> (!<a class="code hl_function" href="namespacealgotradelib.html#a89dc21954c13b11e8531839278d0df33">error_category_is_rate_limit</a>(error.category_)) {</div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>  }</div>
+<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>  <span class="keywordflow">if</span> (!limiter) {</div>
+<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>  }</div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>  <span class="keyword">const</span> <span class="keyword">auto</span> retry = error.retry_after_ ?</div>
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>    std::chrono::duration_cast&lt;network::RateLimitController::Duration&gt;(*error.retry_after_) :</div>
+<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>    std::chrono::duration_cast&lt;network::RateLimitController::Duration&gt;(std::chrono::seconds(1));</div>
+<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>  <span class="keywordflow">if</span> (error.rate_limit_) {</div>
+<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>    limiter-&gt;shrink(*error.rate_limit_, *error.rate_limit_, retry);</div>
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>    return;</div>
+<div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>  }</div>
+<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>  limiter-&gt;hold(retry);</div>
+<div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span>}</div>
+<div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span> </div>
+<div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span><span class="comment">// Refuses an order sized by a notional amount, for an adapter that sends quantities only.</span></div>
+<div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span><span class="keyword">inline</span> std::optional&lt;BrokerError&gt; unsupported_notional(<span class="keyword">const</span> OrderRequest&amp; order) {</div>
+<div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span>  <span class="keywordflow">if</span> (!order.notional_) {</div>
+<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>    <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>  }</div>
+<div class="line"><a id="l00377" name="l00377"></a><span class="lineno">  377</span>  BrokerError error;</div>
+<div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>  error.category_ = <a class="code hl_enumvalue" href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6af295a0c3e37c94f078e1c5476479132d">ErrorCategory::INVALID_ARGUMENT</a>;</div>
+<div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>  error.reached_broker_ = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>  error.broker_code_ = <span class="stringliteral">&quot;unsupported_notional&quot;</span>;</div>
+<div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span>  error.message_ = <span class="stringliteral">&quot;this adapter sends orders sized by quantity only, not by a notional amount&quot;</span>;</div>
+<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span>  <span class="keywordflow">return</span> error;</div>
+<div class="line"><a id="l00383" name="l00383"></a><span class="lineno">  383</span>}</div>
+<div class="line"><a id="l00384" name="l00384"></a><span class="lineno">  384</span> </div>
+<div class="line"><a id="l00385" name="l00385"></a><span class="lineno">  385</span>} <span class="comment">// namespace algotradelib::broker_detail</span></div>
 <div class="ttc" id="aclassalgotradelib_1_1Decimal64_html_aa0e0a2d2c73682636161b0403bfb4436"><div class="ttname"><a href="classalgotradelib_1_1Decimal64.html#aa0e0a2d2c73682636161b0403bfb4436">algotradelib::Decimal64::Decimal64</a></div><div class="ttdeci">Decimal64()=default</div><div class="ttdoc">Constructs zero.</div></div>
 <div class="ttc" id="aclassalgotradelib_1_1Decimal64_html_ae1ac1381266a0fc492abcd63a6fc33ca"><div class="ttname"><a href="classalgotradelib_1_1Decimal64.html#ae1ac1381266a0fc492abcd63a6fc33ca">algotradelib::Decimal64::parse</a></div><div class="ttdeci">static Decimal64 parse(std::string_view input)</div><div class="ttdoc">Parses a decimal string exactly (no binary floating point).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00473">types.hpp:473</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1Result_html_a17d6e931af614f0b25bdbd75b8c1a778"><div class="ttname"><a href="classalgotradelib_1_1Result.html#a17d6e931af614f0b25bdbd75b8c1a778">algotradelib::Result::Result</a></div><div class="ttdeci">Result(T value)</div><div class="ttdoc">Constructs a successful result.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01079">types.hpp:1079</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1network_html_aead0772bd97b56e17efebc83ccea172b"><div class="ttname"><a href="namespacealgotradelib_1_1network.html#aead0772bd97b56e17efebc83ccea172b">algotradelib::network::HttpResponse</a></div><div class="ttdeci">http::response&lt; http::string_body &gt; HttpResponse</div><div class="ttdoc">The HTTP response type the transport clients return.</div><div class="ttdef"><b>Definition</b> <a href="http__client_8hpp_source.html#l00048">http_client.hpp:48</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1strategy_1_1dispatch_html_a1ad6a77a750832f4416311dc4baeabc8"><div class="ttname"><a href="namespacealgotradelib_1_1strategy_1_1dispatch.html#a1ad6a77a750832f4416311dc4baeabc8">algotradelib::strategy::dispatch::start</a></div><div class="ttdeci">void start(S &amp;strategy, Ctx &amp;context)</div><div class="ttdoc">Calls strategy.on_start(context) if the strategy declares on_start; otherwise does nothing.</div><div class="ttdef"><b>Definition</b> <a href="concept_8hpp_source.html#l00285">concept.hpp:285</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a42bd74ca6739874d057d515b40a6e6d6a03d673a8dd0d7b961f8e5ce48ba96a77"><div class="ttname"><a href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6a03d673a8dd0d7b961f8e5ce48ba96a77">algotradelib::ErrorCategory::RATE_LIMIT</a></div><div class="ttdeci">@ RATE_LIMIT</div><div class="ttdoc">The broker refused the request for its rate limit.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00963">types.hpp:963</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a42bd74ca6739874d057d515b40a6e6d6a293c9ea246ff9985dc6f62a650f78986"><div class="ttname"><a href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6a293c9ea246ff9985dc6f62a650f78986">algotradelib::ErrorCategory::HTTP</a></div><div class="ttdeci">@ HTTP</div><div class="ttdoc">The broker answered with an HTTP error status (http_status_).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00959">types.hpp:959</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a42bd74ca6739874d057d515b40a6e6d6a83a59f4531c50a35ebc414248499e7df"><div class="ttname"><a href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6a83a59f4531c50a35ebc414248499e7df">algotradelib::ErrorCategory::PROTOCOL</a></div><div class="ttdeci">@ PROTOCOL</div><div class="ttdoc">The reply could not be read, or the broker declared a failure this client does not classify further: ...</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00970">types.hpp:970</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a42bd74ca6739874d057d515b40a6e6d6ad0225a30587585d811a81f04d503e637"><div class="ttname"><a href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6ad0225a30587585d811a81f04d503e637">algotradelib::ErrorCategory::TRANSPORT</a></div><div class="ttdeci">@ TRANSPORT</div><div class="ttdoc">The connection failed (DNS, connect, TLS, write or read).</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00957">types.hpp:957</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a42bd74ca6739874d057d515b40a6e6d6af295a0c3e37c94f078e1c5476479132d"><div class="ttname"><a href="namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6af295a0c3e37c94f078e1c5476479132d">algotradelib::ErrorCategory::INVALID_ARGUMENT</a></div><div class="ttdeci">@ INVALID_ARGUMENT</div><div class="ttdoc">The request was invalid, refused by the client before sending or by the broker.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00981">types.hpp:981</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a89dc21954c13b11e8531839278d0df33"><div class="ttname"><a href="namespacealgotradelib.html#a89dc21954c13b11e8531839278d0df33">algotradelib::error_category_is_rate_limit</a></div><div class="ttdeci">constexpr bool error_category_is_rate_limit(ErrorCategory category) noexcept</div><div class="ttdoc">Tests whether an error of this category is a broker asking the caller to slow down,...</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l00990">types.hpp:990</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_adc00701f34eddadb68c0adf22704eaea"><div class="ttname"><a href="namespacealgotradelib.html#adc00701f34eddadb68c0adf22704eaea">algotradelib::is_valid_date</a></div><div class="ttdeci">bool is_valid_date(const Date &amp;date)</div><div class="ttdoc">Tests whether a date exists in the Gregorian calendar, in years 1 to 9999.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01495">types.hpp:1495</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

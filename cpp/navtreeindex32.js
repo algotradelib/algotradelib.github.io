@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"structalgotradelib_1_1strategy_1_1NoCaps.html#a711f469f0fa69906fd077895427f2888":[2,0,0,13,12,15],
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a80f7260c38aeb8132bb31f97d51ba722":[1,0,0,14,13,7],
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a80f7260c38aeb8132bb31f97d51ba722":[2,0,0,13,12,7],
 "structalgotradelib_1_1strategy_1_1NoCaps.html#a82e7f84d579224d5af330be248f79d41":[1,0,0,14,13,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "structalgotradelib_1_1strategy_1_1TargetPosition.html#ae565dabdeae9c37992ee6ae25c0693f6":[2,0,0,13,35,3],
 "structalgotradelib_1_1strategy_1_1TargetPosition.html#ae5f3b3a292e343fb1aa72d39c6851990":[1,0,0,14,36,1],
 "structalgotradelib_1_1strategy_1_1TargetPosition.html#ae5f3b3a292e343fb1aa72d39c6851990":[2,0,0,13,35,1],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html":[1,0,0,14,37],
-"structalgotradelib_1_1strategy_1_1TradeTolerance.html":[2,0,0,13,36]
+"structalgotradelib_1_1strategy_1_1TradeTolerance.html":[1,0,0,14,37]
 };
