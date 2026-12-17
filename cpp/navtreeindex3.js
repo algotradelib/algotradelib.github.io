@@ -163,7 +163,7 @@ var NAVTREEINDEX3 =
 "classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession.html#ad2ca8e746739c17907d461f7c485eb9e":[2,0,0,3,0,0,1],
 "classalgotradelib_1_1binance_1_1detail_1_1Signer.html":[2,0,0,3,0,1],
 "classalgotradelib_1_1binance_1_1detail_1_1Signer.html#a21e0e3bce821ff628103d3bfbe5e5afd":[2,0,0,3,0,1,1],
-"classalgotradelib_1_1binance_1_1detail_1_1Signer.html#a79bc1ac520935858071295eea5126193":[2,0,0,3,0,1,0],
+"classalgotradelib_1_1binance_1_1detail_1_1Signer.html#aaa38edca588b80a5740632901e550b8e":[2,0,0,3,0,1,0],
 "classalgotradelib_1_1kis_1_1KisAuth.html":[1,0,0,7,3],
 "classalgotradelib_1_1kis_1_1KisAuth.html":[2,0,0,6,3],
 "classalgotradelib_1_1kis_1_1KisAuth.html#a1dbd50b43d69b643f35f71eee3f77ccd":[1,0,0,7,3,1],

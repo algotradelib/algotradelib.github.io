@@ -134,16 +134,16 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a79bc1ac520935858071295eea5126193" id="r_a79bc1ac520935858071295eea5126193"><td class="memItemLeft">static Signer&#160;</td><td class="memItemRight"><a class="el" href="#a79bc1ac520935858071295eea5126193">from_file</a> (const std::string &amp;path)</td></tr>
-<tr class="memdesc:a79bc1ac520935858071295eea5126193"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads an unencrypted PEM private key from a file and requires it to be Ed25519.  <br /></td></tr>
+<tr class="memitem:aaa38edca588b80a5740632901e550b8e" id="r_aaa38edca588b80a5740632901e550b8e"><td class="memItemLeft">static Signer&#160;</td><td class="memItemRight"><a class="el" href="#aaa38edca588b80a5740632901e550b8e">from_pem</a> (std::string_view text)</td></tr>
+<tr class="memdesc:aaa38edca588b80a5740632901e550b8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads an unencrypted private key and requires it to be Ed25519.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>An Ed25519 private key held by OpenSSL, which signs requests; its bytes are never copied out. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2auth_8hpp_source.html#l00062">62</a> of file <a class="el" href="binance_2auth_8hpp_source.html">auth.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2auth_8hpp_source.html#l00061">61</a> of file <a class="el" href="binance_2auth_8hpp_source.html">auth.hpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a79bc1ac520935858071295eea5126193" name="a79bc1ac520935858071295eea5126193"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a79bc1ac520935858071295eea5126193">&#9670;&#160;</a></span>from_file()</h2>
+<a id="aaa38edca588b80a5740632901e550b8e" name="aaa38edca588b80a5740632901e550b8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa38edca588b80a5740632901e550b8e">&#9670;&#160;</a></span>from_pem()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152,9 +152,9 @@ Static Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Signer algotradelib::binance::detail::Signer::from_file </td>
+          <td class="memname">Signer algotradelib::binance::detail::Signer::from_pem </td>
           <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>text</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -165,22 +165,24 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Loads an unencrypted PEM private key from a file and requires it to be Ed25519. </p>
+<p>Loads an unencrypted private key and requires it to be Ed25519. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">path</td><td>The file. </td></tr>
+    <tr><td class="paramname">text</td><td>The key's PEM text, or its base64 body on one line; whitespace around it is ignored. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The signer. </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::runtime_error</td><td>if the file cannot be opened, is not an unencrypted PEM key, or is not Ed25519; the message carries nothing of the file's content. </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>if the text is not an unencrypted PEM key or the key is not Ed25519; the message carries nothing of the text. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2auth_8hpp_source.html#l00071">71</a> of file <a class="el" href="binance_2auth_8hpp_source.html">auth.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2auth_8hpp_source.html#l00070">70</a> of file <a class="el" href="binance_2auth_8hpp_source.html">auth.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="binance_2config_8hpp_source.html#l00050">algotradelib::binance::Config::from_json_text()</a>.</p>
 
 </div>
 </div>
@@ -222,7 +224,7 @@ Static Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2auth_8hpp_source.html#l00102">102</a> of file <a class="el" href="binance_2auth_8hpp_source.html">auth.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2auth_8hpp_source.html#l00107">107</a> of file <a class="el" href="binance_2auth_8hpp_source.html">auth.hpp</a>.</p>
 
 </div>
 </div>

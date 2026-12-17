@@ -6,8 +6,8 @@ var structalgotradelib_1_1binance_1_1Config =
     [ "from_json_text", "structalgotradelib_1_1binance_1_1Config.html#ab50d830109208185f4b460d18f43c80c", null ],
     [ "host", "structalgotradelib_1_1binance_1_1Config.html#ac67397b934d612182b3a52467ab55a59", null ],
     [ "port", "structalgotradelib_1_1binance_1_1Config.html#a78a6175260fff9e51210b783731eb786", null ],
-    [ "private_key_path", "structalgotradelib_1_1binance_1_1Config.html#a86615c837a170597584e8ce2bec33e5b", null ],
-    [ "private_key_path_field", "structalgotradelib_1_1binance_1_1Config.html#a7e36706496f67ec09b8a524cd7556f9c", null ],
+    [ "secret_key", "structalgotradelib_1_1binance_1_1Config.html#a8711d3eb29e528722abee2f0d4275a17", null ],
+    [ "secret_key_field", "structalgotradelib_1_1binance_1_1Config.html#a6f1e79e6a11128aceeff4a6d67610db7", null ],
     [ "ws_api_host", "structalgotradelib_1_1binance_1_1Config.html#adbaea8293926447f7cc86114e5a1a1bd", null ],
     [ "is_demo_", "structalgotradelib_1_1binance_1_1Config.html#a909c10377382e41f6c9818e0e64fb80e", null ]
 ];
