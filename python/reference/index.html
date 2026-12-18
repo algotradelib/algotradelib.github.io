@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-147836aa028000c8f43acaefe04f05ef.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-041b4c8b7e0b111ac3cb94595dd958aa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-5e94f3b019711e5a8c3bd232ce130696.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-333af44b863274fb194144624547009b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-5e94f3b019711e5a8c3bd232ce130696.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -346,6 +346,7 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#backtest" id="toc-backtest" class="nav-link" data-scroll-target="#backtest">Backtest</a></li>
   <li><a href="#live-run" id="toc-live-run" class="nav-link" data-scroll-target="#live-run">Live run</a></li>
+  <li><a href="#your-own-broker" id="toc-your-own-broker" class="nav-link" data-scroll-target="#your-own-broker">Your own broker</a></li>
   <li><a href="#strategy-interface" id="toc-strategy-interface" class="nav-link" data-scroll-target="#strategy-interface">Strategy interface</a></li>
   </ul></li>
   </ul>
@@ -396,6 +397,50 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td><a href="../reference/login.html#pyatl.login">login</a></td>
 <td>Asks for a broker’s login and stores it in the system’s key store, where <code>trade()</code> reads it.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="your-own-broker" class="level2">
+<h2 class="anchored" data-anchor-id="your-own-broker">Your own broker</h2>
+<p>A broker written in Python, and the types its methods take and return.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td><a href="../reference/Broker.html#pyatl.Broker">Broker</a></td>
+<td>A broker <code>trade()</code> trades at through its methods; <code>trade(..., broker=MyBroker())</code>.</td>
+</tr>
+<tr class="even">
+<td><a href="../reference/Market.html#pyatl.Market">Market</a></td>
+<td>Where a broker’s account trades, in the library’s names.</td>
+</tr>
+<tr class="odd">
+<td><a href="../reference/Quote.html#pyatl.Quote">Quote</a></td>
+<td>A symbol’s last price.</td>
+</tr>
+<tr class="even">
+<td><a href="../reference/Position.html#pyatl.Position">Position</a></td>
+<td>One holding of the account.</td>
+</tr>
+<tr class="odd">
+<td><a href="../reference/Instrument.html#pyatl.Instrument">Instrument</a></td>
+<td>A symbol’s order rules.</td>
+</tr>
+<tr class="even">
+<td><a href="../reference/Order.html#pyatl.Order">Order</a></td>
+<td>An order <code>place</code> sends.</td>
+</tr>
+<tr class="odd">
+<td><a href="../reference/OpenOrder.html#pyatl.OpenOrder">OpenOrder</a></td>
+<td>An order the broker lists as open.</td>
+</tr>
+<tr class="even">
+<td><a href="../reference/PastOrder.html#pyatl.PastOrder">PastOrder</a></td>
+<td>An order in the account’s history, with <code>OpenOrder</code>’s attributes.</td>
+</tr>
+<tr class="odd">
+<td><a href="../reference/Refused.html#pyatl.Refused">Refused</a></td>
+<td>Raised by a broker’s <code>place</code> or <code>cancel</code> for an order the broker declined; it does not exist.</td>
 </tr>
 </tbody>
 </table>

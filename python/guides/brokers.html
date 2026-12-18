@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-147836aa028000c8f43acaefe04f05ef.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-041b4c8b7e0b111ac3cb94595dd958aa.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-bd1d3f87528902d6391a6a0e95c9f078.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-5e94f3b019711e5a8c3bd232ce130696.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-333af44b863274fb194144624547009b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-5e94f3b019711e5a8c3bd232ce130696.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -381,6 +381,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#a-run" id="toc-a-run" class="nav-link" data-scroll-target="#a-run">A run</a></li>
   <li><a href="#what-every-run-does" id="toc-what-every-run-does" class="nav-link" data-scroll-target="#what-every-run-does">What every run does</a></li>
   <li><a href="#brokers" id="toc-brokers" class="nav-link" data-scroll-target="#brokers">Brokers</a></li>
+  <li><a href="#your-own-broker" id="toc-your-own-broker" class="nav-link" data-scroll-target="#your-own-broker">Your own broker</a></li>
   </ul>
 </nav>
     </div>
@@ -489,9 +490,47 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>The testnet only (<code>env="demo"</code>); the login is an API key and its Ed25519 private key. <code>pyatl.login()</code> takes the key’s whole base64 body if it fits on one line; otherwise its full PEM text goes through <code>BINANCE_SECRET_KEY</code>.</li>
 <li>A limit is good until cancelled, but an order’s number may come back on another day: one resting past 00:00 UTC is no longer the run’s. Ctrl-C then raises, naming it; cancel it by hand.</li>
 </ul>
-
-
 </section>
+</section>
+<section id="your-own-broker" class="level2">
+<h2 class="anchored" data-anchor-id="your-own-broker">Your own broker</h2>
+<p><code>broker=</code> also takes an object: a broker written in Python, such as one around a broker’s own Python SDK. Subclass <code>pyatl.Broker</code> and give it the methods its reference lists; nothing is compiled. <a href="https://github.com/algotradelib/pyatl/blob/main/examples/paper_broker.py"><code>examples/paper_broker.py</code></a> is a whole one: a paper account in memory, every method written out, that runs as is.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> decimal <span class="im">import</span> Decimal</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pyatl</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> MyBroker(pyatl.Broker):</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>    name <span class="op">=</span> <span class="st">"mybroker"</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>    market <span class="op">=</span> pyatl.Market(country<span class="op">=</span><span class="st">"KR"</span>, venue<span class="op">=</span><span class="st">"KRX"</span>, currency<span class="op">=</span><span class="st">"KRW"</span>, <span class="bu">open</span><span class="op">=</span><span class="st">"09:00"</span>, close<span class="op">=</span><span class="st">"15:30"</span>, utc_offset<span class="op">=</span><span class="st">"+09:00"</span>)</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>    intervals <span class="op">=</span> (<span class="st">"1m"</span>, <span class="st">"1d"</span>)</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="ex">connect</span>(<span class="va">self</span>, env): ...  <span class="co"># logs in; returns the account's number</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> quote(<span class="va">self</span>, symbol): ...  <span class="co"># pyatl.Quote(price=Decimal("71200"))</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> bars(<span class="va">self</span>, symbol, interval, count): ...  <span class="co"># a frame of time, open, high, low, close, volume</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> holdings(<span class="va">self</span>): ...  <span class="co"># [pyatl.Position(...)]</span></span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> buying_power(<span class="va">self</span>): ...  <span class="co"># optional: Decimal("1000000")</span></span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> instrument(<span class="va">self</span>, symbol): ...  <span class="co"># pyatl.Instrument(...)</span></span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> place(<span class="va">self</span>, order): ...  <span class="co"># the order's reference, a str</span></span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> cancel(<span class="va">self</span>, reference, order): ...  <span class="co"># None once accepted</span></span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> working_orders(<span class="va">self</span>): ...  <span class="co"># [pyatl.OpenOrder(...)]</span></span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> order_history(<span class="va">self</span>, start, end): ...  <span class="co"># [pyatl.PastOrder(...)]</span></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> pyatl.trade(Hold(), [<span class="st">"005930"</span>], broker<span class="op">=</span>MyBroker(), interval<span class="op">=</span><span class="st">"1m"</span>, journal<span class="op">=</span><span class="st">"mybroker-demo.jsonl"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li>A missing method, an <code>env</code> other than “demo” or “real”, or <code>intervals</code> without “1d” refuses the start before <code>connect</code>.</li>
+<li>Without <code>buying_power</code>, the run needs <code>cash=</code>, and every buy a limit: give <code>limit_offset</code>, or <code>limit=</code> to <code>buy</code>.</li>
+<li><code>place</code> and <code>cancel</code> raise <code>pyatl.Refused</code> only where the broker’s document says the order was declined. Anything else they raise or return is an unknown outcome: the journal records it, and the run holds the symbol until the order list or the history settles it.</li>
+<li><code>Refused</code> with <code>retry_after</code> is a refusal for the broker’s rate: no method is called until then. pyatl holds no other call; a broker with a request limit keeps to it itself.</li>
+<li>Ctrl-C during a method is the run’s: a read fails, a place or a cancel is an unknown outcome, and the run stops and withdraws the orders the broker acknowledged. An order whose place had an unknown outcome and still rests is not withdrawn: Ctrl-C raises, naming it; cancel it by hand.</li>
+<li>A reference names one order of the account for the market day, the same <code>str</code> everywhere. With <code>unique_order_references = True</code> it names that order for good, and the run may cancel it on a later day too.</li>
+<li>The journal belongs to the broker’s <code>name</code>, <code>env</code> and the account number from <code>connect</code>.</li>
+<li>The broker takes limit and market orders, in the regular session, without a client order id; no replacement, partial cancel or order stream.</li>
+<li>The run checks the market day with the daily bar, every minute, within the stated hours.</li>
+</ul>
+
+
 </section>
 
 </main> <!-- /main -->
