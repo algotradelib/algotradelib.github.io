@@ -28,14 +28,14 @@ var guide =
       [ "Where to go next", "architecture.html#autotoc_md29", null ]
     ] ],
     [ "Writing a strategy", "writing-a-strategy.html", [
-      [ "The handlers", "writing-a-strategy.html#autotoc_md128", null ],
+      [ "The handlers", "writing-a-strategy.html#autotoc_md129", null ],
       [ "Several instruments at once: <span class=\"tt\">on_bars</span>", "writing-a-strategy.html#several-instruments", null ],
-      [ "Emit a target, not an order", "writing-a-strategy.html#autotoc_md129", null ],
-      [ "What the context gives you", "writing-a-strategy.html#autotoc_md130", null ],
-      [ "Prices", "writing-a-strategy.html#autotoc_md131", null ],
-      [ "Warm-up", "writing-a-strategy.html#autotoc_md132", null ],
-      [ "Reaching a broker-specific feature", "writing-a-strategy.html#autotoc_md133", null ],
-      [ "What you do not have to handle", "writing-a-strategy.html#autotoc_md134", null ]
+      [ "Emit a target, not an order", "writing-a-strategy.html#autotoc_md130", null ],
+      [ "What the context gives you", "writing-a-strategy.html#autotoc_md131", null ],
+      [ "Prices", "writing-a-strategy.html#autotoc_md132", null ],
+      [ "Warm-up", "writing-a-strategy.html#autotoc_md133", null ],
+      [ "Reaching a broker-specific feature", "writing-a-strategy.html#autotoc_md134", null ],
+      [ "What you do not have to handle", "writing-a-strategy.html#autotoc_md135", null ]
     ] ],
     [ "Binding a broker", "binding-a-broker.html", [
       [ "Three umbrellas, and the line between them", "binding-a-broker.html#autotoc_md30", null ],
@@ -134,9 +134,10 @@ var guide =
       [ "Order identity", "broker-port.html#autotoc_md116", null ],
       [ "Capabilities", "broker-port.html#autotoc_md117", null ],
       [ "Example", "broker-port.html#autotoc_md118", null ],
-      [ "A market-data source that cannot trade", "broker-port.html#autotoc_md119", null ],
-      [ "Choosing a broker by name", "broker-port.html#autotoc_md120", null ],
-      [ "Where to go next", "broker-port.html#autotoc_md121", null ]
+      [ "A broker from a few operations", "broker-port.html#autotoc_md119", null ],
+      [ "A market-data source that cannot trade", "broker-port.html#autotoc_md120", null ],
+      [ "Choosing a broker by name", "broker-port.html#autotoc_md121", null ],
+      [ "Where to go next", "broker-port.html#autotoc_md122", null ]
     ] ],
     [ "Talking to a broker directly", "broker-clients.html", [
       [ "Quote clients", "broker-clients.html#autotoc_md44", null ],
@@ -159,11 +160,11 @@ var guide =
       [ "Where to go next", "broker-clients.html#autotoc_md59", null ]
     ] ],
     [ "Transport and request pacing", "transport-and-pacing.html", [
-      [ "Transport behaviour", "transport-and-pacing.html#autotoc_md122", null ],
-      [ "Request pacing", "transport-and-pacing.html#autotoc_md123", null ],
-      [ "Traffic classes", "transport-and-pacing.html#autotoc_md124", null ],
-      [ "How the two brokers report a refusal", "transport-and-pacing.html#autotoc_md125", null ],
-      [ "Reading the counters", "transport-and-pacing.html#autotoc_md126", null ],
-      [ "Where to go next", "transport-and-pacing.html#autotoc_md127", null ]
+      [ "Transport behaviour", "transport-and-pacing.html#autotoc_md123", null ],
+      [ "Request pacing", "transport-and-pacing.html#autotoc_md124", null ],
+      [ "Traffic classes", "transport-and-pacing.html#autotoc_md125", null ],
+      [ "How the two brokers report a refusal", "transport-and-pacing.html#autotoc_md126", null ],
+      [ "Reading the counters", "transport-and-pacing.html#autotoc_md127", null ],
+      [ "Where to go next", "transport-and-pacing.html#autotoc_md128", null ]
     ] ]
 ];

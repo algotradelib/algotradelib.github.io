@@ -1,6 +1,11 @@
 var annotated_dup =
 [
     [ "algotradelib", "namespacealgotradelib.html", [
+      [ "adapter", "namespacealgotradelib_1_1adapter.html", [
+        [ "BasicAccount", "structalgotradelib_1_1adapter_1_1BasicAccount.html", null ],
+        [ "HoldCheck", "classalgotradelib_1_1adapter_1_1HoldCheck.html", "classalgotradelib_1_1adapter_1_1HoldCheck" ],
+        [ "BasicBroker", "classalgotradelib_1_1adapter_1_1BasicBroker.html", "classalgotradelib_1_1adapter_1_1BasicBroker" ]
+      ] ],
       [ "alpaca", "namespacealgotradelib_1_1alpaca.html", [
         [ "detail", null, [
           [ "OrderStreamSession", "classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html", "classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession" ]
@@ -356,6 +361,7 @@ var annotated_dup =
       [ "BrokerSession", "classalgotradelib_1_1BrokerSession.html", "classalgotradelib_1_1BrokerSession" ],
       [ "BrokerSetup", "structalgotradelib_1_1BrokerSetup.html", "structalgotradelib_1_1BrokerSetup" ],
       [ "BrokerTraits", "structalgotradelib_1_1BrokerTraits.html", null ],
+      [ "BrokerTraits&lt; adapter::BasicBroker&lt; Operations &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01adapter_1_1BasicBroker_3_01Operations_01_4_01_4.html", null ],
       [ "BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4" ],
       [ "BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4" ],
       [ "BrokerTraits&lt; kis::KisBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4" ],

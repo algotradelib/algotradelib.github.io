@@ -123,7 +123,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('transport-and-
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_doxygen_2vignettes_2transport-and-pacing"></a></p>
 <p>The bottom of the library: one persistent HTTPS connection per client, a bounded queue in front of it, and an opt-in pacer that decides what goes out and in what order.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md122"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md123"></a>
 Transport behaviour</h1>
 <ul>
 <li>HTTPS connections are persistent per client and requests are serialized on a bounded queue.</li>
@@ -134,7 +134,7 @@ Transport behaviour</h1>
 <li>TLS sends SNI and installs a host-name check. For the peer to be verified, the <span class="tt">ssl::context</span> you pass must enable <span class="tt">ssl::verify_peer</span> and hold trusted roots (the broker-client examples do).</li>
 <li>WebSocket sessions accept a target path and handshake headers, serialize writes and close, and report lifecycle events through virtual callbacks. <span class="tt">WssSessionOptions</span> can enable bounded exponential reconnect backoff with jitter; adapters resubscribe from <span class="tt">on_open()</span>.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md123"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md124"></a>
 Request pacing</h1>
 <p>Requests are paced per connection, and the pacing is opt-in: with no budget configured the transport behaves exactly as an unpaced one (the Alpaca, Upbit and Binance clients are the exceptions, below).</p>
 <div class="fragment"><div class="line">network::HttpClientOptions options;</div>
@@ -148,7 +148,7 @@ Request pacing</h1>
 <p><b>Binance, from its documents and the testnet's <span class="tt">exchangeInfo</span>:</b> 6,000 request weight a minute per IP, and 50 orders in 10 seconds per account. <span class="tt">binance::Client</span> sets <span class="tt">RateLimitBudget{10, 1, 2}</span> on its connection when <span class="tt">rate_limit_</span> is empty: eight reads back to back from idle, then one request a second. One bucket admits at most 70 requests in any 60 seconds, 5,600 weight at the heaviest read the client makes (<span class="tt">openOrders</span> without a symbol, 80), and at most 20 orders in any 10 seconds. The order stream's connection and other programs on the same IP are outside the bucket.</p>
 <p><span class="tt">network::paced_client</span> builds any client at <span class="tt">RateLimitBudget{1, 1, 0}</span>, for a short program that may be started again at once; <span class="tt">network::run_paced_client</span> gives a long-lived run the client's own <span class="tt">default_rate_limit()</span> (Alpaca, Upbit, Binance), and one request a second otherwise.</p>
 <p><b>Leaving <span class="tt">rate_limit_</span> unset issues requests unpaced</b>, which is the default for every client but Alpaca's, Upbit's and Binance's. Not every endpoint is metered, and one that is not should not be slowed down; an unpaced client sends without waiting, but still in priority order (<span class="tt">AUTH</span>, then <span class="tt">TRADING</span>, <span class="tt">ACCOUNT</span>, <span class="tt">MARKET_DATA</span>, <span class="tt">REFERENCE</span>); arrival order holds within a class.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md124"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md125"></a>
 Traffic classes</h1>
 <p>Every request carries a class, assigned by the adapter that builds it rather than by the caller, so a strategy cannot label its own polling as trading traffic.</p>
 <table class="markdownTable">
@@ -171,7 +171,7 @@ Traffic classes</h1>
 <li><span class="tt">AUTH</span> outranks <span class="tt">TRADING</span> because every request waits behind a token refresh, a cancellation included. It cannot flood, because refreshes are coalesced. That holds within one client; programs on one key coordinate their token requests through a token store (<a class="el" href="broker-clients.html#md_doxygen_2vignettes_2broker-clients" title="doxygen/vignettes/broker-clients.md">talking to a broker directly</a>).</li>
 </ul>
 <p>KIS's amendable-order inquiry is <span class="tt">ACCOUNT</span>, not <span class="tt">TRADING</span>. KIS recommends it before an amendment but does not require it: a caller tracking its own working orders already holds the amendable quantity. It outranks polling, and the reserve stays held for the amendment itself.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md125"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md126"></a>
 How the two brokers report a refusal</h1>
 <p>They differ enough that the same handling would be wrong for one of them.</p>
 <p><b>Toss</b> answers HTTP 429 and documents a token bucket, publishing <span class="tt">X-RateLimit-Limit</span>, <span class="tt">X-RateLimit-Remaining</span>, <span class="tt">X-RateLimit-Reset</span>, and <span class="tt">Retry-After</span> on the refusal. A stated allowance is adopted directly, because it is the number the broker is enforcing; <span class="tt">BrokerError::rate_limit_</span> carries it. The headers are documented <em>on the refusal</em> rather than promised, so an absent one means waiting rather than guessing.</p>
@@ -187,11 +187,11 @@ How the two brokers report a refusal</h1>
 <p>Only <span class="tt">EGW00215</span> appears in the API workbook; <span class="tt">EGW00201</span> is documented in KIS's example repository, which is worth consulting wherever the workbook is silent. <span class="tt">KisRateLimitLayer</span> exposes the distinction, because it tells a caller whether the limit reached was its own or one it shares and cannot influence.</p>
 <p>Since KIS states no allowance with either, both hold admission and count the refusal (except the order refused with a non-2xx status above, which is not classified and so does neither), and <b>the configured budget is left exactly as set</b>. Reducing a stated budget from a guess would be the same silent downgrade this library refuses everywhere else; rising <span class="tt">broker_rejections_</span> is the signal to lower it.</p>
 <p><span class="tt">EGW00317</span> is deliberately not treated as a rate limit: it reports a scheduled trading-control window, and waiting it out as congestion would misreport a closed window.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md126"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md127"></a>
 Reading the counters</h1>
 <p><span class="tt">BrokerSession::rate_limit_stats()</span> returns per-class <span class="tt">admitted_</span>, <span class="tt">delayed_</span>, <span class="tt">shed_</span>, and accumulated <span class="tt">waited_</span>, plus the allowance currently in force and the number of broker refusals seen. Rising <span class="tt">delayed_</span> on a polling class while <span class="tt">TRADING</span> stays undelayed is the reserve working; rising <span class="tt">shed_</span> means the queue was full, or the budget is too slow for the request timeout. The counters are not synchronized: read them on the client's strand (a broker's reply to a completion handler with no executor of its own runs there; a refusal before any request is sent does not) or while no request is in progress, such as between calls on a blocking session.</p>
 <p><span class="tt">example-rate-limit-stats [burst] [per-second] [reserve]</span> shows offline how a budget is spent: each class's burst allowance, what the reserve keeps free, the sustained rate, and how a broker's refusal changes the budget. It needs no credentials and no network access, and reads no live counters.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md127"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md128"></a>
 Where to go next</h1>
 <p><a class="el" href="binding-a-broker.html#md_doxygen_2vignettes_2binding-a-broker" title="doxygen/vignettes/binding-a-broker.md">Binding a broker</a> sets the budget for a live session, and <a class="el" href="running-a-strategy-live.html#md_doxygen_2vignettes_2running-a-strategy-live" title="doxygen/vignettes/running-a-strategy-live.md">running a strategy live</a> explains why a polling cadence and a cancellation compete for the same allowance. </p>
 </div></div><!-- contents -->

@@ -1,7 +1,7 @@
 var searchData=
 [
   ['data_0',['data',['../market-data.html',1,'Market data'],['../reading-a-backtest.html#autotoc_md74',1,'Records of external data']]],
-  ['data_20source_20that_20cannot_20trade_1',['A market-data source that cannot trade',['../broker-port.html#autotoc_md119',1,'']]],
+  ['data_20source_20that_20cannot_20trade_1',['A market-data source that cannot trade',['../broker-port.html#autotoc_md120',1,'']]],
   ['deliberately_20does_20not_20compute_2',['What this layer deliberately does not compute',['../analytics-conventions.html#autotoc_md18',1,'']]],
   ['dependency_20rule_20and_20the_20rule_20underneath_20it_3',['The dependency rule, and the rule underneath it',['../architecture.html#autotoc_md23',1,'']]],
   ['did_20everything_20i_20asked_20for_20go_20out_4',['Did everything I asked for go out?',['../running-a-strategy-live.html#autotoc_md102',1,'']]],
@@ -13,7 +13,7 @@ var searchData=
   ['disclaimer_10',['Disclaimer',['../index.html#autotoc_md12',1,'']]],
   ['distrust_20first_11',['What to distrust first',['../reading-a-backtest.html#autotoc_md86',1,'']]],
   ['do_12',['do',['../running-a-strategy-live.html#autotoc_md108',1,'Asking the broker what the account can do'],['../reading-a-backtest.html#autotoc_md79',1,'What a replay says an account can do'],['../binding-a-broker.html#autotoc_md36',1,'What it does not do'],['../binding-a-broker.html#autotoc_md41',1,'What killing the process does, and does not do'],['../recovering-after-a-crash.html#autotoc_md92',1,'What matching can and cannot do']]],
-  ['do_20not_20have_20to_20handle_13',['What you do not have to handle',['../writing-a-strategy.html#autotoc_md134',1,'']]],
+  ['do_20not_20have_20to_20handle_13',['What you do not have to handle',['../writing-a-strategy.html#autotoc_md135',1,'']]],
   ['do_20yet_14',['do yet',['../recovering-after-a-crash.html#autotoc_md93',1,'What this does not do yet'],['../running-a-strategy-live.html#autotoc_md114',1,'What this does not do yet']]],
   ['documentation_15',['Documentation',['../index.html#autotoc_md10',1,'']]],
   ['does_20and_20does_20not_20do_16',['What killing the process does, and does not do',['../binding-a-broker.html#autotoc_md41',1,'']]],

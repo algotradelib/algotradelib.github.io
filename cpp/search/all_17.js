@@ -65,7 +65,7 @@ var searchData=
   ['until_5funreadable_5f_62',['until_unreadable_',['../structalgotradelib_1_1CommissionRate.html#a3346d4496025475e980ba394c6cfe311',1,'algotradelib::CommissionRate']]],
   ['untracked_5frows_63',['untracked_rows',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html#a21456ef66c94dcf98bb5020ceef3eed0',1,'algotradelib::runner::OrderUpdateWatch']]],
   ['unvalued_5fbars_5f_64',['unvalued_bars_',['../structalgotradelib_1_1backtest_1_1ReplayResult.html#a33d9b018911470bdac0df7ef8a973ee6',1,'algotradelib::backtest::ReplayResult::unvalued_bars_'],['../structalgotradelib_1_1backtest_1_1ReportCaveats.html#ac1e2707b3579a25cbfe5e9589c8de62a',1,'algotradelib::backtest::ReportCaveats::unvalued_bars_']]],
-  ['up_65',['Warm-up',['../writing-a-strategy.html#autotoc_md132',1,'']]],
+  ['up_65',['Warm-up',['../writing-a-strategy.html#autotoc_md133',1,'']]],
   ['upbit_20client_66',['The Upbit client',['../broker-clients.html#autotoc_md58',1,'']]],
   ['upbitaccount_67',['UpbitAccount',['../structalgotradelib_1_1upbit_1_1UpbitAccount.html',1,'algotradelib::upbit']]],
   ['upbitamendment_68',['UpbitAmendment',['../structalgotradelib_1_1upbit_1_1UpbitAmendment.html',1,'algotradelib::upbit']]],

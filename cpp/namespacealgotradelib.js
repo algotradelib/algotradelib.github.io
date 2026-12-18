@@ -1,13 +1,6 @@
 var namespacealgotradelib =
 [
-    [ "adapter", "namespacealgotradelib_1_1adapter.html", [
-      [ "apply_rate_limit_refusal", "namespacealgotradelib_1_1adapter.html#a910e01843f48e885254ea9b74ce3abd6", null ],
-      [ "attempt", "namespacealgotradelib_1_1adapter.html#a09c7996dac5613edba096938cf451ae3", null ],
-      [ "incomplete_listing", "namespacealgotradelib_1_1adapter.html#aea8822854bd9df935e073629b8f0a692", null ],
-      [ "local_refusal", "namespacealgotradelib_1_1adapter.html#a5a54a267bf615b6f98fe2068b14401ec", null ],
-      [ "local_refusal", "namespacealgotradelib_1_1adapter.html#a202cd00e4f0f59b2a5770ed6cb8889fa", null ],
-      [ "read_credential_file", "namespacealgotradelib_1_1adapter.html#a88b298a1d53bc389b7e567b1819cc2fb", null ]
-    ] ],
+    [ "adapter", "namespacealgotradelib_1_1adapter.html", "namespacealgotradelib_1_1adapter" ],
     [ "alpaca", "namespacealgotradelib_1_1alpaca.html", "namespacealgotradelib_1_1alpaca" ],
     [ "analytics", "namespacealgotradelib_1_1analytics.html", "namespacealgotradelib_1_1analytics" ],
     [ "backtest", "namespacealgotradelib_1_1backtest.html", "namespacealgotradelib_1_1backtest" ],
@@ -53,6 +46,7 @@ var namespacealgotradelib =
     [ "BrokerSession", "classalgotradelib_1_1BrokerSession.html", "classalgotradelib_1_1BrokerSession" ],
     [ "BrokerSetup", "structalgotradelib_1_1BrokerSetup.html", "structalgotradelib_1_1BrokerSetup" ],
     [ "BrokerTraits", "structalgotradelib_1_1BrokerTraits.html", null ],
+    [ "BrokerTraits&lt; adapter::BasicBroker&lt; Operations &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01adapter_1_1BasicBroker_3_01Operations_01_4_01_4.html", null ],
     [ "BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4" ],
     [ "BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4" ],
     [ "BrokerTraits&lt; kis::KisBlockingClient &gt;", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html", "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4" ],
