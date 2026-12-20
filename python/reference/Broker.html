@@ -407,6 +407,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><code>working_orders()</code>: a list of <code>OpenOrder</code>, every open order of the account.</li>
 <li><code>order_history(start, end)</code>: a list of <code>PastOrder</code>, every order of the account placed from <code>start</code> to <code>end</code> (<code>datetime.date</code>, the market’s own dates).</li>
 <li><code>buying_power()</code>: optional; what the account may spend, in the market’s currency. Without it, <code>trade()</code> needs <code>cash=</code>.</li>
+<li><code>calendar(start)</code>: optional; a list of <code>TradingDay</code>, every market date from <code>start</code> (<code>datetime.date</code>, today in the market) on, a week or more. Its hours govern orders that open or increase a position; an order that only closes toward flat can still be sent outside them.</li>
 </ul>
 <p>A reference names one order of the account for the market day: the same <code>str</code> from <code>place</code>, in <code>working_orders</code>, in <code>order_history</code> and to <code>cancel</code>. A broker that numbers orders per symbol composes it, such as “BTCUSDT:17”.</p>
 <p>Raise <code>Refused</code> from <code>place</code> or <code>cancel</code> only where the broker’s document says the order was declined. Anything else they raise or return is an unknown outcome: the run holds the symbol until the order list or the history settles it. A list read raises, or returns every row.</p>
@@ -439,7 +440,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td>intervals</td>
 <td>tuple of str</td>
-<td>The intervals <code>bars</code> gives, “1d” always: the run proves the market day with the daily bar.</td>
+<td>The intervals <code>bars</code> gives; without <code>calendar</code>, “1d” too: the run proves the market day with the daily bar.</td>
 </tr>
 <tr class="even">
 <td>unique_order_references</td>

@@ -515,11 +515,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> cancel(<span class="va">self</span>, reference, order): ...  <span class="co"># None once accepted</span></span>
 <span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> working_orders(<span class="va">self</span>): ...  <span class="co"># [pyatl.OpenOrder(...)]</span></span>
 <span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> order_history(<span class="va">self</span>, start, end): ...  <span class="co"># [pyatl.PastOrder(...)]</span></span>
-<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> calendar(<span class="va">self</span>, start): ...  <span class="co"># optional: [pyatl.TradingDay(date=start, open=True), ...]</span></span>
 <span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> pyatl.trade(Hold(), [<span class="st">"005930"</span>], broker<span class="op">=</span>MyBroker(), interval<span class="op">=</span><span class="st">"1m"</span>, journal<span class="op">=</span><span class="st">"mybroker-demo.jsonl"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> pyatl.trade(Hold(), [<span class="st">"005930"</span>], broker<span class="op">=</span>MyBroker(), interval<span class="op">=</span><span class="st">"1m"</span>, journal<span class="op">=</span><span class="st">"mybroker-demo.jsonl"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
-<li>A missing method, an <code>env</code> other than “demo” or “real”, or <code>intervals</code> without “1d” refuses the start before <code>connect</code>.</li>
+<li>A missing method, an <code>env</code> other than “demo” or “real”, or, without <code>calendar</code>, <code>intervals</code> without “1d” refuses the start before <code>connect</code>.</li>
+<li><code>calendar(start)</code> returns a <code>pyatl.TradingDay</code> for every market date from <code>start</code>, today in the market, a week or more; the run reads it every six hours. Its hours govern orders that open or increase a position; an order that only closes toward flat can still be sent outside them. An open day without hours takes <code>market</code>’s <code>open</code> and <code>close</code>; hours outside their own date, or a row that does not convert, fail the read, and each failed read is written to stderr.</li>
 <li>Without <code>buying_power</code>, the run needs <code>cash=</code>, and every buy a limit: give <code>limit_offset</code>, or <code>limit=</code> to <code>buy</code>.</li>
 <li><code>place</code> and <code>cancel</code> raise <code>pyatl.Refused</code> only where the broker’s document says the order was declined. Anything else they raise or return is an unknown outcome: the journal records it, and the run holds the symbol until the order list or the history settles it.</li>
 <li><code>Refused</code> with <code>retry_after</code> is a refusal for the broker’s rate: no method is called until then. pyatl holds no other call; a broker with a request limit keeps to it itself.</li>
@@ -527,7 +529,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>A reference names one order of the account for the market day, the same <code>str</code> everywhere. With <code>unique_order_references = True</code> it names that order for good, and the run may cancel it on a later day too.</li>
 <li>The journal belongs to the broker’s <code>name</code>, <code>env</code> and the account number from <code>connect</code>.</li>
 <li>The broker takes limit and market orders, in the regular session, without a client order id; no replacement, partial cancel or order stream.</li>
-<li>The run checks the market day with the daily bar, every minute, within the stated hours.</li>
+<li>Without <code>calendar</code>, the run checks the market day with the daily bar, every minute, within the stated hours.</li>
 </ul>
 
 
