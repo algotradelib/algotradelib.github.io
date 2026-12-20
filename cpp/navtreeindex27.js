@@ -1,5 +1,15 @@
 var NAVTREEINDEX27 =
 {
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a39c81036079eb81bd1241a0520194d09":[2,0,0,8,7,6],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a39e388c06df22470e2e0ddd28270a115":[1,0,0,8,7,5],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a39e388c06df22470e2e0ddd28270a115":[2,0,0,8,7,5],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a442992e98f88f49cc1ac87e40c5cbef7":[1,0,0,8,7,9],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a442992e98f88f49cc1ac87e40c5cbef7":[2,0,0,8,7,9],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a52f50f807e1b1d4281a73fbc7a4b820d":[1,0,0,8,7,11],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a52f50f807e1b1d4281a73fbc7a4b820d":[2,0,0,8,7,11],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a756f219592fd8c0eb339a6bbfff681f9":[1,0,0,8,7,14],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a756f219592fd8c0eb339a6bbfff681f9":[2,0,0,8,7,14],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a777b5d1a635d9d78831284d8ee209d79":[1,0,0,8,7,3],
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a777b5d1a635d9d78831284d8ee209d79":[2,0,0,8,7,3],
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a89b9ba94588f24029f7a090977a6a548":[1,0,0,8,7,15],
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a89b9ba94588f24029f7a090977a6a548":[2,0,0,8,7,15],
@@ -239,15 +249,5 @@ var NAVTREEINDEX27 =
 "structalgotradelib_1_1live_1_1StartRetries.html#a22c15e85f5f141842b8d3699263fcf06":[2,0,0,9,11,1],
 "structalgotradelib_1_1live_1_1StartRetries.html#a51606eaaeda2e70ec246b02b359c9c39":[1,0,0,10,11,0],
 "structalgotradelib_1_1live_1_1StartRetries.html#a51606eaaeda2e70ec246b02b359c9c39":[2,0,0,9,11,0],
-"structalgotradelib_1_1live_1_1StartRetries.html#a82ab47142e08e59113a374b94dd62d59":[1,0,0,10,11,3],
-"structalgotradelib_1_1live_1_1StartRetries.html#a82ab47142e08e59113a374b94dd62d59":[2,0,0,9,11,3],
-"structalgotradelib_1_1live_1_1StartWait.html":[1,0,0,10,12],
-"structalgotradelib_1_1live_1_1StartWait.html":[2,0,0,9,12],
-"structalgotradelib_1_1live_1_1StartWait.html#a0fa5cfd4aec6115c986f083c5fed81ba":[1,0,0,10,12,3],
-"structalgotradelib_1_1live_1_1StartWait.html#a0fa5cfd4aec6115c986f083c5fed81ba":[2,0,0,9,12,3],
-"structalgotradelib_1_1live_1_1StartWait.html#a4694783be2dbf7679c9cee3732b37983":[1,0,0,10,12,1],
-"structalgotradelib_1_1live_1_1StartWait.html#a4694783be2dbf7679c9cee3732b37983":[2,0,0,9,12,1],
-"structalgotradelib_1_1live_1_1StartWait.html#acec7476cb232d8018d8c32824309fe9f":[1,0,0,10,12,2],
-"structalgotradelib_1_1live_1_1StartWait.html#acec7476cb232d8018d8c32824309fe9f":[2,0,0,9,12,2],
-"structalgotradelib_1_1live_1_1StartWait.html#afac43ccea874e6e2c78b68f665cfa1b4":[1,0,0,10,12,0]
+"structalgotradelib_1_1live_1_1StartRetries.html#a82ab47142e08e59113a374b94dd62d59":[1,0,0,10,11,3]
 };

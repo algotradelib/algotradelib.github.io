@@ -1,5 +1,7 @@
 var NAVTREEINDEX17 =
 {
+"structalgotradelib_1_1AccountInfo.html#ad2c2b184e88cabbadff6297c3731dec0":[1,0,0,19,2],
+"structalgotradelib_1_1AccountInfo.html#ad2c2b184e88cabbadff6297c3731dec0":[2,0,0,17,2],
 "structalgotradelib_1_1AmendInstruction.html":[1,0,0,20],
 "structalgotradelib_1_1AmendInstruction.html":[2,0,0,18],
 "structalgotradelib_1_1AmendInstruction.html#a3ec5e8b5d47be4ec797ea4db4af2b2be":[1,0,0,20,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX17 =
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a7f8cc5dc24fd911d1f299621e6703dd1":[1,0,0,33,8],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a7f8cc5dc24fd911d1f299621e6703dd1":[2,0,0,31,8],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a807d58bbd0122a190d52383ea391e2f7":[1,0,0,33,52],
-"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a807d58bbd0122a190d52383ea391e2f7":[2,0,0,31,52],
-"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a81cbfe0dedd69408de6644b79804b3fa":[1,0,0,33,42],
-"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a81cbfe0dedd69408de6644b79804b3fa":[2,0,0,31,42]
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a807d58bbd0122a190d52383ea391e2f7":[2,0,0,31,52]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX6 =
 {
+"classalgotradelib_1_1live_1_1SessionSource.html#afadf3cdaeb75a797ce36a93ac21ca86d":[1,0,0,10,8,16],
+"classalgotradelib_1_1live_1_1SessionSource.html#afadf3cdaeb75a797ce36a93ac21ca86d":[2,0,0,9,8,16],
 "classalgotradelib_1_1live_1_1SessionSource.html#afcabc62d3c83d2079d2ea339f838d2bf":[1,0,0,10,8,10],
 "classalgotradelib_1_1live_1_1SessionSource.html#afcabc62d3c83d2079d2ea339f838d2bf":[2,0,0,9,8,10],
 "classalgotradelib_1_1live_1_1TradedToday.html":[1,0,0,10,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX6 =
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#acea289391870a9f5b23244d19e5a9e1c":[1,0,0,13,2,14],
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#acea289391870a9f5b23244d19e5a9e1c":[2,0,0,12,2,14],
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ad029b32682d88db1ccd92437a13458c0":[1,0,0,13,2,11],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ad029b32682d88db1ccd92437a13458c0":[2,0,0,12,2,11],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#af782d02944c958f99fc129ac215328cd":[1,0,0,13,2,12],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#af782d02944c958f99fc129ac215328cd":[2,0,0,12,2,12]
+"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ad029b32682d88db1ccd92437a13458c0":[2,0,0,12,2,11]
 };

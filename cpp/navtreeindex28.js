@@ -1,5 +1,15 @@
 var NAVTREEINDEX28 =
 {
+"structalgotradelib_1_1live_1_1StartRetries.html#a82ab47142e08e59113a374b94dd62d59":[2,0,0,9,11,3],
+"structalgotradelib_1_1live_1_1StartWait.html":[1,0,0,10,12],
+"structalgotradelib_1_1live_1_1StartWait.html":[2,0,0,9,12],
+"structalgotradelib_1_1live_1_1StartWait.html#a0fa5cfd4aec6115c986f083c5fed81ba":[1,0,0,10,12,3],
+"structalgotradelib_1_1live_1_1StartWait.html#a0fa5cfd4aec6115c986f083c5fed81ba":[2,0,0,9,12,3],
+"structalgotradelib_1_1live_1_1StartWait.html#a4694783be2dbf7679c9cee3732b37983":[1,0,0,10,12,1],
+"structalgotradelib_1_1live_1_1StartWait.html#a4694783be2dbf7679c9cee3732b37983":[2,0,0,9,12,1],
+"structalgotradelib_1_1live_1_1StartWait.html#acec7476cb232d8018d8c32824309fe9f":[1,0,0,10,12,2],
+"structalgotradelib_1_1live_1_1StartWait.html#acec7476cb232d8018d8c32824309fe9f":[2,0,0,9,12,2],
+"structalgotradelib_1_1live_1_1StartWait.html#afac43ccea874e6e2c78b68f665cfa1b4":[1,0,0,10,12,0],
 "structalgotradelib_1_1live_1_1StartWait.html#afac43ccea874e6e2c78b68f665cfa1b4":[2,0,0,9,12,0],
 "structalgotradelib_1_1live_1_1TradedToday_1_1Caps.html":[1,0,0,10,13,0],
 "structalgotradelib_1_1live_1_1TradedToday_1_1Caps.html":[2,0,0,9,13,0],
@@ -239,15 +249,5 @@ var NAVTREEINDEX28 =
 "structalgotradelib_1_1runner_1_1DepthEvent.html#ae551557676b114861feef56af22a513a":[2,0,0,13,7,1],
 "structalgotradelib_1_1runner_1_1DryRunReport.html":[1,0,0,14,8],
 "structalgotradelib_1_1runner_1_1DryRunReport.html":[2,0,0,13,8],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a3766c241819209580b52ae92cad0d8b4":[1,0,0,14,8,0],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a3766c241819209580b52ae92cad0d8b4":[2,0,0,13,8,0],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a393289b4cec078df5ca12648d48f7959":[1,0,0,14,8,2],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a393289b4cec078df5ca12648d48f7959":[2,0,0,13,8,2],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a3f7e3c7c0cbbc5c6d7f67c6332b33fac":[1,0,0,14,8,9],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a3f7e3c7c0cbbc5c6d7f67c6332b33fac":[2,0,0,13,8,9],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a3fba8cb3a26ce126fa61f7c3a81d5171":[1,0,0,14,8,6],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a3fba8cb3a26ce126fa61f7c3a81d5171":[2,0,0,13,8,6],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a45b8892dc41e29fbd40a212cad44f183":[1,0,0,14,8,11],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a45b8892dc41e29fbd40a212cad44f183":[2,0,0,13,8,11],
-"structalgotradelib_1_1runner_1_1DryRunReport.html#a4c44effc8aef03057960c2027db32bd3":[1,0,0,14,8,4]
+"structalgotradelib_1_1runner_1_1DryRunReport.html#a3766c241819209580b52ae92cad0d8b4":[1,0,0,14,8,0]
 };

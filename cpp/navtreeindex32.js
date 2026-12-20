@@ -1,5 +1,15 @@
 var NAVTREEINDEX32 =
 {
+"structalgotradelib_1_1strategy_1_1GuardInputs.html#a3b10406a1195329f923a40fa3c11a1b3":[2,0,0,14,8,4],
+"structalgotradelib_1_1strategy_1_1GuardInputs.html#ab3d2dcc31ead5cfc9c5cee17f38dcbce":[1,0,0,15,9,0],
+"structalgotradelib_1_1strategy_1_1GuardInputs.html#ab3d2dcc31ead5cfc9c5cee17f38dcbce":[2,0,0,14,8,0],
+"structalgotradelib_1_1strategy_1_1GuardInputs.html#ad9010aa7bee4b4805bf58367c8b72be5":[1,0,0,15,9,6],
+"structalgotradelib_1_1strategy_1_1GuardInputs.html#ad9010aa7bee4b4805bf58367c8b72be5":[2,0,0,14,8,6],
+"structalgotradelib_1_1strategy_1_1GuardInputs.html#af3232a9cf705b7ae21156ccf2b5d870b":[1,0,0,15,9,5],
+"structalgotradelib_1_1strategy_1_1GuardInputs.html#af3232a9cf705b7ae21156ccf2b5d870b":[2,0,0,14,8,5],
+"structalgotradelib_1_1strategy_1_1GuardRejection.html":[1,0,0,15,10],
+"structalgotradelib_1_1strategy_1_1GuardRejection.html":[2,0,0,14,9],
+"structalgotradelib_1_1strategy_1_1GuardRejection.html#a0f7443aa43fc9143a192efcffe0c7d1c":[1,0,0,15,10,2],
 "structalgotradelib_1_1strategy_1_1GuardRejection.html#a0f7443aa43fc9143a192efcffe0c7d1c":[2,0,0,14,9,2],
 "structalgotradelib_1_1strategy_1_1GuardRejection.html#a68a01aeb467eb59de035ef67a6bdd7e6":[1,0,0,15,10,5],
 "structalgotradelib_1_1strategy_1_1GuardRejection.html#a68a01aeb467eb59de035ef67a6bdd7e6":[2,0,0,14,9,5],
@@ -239,15 +249,5 @@ var NAVTREEINDEX32 =
 "structalgotradelib_1_1strategy_1_1RunFees.html":[2,0,0,14,27],
 "structalgotradelib_1_1strategy_1_1RunFees.html#a1420791c28000ba48652e349d35e67f6":[1,0,0,15,28,3],
 "structalgotradelib_1_1strategy_1_1RunFees.html#a1420791c28000ba48652e349d35e67f6":[2,0,0,14,27,3],
-"structalgotradelib_1_1strategy_1_1RunFees.html#ab8444e8a3fa196fd36404af87ac8943d":[1,0,0,15,28,1],
-"structalgotradelib_1_1strategy_1_1RunFees.html#ab8444e8a3fa196fd36404af87ac8943d":[2,0,0,14,27,1],
-"structalgotradelib_1_1strategy_1_1RunFees.html#ad399c90ab4a612d7513788cf62cd96f2":[1,0,0,15,28,5],
-"structalgotradelib_1_1strategy_1_1RunFees.html#ad399c90ab4a612d7513788cf62cd96f2":[2,0,0,14,27,5],
-"structalgotradelib_1_1strategy_1_1RunFees.html#ad4f46fbda848c3c49a3df430e6446736":[1,0,0,15,28,0],
-"structalgotradelib_1_1strategy_1_1RunFees.html#ad4f46fbda848c3c49a3df430e6446736":[2,0,0,14,27,0],
-"structalgotradelib_1_1strategy_1_1RunFees.html#adbf4b6b7a617907f49275b91cdaf7c31":[1,0,0,15,28,4],
-"structalgotradelib_1_1strategy_1_1RunFees.html#adbf4b6b7a617907f49275b91cdaf7c31":[2,0,0,14,27,4],
-"structalgotradelib_1_1strategy_1_1RunFees.html#afe50fe924c4a3cec3d98d8765058400f":[1,0,0,15,28,2],
-"structalgotradelib_1_1strategy_1_1RunFees.html#afe50fe924c4a3cec3d98d8765058400f":[2,0,0,14,27,2],
-"structalgotradelib_1_1strategy_1_1SellableEvidence.html":[1,0,0,15,30]
+"structalgotradelib_1_1strategy_1_1RunFees.html#ab8444e8a3fa196fd36404af87ac8943d":[1,0,0,15,28,1]
 };

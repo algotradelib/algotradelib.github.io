@@ -33,6 +33,8 @@ var hierarchy =
     [ "algotradelib::strategy::BarSlice", "structalgotradelib_1_1strategy_1_1BarSlice.html", null ],
     [ "algotradelib::adapter::BasicAccount", "structalgotradelib_1_1adapter_1_1BasicAccount.html", null ],
     [ "algotradelib::adapter::BasicBroker&lt; Operations &gt;", "classalgotradelib_1_1adapter_1_1BasicBroker.html", null ],
+    [ "algotradelib::adapter::BasicLogin", "structalgotradelib_1_1adapter_1_1BasicLogin.html", null ],
+    [ "algotradelib::adapter::BasicLoginAccount", "structalgotradelib_1_1adapter_1_1BasicLoginAccount.html", null ],
     [ "algotradelib::network::BasicRateLimitBucket&lt; Clock &gt;", "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html", null ],
     [ "algotradelib::BlockingSession&lt; Client &gt;", "classalgotradelib_1_1BlockingSession.html", null ],
     [ "algotradelib::backtest::BookFillModel", "classalgotradelib_1_1backtest_1_1BookFillModel.html", null ],

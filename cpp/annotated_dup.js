@@ -3,6 +3,8 @@ var annotated_dup =
     [ "algotradelib", "namespacealgotradelib.html", [
       [ "adapter", "namespacealgotradelib_1_1adapter.html", [
         [ "BasicAccount", "structalgotradelib_1_1adapter_1_1BasicAccount.html", null ],
+        [ "BasicLogin", "structalgotradelib_1_1adapter_1_1BasicLogin.html", "structalgotradelib_1_1adapter_1_1BasicLogin" ],
+        [ "BasicLoginAccount", "structalgotradelib_1_1adapter_1_1BasicLoginAccount.html", "structalgotradelib_1_1adapter_1_1BasicLoginAccount" ],
         [ "HoldCheck", "classalgotradelib_1_1adapter_1_1HoldCheck.html", "classalgotradelib_1_1adapter_1_1HoldCheck" ],
         [ "BasicBroker", "classalgotradelib_1_1adapter_1_1BasicBroker.html", "classalgotradelib_1_1adapter_1_1BasicBroker" ]
       ] ],
