@@ -1,5 +1,7 @@
 var NAVTREEINDEX22 =
 {
+"structalgotradelib_1_1FlowVerdict.html#a0d3edd6d58314e43904073f9be7e1d76":[1,0,0,54,0],
+"structalgotradelib_1_1FlowVerdict.html#a0d3edd6d58314e43904073f9be7e1d76":[2,0,0,52,0],
 "structalgotradelib_1_1HoldingPosition.html":[1,0,0,55],
 "structalgotradelib_1_1HoldingPosition.html":[2,0,0,53],
 "structalgotradelib_1_1HoldingPosition.html#a531d9d5fe14419bd226664a441e66b65":[1,0,0,55,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "structalgotradelib_1_1OrderSnapshot.html#a93f480edd5899fe506c505be0b9083d7":[1,0,0,72,16],
 "structalgotradelib_1_1OrderSnapshot.html#a93f480edd5899fe506c505be0b9083d7":[2,0,0,70,16],
 "structalgotradelib_1_1OrderSnapshot.html#aa4f6581af5982e3bd00ef4709c4eda95":[1,0,0,72,8],
-"structalgotradelib_1_1OrderSnapshot.html#aa4f6581af5982e3bd00ef4709c4eda95":[2,0,0,70,8],
-"structalgotradelib_1_1OrderSnapshot.html#aae40a54329b7c525e23f0f46cc5c9ab3":[1,0,0,72,1],
-"structalgotradelib_1_1OrderSnapshot.html#aae40a54329b7c525e23f0f46cc5c9ab3":[2,0,0,70,1]
+"structalgotradelib_1_1OrderSnapshot.html#aa4f6581af5982e3bd00ef4709c4eda95":[2,0,0,70,8]
 };

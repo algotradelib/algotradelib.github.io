@@ -1,5 +1,7 @@
 var NAVTREEINDEX7 =
 {
+"classalgotradelib_1_1network_1_1CalendarCache.html":[1,0,0,13,3],
+"classalgotradelib_1_1network_1_1CalendarCache.html":[2,0,0,12,3],
 "classalgotradelib_1_1network_1_1CalendarCache.html#a4c0de3824713f0818cea8552e08bc4c9":[1,0,0,13,3,1],
 "classalgotradelib_1_1network_1_1CalendarCache.html#a4c0de3824713f0818cea8552e08bc4c9":[2,0,0,12,3,1],
 "classalgotradelib_1_1network_1_1CalendarCache.html#ae14bd05396bed981fa1a32d46f95ffa1":[1,0,0,13,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX7 =
 "classalgotradelib_1_1runner_1_1Context.html#a24ef43242ecd78c7f00258e4f1766960":[1,0,0,14,5,15],
 "classalgotradelib_1_1runner_1_1Context.html#a24ef43242ecd78c7f00258e4f1766960":[2,0,0,13,5,15],
 "classalgotradelib_1_1runner_1_1Context.html#a357e44e54b4e71b5a52bb452b7fe40ba":[1,0,0,14,5,7],
-"classalgotradelib_1_1runner_1_1Context.html#a357e44e54b4e71b5a52bb452b7fe40ba":[2,0,0,13,5,7],
-"classalgotradelib_1_1runner_1_1Context.html#a38a964fd3f30ab0c2280d800e2961f63":[1,0,0,14,5,12],
-"classalgotradelib_1_1runner_1_1Context.html#a38a964fd3f30ab0c2280d800e2961f63":[2,0,0,13,5,12]
+"classalgotradelib_1_1runner_1_1Context.html#a357e44e54b4e71b5a52bb452b7fe40ba":[2,0,0,13,5,7]
 };

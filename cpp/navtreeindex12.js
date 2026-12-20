@@ -1,5 +1,7 @@
 var NAVTREEINDEX12 =
 {
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#aea4a1d9c8d9fc9ee5b6841ada2bfbbe8":[1,0,0,16,5,34],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#aea4a1d9c8d9fc9ee5b6841ada2bfbbe8":[2,0,0,15,6,34],
 "classalgotradelib_1_1tossinvest_1_1TossClient.html#aeb8992736cc84377893f8bae6809d3d2":[1,0,0,16,5,33],
 "classalgotradelib_1_1tossinvest_1_1TossClient.html#aeb8992736cc84377893f8bae6809d3d2":[2,0,0,15,6,33],
 "classalgotradelib_1_1tossinvest_1_1TossClient.html#aebe61c2a8f6cafba33b21dc59ef54092":[1,0,0,16,5,40],
@@ -247,7 +249,5 @@ var NAVTREEINDEX12 =
 "functions_p.html":[2,3,0,15],
 "functions_q.html":[2,3,0,16],
 "functions_r.html":[2,3,0,17],
-"functions_rela.html":[2,3,5],
-"functions_s.html":[2,3,0,18],
-"functions_t.html":[2,3,0,19]
+"functions_rela.html":[2,3,5]
 };

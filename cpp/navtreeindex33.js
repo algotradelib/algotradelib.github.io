@@ -1,5 +1,7 @@
 var NAVTREEINDEX33 =
 {
+"structalgotradelib_1_1strategy_1_1SellableEvidence.html":[2,0,0,14,29],
+"structalgotradelib_1_1strategy_1_1SellableEvidence.html#a082428be1f1b89872d4322af86cb02db":[1,0,0,15,30,0],
 "structalgotradelib_1_1strategy_1_1SellableEvidence.html#a082428be1f1b89872d4322af86cb02db":[2,0,0,14,29,0],
 "structalgotradelib_1_1strategy_1_1SellableEvidence.html#a42ea8916967edf6b043a8c4bf96b6358":[1,0,0,15,30,2],
 "structalgotradelib_1_1strategy_1_1SellableEvidence.html#a42ea8916967edf6b043a8c4bf96b6358":[2,0,0,14,29,2],

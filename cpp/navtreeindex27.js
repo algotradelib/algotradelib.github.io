@@ -1,5 +1,7 @@
 var NAVTREEINDEX27 =
 {
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a777b5d1a635d9d78831284d8ee209d79":[2,0,0,8,7,3],
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a89b9ba94588f24029f7a090977a6a548":[1,0,0,8,7,15],
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a89b9ba94588f24029f7a090977a6a548":[2,0,0,8,7,15],
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a8ebb7a55f863c52ffcccac94b5bd1ea5":[1,0,0,8,7,7],
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a8ebb7a55f863c52ffcccac94b5bd1ea5":[2,0,0,8,7,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX27 =
 "structalgotradelib_1_1live_1_1StartWait.html#a4694783be2dbf7679c9cee3732b37983":[2,0,0,9,12,1],
 "structalgotradelib_1_1live_1_1StartWait.html#acec7476cb232d8018d8c32824309fe9f":[1,0,0,10,12,2],
 "structalgotradelib_1_1live_1_1StartWait.html#acec7476cb232d8018d8c32824309fe9f":[2,0,0,9,12,2],
-"structalgotradelib_1_1live_1_1StartWait.html#afac43ccea874e6e2c78b68f665cfa1b4":[1,0,0,10,12,0],
-"structalgotradelib_1_1live_1_1StartWait.html#afac43ccea874e6e2c78b68f665cfa1b4":[2,0,0,9,12,0],
-"structalgotradelib_1_1live_1_1TradedToday_1_1Caps.html":[1,0,0,10,13,0]
+"structalgotradelib_1_1live_1_1StartWait.html#afac43ccea874e6e2c78b68f665cfa1b4":[1,0,0,10,12,0]
 };

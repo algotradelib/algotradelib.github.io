@@ -1,5 +1,7 @@
 var NAVTREEINDEX25 =
 {
+"structalgotradelib_1_1backtest_1_1ReplayResult.html":[1,0,0,3,32],
+"structalgotradelib_1_1backtest_1_1ReplayResult.html":[2,0,0,3,32],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#a06ef02b7d5552bdef562a10aac21c167":[1,0,0,3,32,34],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#a06ef02b7d5552bdef562a10aac21c167":[2,0,0,3,32,34],
 "structalgotradelib_1_1backtest_1_1ReplayResult.html#a33d9b018911470bdac0df7ef8a973ee6":[1,0,0,3,32,35],
@@ -247,7 +249,5 @@ var NAVTREEINDEX25 =
 "structalgotradelib_1_1backtest_1_1is__window__scheme_3_01Scheme_00_01std_1_1enable__if__t_3_01st78dd9823fcdae9fb5106fec7a4ed3015.html":[1,0,0,3,20],
 "structalgotradelib_1_1backtest_1_1is__window__scheme_3_01Scheme_00_01std_1_1enable__if__t_3_01st78dd9823fcdae9fb5106fec7a4ed3015.html":[2,0,0,3,20],
 "structalgotradelib_1_1binance_1_1Account.html":[1,0,0,4,0],
-"structalgotradelib_1_1binance_1_1Account.html":[2,0,0,4,1],
-"structalgotradelib_1_1binance_1_1Account.html#a33b84856e82c0b69dc22b771cfd2d38c":[1,0,0,4,0,0],
-"structalgotradelib_1_1binance_1_1Account.html#a33b84856e82c0b69dc22b771cfd2d38c":[2,0,0,4,1,0]
+"structalgotradelib_1_1binance_1_1Account.html":[2,0,0,4,1]
 };

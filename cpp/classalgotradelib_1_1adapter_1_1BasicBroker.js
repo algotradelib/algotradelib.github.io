@@ -5,6 +5,7 @@ var classalgotradelib_1_1adapter_1_1BasicBroker =
     [ "BasicBroker", "classalgotradelib_1_1adapter_1_1BasicBroker.html#a6f350d0f04f9ced74d7e5106f3e8b1f8", null ],
     [ "bars", "classalgotradelib_1_1adapter_1_1BasicBroker.html#acc1c1a800e9c86c484a6a7ba12ab1498", null ],
     [ "buying_power", "classalgotradelib_1_1adapter_1_1BasicBroker.html#ac03d9ddd7802e6059204b32a45315302", null ],
+    [ "calendar", "classalgotradelib_1_1adapter_1_1BasicBroker.html#a6137bc4216f9fa733af98aca73944a90", null ],
     [ "cancel", "classalgotradelib_1_1adapter_1_1BasicBroker.html#a2d635645d56a01f95f6ba43f157966d6", null ],
     [ "holdings", "classalgotradelib_1_1adapter_1_1BasicBroker.html#af75f7571176ad253767410d0e68570f3", null ],
     [ "instrument", "classalgotradelib_1_1adapter_1_1BasicBroker.html#a8e482827cbe47a4857e724326b770b57", null ],

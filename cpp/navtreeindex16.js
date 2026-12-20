@@ -1,5 +1,7 @@
 var NAVTREEINDEX16 =
 {
+"namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada5b76a3d5033bd5e1f16b5a2c3c068555":[1,0,0,15,42,12],
+"namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada6c8b58ccf6674e72df180e32f616d699":[1,0,0,15,42,6],
 "namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada7df7376cf6bcbea8ebbb9ac432118fa3":[1,0,0,15,42,8],
 "namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada8db3025808ee90b2e019efbb0e6a19ff":[1,0,0,15,42,4],
 "namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badaa828697af7d84ee1c4d80becadd066ea":[1,0,0,15,42,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX16 =
 "structalgotradelib_1_1AccountInfo.html#a8765d060ff18d756eba45aab250c120b":[1,0,0,19,0],
 "structalgotradelib_1_1AccountInfo.html#a8765d060ff18d756eba45aab250c120b":[2,0,0,17,0],
 "structalgotradelib_1_1AccountInfo.html#ad2c2b184e88cabbadff6297c3731dec0":[1,0,0,19,2],
-"structalgotradelib_1_1AccountInfo.html#ad2c2b184e88cabbadff6297c3731dec0":[2,0,0,17,2],
-"structalgotradelib_1_1AmendInstruction.html":[1,0,0,20],
-"structalgotradelib_1_1AmendInstruction.html":[2,0,0,18]
+"structalgotradelib_1_1AccountInfo.html#ad2c2b184e88cabbadff6297c3731dec0":[2,0,0,17,2]
 };

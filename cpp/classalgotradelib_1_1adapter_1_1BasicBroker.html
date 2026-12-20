@@ -158,6 +158,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2d635645d56a01f95f6ba43f157966d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancels an order this client placed.  <br /></td></tr>
 <tr class="memitem:a1f3a9bc145a120f45c99befcdce446a6" id="r_a1f3a9bc145a120f45c99befcdce446a6"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1WorkingOrders.html">WorkingOrders</a>&lt; Operations &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1f3a9bc145a120f45c99befcdce446a6">working_orders</a> ()</td></tr>
 <tr class="memdesc:a1f3a9bc145a120f45c99befcdce446a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every open order, by the reference it was placed under.  <br /></td></tr>
+<tr class="memitem:a6137bc4216f9fa733af98aca73944a90" id="r_a6137bc4216f9fa733af98aca73944a90"><td class="memTemplParams" colspan="2">template&lt;typename Ops = Operations&gt; </td></tr>
+<tr class="memitem:a6137bc4216f9fa733af98aca73944a90 template"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6137bc4216f9fa733af98aca73944a90">calendar</a> (<a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> country, const std::optional&lt; <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &gt; &amp;from)</td></tr>
+<tr class="memdesc:a6137bc4216f9fa733af98aca73944a90"><td class="mdescLeft">&#160;</td><td class="mdescRight">The trading calendar, from an optional <span class="tt">Operations::calendar</span> of the same form.  <br /></td></tr>
 <tr class="memitem:a5eada517ce7be3161f13040d44113c94" id="r_a5eada517ce7be3161f13040d44113c94"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1OrderPage.html">OrderPage</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5eada517ce7be3161f13040d44113c94">order_history</a> (const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;start, const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;end)</td></tr>
 <tr class="memdesc:a5eada517ce7be3161f13040d44113c94"><td class="mdescLeft">&#160;</td><td class="mdescRight">One page of orders.  <br /></td></tr>
 </table>
@@ -166,7 +169,7 @@ Public Member Functions</h2></td></tr>
 class algotradelib::adapter::BasicBroker&lt; Operations &gt;</div><p>A blocking client made of a few operations in library types, as the broker-port guide shows them. </p>
 <p>An operation returns a <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerError.html" title="The error a broker or transport operation returns.">BrokerError</a></span> for every outcome it knows, <span class="tt">reached_broker_ = false</span> before sending; a reply it cannot read after sending is an unknown outcome. A thrown <span class="tt">std::exception</span> and an empty reference are <span class="tt">PROTOCOL</span> with <span class="tt">reached_broker_</span>; nothing is retried. After a refusal with <span class="tt">retry_after_</span> no operation is called until then; one that takes a final <span class="tt">const <a class="el" href="classalgotradelib_1_1adapter_1_1HoldCheck.html" title="The hold a broker asked for, read where an operation sends: the unsent RATE_LIMIT error while it last...">HoldCheck</a>&amp;</span> checks it itself. One client serves one logged-in account; a caller that cancels a reference the broker reuses on a later day keeps its own gate. </p>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00060">60</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00105">105</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a8b2ffd291b69d7738b346d351ed3eb15" name="a8b2ffd291b69d7738b346d351ed3eb15"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8b2ffd291b69d7738b346d351ed3eb15">&#9670;&#160;</a></span>Clock</h2>
@@ -184,7 +187,7 @@ template&lt;typename Operations&gt; </div>
 
 <p>The clock of the client's own stamps. </p>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00063">63</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00108">108</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -204,7 +207,7 @@ template&lt;typename Operations&gt; </div>
 
 <p>An acknowledgement and its reference. </p>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00065">65</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00110">110</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -247,7 +250,7 @@ template&lt;typename Operations&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00068">68</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00113">113</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -286,7 +289,7 @@ template&lt;typename Operations&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The bars, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00093">93</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00138">138</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -324,7 +327,58 @@ template&lt;typename Operations&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>It, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00108">108</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00153">153</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a6137bc4216f9fa733af98aca73944a90" name="a6137bc4216f9fa733af98aca73944a90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6137bc4216f9fa733af98aca73944a90">&#9670;&#160;</a></span>calendar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Operations&gt; </div>
+<div class="memtemplate">
+template&lt;typename Ops = Operations&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &gt; <a class="el" href="classalgotradelib_1_1adapter_1_1BasicBroker.html">algotradelib::adapter::BasicBroker</a>&lt; Operations &gt;::calendar </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a></td>          <td class="paramname"><span class="paramname"><em>country</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::optional&lt; <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>from</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The trading calendar, from an optional <span class="tt">Operations::calendar</span> of the same form. </p>
+<p>The operation refuses a market it does not serve, <span class="tt">reached_broker_ = false</span>. It returns valid market-local dates from <span class="tt">from</span>, and may cover fewer; a row it cannot read is dropped and counted in <span class="tt">unreadable_days_</span>. With <span class="tt">Operations::has_calendar_sessions</span> it fills each open day's regular hours, and any extended span around them; without it, no hours. An answer for another market, or with dates not strictly ascending, is <span class="tt">PROTOCOL</span>. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Ops</td><td><span class="tt">Operations</span>; a template so that a client without a calendar never instantiates it. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">country</td><td>The market. </td></tr>
+    <tr><td class="paramname">from</td><td>The first date asked; empty means today in that market. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The calendar, stamped on receipt, or an error. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00219">219</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -362,7 +416,7 @@ template&lt;typename Operations&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00128">128</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00173">173</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -394,7 +448,7 @@ template&lt;typename Operations&gt; </div>
 <p>Holdings, with the sellable basis the operation states. </p>
 <dl class="section return"><dt>Returns</dt><dd>The holdings, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00098">98</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00143">143</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -432,7 +486,7 @@ template&lt;typename Operations&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The data, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00103">103</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00148">148</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -464,9 +518,9 @@ template&lt;typename Operations&gt; </div>
 <p>The operations. </p>
 <dl class="section return"><dt>Returns</dt><dd>The operations. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00078">78</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00123">123</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="basic__broker_8hpp_source.html#l00068">BasicBroker()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="basic__broker_8hpp_source.html#l00113">BasicBroker()</a>.</p>
 
 </div>
 </div>
@@ -509,7 +563,7 @@ template&lt;typename Operations&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The page. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00162">162</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00242">242</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -547,7 +601,7 @@ template&lt;typename Operations&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00113">113</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00158">158</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -585,7 +639,7 @@ template&lt;typename Operations&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The quote, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00088">88</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00133">133</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -617,7 +671,7 @@ template&lt;typename Operations&gt; </div>
 <p>The hold's counts. </p>
 <dl class="section return"><dt>Returns</dt><dd>The counts. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00083">83</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00128">128</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>
@@ -649,7 +703,7 @@ template&lt;typename Operations&gt; </div>
 <p>Every open order, by the reference it was placed under. </p>
 <dl class="section return"><dt>Returns</dt><dd>The listing, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00142">142</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="basic__broker_8hpp_source.html#l00187">187</a> of file <a class="el" href="basic__broker_8hpp_source.html">basic_broker.hpp</a>.</p>
 
 </div>
 </div>

@@ -1,5 +1,7 @@
 var NAVTREEINDEX32 =
 {
+"structalgotradelib_1_1strategy_1_1GuardRejection.html#a0f7443aa43fc9143a192efcffe0c7d1c":[2,0,0,14,9,2],
+"structalgotradelib_1_1strategy_1_1GuardRejection.html#a68a01aeb467eb59de035ef67a6bdd7e6":[1,0,0,15,10,5],
 "structalgotradelib_1_1strategy_1_1GuardRejection.html#a68a01aeb467eb59de035ef67a6bdd7e6":[2,0,0,14,9,5],
 "structalgotradelib_1_1strategy_1_1GuardRejection.html#a8284acff46518b163cc6a5f3177fe93f":[1,0,0,15,10,4],
 "structalgotradelib_1_1strategy_1_1GuardRejection.html#a8284acff46518b163cc6a5f3177fe93f":[2,0,0,14,9,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX32 =
 "structalgotradelib_1_1strategy_1_1RunFees.html#adbf4b6b7a617907f49275b91cdaf7c31":[2,0,0,14,27,4],
 "structalgotradelib_1_1strategy_1_1RunFees.html#afe50fe924c4a3cec3d98d8765058400f":[1,0,0,15,28,2],
 "structalgotradelib_1_1strategy_1_1RunFees.html#afe50fe924c4a3cec3d98d8765058400f":[2,0,0,14,27,2],
-"structalgotradelib_1_1strategy_1_1SellableEvidence.html":[1,0,0,15,30],
-"structalgotradelib_1_1strategy_1_1SellableEvidence.html":[2,0,0,14,29],
-"structalgotradelib_1_1strategy_1_1SellableEvidence.html#a082428be1f1b89872d4322af86cb02db":[1,0,0,15,30,0]
+"structalgotradelib_1_1strategy_1_1SellableEvidence.html":[1,0,0,15,30]
 };
