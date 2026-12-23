@@ -1,5 +1,7 @@
 var NAVTREEINDEX30 =
 {
+"structalgotradelib_1_1runner_1_1LoopReport.html#ae6f621283d4ff40f987cef5ba607cdeb":[2,0,0,13,22,20],
+"structalgotradelib_1_1runner_1_1LoopReport.html#aea8861419d9deca8aa22b6f0d35d6251":[1,0,0,14,22,53],
 "structalgotradelib_1_1runner_1_1LoopReport.html#aea8861419d9deca8aa22b6f0d35d6251":[2,0,0,13,22,53],
 "structalgotradelib_1_1runner_1_1LoopReport.html#aedecad6004f417abcfcbe3b64d515fc3":[1,0,0,14,22,22],
 "structalgotradelib_1_1runner_1_1LoopReport.html#aedecad6004f417abcfcbe3b64d515fc3":[2,0,0,13,22,22],
@@ -247,7 +249,5 @@ var NAVTREEINDEX30 =
 "structalgotradelib_1_1runner_1_1RunTransfer.html#acab681397268d032fd7bf07eed43b7a5":[2,0,0,13,60,0],
 "structalgotradelib_1_1runner_1_1RunTransfer.html#af8b9a0e925e313b73d34002cb29e2556":[1,0,0,14,60,2],
 "structalgotradelib_1_1runner_1_1RunTransfer.html#af8b9a0e925e313b73d34002cb29e2556":[2,0,0,13,60,2],
-"structalgotradelib_1_1runner_1_1SeriesKey.html":[1,0,0,14,61],
-"structalgotradelib_1_1runner_1_1SeriesKey.html":[2,0,0,13,61],
-"structalgotradelib_1_1runner_1_1SeriesKey.html#a8a31e0849cd6e7b190b7242be5443f1b":[1,0,0,14,61,1]
+"structalgotradelib_1_1runner_1_1SeriesKey.html":[1,0,0,14,61]
 };

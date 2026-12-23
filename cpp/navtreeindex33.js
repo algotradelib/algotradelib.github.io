@@ -1,5 +1,7 @@
 var NAVTREEINDEX33 =
 {
+"structalgotradelib_1_1strategy_1_1RunFees.html#a1420791c28000ba48652e349d35e67f6":[2,0,0,14,27,3],
+"structalgotradelib_1_1strategy_1_1RunFees.html#ab8444e8a3fa196fd36404af87ac8943d":[1,0,0,15,28,1],
 "structalgotradelib_1_1strategy_1_1RunFees.html#ab8444e8a3fa196fd36404af87ac8943d":[2,0,0,14,27,1],
 "structalgotradelib_1_1strategy_1_1RunFees.html#ad399c90ab4a612d7513788cf62cd96f2":[1,0,0,15,28,5],
 "structalgotradelib_1_1strategy_1_1RunFees.html#ad399c90ab4a612d7513788cf62cd96f2":[2,0,0,14,27,5],

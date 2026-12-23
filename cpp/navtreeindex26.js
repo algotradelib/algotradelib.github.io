@@ -1,5 +1,7 @@
 var NAVTREEINDEX26 =
 {
+"structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html":[1,0,0,3,16],
+"structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html":[2,0,0,3,16],
 "structalgotradelib_1_1backtest_1_1is__price__join.html":[1,0,0,3,17],
 "structalgotradelib_1_1backtest_1_1is__price__join.html":[2,0,0,3,17],
 "structalgotradelib_1_1backtest_1_1is__price__join_3_01Join_00_01std_1_1enable__if__t_3_01std_1_1f8db1d5447abf19be8d6285ba8cb8e78.html":[1,0,0,3,18],
@@ -247,7 +249,5 @@ var NAVTREEINDEX26 =
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html":[2,0,0,8,7],
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a19e73539ff26955d9c854f612fa24c21":[1,0,0,8,7,1],
 "structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a19e73539ff26955d9c854f612fa24c21":[2,0,0,8,7,1],
-"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a1c71858961f156a41599ac99d0fa4c1e":[1,0,0,8,7,0],
-"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a1c71858961f156a41599ac99d0fa4c1e":[2,0,0,8,7,0],
-"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a39c81036079eb81bd1241a0520194d09":[1,0,0,8,7,6]
+"structalgotradelib_1_1kiwoom_1_1KiwoomConfig.html#a1c71858961f156a41599ac99d0fa4c1e":[1,0,0,8,7,0]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX25 =
 {
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#a6f2fd459bc5311e8be27630309928859":[1,0,0,3,30,1],
+"structalgotradelib_1_1backtest_1_1ReplayConfig.html#a6f2fd459bc5311e8be27630309928859":[2,0,0,3,30,1],
 "structalgotradelib_1_1backtest_1_1ReplayConfig.html#aace3b50bb7369dc3ff803080cfcd553c":[1,0,0,3,30,0],
 "structalgotradelib_1_1backtest_1_1ReplayConfig.html#aace3b50bb7369dc3ff803080cfcd553c":[2,0,0,3,30,0],
 "structalgotradelib_1_1backtest_1_1ReplayConfig.html#ab4530985b149ff0cd8a75d9e6399969f":[1,0,0,3,30,2],
@@ -228,8 +230,8 @@ var NAVTREEINDEX25 =
 "structalgotradelib_1_1backtest_1_1SellTax.html":[2,0,0,3,37],
 "structalgotradelib_1_1backtest_1_1SellTax.html#a2ac264ca1780d85612c5dc23fcd63fd4":[1,0,0,3,37,0],
 "structalgotradelib_1_1backtest_1_1SellTax.html#a2ac264ca1780d85612c5dc23fcd63fd4":[2,0,0,3,37,0],
-"structalgotradelib_1_1backtest_1_1SellTax.html#a3e6f722f8e2c93a40d27cd098a1facb2":[1,0,0,3,37,1],
-"structalgotradelib_1_1backtest_1_1SellTax.html#a3e6f722f8e2c93a40d27cd098a1facb2":[2,0,0,3,37,1],
+"structalgotradelib_1_1backtest_1_1SellTax.html#a43974d1e112e89e56bedc98979a1a47e":[1,0,0,3,37,1],
+"structalgotradelib_1_1backtest_1_1SellTax.html#a43974d1e112e89e56bedc98979a1a47e":[2,0,0,3,37,1],
 "structalgotradelib_1_1backtest_1_1SellTax.html#ac0550a63086cd67435a15d356f8141cd":[1,0,0,3,37,2],
 "structalgotradelib_1_1backtest_1_1SellTax.html#ac0550a63086cd67435a15d356f8141cd":[2,0,0,3,37,2],
 "structalgotradelib_1_1backtest_1_1SlippageModel.html":[1,0,0,3,38],
@@ -247,7 +249,5 @@ var NAVTREEINDEX25 =
 "structalgotradelib_1_1backtest_1_1SlippageModel.html#ad4ed4a4618e424b1361e151d2b4ea79d":[1,0,0,3,38,0],
 "structalgotradelib_1_1backtest_1_1SlippageModel.html#ad4ed4a4618e424b1361e151d2b4ea79d":[2,0,0,3,38,0],
 "structalgotradelib_1_1backtest_1_1is__book__fill__model.html":[1,0,0,3,15],
-"structalgotradelib_1_1backtest_1_1is__book__fill__model.html":[2,0,0,3,15],
-"structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html":[1,0,0,3,16],
-"structalgotradelib_1_1backtest_1_1is__book__fill__model_3_01BookFillModel_01_4.html":[2,0,0,3,16]
+"structalgotradelib_1_1backtest_1_1is__book__fill__model.html":[2,0,0,3,15]
 };

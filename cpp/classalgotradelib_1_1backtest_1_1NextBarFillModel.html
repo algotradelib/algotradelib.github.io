@@ -153,10 +153,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3355a92bbf8d9389ac4f4eca7cdc3626"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether a market-price rule is set.  <br /></td></tr>
 <tr class="memitem:a393b996b119a627d0e68606a31224cf8" id="r_a393b996b119a627d0e68606a31224cf8"><td class="memItemLeft">const std::optional&lt; <a class="el" href="namespacealgotradelib_1_1backtest.html#a2c177881db0340a5861367236639ded4">MarketPrice</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a393b996b119a627d0e68606a31224cf8">library_market_price</a> () const noexcept</td></tr>
 <tr class="memdesc:a393b996b119a627d0e68606a31224cf8"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> which of the library's market-price rules prices market orders.  <br /></td></tr>
-<tr class="memitem:ab46397d4b6f87a986430bd9746aea189" id="r_ab46397d4b6f87a986430bd9746aea189"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1FillDecision.html">FillDecision</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab46397d4b6f87a986430bd9746aea189">decide</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order, const <a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html">strategy::BarEvent</a> &amp;next, const <a class="el" href="structalgotradelib_1_1PriceRule.html">PriceRule</a> &amp;rule, const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;date, const std::optional&lt; <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &gt; &amp;open_date=std::nullopt, bool released=false, const std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt; &amp;decision_price=std::nullopt, const std::optional&lt; std::chrono::system_clock::time_point &gt; &amp;decision_price_at=std::nullopt, const std::optional&lt; std::chrono::system_clock::time_point &gt; &amp;decided_at=std::nullopt) const</td></tr>
-<tr class="memdesc:ab46397d4b6f87a986430bd9746aea189"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decides whether an order trades against a bar, and at what price and cost.  <br /></td></tr>
-<tr class="memitem:a8760951db8bbaca603c61e419e8d4637" id="r_a8760951db8bbaca603c61e419e8d4637"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1FillDecision.html">FillDecision</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8760951db8bbaca603c61e419e8d4637">execute</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order, const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;quantity, const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;price, std::chrono::system_clock::time_point at, const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;charge_date) const</td></tr>
-<tr class="memdesc:a8760951db8bbaca603c61e419e8d4637"><td class="mdescLeft">&#160;</td><td class="mdescRight">Costs one execution of an order at a price already decided: commission, institution fee and any sale tax.  <br /></td></tr>
+<tr class="memitem:ae2c541effaafb7f375320a712ebc4d26" id="r_ae2c541effaafb7f375320a712ebc4d26"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1FillDecision.html">FillDecision</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae2c541effaafb7f375320a712ebc4d26">decide</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order, const <a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html">strategy::BarEvent</a> &amp;next, const <a class="el" href="structalgotradelib_1_1PriceRule.html">PriceRule</a> &amp;rule, const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;date, const <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &amp;currency, const std::optional&lt; <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &gt; &amp;open_date=std::nullopt, bool released=false, const std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt; &amp;decision_price=std::nullopt, const std::optional&lt; std::chrono::system_clock::time_point &gt; &amp;decision_price_at=std::nullopt, const std::optional&lt; std::chrono::system_clock::time_point &gt; &amp;decided_at=std::nullopt) const</td></tr>
+<tr class="memdesc:ae2c541effaafb7f375320a712ebc4d26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decides whether an order trades against a bar, and at what price and cost.  <br /></td></tr>
+<tr class="memitem:ae26a0be863ddd9ffe0035852e522ee04" id="r_ae26a0be863ddd9ffe0035852e522ee04"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1FillDecision.html">FillDecision</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae26a0be863ddd9ffe0035852e522ee04">execute</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order, const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;quantity, const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;price, std::chrono::system_clock::time_point at, const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;charge_date, const <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &amp;currency) const</td></tr>
+<tr class="memdesc:ae26a0be863ddd9ffe0035852e522ee04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Costs one execution of an order at a price already decided: commission, institution fee and any sale tax.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -215,7 +215,7 @@ Static Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00156">156</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="fill_8hpp_source.html#l00272">with_market_price()</a>, <a class="el" href="fill_8hpp_source.html#l00250">with_market_price()</a>, and <a class="el" href="fill_8hpp_source.html#l00212">with_sell_tax()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="fill_8hpp_source.html#l00271">with_market_price()</a>, <a class="el" href="fill_8hpp_source.html#l00249">with_market_price()</a>, and <a class="el" href="fill_8hpp_source.html#l00212">with_sell_tax()</a>.</p>
 
 </div>
 </div>
@@ -298,8 +298,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ab46397d4b6f87a986430bd9746aea189" name="ab46397d4b6f87a986430bd9746aea189"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab46397d4b6f87a986430bd9746aea189">&#9670;&#160;</a></span>decide()</h2>
+<a id="ae2c541effaafb7f375320a712ebc4d26" name="ae2c541effaafb7f375320a712ebc4d26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2c541effaafb7f375320a712ebc4d26">&#9670;&#160;</a></span>decide()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -326,6 +326,11 @@ Static Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>date</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>currency</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -373,6 +378,7 @@ Static Public Member Functions</h2></td></tr>
     <tr><td class="paramname">next</td><td>The bar after the one the order was decided on. </td></tr>
     <tr><td class="paramname">rule</td><td>The instrument's price grid, for tick slippage. </td></tr>
     <tr><td class="paramname">date</td><td>The market-local trading date of the fill, for the commission rate (see <span class="tt">SessionWindow::local_date</span>). </td></tr>
+    <tr><td class="paramname">currency</td><td>The instrument's currency: the costs' increment, and the execution's <span class="tt">currency_</span>. </td></tr>
     <tr><td class="paramname">open_date</td><td>The market-local date of the bar's open, if known; used instead of <span class="tt">date</span> for a fill priced at the open. For a fill inside a multi-day bar <span class="tt">date</span> is used, which can be a later day than the fill. </td></tr>
     <tr><td class="paramname">released</td><td>Whether an earlier bar already released this stop-limit order. </td></tr>
     <tr><td class="paramname">decision_price</td><td>The instrument's last price when the order was decided, for a market-price rule. </td></tr>
@@ -387,8 +393,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a8760951db8bbaca603c61e419e8d4637" name="a8760951db8bbaca603c61e419e8d4637"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8760951db8bbaca603c61e419e8d4637">&#9670;&#160;</a></span>execute()</h2>
+<a id="ae26a0be863ddd9ffe0035852e522ee04" name="ae26a0be863ddd9ffe0035852e522ee04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae26a0be863ddd9ffe0035852e522ee04">&#9670;&#160;</a></span>execute()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -419,7 +425,12 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>charge_date</em></span>&#160;) const</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>charge_date</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>currency</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -430,7 +441,7 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Costs one execution of an order at a price already decided: commission, institution fee and any sale tax. </p>
-<p><span class="tt"><a class="el" href="#ab46397d4b6f87a986430bd9746aea189" title="Decides whether an order trades against a bar, and at what price and cost.">decide</a></span> ends here, and a book fill model (<span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span>) calls it once per execution, so a minimum commission and the tax's flooring apply per execution. No slippage is applied or recorded.</p>
+<p><span class="tt"><a class="el" href="#ae2c541effaafb7f375320a712ebc4d26" title="Decides whether an order trades against a bar, and at what price and cost.">decide</a></span> ends here, and a book fill model (<span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html" title="The book fill model: an order arrives a stated latency after its decision, takes from the levels of t...">BookFillModel</a></span>) calls it once per execution, so a minimum commission and the tax's flooring apply per execution. No slippage is applied or recorded.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">order</td><td>The order. </td></tr>
@@ -438,12 +449,13 @@ Static Public Member Functions</h2></td></tr>
     <tr><td class="paramname">price</td><td>The execution price. </td></tr>
     <tr><td class="paramname">at</td><td>When the execution happened, stamped on it. </td></tr>
     <tr><td class="paramname">charge_date</td><td>The market-local date the commission rate is read for. </td></tr>
+    <tr><td class="paramname">currency</td><td>The instrument's currency. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The execution, or a costing error (no rate for the date or venue, or a tax that does not fit). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00572">572</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00575">575</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
@@ -473,7 +485,7 @@ Static Public Member Functions</h2></td></tr>
 <p>Tests whether a market-price rule is set. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if one is. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00310">310</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00309">309</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
@@ -503,7 +515,7 @@ Static Public Member Functions</h2></td></tr>
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> which of the library's market-price rules prices market orders. </p>
 <dl class="section return"><dt>Returns</dt><dd>The rule, <span class="tt"><a class="el" href="namespacealgotradelib_1_1backtest.html#a2c177881db0340a5861367236639ded4acafe4ae5ec9ffd57f87fabc9c260be38" title="The default: a market order fills at the next bar&#39;s open (its close if it has no open).">MarketPrice::NEXT_OPEN</a></span> when none is set; <span class="tt">std::nullopt</span> when a caller's own function (<span class="tt">with_market_price(std::string, MarketPriceFunction)</span>) does, whatever its name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00319">319</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00318">318</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
@@ -571,9 +583,9 @@ Static Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">LIMIT</span> and <span class="tt">STOP_LIMIT</span>; the model fills every other type it accepts at the open. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00329">329</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00328">328</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="fill_8hpp_source.html#l00404">decide()</a>, and <a class="el" href="fill_8hpp_source.html#l00356">rests_unfilled()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="fill_8hpp_source.html#l00404">decide()</a>, and <a class="el" href="fill_8hpp_source.html#l00355">rests_unfilled()</a>.</p>
 
 </div>
 </div>
@@ -603,7 +615,7 @@ Static Public Member Functions</h2></td></tr>
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the market-price rule's name. </p>
 <dl class="section return"><dt>Returns</dt><dd>The name, or empty when market orders take the next bar's open. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00302">302</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00301">301</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
@@ -640,7 +652,7 @@ Static Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if it rests. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00356">356</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00355">355</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="fill_8hpp_source.html#l00404">decide()</a>.</p>
 
@@ -672,7 +684,7 @@ Static Public Member Functions</h2></td></tr>
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the tax on sales. </p>
 <dl class="section return"><dt>Returns</dt><dd>The tax, or <span class="tt">std::nullopt</span> if none is modelled. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00229">229</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00228">228</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
@@ -741,7 +753,7 @@ Static Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The new model. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00272">272</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00271">271</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
@@ -790,7 +802,7 @@ Static Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00250">250</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="fill_8hpp_source.html#l00249">249</a> of file <a class="el" href="fill_8hpp_source.html">fill.hpp</a>.</p>
 
 </div>
 </div>
@@ -818,7 +830,7 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> a copy of this model that charges a tax on sales. </p>
-<p>The library has no tax rate of its own (Korean securities transaction tax changes yearly); one rate applies to the whole replay. The tax is floored to a multiple of <span class="tt">tax.quantum_</span> (whole currency units by default, <span class="tt">0.01</span> for cents) and reported apart from commission (<span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Execution.html#a9ad74beb86837b93179d65baa8fc4f48" title="The sale tax charged; zero unless a sell tax applies (NextBarFillModel::with_sell_tax).">Execution::tax_</a></span>, <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html#a6d08058d427073be4cb6ddb13bc2331d" title="Sale tax paid.">Report::tax_paid_</a></span>). Only sales of instruments in <span class="tt">tax.country_</span> pay it; exempt instruments (Korean ETFs and ETNs) need a replay without it.</p>
+<p>The library has no tax rate of its own (Korean securities transaction tax changes yearly); one rate applies to the whole replay. The tax is floored to a multiple of its increment (whole won, cents; <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1SellTax.html#a43974d1e112e89e56bedc98979a1a47e" title="The increment the tax is floored to; empty (the default) for the currency&#39;s own (charge_unit)....">SellTax::quantum_</a></span>) and reported apart from commission (<span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Execution.html#a9ad74beb86837b93179d65baa8fc4f48" title="The sale tax charged; zero unless a sell tax applies (NextBarFillModel::with_sell_tax).">Execution::tax_</a></span>, <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html#a6d08058d427073be4cb6ddb13bc2331d" title="Sale tax paid.">Report::tax_paid_</a></span>). Only sales of instruments in <span class="tt">tax.country_</span> pay it; exempt instruments (Korean ETFs and ETNs) need a replay without it.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">tax</td><td>The rate and market. </td></tr>

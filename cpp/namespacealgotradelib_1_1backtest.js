@@ -60,6 +60,7 @@ var namespacealgotradelib_1_1backtest =
     ] ],
     [ "book_quantity_held", "namespacealgotradelib_1_1backtest.html#a26a82ab26e900bd8fb880c4a18dcdd99", null ],
     [ "chain_results", "namespacealgotradelib_1_1backtest.html#ad9703600deeb9a37a7aa0e8edaf3b673", null ],
+    [ "charge_unit", "namespacealgotradelib_1_1backtest.html#a2227e21b3f921370855ad2ead456f075", null ],
     [ "commission_model_from", "namespacealgotradelib_1_1backtest.html#a163a37b1cd1c3f7fbc9f2e50d654e5ab", null ],
     [ "folds", "namespacealgotradelib_1_1backtest.html#adfbdbe9d4f52afbb81f7f25b68b672a3", null ],
     [ "interval_duration", "namespacealgotradelib_1_1backtest.html#acd73673d1e6bfa8aedfc949137724705", null ],

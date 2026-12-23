@@ -225,6 +225,7 @@ var namespacealgotradelib =
     [ "commission_origin_is_broker", "namespacealgotradelib.html#aa050426106a5d5f6136ba01a636fe3e6", null ],
     [ "commission_origin_name", "namespacealgotradelib.html#a41b171db7438275bd345e67030353dcc", null ],
     [ "commission_origin_names_tariff", "namespacealgotradelib.html#a32b5107350c20fa608e39e43cb3372d5", null ],
+    [ "currency_decimals", "namespacealgotradelib.html#a37cfe95e941b1efee96cab4f3a7bb405", null ],
     [ "date_from_epoch_days", "namespacealgotradelib.html#ad27b43ffac682cb365ffe71892ad95e0", null ],
     [ "decimal_add", "namespacealgotradelib.html#a335ec3c766096d099ef665c6668b82cf", null ],
     [ "decimal_divide", "namespacealgotradelib.html#abf5f311d89bed851714e57e4e0c8b951", null ],

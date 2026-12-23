@@ -2,7 +2,7 @@ var classalgotradelib_1_1backtest_1_1CommissionPolicy =
 [
     [ "CommissionPolicy", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html#a18a547b72a401befe987c19731e7ea35", null ],
     [ "asserted_venue", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html#a39980dbed8ebbf27f80d393f424e8f15", null ],
-    [ "charge", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html#a96bec1b5b7f06a3658a4c5868cda168b", null ],
+    [ "charge", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html#ad95148d0fd07df4cebb9b06de7a272d5", null ],
     [ "dating_market", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html#aa099c3b6c7641251376018bd59a9d346", null ],
     [ "is_scheduled", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html#adf3dd8f7c9efef6e5140daa999d31502", null ],
     [ "schedule", "classalgotradelib_1_1backtest_1_1CommissionPolicy.html#a82a47b7be79fed8ff41725cb76387271", null ],
