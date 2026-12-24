@@ -118,6 +118,7 @@ var annotated_dup =
       ] ],
       [ "kiwoom", "namespacealgotradelib_1_1kiwoom.html", [
         [ "Broker", "structalgotradelib_1_1kiwoom_1_1Broker.html", "structalgotradelib_1_1kiwoom_1_1Broker" ],
+        [ "Chart", "structalgotradelib_1_1kiwoom_1_1Chart.html", "structalgotradelib_1_1kiwoom_1_1Chart" ],
         [ "KiwoomAccount", "structalgotradelib_1_1kiwoom_1_1KiwoomAccount.html", "structalgotradelib_1_1kiwoom_1_1KiwoomAccount" ],
         [ "KiwoomAccountInfo", "structalgotradelib_1_1kiwoom_1_1KiwoomAccountInfo.html", "structalgotradelib_1_1kiwoom_1_1KiwoomAccountInfo" ],
         [ "KiwoomAmendment", "structalgotradelib_1_1kiwoom_1_1KiwoomAmendment.html", "structalgotradelib_1_1kiwoom_1_1KiwoomAmendment" ],
@@ -259,7 +260,6 @@ var annotated_dup =
         [ "RunRecord", "structalgotradelib_1_1runner_1_1RunRecord.html", "structalgotradelib_1_1runner_1_1RunRecord" ],
         [ "RunRecoverySummary", "structalgotradelib_1_1runner_1_1RunRecoverySummary.html", "structalgotradelib_1_1runner_1_1RunRecoverySummary" ],
         [ "RunTransfer", "structalgotradelib_1_1runner_1_1RunTransfer.html", "structalgotradelib_1_1runner_1_1RunTransfer" ],
-        [ "SeriesKey", "structalgotradelib_1_1runner_1_1SeriesKey.html", "structalgotradelib_1_1runner_1_1SeriesKey" ],
         [ "SessionWindow", "structalgotradelib_1_1runner_1_1SessionWindow.html", "structalgotradelib_1_1runner_1_1SessionWindow" ],
         [ "SignalStop", "classalgotradelib_1_1runner_1_1SignalStop.html", "classalgotradelib_1_1runner_1_1SignalStop" ],
         [ "SlicedClock", "classalgotradelib_1_1runner_1_1SlicedClock.html", "classalgotradelib_1_1runner_1_1SlicedClock" ],
@@ -353,6 +353,7 @@ var annotated_dup =
       [ "AccountInfo", "structalgotradelib_1_1AccountInfo.html", "structalgotradelib_1_1AccountInfo" ],
       [ "AmendInstruction", "structalgotradelib_1_1AmendInstruction.html", "structalgotradelib_1_1AmendInstruction" ],
       [ "Bar", "structalgotradelib_1_1Bar.html", "structalgotradelib_1_1Bar" ],
+      [ "BarInterval", "classalgotradelib_1_1BarInterval.html", "classalgotradelib_1_1BarInterval" ],
       [ "BarQuery", "structalgotradelib_1_1BarQuery.html", "structalgotradelib_1_1BarQuery" ],
       [ "BarSeries", "structalgotradelib_1_1BarSeries.html", "structalgotradelib_1_1BarSeries" ],
       [ "BlockingSession", "classalgotradelib_1_1BlockingSession.html", "classalgotradelib_1_1BlockingSession" ],

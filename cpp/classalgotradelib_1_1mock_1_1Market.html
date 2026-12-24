@@ -209,7 +209,7 @@ Friends</h2></td></tr>
 <p>Builds a market at <span class="tt">settings.start_</span>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">bars</td><td>One series per instrument, each strictly ascending, of a minute to daily interval; series may differ in interval, stamp and currency. </td></tr>
+    <tr><td class="paramname">bars</td><td>One series per instrument, each strictly ascending, of an interval up to a day; series may differ in interval, stamp and currency. </td></tr>
     <tr><td class="paramname">settings</td><td>The starting cash, the first instant, the fill rule and the session window. </td></tr>
     <tr><td class="paramname">instruments</td><td>Reference data for some or all of the instruments, as <span class="tt"><a class="el" href="#a864b0d0161af6a3d9867be4cd7fb7add" title="Answers a reference-data request.">instrument</a></span> answers it and as a backtest is given it (<span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayConfig.html#aba0bf17a4f3d4a82f54c61476d4d49f2" title="Reference data for every instrument replayed; orders on an instrument without it are refused.">backtest::ReplayConfig::instruments_</a></span>). An instrument without one gets an active stock in its series' currency, a lot of one share and no price grid (<span class="tt"><a class="el" href="structalgotradelib_1_1PriceRule.html#a37e9a92e2578424d2dccc19958bdad3d" title="Returns a rule with no grid, for a market quoted in free decimals.">PriceRule::unconstrained</a></span>). </td></tr>
   </table>

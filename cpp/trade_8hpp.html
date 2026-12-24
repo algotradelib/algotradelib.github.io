@@ -126,6 +126,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('trade_8hpp.htm
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="bind_8hpp_source.html">./bind.hpp</a>&quot;</code><br />
 <code>#include &quot;./session_source.hpp&quot;</code><br />
+<code>#include &quot;./traded_today.hpp&quot;</code><br />
 <code>#include &quot;../core/instrument.hpp&quot;</code><br />
 <code>#include &quot;../core/market_data.hpp&quot;</code><br />
 <code>#include &quot;../core/types.hpp&quot;</code><br />
@@ -142,6 +143,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('trade_8hpp.htm
 <code>#include &lt;optional&gt;</code><br />
 <code>#include &lt;stdexcept&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
 <code>#include &lt;type_traits&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -178,23 +180,30 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a6fedf13483ec820962d5b88967564dae">algotradelib::live::NOT_FINISHED</a>
 , <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aa88a6a0c276fd853999a1faedf19c00e">algotradelib::live::CLEAN</a>
 , <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a0d02f4327aa34a26c9edf9ef142e0f3d">algotradelib::live::ON_FILL_UNSUPPORTED</a>
-, <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78ad01d10381868212eeedcfb58ee99a926">algotradelib::live::RUN_REFUSED</a>
+, <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aeea52b2f59f51b06c492fb5d58aef3d0">algotradelib::live::INTERVAL_UNSUPPORTED</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a9e7b94a76479c5d8e43f57abfaa5393b">algotradelib::live::RECOVERY_HALTED</a>
+&#160;&#160;<a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78ad01d10381868212eeedcfb58ee99a926">algotradelib::live::RUN_REFUSED</a>
+, <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a9e7b94a76479c5d8e43f57abfaa5393b">algotradelib::live::RECOVERY_HALTED</a>
 , <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a7a5dbd9daedce6626026aadf31fd3e8b">algotradelib::live::REFERENCE_UNREADABLE</a>
 , <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a0a7253e3bb64d5d84d1ded4d45582839">algotradelib::live::LOCAL_FAILURE</a>
-, <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a08e9e99d525ccf84cb8315a14e786892">algotradelib::live::LOOP_ABANDONED</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a15b9eeaed29a8a439f39cb486b04ac50">algotradelib::live::CLOSING_INCOMPLETE</a>
+&#160;&#160;<a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a08e9e99d525ccf84cb8315a14e786892">algotradelib::live::LOOP_ABANDONED</a>
+, <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a15b9eeaed29a8a439f39cb486b04ac50">algotradelib::live::CLOSING_INCOMPLETE</a>
 , <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a916276e8fb86ace892417e861bf90f4e">algotradelib::live::OWED_ORDER</a>
 , <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb">algotradelib::live::OWED_AT_END</a>
-, <a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73">algotradelib::live::NOT_STARTED</a>
+, <br />
+&#160;&#160;<a class="el" href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73">algotradelib::live::NOT_STARTED</a>
 <br />
  }</td></tr>
 <tr class="memdesc:a0b599c39eb44a810e16600a795ae2d78"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a live run ended.  <a href="namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a676522fd36561ba55d6d59d4e740dc9b" id="r_a676522fd36561ba55d6d59d4e740dc9b"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1live.html#a676522fd36561ba55d6d59d4e740dc9b">algotradelib::live::trades_interval</a> (<a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a> interval) noexcept</td></tr>
+<tr class="memdesc:a676522fd36561ba55d6d59d4e740dc9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a live run trades bars of an interval.  <br /></td></tr>
+<tr class="memitem:aea02d9ab94447e310b80b8b65cbd7810" id="r_aea02d9ab94447e310b80b8b65cbd7810"><td class="memTemplParams" colspan="2">template&lt;typename MarketData&gt; </td></tr>
+<tr class="memitem:aea02d9ab94447e310b80b8b65cbd7810 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1live.html#aea02d9ab94447e310b80b8b65cbd7810">algotradelib::live::set_account_pace</a> (<a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html">RunSettings</a> &amp;settings)</td></tr>
+<tr class="memdesc:aea02d9ab94447e310b80b8b65cbd7810"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets how often a run on a broker's account reads, and how it closes; <span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html" title="The settings of a live run.">RunSettings</a></span> alone keeps its defaults.  <br /></td></tr>
 <tr class="memitem:a89e7cd6772415243312de27f2c35711a" id="r_a89e7cd6772415243312de27f2c35711a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1live.html#a89e7cd6772415243312de27f2c35711a">algotradelib::live::closing_complete_beside</a> (const <a class="el" href="structalgotradelib_1_1runner_1_1LoopReport.html">runner::LoopReport</a> &amp;report, std::size_t others)</td></tr>
 <tr class="memdesc:a89e7cd6772415243312de27f2c35711a"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">LoopReport::closing_complete()</span> without the rejected cancellations of another owner's orders.  <br /></td></tr>
 <tr class="memitem:a6c2dea64a8130d8d17580b348f2ff3f7" id="r_a6c2dea64a8130d8d17580b348f2ff3f7"><td class="memTemplParams" colspan="2">template&lt;typename Strategy, typename Session, typename MarketData, typename Journal, typename Clock, typename Rests, typename Hooks&gt; </td></tr>
@@ -203,6 +212,11 @@ Functions</h2></td></tr>
 <tr class="memitem:abc67e7c7071a0c6ca24573b74bec3681" id="r_abc67e7c7071a0c6ca24573b74bec3681"><td class="memTemplParams" colspan="2">template&lt;typename Strategy, typename Session, typename MarketData, typename Journal, typename Clock, typename Rests&gt; </td></tr>
 <tr class="memitem:abc67e7c7071a0c6ca24573b74bec3681 template"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1live_1_1RunResult.html">RunResult</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681">algotradelib::live::trade</a> (Session &amp;session, MarketData &amp;market_data, Journal &amp;journal, Strategy strategy, const <a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html">RunSettings</a> &amp;settings, <a class="el" href="classalgotradelib_1_1runner_1_1StopSource.html">runner::StopSource</a> &amp;stop, Clock clock, Rests &amp;&amp;nothing_rests)</td></tr>
 <tr class="memdesc:abc67e7c7071a0c6ca24573b74bec3681"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="namespacealgotradelib_1_1live.html#a6c2dea64a8130d8d17580b348f2ff3f7" title="Trades a strategy from its journal until a stop, then confirms every order it sent....">trade</a></span> with no hooks; <span class="tt">on_data</span> is never called.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a65d1771a423a7544a33371b31c8b40c7" id="r_a65d1771a423a7544a33371b31c8b40c7"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1live.html#a65d1771a423a7544a33371b31c8b40c7">algotradelib::live::traded_intervals</a> = &quot;1m to 4h and 1d&quot;</td></tr>
+<tr class="memdesc:a65d1771a423a7544a33371b31c8b40c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <span class="tt"><a class="el" href="namespacealgotradelib_1_1live.html#a676522fd36561ba55d6d59d4e740dc9b" title="Whether a live run trades bars of an interval.">trades_interval</a></span> takes, for a message.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>One live run: its steps (<span class="tt">LiveRun</span>), and <span class="tt">trade</span>, which takes them in order. </p>

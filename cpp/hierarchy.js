@@ -28,6 +28,7 @@ var hierarchy =
     [ "algotradelib::Bar", "structalgotradelib_1_1Bar.html", null ],
     [ "algotradelib::runner::BarEvent", "structalgotradelib_1_1runner_1_1BarEvent.html", null ],
     [ "algotradelib::strategy::BarEvent", "structalgotradelib_1_1strategy_1_1BarEvent.html", null ],
+    [ "algotradelib::BarInterval", "classalgotradelib_1_1BarInterval.html", null ],
     [ "algotradelib::BarQuery", "structalgotradelib_1_1BarQuery.html", null ],
     [ "algotradelib::BarSeries", "structalgotradelib_1_1BarSeries.html", null ],
     [ "algotradelib::strategy::BarSlice", "structalgotradelib_1_1strategy_1_1BarSlice.html", null ],
@@ -89,6 +90,7 @@ var hierarchy =
       [ "algotradelib::live::TradedToday< Session >::Caps", "structalgotradelib_1_1live_1_1TradedToday_1_1Caps.html", null ]
     ] ],
     [ "algotradelib::runner::ChargedCosts", "structalgotradelib_1_1runner_1_1ChargedCosts.html", null ],
+    [ "algotradelib::kiwoom::Chart", "structalgotradelib_1_1kiwoom_1_1Chart.html", null ],
     [ "algotradelib::binance::Client&lt; Transport &gt;", "classalgotradelib_1_1binance_1_1Client.html", null ],
     [ "algotradelib::network::ClientCredentials&lt; BrokerType &gt;", "classalgotradelib_1_1network_1_1ClientCredentials.html", null ],
     [ "algotradelib::network::ClientCredentials&lt; AlpacaConfig &gt;", "classalgotradelib_1_1network_1_1ClientCredentials.html", [
@@ -399,7 +401,6 @@ var hierarchy =
     [ "algotradelib::backtest::SellTax", "structalgotradelib_1_1backtest_1_1SellTax.html", null ],
     [ "algotradelib::analytics::SeriesBuffer", "classalgotradelib_1_1analytics_1_1SeriesBuffer.html", null ],
     [ "algotradelib::analytics::SeriesFrame", "classalgotradelib_1_1analytics_1_1SeriesFrame.html", null ],
-    [ "algotradelib::runner::SeriesKey", "structalgotradelib_1_1runner_1_1SeriesKey.html", null ],
     [ "algotradelib::math::SeriesView", "classalgotradelib_1_1math_1_1SeriesView.html", null ],
     [ "algotradelib::strategy::SessionEdge", "structalgotradelib_1_1strategy_1_1SessionEdge.html", null ],
     [ "algotradelib::strategy::SessionEdges", "classalgotradelib_1_1strategy_1_1SessionEdges.html", null ],

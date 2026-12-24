@@ -1,5 +1,17 @@
 var NAVTREEINDEX6 =
 {
+"classalgotradelib_1_1live_1_1SessionSource.html#aea06fc3f9dd42ecfdc14f3556dce372f":[1,0,0,10,8,9],
+"classalgotradelib_1_1live_1_1SessionSource.html#aea06fc3f9dd42ecfdc14f3556dce372f":[2,0,0,9,8,9],
+"classalgotradelib_1_1live_1_1SessionSource.html#aea9d3b5e3c5e029ecaf31f0f952dd1e7":[1,0,0,10,8,21],
+"classalgotradelib_1_1live_1_1SessionSource.html#aea9d3b5e3c5e029ecaf31f0f952dd1e7":[2,0,0,9,8,21],
+"classalgotradelib_1_1live_1_1SessionSource.html#af5c97868e683dc86acc5db61c475f0fd":[1,0,0,10,8,12],
+"classalgotradelib_1_1live_1_1SessionSource.html#af5c97868e683dc86acc5db61c475f0fd":[2,0,0,9,8,12],
+"classalgotradelib_1_1live_1_1SessionSource.html#af7d04cfb4fe0c7be27e1b4d71084d7d0":[1,0,0,10,8,8],
+"classalgotradelib_1_1live_1_1SessionSource.html#af7d04cfb4fe0c7be27e1b4d71084d7d0":[2,0,0,9,8,8],
+"classalgotradelib_1_1live_1_1SessionSource.html#afa08d04977ea36755a216b2254799628":[1,0,0,10,8,14],
+"classalgotradelib_1_1live_1_1SessionSource.html#afa08d04977ea36755a216b2254799628":[2,0,0,9,8,14],
+"classalgotradelib_1_1live_1_1SessionSource.html#afa4c606d865a2f7614b019d466259ed8":[1,0,0,10,8,33],
+"classalgotradelib_1_1live_1_1SessionSource.html#afa4c606d865a2f7614b019d466259ed8":[2,0,0,9,8,33],
 "classalgotradelib_1_1live_1_1SessionSource.html#afadf3cdaeb75a797ce36a93ac21ca86d":[1,0,0,10,8,16],
 "classalgotradelib_1_1live_1_1SessionSource.html#afadf3cdaeb75a797ce36a93ac21ca86d":[2,0,0,9,8,16],
 "classalgotradelib_1_1live_1_1SessionSource.html#afcabc62d3c83d2079d2ea339f838d2bf":[1,0,0,10,8,10],
@@ -237,17 +249,5 @@ var NAVTREEINDEX6 =
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a78a02ae18dfbdb807acaa5ec4e98baca":[1,0,0,13,2,0],
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a78a02ae18dfbdb807acaa5ec4e98baca":[2,0,0,12,2,0],
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a8ec5b211d6d313fd1ab54fbfb9141b27":[1,0,0,13,2,6],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a8ec5b211d6d313fd1ab54fbfb9141b27":[2,0,0,12,2,6],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a96142e244dd2adf2b31d55e9bf6ba5ba":[1,0,0,13,2,4],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a96142e244dd2adf2b31d55e9bf6ba5ba":[2,0,0,12,2,4],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ab8017ffa69ca48dab086adbe1f599f79":[1,0,0,13,2,3],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ab8017ffa69ca48dab086adbe1f599f79":[2,0,0,12,2,3],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ac2ae98d099e33cc3634179cfd89f9d50":[1,0,0,13,2,8],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ac2ae98d099e33cc3634179cfd89f9d50":[2,0,0,12,2,8],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ac2dc7f80bfa618280947f1f9c9262a51":[1,0,0,13,2,13],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ac2dc7f80bfa618280947f1f9c9262a51":[2,0,0,12,2,13],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#acea289391870a9f5b23244d19e5a9e1c":[1,0,0,13,2,14],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#acea289391870a9f5b23244d19e5a9e1c":[2,0,0,12,2,14],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ad029b32682d88db1ccd92437a13458c0":[1,0,0,13,2,11],
-"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#ad029b32682d88db1ccd92437a13458c0":[2,0,0,12,2,11]
+"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a8ec5b211d6d313fd1ab54fbfb9141b27":[2,0,0,12,2,6]
 };

@@ -18,5 +18,6 @@ var namespacealgotradelib_1_1tossinvest =
     ] ],
     [ "reported_rate_limit", "namespacealgotradelib_1_1tossinvest.html#a3b10d0136e04b674ec6860d6619ed044", null ],
     [ "retry_after", "namespacealgotradelib_1_1tossinvest.html#a2f97fedbe48d505140215a12f56f5596", null ],
-    [ "unsupported_bar_interval", "namespacealgotradelib_1_1tossinvest.html#a07b1a043df66497ab9bc3a48a8405315", null ]
+    [ "unsupported_bar_interval", "namespacealgotradelib_1_1tossinvest.html#a07b1a043df66497ab9bc3a48a8405315", null ],
+    [ "served_intervals", "namespacealgotradelib_1_1tossinvest.html#a6b2b262b24f039d13734d8f38a58d43a", null ]
 ];

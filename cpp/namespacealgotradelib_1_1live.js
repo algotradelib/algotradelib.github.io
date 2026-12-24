@@ -21,6 +21,7 @@ var namespacealgotradelib_1_1live =
       [ "NOT_FINISHED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a6fedf13483ec820962d5b88967564dae", null ],
       [ "CLEAN", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aa88a6a0c276fd853999a1faedf19c00e", null ],
       [ "ON_FILL_UNSUPPORTED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a0d02f4327aa34a26c9edf9ef142e0f3d", null ],
+      [ "INTERVAL_UNSUPPORTED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aeea52b2f59f51b06c492fb5d58aef3d0", null ],
       [ "RUN_REFUSED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78ad01d10381868212eeedcfb58ee99a926", null ],
       [ "RECOVERY_HALTED", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a9e7b94a76479c5d8e43f57abfaa5393b", null ],
       [ "REFERENCE_UNREADABLE", "namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a7a5dbd9daedce6626026aadf31fd3e8b", null ],
@@ -48,7 +49,10 @@ var namespacealgotradelib_1_1live =
     [ "poll_outcome_of", "namespacealgotradelib_1_1live.html#af8333a5ed01da35b7f1b1f27b0da3647", null ],
     [ "read_at_start", "namespacealgotradelib_1_1live.html#afb0ea15cffbe5a012c96a273a92fb500", null ],
     [ "session_window", "namespacealgotradelib_1_1live.html#a16c96a094163a4db64c9f17fbe691bef", null ],
+    [ "set_account_pace", "namespacealgotradelib_1_1live.html#aea02d9ab94447e310b80b8b65cbd7810", null ],
     [ "trade", "namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681", null ],
     [ "trade", "namespacealgotradelib_1_1live.html#a6c2dea64a8130d8d17580b348f2ff3f7", null ],
-    [ "default_series_capacity", "namespacealgotradelib_1_1live.html#a0e6118e139f9432f3c304e86936ca95d", null ]
+    [ "trades_interval", "namespacealgotradelib_1_1live.html#a676522fd36561ba55d6d59d4e740dc9b", null ],
+    [ "default_series_capacity", "namespacealgotradelib_1_1live.html#a0e6118e139f9432f3c304e86936ca95d", null ],
+    [ "traded_intervals", "namespacealgotradelib_1_1live.html#a65d1771a423a7544a33371b31c8b40c7", null ]
 ];

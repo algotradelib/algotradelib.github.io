@@ -20,7 +20,7 @@ var searchData=
   ['dates_5fexclude_17',['dates_exclude',['../structalgotradelib_1_1Instrument.html#a57a50e9ad3a4a4d4d9aec11a024e7df3',1,'algotradelib::Instrument']]],
   ['dates_5flisted_5forder_18',['dates_listed_order',['../namespacealgotradelib_1_1runner.html#a9223085a614d17b1e54a9f29660c2301',1,'algotradelib::runner']]],
   ['dating_5fmarket_19',['dating_market',['../classalgotradelib_1_1backtest_1_1CommissionPolicy.html#aa099c3b6c7641251376018bd59a9d346',1,'algotradelib::backtest::CommissionPolicy']]],
-  ['day_20',['DAY',['../namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877a5b1d59b5451c06afb65ab1bc2713cfb4',1,'algotradelib']]],
+  ['day_20',['DAY',['../namespacealgotradelib.html#ae5999a72e72c81f2a016fa0a7180e058a5b1d59b5451c06afb65ab1bc2713cfb4',1,'algotradelib::DAY'],['../namespacealgotradelib.html#ae154d19ecf2e6ae8ad52a6a12bc22877a5b1d59b5451c06afb65ab1bc2713cfb4',1,'algotradelib::DAY']]],
   ['day_5f_21',['day_',['../structalgotradelib_1_1TradeRow.html#a5e3bcd59fe590c78b349a5a213b669ef',1,'algotradelib::TradeRow::day_'],['../structalgotradelib_1_1Date.html#a9ed28d197d72deb16bf1ddb9a31e0cfc',1,'algotradelib::Date::day_']]],
   ['days_5f_22',['days_',['../structalgotradelib_1_1TradingCalendar.html#ab500d5a6ed088ab89cc97c712d2ea539',1,'algotradelib::TradingCalendar']]],
   ['decide_23',['decide',['../classalgotradelib_1_1backtest_1_1NextBarFillModel.html#ae2c541effaafb7f375320a712ebc4d26',1,'algotradelib::backtest::NextBarFillModel']]],

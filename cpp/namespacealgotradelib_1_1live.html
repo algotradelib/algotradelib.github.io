@@ -184,17 +184,19 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a6fedf13483ec820962d5b88967564dae">NOT_FINISHED</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78aa88a6a0c276fd853999a1faedf19c00e">CLEAN</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a0d02f4327aa34a26c9edf9ef142e0f3d">ON_FILL_UNSUPPORTED</a>
-, <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78ad01d10381868212eeedcfb58ee99a926">RUN_REFUSED</a>
+, <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78aeea52b2f59f51b06c492fb5d58aef3d0">INTERVAL_UNSUPPORTED</a>
 , <br />
-&#160;&#160;<a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a9e7b94a76479c5d8e43f57abfaa5393b">RECOVERY_HALTED</a>
+&#160;&#160;<a class="el" href="#a0b599c39eb44a810e16600a795ae2d78ad01d10381868212eeedcfb58ee99a926">RUN_REFUSED</a>
+, <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a9e7b94a76479c5d8e43f57abfaa5393b">RECOVERY_HALTED</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a7a5dbd9daedce6626026aadf31fd3e8b">REFERENCE_UNREADABLE</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a0a7253e3bb64d5d84d1ded4d45582839">LOCAL_FAILURE</a>
-, <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a08e9e99d525ccf84cb8315a14e786892">LOOP_ABANDONED</a>
 , <br />
-&#160;&#160;<a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a15b9eeaed29a8a439f39cb486b04ac50">CLOSING_INCOMPLETE</a>
+&#160;&#160;<a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a08e9e99d525ccf84cb8315a14e786892">LOOP_ABANDONED</a>
+, <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a15b9eeaed29a8a439f39cb486b04ac50">CLOSING_INCOMPLETE</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a916276e8fb86ace892417e861bf90f4e">OWED_ORDER</a>
 , <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78aa0d32b56b1bebc17986b149bd1e502fb">OWED_AT_END</a>
-, <a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73">NOT_STARTED</a>
+, <br />
+&#160;&#160;<a class="el" href="#a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73">NOT_STARTED</a>
 <br />
  }</td></tr>
 <tr class="memdesc:a0b599c39eb44a810e16600a795ae2d78"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a live run ended.  <a href="#a0b599c39eb44a810e16600a795ae2d78">More...</a><br /></td></tr>
@@ -223,6 +225,11 @@ Functions</h2></td></tr>
 <tr class="memitem:afb0ea15cffbe5a012c96a273a92fb500" id="r_afb0ea15cffbe5a012c96a273a92fb500"><td class="memTemplParams" colspan="2">template&lt;typename Read, typename Clock, typename Note, typename Stopped&gt; </td></tr>
 <tr class="memitem:afb0ea15cffbe5a012c96a273a92fb500 template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#afb0ea15cffbe5a012c96a273a92fb500">read_at_start</a> (Read &amp;&amp;read, Clock &amp;clock, Note &amp;&amp;note, <a class="el" href="structalgotradelib_1_1live_1_1StartBudget.html">StartBudget</a> &amp;budget, const <a class="el" href="structalgotradelib_1_1live_1_1StartRetries.html">StartRetries</a> &amp;retries, Stopped &amp;&amp;stopped) -&gt; <a class="el" href="structalgotradelib_1_1live_1_1StartAnswer.html">StartAnswer</a>&lt; std::decay_t&lt; decltype(read())&gt; &gt;</td></tr>
 <tr class="memdesc:afb0ea15cffbe5a012c96a273a92fb500"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads, and reads again after a rate or token-minute refusal within <span class="tt">retries</span>, waiting on the clock between.  <br /></td></tr>
+<tr class="memitem:a676522fd36561ba55d6d59d4e740dc9b" id="r_a676522fd36561ba55d6d59d4e740dc9b"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a676522fd36561ba55d6d59d4e740dc9b">trades_interval</a> (<a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a> interval) noexcept</td></tr>
+<tr class="memdesc:a676522fd36561ba55d6d59d4e740dc9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a live run trades bars of an interval.  <br /></td></tr>
+<tr class="memitem:aea02d9ab94447e310b80b8b65cbd7810" id="r_aea02d9ab94447e310b80b8b65cbd7810"><td class="memTemplParams" colspan="2">template&lt;typename MarketData&gt; </td></tr>
+<tr class="memitem:aea02d9ab94447e310b80b8b65cbd7810 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aea02d9ab94447e310b80b8b65cbd7810">set_account_pace</a> (<a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html">RunSettings</a> &amp;settings)</td></tr>
+<tr class="memdesc:aea02d9ab94447e310b80b8b65cbd7810"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets how often a run on a broker's account reads, and how it closes; <span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html" title="The settings of a live run.">RunSettings</a></span> alone keeps its defaults.  <br /></td></tr>
 <tr class="memitem:a89e7cd6772415243312de27f2c35711a" id="r_a89e7cd6772415243312de27f2c35711a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a89e7cd6772415243312de27f2c35711a">closing_complete_beside</a> (const <a class="el" href="structalgotradelib_1_1runner_1_1LoopReport.html">runner::LoopReport</a> &amp;report, std::size_t others)</td></tr>
 <tr class="memdesc:a89e7cd6772415243312de27f2c35711a"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">LoopReport::closing_complete()</span> without the rejected cancellations of another owner's orders.  <br /></td></tr>
 <tr class="memitem:a6c2dea64a8130d8d17580b348f2ff3f7" id="r_a6c2dea64a8130d8d17580b348f2ff3f7"><td class="memTemplParams" colspan="2">template&lt;typename Strategy, typename Session, typename MarketData, typename Journal, typename Clock, typename Rests, typename Hooks&gt; </td></tr>
@@ -236,6 +243,8 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:a0e6118e139f9432f3c304e86936ca95d" id="r_a0e6118e139f9432f3c304e86936ca95d"><td class="memItemLeft">constexpr std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a0e6118e139f9432f3c304e86936ca95d">default_series_capacity</a> = 512</td></tr>
 <tr class="memdesc:a0e6118e139f9432f3c304e86936ca95d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The number of trailing bars per instrument a bound runner keeps by default.  <br /></td></tr>
+<tr class="memitem:a65d1771a423a7544a33371b31c8b40c7" id="r_a65d1771a423a7544a33371b31c8b40c7"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a65d1771a423a7544a33371b31c8b40c7">traded_intervals</a> = &quot;1m to 4h and 1d&quot;</td></tr>
+<tr class="memdesc:a65d1771a423a7544a33371b31c8b40c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <span class="tt"><a class="el" href="#a676522fd36561ba55d6d59d4e740dc9b" title="Whether a live run trades bars of an interval.">trades_interval</a></span> takes, for a message.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Connects a runner to a broker session for live trading. </p>
@@ -364,6 +373,8 @@ template&lt;typename Strategy, typename Session&gt; </div>
 </td></tr>
 <tr><td class="fieldname"><a id="a0b599c39eb44a810e16600a795ae2d78a0d02f4327aa34a26c9edf9ef142e0f3d" name="a0b599c39eb44a810e16600a795ae2d78a0d02f4327aa34a26c9edf9ef142e0f3d"></a>ON_FILL_UNSUPPORTED&#160;</td><td class="fielddoc"><p>The strategy defines <span class="tt">on_fill</span>, which a live runner never calls; nothing was started. </p>
 </td></tr>
+<tr><td class="fieldname"><a id="a0b599c39eb44a810e16600a795ae2d78aeea52b2f59f51b06c492fb5d58aef3d0" name="a0b599c39eb44a810e16600a795ae2d78aeea52b2f59f51b06c492fb5d58aef3d0"></a>INTERVAL_UNSUPPORTED&#160;</td><td class="fielddoc"><p><span class="tt"><a class="el" href="#a676522fd36561ba55d6d59d4e740dc9b" title="Whether a live run trades bars of an interval.">trades_interval</a></span> refuses the bars' interval; nothing was started. </p>
+</td></tr>
 <tr><td class="fieldname"><a id="a0b599c39eb44a810e16600a795ae2d78ad01d10381868212eeedcfb58ee99a926" name="a0b599c39eb44a810e16600a795ae2d78ad01d10381868212eeedcfb58ee99a926"></a>RUN_REFUSED&#160;</td><td class="fielddoc"><p>The budgeted run was not opened (<span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1RunResult.html#aad0a659b1d17ea9d4db8ac977b336eed" title="With RunEnd::RUN_REFUSED, why.">RunResult::run_refusal_</a></span>); nothing was started. </p>
 </td></tr>
 <tr><td class="fieldname"><a id="a0b599c39eb44a810e16600a795ae2d78a9e7b94a76479c5d8e43f57abfaa5393b" name="a0b599c39eb44a810e16600a795ae2d78a9e7b94a76479c5d8e43f57abfaa5393b"></a>RECOVERY_HALTED&#160;</td><td class="fielddoc"><p>Recovery halted the runner; nothing was started. </p>
@@ -384,7 +395,7 @@ template&lt;typename Strategy, typename Session&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00072">72</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00118">118</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -564,7 +575,7 @@ template&lt;typename Strategy, typename Session, typename Journal, typename Cloc
 
 <p class="definition">Definition at line <a class="el" href="bind_8hpp_source.html#l00122">122</a> of file <a class="el" href="bind_8hpp_source.html">bind.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="bind_8hpp_source.html#l00122">bind_journaled()</a>, and <a class="el" href="trade_8hpp_source.html#l00151">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::LiveRun()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="bind_8hpp_source.html#l00122">bind_journaled()</a>, and <a class="el" href="trade_8hpp_source.html#l00199">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::LiveRun()</a>.</p>
 
 </div>
 </div>
@@ -662,9 +673,9 @@ template&lt;typename Strategy, typename Session&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether the closing pass is complete. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00119">119</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00167">167</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00119">closing_complete_beside()</a>, and <a class="el" href="trade_8hpp_source.html#l00292">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::ending()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00167">closing_complete_beside()</a>, and <a class="el" href="trade_8hpp_source.html#l00349">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::ending()</a>.</p>
 
 </div>
 </div>
@@ -929,6 +940,43 @@ template&lt;typename Read, typename Clock, typename Note, typename Stopped&gt; <
 
 </div>
 </div>
+<a id="aea02d9ab94447e310b80b8b65cbd7810" name="aea02d9ab94447e310b80b8b65cbd7810"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea02d9ab94447e310b80b8b65cbd7810">&#9670;&#160;</a></span>set_account_pace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename MarketData&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void algotradelib::live::set_account_pace </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html">RunSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets how often a run on a broker's account reads, and how it closes; <span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1RunSettings.html" title="The settings of a live run.">RunSettings</a></span> alone keeps its defaults. </p>
+<p>Everything every 10 seconds, but daily bars and data every minute; the calendar every six hours, or every minute where trades prove the day (<span class="tt"><a class="el" href="structalgotradelib_1_1live_1_1ProvesTradingDay.html" title="Whether a market-data session proves its trading day from the day&#39;s trades (TradedToday),...">ProvesTradingDay</a></span>). Closing waits up to 30 seconds for what it needs to know, and is then confirmed up to 20 times, with 3 seconds before each; the closing itself has no time limit. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">MarketData</td><td>The session the run reads its bars and calendar from. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">settings</td><td>The settings, with <span class="tt">interval_</span> set. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00102">102</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00102">set_account_pace()</a>.</p>
+
+</div>
+</div>
 <a id="abc67e7c7071a0c6ca24573b74bec3681" name="abc67e7c7071a0c6ca24573b74bec3681"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abc67e7c7071a0c6ca24573b74bec3681">&#9670;&#160;</a></span>trade() <span class="overload">[1/2]</span></h2>
 
@@ -996,7 +1044,7 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>How it ended. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00592">592</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00649">649</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
 </div>
 </div>
@@ -1079,9 +1127,47 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>How it ended. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00523">523</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00580">580</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00592">trade()</a>, and <a class="el" href="trade_8hpp_source.html#l00523">trade()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00649">trade()</a>, and <a class="el" href="trade_8hpp_source.html#l00580">trade()</a>.</p>
+
+</div>
+</div>
+<a id="a676522fd36561ba55d6d59d4e740dc9b" name="a676522fd36561ba55d6d59d4e740dc9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a676522fd36561ba55d6d59d4e740dc9b">&#9670;&#160;</a></span>trades_interval()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::live::trades_interval </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether a live run trades bars of an interval. </p>
+<p>Only the newest bar of a read may send, so most bars shorter than the reads are apart would be passed over. A bar that ends in a later session is history: the day's last one in a 24-hour market, so every second of 12 hours. A bar longer than a day cannot be told finished while it is read. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">interval</td><td>The interval. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> from 1 minute to 4 hours, and for a day. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00046">46</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00234">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::recover()</a>, and <a class="el" href="trade_8hpp_source.html#l00046">trades_interval()</a>.</p>
 
 </div>
 </div>
@@ -1110,7 +1196,35 @@ template&lt;typename Strategy, typename Session, typename MarketData, typename J
 
 <p class="definition">Definition at line <a class="el" href="bind_8hpp_source.html#l00024">24</a> of file <a class="el" href="bind_8hpp_source.html">bind.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00151">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::LiveRun()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00199">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::LiveRun()</a>.</p>
+
+</div>
+</div>
+<a id="a65d1771a423a7544a33371b31c8b40c7" name="a65d1771a423a7544a33371b31c8b40c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65d1771a423a7544a33371b31c8b40c7">&#9670;&#160;</a></span>traded_intervals</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view algotradelib::live::traded_intervals = &quot;1m to 4h and 1d&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What <span class="tt"><a class="el" href="#a676522fd36561ba55d6d59d4e740dc9b" title="Whether a live run trades bars of an interval.">trades_interval</a></span> takes, for a message. </p>
+
+<p class="definition">Definition at line <a class="el" href="trade_8hpp_source.html#l00054">54</a> of file <a class="el" href="trade_8hpp_source.html">trade.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00234">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::recover()</a>.</p>
 
 </div>
 </div>

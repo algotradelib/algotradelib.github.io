@@ -242,9 +242,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a85dd753ad1bc4dc346826710a83a0536" id="r_a85dd753ad1bc4dc346826710a83a0536"><td class="memTemplParams" colspan="2">template&lt;typename Join = Returns&gt; </td></tr>
 <tr class="memitem:a85dd753ad1bc4dc346826710a83a0536 template"><td class="memItemLeft">std::vector&lt; <a class="el" href="structalgotradelib_1_1Bar.html">Bar</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a85dd753ad1bc4dc346826710a83a0536">resample_bars</a> (const std::vector&lt; <a class="el" href="structalgotradelib_1_1Bar.html">Bar</a> &gt; &amp;bars, const <a class="el" href="structalgotradelib_1_1PriceRule.html">PriceRule</a> &amp;rule, const std::vector&lt; std::size_t &gt; &amp;indices, const Join &amp;join=Join{})</td></tr>
 <tr class="memdesc:a85dd753ad1bc4dc346826710a83a0536"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rebuilds one instrument's bars along a bootstrap path (<span class="tt"><a class="el" href="namespacealgotradelib_1_1analytics.html#a28c4fee1287618a2be87d940fd74bc75" title="Draws the steps of one bootstrap path: entry k names the step from close j to close j + 1,...">analytics::bootstrap_indices</a></span>): each drawn day's prices joined to the path's previous close and rounded to their nearest grid prices, a tie going up.  <br /></td></tr>
-<tr class="memitem:acd73673d1e6bfa8aedfc949137724705" id="r_acd73673d1e6bfa8aedfc949137724705"><td class="memItemLeft">std::optional&lt; std::chrono::seconds &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acd73673d1e6bfa8aedfc949137724705">interval_duration</a> (<a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval)</td></tr>
-<tr class="memdesc:acd73673d1e6bfa8aedfc949137724705"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the fixed duration of an interval (<span class="tt"><a class="el" href="namespacealgotradelib.html#a17f3163b5d9df8ecc71ea5f3c2ce7d77" title="Returns an interval&#39;s fixed length, for an intraday interval.">bar_interval_length</a></span>).  <br /></td></tr>
-<tr class="memitem:a7f25da0c437c8ae30b84192f617a2077" id="r_a7f25da0c437c8ae30b84192f617a2077"><td class="memItemLeft">std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7f25da0c437c8ae30b84192f617a2077">periods_per_year</a> (<a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, const <a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">strategy::SessionWindow</a> &amp;session, <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> trading_days)</td></tr>
+<tr class="memitem:acd73673d1e6bfa8aedfc949137724705" id="r_acd73673d1e6bfa8aedfc949137724705"><td class="memItemLeft">std::optional&lt; std::chrono::seconds &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acd73673d1e6bfa8aedfc949137724705">interval_duration</a> (<a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a> interval)</td></tr>
+<tr class="memdesc:acd73673d1e6bfa8aedfc949137724705"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the fixed duration of an interval (<span class="tt"><a class="el" href="namespacealgotradelib.html#a17f3163b5d9df8ecc71ea5f3c2ce7d77" title="Returns an interval&#39;s fixed length: of seconds, minutes and hours.">bar_interval_length</a></span>).  <br /></td></tr>
+<tr class="memitem:a7f25da0c437c8ae30b84192f617a2077" id="r_a7f25da0c437c8ae30b84192f617a2077"><td class="memItemLeft">std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7f25da0c437c8ae30b84192f617a2077">periods_per_year</a> (<a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a> interval, const <a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">strategy::SessionWindow</a> &amp;session, <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> trading_days)</td></tr>
 <tr class="memdesc:a7f25da0c437c8ae30b84192f617a2077"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> how many bars of an interval a year contains, for <span class="tt"><a class="el" href="namespacealgotradelib_1_1analytics.html#ab19fa55f5c2131a1fc28ab652b43d0e1" title="Annualizes a per-period ratio by multiplying it by sqrt(periods_per_year).">analytics::annualize_ratio</a></span>.  <br /></td></tr>
 <tr class="memitem:a2227e21b3f921370855ad2ead456f075" id="r_a2227e21b3f921370855ad2ead456f075"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2227e21b3f921370855ad2ead456f075">charge_unit</a> (const std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt; &amp;stated, const <a class="el" href="classalgotradelib_1_1Currency.html">Currency</a> &amp;currency)</td></tr>
 <tr class="memdesc:a2227e21b3f921370855ad2ead456f075"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the increment a charge is cut down to.  <br /></td></tr>
@@ -255,6 +255,8 @@ Functions</h2></td></tr>
 <tr class="memitem:adfbdbe9d4f52afbb81f7f25b68b672a3" id="r_adfbdbe9d4f52afbb81f7f25b68b672a3"><td class="memTemplParams" colspan="2">template&lt;typename Scheme = Rolling&gt; </td></tr>
 <tr class="memitem:adfbdbe9d4f52afbb81f7f25b68b672a3 template"><td class="memItemLeft">std::vector&lt; <a class="el" href="structalgotradelib_1_1backtest_1_1Fold.html">Fold</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adfbdbe9d4f52afbb81f7f25b68b672a3">folds</a> (std::size_t count, const <a class="el" href="structalgotradelib_1_1backtest_1_1FoldLengths.html">FoldLengths</a> &amp;lengths, const Scheme &amp;scheme=Scheme{})</td></tr>
 <tr class="memdesc:adfbdbe9d4f52afbb81f7f25b68b672a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lists the folds over a time index of <span class="tt">count</span> positions.  <br /></td></tr>
+<tr class="memitem:abbad0fb84db1fd841f9591e65e9f1b38" id="r_abbad0fb84db1fd841f9591e65e9f1b38"><td class="memItemLeft">std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#abbad0fb84db1fd841f9591e65e9f1b38">counted_periods_per_year</a> (const std::vector&lt; <a class="el" href="structalgotradelib_1_1backtest_1_1EquityPoint.html">EquityPoint</a> &gt; &amp;curve)</td></tr>
+<tr class="memdesc:abbad0fb84db1fd841f9591e65e9f1b38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Counts the periods a year an equity curve holds: its points less one, over the years of 365.25 days between its first and last point.  <br /></td></tr>
 <tr class="memitem:a59999d704779dfc064e43ddab62a7762" id="r_a59999d704779dfc064e43ddab62a7762"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html">Report</a>&#160;</td><td class="memItemRight"><a class="el" href="#a59999d704779dfc064e43ddab62a7762">summarize</a> (const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;result, const <a class="el" href="classalgotradelib_1_1backtest_1_1NextBarFillModel.html">NextBarFillModel</a> &amp;fills, std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt; periods_per_year=std::nullopt, <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> risk_free=<a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a>{0})</td></tr>
 <tr class="memdesc:a59999d704779dfc064e43ddab62a7762"><td class="mdescLeft">&#160;</td><td class="mdescRight">Summarizes a replay into a <span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html" title="The summary of a replay; read halted_ and caveats_ before the figures.">Report</a></span>.  <br /></td></tr>
 <tr class="memitem:a00a7a86a47eb1a834fa6a5af9ec75334" id="r_a00a7a86a47eb1a834fa6a5af9ec75334"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1backtest_1_1Report.html">Report</a>&#160;</td><td class="memItemRight"><a class="el" href="#a00a7a86a47eb1a834fa6a5af9ec75334">summarize</a> (const <a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html">ReplayResult</a> &amp;result, const <a class="el" href="classalgotradelib_1_1backtest_1_1BookFillModel.html">BookFillModel</a> &amp;fills, std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt; periods_per_year=std::nullopt, <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> risk_free=<a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a>{0})</td></tr>
@@ -521,9 +523,9 @@ Variables</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00747">747</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00771">771</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00747">chain_results()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00771">chain_results()</a>.</p>
 
 </div>
 </div>
@@ -620,6 +622,44 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="abbad0fb84db1fd841f9591e65e9f1b38" name="abbad0fb84db1fd841f9591e65e9f1b38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abbad0fb84db1fd841f9591e65e9f1b38">&#9670;&#160;</a></span>counted_periods_per_year()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt; algotradelib::backtest::counted_periods_per_year </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structalgotradelib_1_1backtest_1_1EquityPoint.html">EquityPoint</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>curve</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Counts the periods a year an equity curve holds: its points less one, over the years of 365.25 days between its first and last point. </p>
+<p>A curve shorter than a year extrapolates its own rate. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">curve</td><td>The curve, in time order (<span class="tt"><a class="el" href="structalgotradelib_1_1backtest_1_1ReplayResult.html#af42c0b72cc2819675d1aad1e93203396" title="The equity curve, in order: one point per period end, or per bar, or none (ReplayConfig::equity_curve...">ReplayResult::equity_</a></span>). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The count, or <span class="tt">std::nullopt</span> with fewer than two points or no time between them. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00602">602</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00602">counted_periods_per_year()</a>.</p>
+
+</div>
+</div>
 <a id="adfbdbe9d4f52afbb81f7f25b68b672a3" name="adfbdbe9d4f52afbb81f7f25b68b672a3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adfbdbe9d4f52afbb81f7f25b68b672a3">&#9670;&#160;</a></span>folds()</h2>
 
@@ -688,7 +728,7 @@ template&lt;typename Scheme = Rolling&gt; </div>
         <tr>
           <td class="memname">std::optional&lt; std::chrono::seconds &gt; algotradelib::backtest::interval_duration </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -699,7 +739,7 @@ template&lt;typename Scheme = Rolling&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the fixed duration of an interval (<span class="tt"><a class="el" href="namespacealgotradelib.html#a17f3163b5d9df8ecc71ea5f3c2ce7d77" title="Returns an interval&#39;s fixed length, for an intraday interval.">bar_interval_length</a></span>). </p>
+<p><a class="el" href="structalgotradelib_1_1backtest_1_1Returns.html" title="Chains the drawn returns: a path price is the path&#39;s previous close times value / from.">Returns</a> the fixed duration of an interval (<span class="tt"><a class="el" href="namespacealgotradelib.html#a17f3163b5d9df8ecc71ea5f3c2ce7d77" title="Returns an interval&#39;s fixed length: of seconds, minutes and hours.">bar_interval_length</a></span>). </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">interval</td><td>The interval. </td></tr>
@@ -875,7 +915,7 @@ template&lt;typename Scheme = Rolling&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00709">709</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00733">733</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
 </div>
 </div>
@@ -929,9 +969,9 @@ template&lt;typename Scheme = Rolling&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00679">679</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00703">703</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#ab1b8f692a8465d983da3f37ae7b47ef4">measure_input()</a>, <a class="el" href="#aabbec86d47fb7a8752b3cf08ee5bf8ec">measure_input()</a>, <a class="el" href="report_8hpp_source.html#l00709">measure_input()</a>, and <a class="el" href="report_8hpp_source.html#l00679">measure_input()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ab1b8f692a8465d983da3f37ae7b47ef4">measure_input()</a>, <a class="el" href="#aabbec86d47fb7a8752b3cf08ee5bf8ec">measure_input()</a>, <a class="el" href="report_8hpp_source.html#l00733">measure_input()</a>, and <a class="el" href="report_8hpp_source.html#l00703">measure_input()</a>.</p>
 
 </div>
 </div>
@@ -947,7 +987,7 @@ template&lt;typename Scheme = Rolling&gt; </div>
         <tr>
           <td class="memname">std::optional&lt; <a class="el" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a> &gt; algotradelib::backtest::periods_per_year </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span>, </td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -977,11 +1017,11 @@ template&lt;typename Scheme = Rolling&gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>The count, or <span class="tt">std::nullopt</span> for weekly, monthly or yearly bars, a non-positive <span class="tt">trading_days</span>, or (for intraday bars) a session whose close is not after its open. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The count, or <span class="tt">std::nullopt</span> for bars longer than a day, a non-positive <span class="tt">trading_days</span>, or (for intraday bars) a session whose close is not after its open. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="backtest_2clock_8hpp_source.html#l00047">47</a> of file <a class="el" href="backtest_2clock_8hpp_source.html">clock.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00709">measure_input()</a>, <a class="el" href="report_8hpp_source.html#l00679">measure_input()</a>, <a class="el" href="backtest_2clock_8hpp_source.html#l00047">periods_per_year()</a>, <a class="el" href="report_8hpp_source.html#l00629">summarize()</a>, and <a class="el" href="report_8hpp_source.html#l00606">summarize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00733">measure_input()</a>, <a class="el" href="report_8hpp_source.html#l00703">measure_input()</a>, <a class="el" href="backtest_2clock_8hpp_source.html#l00047">periods_per_year()</a>, <a class="el" href="report_8hpp_source.html#l00653">summarize()</a>, and <a class="el" href="report_8hpp_source.html#l00630">summarize()</a>.</p>
 
 </div>
 </div>
@@ -1167,7 +1207,7 @@ template&lt;typename Join = Returns&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00629">629</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00653">653</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
 </div>
 </div>
@@ -1213,7 +1253,7 @@ template&lt;typename Join = Returns&gt; </div>
   <table class="params">
     <tr><td class="paramname">result</td><td>The replay's result. </td></tr>
     <tr><td class="paramname">fills</td><td>The fill model the replay used, so the report states its costs and assumptions. </td></tr>
-    <tr><td class="paramname">periods_per_year</td><td>Periods in a year, for the annualized Sharpe ratio (see <span class="tt"><a class="el" href="#a7f25da0c437c8ae30b84192f617a2077" title="Returns how many bars of an interval a year contains, for analytics::annualize_ratio.">backtest::periods_per_year</a></span>); absent leaves it <span class="tt">missing()</span>. </td></tr>
+    <tr><td class="paramname">periods_per_year</td><td>Periods in a year, for the annualized Sharpe ratio (see <span class="tt"><a class="el" href="#a7f25da0c437c8ae30b84192f617a2077" title="Returns how many bars of an interval a year contains, for analytics::annualize_ratio.">backtest::periods_per_year</a></span> and <span class="tt"><a class="el" href="#abbad0fb84db1fd841f9591e65e9f1b38" title="Counts the periods a year an equity curve holds: its points less one, over the years of 365....">counted_periods_per_year</a></span>); absent leaves it <span class="tt">missing()</span>. </td></tr>
     <tr><td class="paramname">risk_free</td><td>The risk-free rate per period, in the units of the returns. </td></tr>
   </table>
   </dd>
@@ -1226,9 +1266,9 @@ template&lt;typename Join = Returns&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00606">606</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="report_8hpp_source.html#l00630">630</a> of file <a class="el" href="report_8hpp_source.html">report.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00629">summarize()</a>, and <a class="el" href="report_8hpp_source.html#l00606">summarize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="report_8hpp_source.html#l00653">summarize()</a>, and <a class="el" href="report_8hpp_source.html#l00630">summarize()</a>.</p>
 
 </div>
 </div>

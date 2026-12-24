@@ -6,7 +6,7 @@ var classalgotradelib_1_1runner_1_1Context =
     [ "Context", "classalgotradelib_1_1runner_1_1Context.html#a977c9e889d49b61759932a77b9f3f501", null ],
     [ "Context", "classalgotradelib_1_1runner_1_1Context.html#a0841475bb35045307896d88d78ad4d2b", null ],
     [ "Context", "classalgotradelib_1_1runner_1_1Context.html#af4ec275368a7752faec9ad314314f80e", null ],
-    [ "bars", "classalgotradelib_1_1runner_1_1Context.html#adf47ae20a4dc52c78357a5a42d18f8cf", null ],
+    [ "bars", "classalgotradelib_1_1runner_1_1Context.html#a811af4d237fe5485c74ca54540901f5c", null ],
     [ "calendar", "classalgotradelib_1_1runner_1_1Context.html#a357e44e54b4e71b5a52bb452b7fe40ba", null ],
     [ "cancel", "classalgotradelib_1_1runner_1_1Context.html#aa0884d4dc6c372d769003f10a84b8c86", null ],
     [ "depth", "classalgotradelib_1_1runner_1_1Context.html#a22fac3fd9e897aeb2bb3f06619f3f831", null ],

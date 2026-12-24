@@ -61,7 +61,6 @@ var namespacealgotradelib_1_1runner =
     [ "RunRecord", "structalgotradelib_1_1runner_1_1RunRecord.html", "structalgotradelib_1_1runner_1_1RunRecord" ],
     [ "RunRecoverySummary", "structalgotradelib_1_1runner_1_1RunRecoverySummary.html", "structalgotradelib_1_1runner_1_1RunRecoverySummary" ],
     [ "RunTransfer", "structalgotradelib_1_1runner_1_1RunTransfer.html", "structalgotradelib_1_1runner_1_1RunTransfer" ],
-    [ "SeriesKey", "structalgotradelib_1_1runner_1_1SeriesKey.html", "structalgotradelib_1_1runner_1_1SeriesKey" ],
     [ "SessionWindow", "structalgotradelib_1_1runner_1_1SessionWindow.html", "structalgotradelib_1_1runner_1_1SessionWindow" ],
     [ "SignalStop", "classalgotradelib_1_1runner_1_1SignalStop.html", "classalgotradelib_1_1runner_1_1SignalStop" ],
     [ "SlicedClock", "classalgotradelib_1_1runner_1_1SlicedClock.html", "classalgotradelib_1_1runner_1_1SlicedClock" ],

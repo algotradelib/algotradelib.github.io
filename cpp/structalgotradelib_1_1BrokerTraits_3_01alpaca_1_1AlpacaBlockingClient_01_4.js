@@ -68,6 +68,7 @@ var structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4 =
     [ "market", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a288e52d6c16874f92c9ef81063839842", null ],
     [ "name", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a619bcdf962b93b7fd809d945803be4b6", null ],
     [ "sellable_source", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a145bd613df6ad21c413f63d0890a47fc", null ],
+    [ "served_intervals", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a9e1be062eb220767c12d6bab7f0b6f09", null ],
     [ "unique_order_references", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#abc37cbc58d7e1554e9a07870004c40d0", null ],
     [ "working_orders_state_terminal", "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#ac7fe053db946a05413a2b5ca9dc47542", null ]
 ];

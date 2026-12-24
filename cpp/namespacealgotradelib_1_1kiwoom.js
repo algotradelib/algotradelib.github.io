@@ -1,6 +1,7 @@
 var namespacealgotradelib_1_1kiwoom =
 [
     [ "Broker", "structalgotradelib_1_1kiwoom_1_1Broker.html", "structalgotradelib_1_1kiwoom_1_1Broker" ],
+    [ "Chart", "structalgotradelib_1_1kiwoom_1_1Chart.html", "structalgotradelib_1_1kiwoom_1_1Chart" ],
     [ "KiwoomAccount", "structalgotradelib_1_1kiwoom_1_1KiwoomAccount.html", "structalgotradelib_1_1kiwoom_1_1KiwoomAccount" ],
     [ "KiwoomAccountInfo", "structalgotradelib_1_1kiwoom_1_1KiwoomAccountInfo.html", "structalgotradelib_1_1kiwoom_1_1KiwoomAccountInfo" ],
     [ "KiwoomAmendment", "structalgotradelib_1_1kiwoom_1_1KiwoomAmendment.html", "structalgotradelib_1_1kiwoom_1_1KiwoomAmendment" ],
@@ -56,8 +57,7 @@ var namespacealgotradelib_1_1kiwoom =
       [ "ORDER_NOTICE", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212ab22b7c7cf959855824164a7b5fda1aad", null ],
       [ "OTHER", "namespacealgotradelib_1_1kiwoom.html#af02da89a2bded2916a143c3d2cf01212a03570470bad94692ce93e32700d2e1cb", null ]
     ] ],
-    [ "chart_api_id", "namespacealgotradelib_1_1kiwoom.html#accb85f5f6ae37d637cf9af638f1fcfa9", null ],
-    [ "chart_rows_field", "namespacealgotradelib_1_1kiwoom.html#a4d35449100bce7688f23435faaf5aeb6", null ],
+    [ "chart_of", "namespacealgotradelib_1_1kiwoom.html#a137cbf40807805df8b1a6f4d36699862", null ],
     [ "classify_stream_frame", "namespacealgotradelib_1_1kiwoom.html#a85a74b5aa1ad0198097abf56795803c2", null ],
     [ "classify_stream_value", "namespacealgotradelib_1_1kiwoom.html#ae99c02ec5dbc168498cbdfa075955740", null ],
     [ "exchange_code", "namespacealgotradelib_1_1kiwoom.html#a03a30d37584a6c2b117404083eca4d41", null ],
@@ -83,5 +83,6 @@ var namespacealgotradelib_1_1kiwoom =
     [ "unsupported_bar_interval", "namespacealgotradelib_1_1kiwoom.html#a1ba774cd44665198701115ab6e96642c", null ],
     [ "unsupported_client_order_id", "namespacealgotradelib_1_1kiwoom.html#a9b63f9b51cf8298033974fdcd5ceec39", null ],
     [ "valid_trigger_value", "namespacealgotradelib_1_1kiwoom.html#a1f634cb1141efac187e2325ebb4f067c", null ],
-    [ "kOrderShapes", "namespacealgotradelib_1_1kiwoom.html#a89a03664e3d28e1daba51d074d68a258", null ]
+    [ "kOrderShapes", "namespacealgotradelib_1_1kiwoom.html#a89a03664e3d28e1daba51d074d68a258", null ],
+    [ "served_intervals", "namespacealgotradelib_1_1kiwoom.html#a52d3d8d7f9b96685356747e0baf03f68", null ]
 ];

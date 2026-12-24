@@ -1,5 +1,17 @@
 var NAVTREEINDEX12 =
 {
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ac3c69df37ad2f26c805091e364fbc622":[1,0,0,16,5,32],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ac3c69df37ad2f26c805091e364fbc622":[2,0,0,15,6,32],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ac72084bc474f111c45c0b5b5488436b2":[1,0,0,16,5,26],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ac72084bc474f111c45c0b5b5488436b2":[2,0,0,15,6,26],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ad3db27f21c037da1a0c1e33f67bb61d3":[1,0,0,16,5,22],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ad3db27f21c037da1a0c1e33f67bb61d3":[2,0,0,15,6,22],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ad8da8fd856f2c8d1f4c313b9b0f590bb":[1,0,0,16,5,7],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ad8da8fd856f2c8d1f4c313b9b0f590bb":[2,0,0,15,6,7],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ad9631b0dc45c2dcf4ae1dcf272abfde0":[1,0,0,16,5,14],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#ad9631b0dc45c2dcf4ae1dcf272abfde0":[2,0,0,15,6,14],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#adceebf94abea9f1978c5ae6b54deea3a":[1,0,0,16,5,41],
+"classalgotradelib_1_1tossinvest_1_1TossClient.html#adceebf94abea9f1978c5ae6b54deea3a":[2,0,0,15,6,41],
 "classalgotradelib_1_1tossinvest_1_1TossClient.html#adec767e8bd27778fb053010f7738517a":[1,0,0,16,5,23],
 "classalgotradelib_1_1tossinvest_1_1TossClient.html#adec767e8bd27778fb053010f7738517a":[2,0,0,15,6,23],
 "classalgotradelib_1_1tossinvest_1_1TossClient.html#aea4a1d9c8d9fc9ee5b6841ada2bfbbe8":[1,0,0,16,5,34],
@@ -237,17 +249,5 @@ var NAVTREEINDEX12 =
 "functions_func_t.html":[2,3,1,19],
 "functions_func_u.html":[2,3,1,20],
 "functions_func_v.html":[2,3,1,21],
-"functions_func_w.html":[2,3,1,22],
-"functions_func_~.html":[2,3,1,23],
-"functions_g.html":[2,3,0,6],
-"functions_h.html":[2,3,0,7],
-"functions_i.html":[2,3,0,8],
-"functions_j.html":[2,3,0,9],
-"functions_k.html":[2,3,0,10],
-"functions_l.html":[2,3,0,11],
-"functions_m.html":[2,3,0,12],
-"functions_n.html":[2,3,0,13],
-"functions_o.html":[2,3,0,14],
-"functions_p.html":[2,3,0,15],
-"functions_q.html":[2,3,0,16]
+"functions_func_w.html":[2,3,1,22]
 };

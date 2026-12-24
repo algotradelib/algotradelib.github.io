@@ -17,7 +17,6 @@ var event_8hpp =
       [ "algotradelib::strategy::MarketPhase::OPEN", "namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18faa38bd5138bf35514df41a1795ebbf5c3", null ],
       [ "algotradelib::strategy::MarketPhase::POST_CLOSE", "namespacealgotradelib_1_1strategy.html#a268f818d283919cc59717ac4ea8fe18fa917f4008c6b50cb43f0e0e66b79361b1", null ]
     ] ],
-    [ "algotradelib::strategy::bar_period_end", "namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a", null ],
     [ "algotradelib::strategy::bar_period_start", "namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb", null ],
     [ "algotradelib::strategy::make_bar_event", "namespacealgotradelib_1_1strategy.html#a260ce20a00a13c5a743bd4c749e54d19", null ],
     [ "algotradelib::strategy::market_phase_name", "namespacealgotradelib_1_1strategy.html#a5e4df3e7b24619eacad1c8ca26b67b77", null ],

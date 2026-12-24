@@ -160,8 +160,8 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a9e7fa9c84c8854f03917ef477d405c4e" id="r_a9e7fa9c84c8854f03917ef477d405c4e"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a9e7fa9c84c8854f03917ef477d405c4e">supports_interval</a> (<a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval)</td></tr>
-<tr class="memdesc:a9e7fa9c84c8854f03917ef477d405c4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether the mock can hold bars of an interval: minute to daily.  <br /></td></tr>
+<tr class="memitem:a9e7fa9c84c8854f03917ef477d405c4e" id="r_a9e7fa9c84c8854f03917ef477d405c4e"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a9e7fa9c84c8854f03917ef477d405c4e">supports_interval</a> (<a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a> interval)</td></tr>
+<tr class="memdesc:a9e7fa9c84c8854f03917ef477d405c4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether the mock can hold bars of an interval: up to a day.  <br /></td></tr>
 <tr class="memitem:a503e37c06606421623aeb215b6709dff" id="r_a503e37c06606421623aeb215b6709dff"><td class="memItemLeft">static std::optional&lt; <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a503e37c06606421623aeb215b6709dff">validate_bars</a> (const <a class="el" href="structalgotradelib_1_1BarQuery.html">BarQuery</a> &amp;query)</td></tr>
 <tr class="memdesc:a503e37c06606421623aeb215b6709dff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuses a bar request for an interval no market can hold, before the client.  <br /></td></tr>
 <tr class="memitem:adf9dd5911e7370013de8cf43c791a872" id="r_adf9dd5911e7370013de8cf43c791a872"><td class="memItemLeft">static std::optional&lt; <a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adf9dd5911e7370013de8cf43c791a872">validate_calendar</a> (<a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a>, std::optional&lt; <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &gt;)</td></tr>
@@ -965,7 +965,7 @@ Static Public Attributes</h2></td></tr>
         <tr>
           <td class="memname">constexpr bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1mock_1_1MockClient.html">mock::MockClient</a> &gt;::supports_interval </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -976,7 +976,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Tests whether the mock can hold bars of an interval: minute to daily. </p>
+<p>Tests whether the mock can hold bars of an interval: up to a day. </p>
 <p>A market answers only the interval of each instrument's own series (<span class="tt">unsupported_interval</span>).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -984,7 +984,7 @@ Static Public Attributes</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for every interval from a minute to a day. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for every interval up to a day. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="mock_2traits_8hpp_source.html#l00118">118</a> of file <a class="el" href="mock_2traits_8hpp_source.html">traits.hpp</a>.</p>
 

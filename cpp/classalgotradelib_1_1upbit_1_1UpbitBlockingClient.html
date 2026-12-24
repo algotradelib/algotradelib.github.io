@@ -144,7 +144,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a380d23924c628e406ef3d0b944334256" id="r_a380d23924c628e406ef3d0b944334256"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; std::vector&lt; <a class="el" href="structalgotradelib_1_1QuoteSnapshot.html">QuoteSnapshot</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a380d23924c628e406ef3d0b944334256">prices</a> (std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt; instruments)</td></tr>
 <tr class="memdesc:a380d23924c628e406ef3d0b944334256"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the last trades of KRW markets in one request (<span class="tt">/v1/ticker?markets=</span>), in the order asked.  <br /></td></tr>
 <tr class="memitem:aae20c43c88e534927db8ecc637f53eba" id="r_aae20c43c88e534927db8ecc637f53eba"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1BarSeries.html">BarSeries</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aae20c43c88e534927db8ecc637f53eba">bars</a> (<a class="el" href="structalgotradelib_1_1BarQuery.html">BarQuery</a> query)</td></tr>
-<tr class="memdesc:aae20c43c88e534927db8ecc637f53eba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns candles, oldest first, open-stamped (<span class="tt">/v1/candles/minutes/{unit}</span>, <span class="tt">/v1/candles/days</span>).  <br /></td></tr>
+<tr class="memdesc:aae20c43c88e534927db8ecc637f53eba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns candles, oldest first, open-stamped (<span class="tt">detail::candle_path</span>).  <br /></td></tr>
 <tr class="memitem:a55b46de119952cdfe1e67d0c375fc7ed" id="r_a55b46de119952cdfe1e67d0c375fc7ed"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1Instrument.html">Instrument</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a55b46de119952cdfe1e67d0c375fc7ed">instrument</a> (<a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> instrument)</td></tr>
 <tr class="memdesc:a55b46de119952cdfe1e67d0c375fc7ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a KRW market's reference data from the market list (<span class="tt">/v1/market/all?is_details=true</span>): <span class="tt">CRYPTO</span>, KRW, <span class="tt">detail::price_rule()</span>, lot 0.00000001.  <br /></td></tr>
 <tr class="memitem:a05ea58aa9ca25d06a5172cc5e391ac60" id="r_a05ea58aa9ca25d06a5172cc5e391ac60"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a05ea58aa9ca25d06a5172cc5e391ac60">calendar</a> (<a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> country, std::optional&lt; <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &gt; from=std::nullopt)</td></tr>
@@ -175,7 +175,7 @@ Friends</h2></td></tr>
 <div class="textblock"><p>A blocking client for Upbit's KRW spot markets. </p>
 <p>One <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1AsyncHttpClient.html" title="An asynchronous HTTP/1.1 client over TLS that keeps one connection to one host, used by the broker cl...">network::AsyncHttpClient</a></span> to <span class="tt">api.upbit.com</span>, driven per call on a private event loop; not thread-safe. With <span class="tt">HttpClientOptions::rate_limit_</span> empty it paces at <span class="tt">RateLimitBudget{6, 6, 2}</span>, under every limit Upbit states; a 429 holds every request to the next second (or its <span class="tt">Retry-After</span>, if longer) and a 418 for the wait it states (<span class="tt">detail::reply_error</span>), so a held request sends nothing. Orders and cancellations are sent once, never again. </p>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01011">1011</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l00999">999</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a2d296aa47c6d681177a50c16a91ca3e3" name="a2d296aa47c6d681177a50c16a91ca3e3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2d296aa47c6d681177a50c16a91ca3e3">&#9670;&#160;</a></span>UpbitBlockingClient()</h2>
@@ -225,7 +225,7 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01020">1020</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01008">1008</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -253,8 +253,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Returns candles, oldest first, open-stamped (<span class="tt">/v1/candles/minutes/{unit}</span>, <span class="tt">/v1/candles/days</span>). </p>
-<p>One request of up to 200 unless <span class="tt">page_through_</span>; a candle whose period has not ended is left out. Minutes without a trade are absent, as Upbit omits them.</p>
+<p>Returns candles, oldest first, open-stamped (<span class="tt">detail::candle_path</span>). </p>
+<p>One request of up to 200 unless <span class="tt">page_through_</span>; a candle whose period has not ended is left out. Seconds and minutes without a trade are absent, as Upbit omits them, and it keeps seconds for three months.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">query</td><td>The query. </td></tr>
@@ -263,9 +263,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The candles, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01207">1207</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01195">1195</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00293">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::bars()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00296">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::bars()</a>.</p>
 
 </div>
 </div>
@@ -306,9 +306,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The figure, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01115">1115</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01103">1103</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00335">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::buying_power()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00338">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::buying_power()</a>.</p>
 
 </div>
 </div>
@@ -349,9 +349,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The calendar, or a refusal. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01323">1323</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01313">1313</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00314">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::calendar()</a>, and <a class="el" href="upbit_2client_8hpp_source.html#l01323">calendar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00317">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::calendar()</a>, and <a class="el" href="upbit_2client_8hpp_source.html#l01313">calendar()</a>.</p>
 
 </div>
 </div>
@@ -393,9 +393,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01388">1388</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01378">1378</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00365">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::cancel_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00368">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::cancel_order()</a>.</p>
 
 </div>
 </div>
@@ -425,9 +425,9 @@ Friends</h2></td></tr>
 <p>Returns the configuration. </p>
 <dl class="section return"><dt>Returns</dt><dd>The configuration. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01045">1045</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01033">1033</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2client_8hpp_source.html#l01020">UpbitBlockingClient()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2client_8hpp_source.html#l01008">UpbitBlockingClient()</a>.</p>
 
 </div>
 </div>
@@ -457,7 +457,7 @@ Friends</h2></td></tr>
 <p>The pacing the connection gets when the caller sets none. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">RateLimitBudget{6, 6, 2}</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01037">1037</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01025">1025</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -493,9 +493,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The refusal, or none. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01557">1557</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01547">1547</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2client_8hpp_source.html#l01498">order_history()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2client_8hpp_source.html#l01488">order_history()</a>.</p>
 
 </div>
 </div>
@@ -531,9 +531,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The holdings, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01064">1064</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01052">1052</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00324">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::holdings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00327">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::holdings()</a>.</p>
 
 </div>
 </div>
@@ -569,9 +569,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instrument, or an error; a market not listed is refused (<span class="tt">instrument_not_listed</span>, reached). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01285">1285</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01275">1275</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00303">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::instrument()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01285">instrument()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01152">prices()</a>, and <a class="el" href="upbit_2client_8hpp_source.html#l01139">quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00306">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::instrument()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01275">instrument()</a>, <a class="el" href="upbit_2client_8hpp_source.html#l01140">prices()</a>, and <a class="el" href="upbit_2client_8hpp_source.html#l01127">quote()</a>.</p>
 
 </div>
 </div>
@@ -612,9 +612,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The order, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01470">1470</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01460">1460</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00386">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::order_by_id()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00389">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::order_by_id()</a>.</p>
 
 </div>
 </div>
@@ -656,9 +656,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The page, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01498">1498</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01488">1488</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00397">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::order_history()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00400">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::order_history()</a>.</p>
 
 </div>
 </div>
@@ -700,9 +700,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01356">1356</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01346">1346</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00346">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::place_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00349">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::place_order()</a>.</p>
 
 </div>
 </div>
@@ -738,9 +738,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The quotes, or an error; a market missing from the reply is a <span class="tt">PROTOCOL</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01152">1152</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01140">1140</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00283">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::prices()</a>, and <a class="el" href="upbit_2client_8hpp_source.html#l01139">quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00286">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::prices()</a>, and <a class="el" href="upbit_2client_8hpp_source.html#l01127">quote()</a>.</p>
 
 </div>
 </div>
@@ -776,9 +776,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The quote, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01139">1139</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01127">1127</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2client_8hpp_source.html#l01152">prices()</a>, and <a class="el" href="upbit_2traits_8hpp_source.html#l00273">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2client_8hpp_source.html#l01140">prices()</a>, and <a class="el" href="upbit_2traits_8hpp_source.html#l00276">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::quote()</a>.</p>
 
 </div>
 </div>
@@ -808,9 +808,9 @@ Friends</h2></td></tr>
 <p>Returns the connection's rate-limit statistics; read them between calls. </p>
 <dl class="section return"><dt>Returns</dt><dd>The statistics, or null if the connection has no budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01053">1053</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01041">1041</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00263">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::rate_limit_stats()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00266">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::rate_limit_stats()</a>.</p>
 
 </div>
 </div>
@@ -846,9 +846,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The orders, or an error; a UUID listed twice is a <span class="tt">PROTOCOL</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01423">1423</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01413">1413</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00375">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::working_orders()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="upbit_2traits_8hpp_source.html#l00378">algotradelib::BrokerTraits&lt; upbit::UpbitBlockingClient &gt;::working_orders()</a>.</p>
 
 </div>
 </div>
@@ -873,7 +873,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01581">1581</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="upbit_2client_8hpp_source.html#l01571">1571</a> of file <a class="el" href="upbit_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>

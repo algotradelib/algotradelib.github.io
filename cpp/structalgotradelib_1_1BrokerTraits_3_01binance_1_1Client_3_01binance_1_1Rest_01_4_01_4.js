@@ -66,5 +66,6 @@ var structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest
     [ "market", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#a6b2f8f9f2594105336700bcce8f437ac", null ],
     [ "name", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#a1589be6085516e7f95ab1ef998aef7fe", null ],
     [ "sellable_source", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aa7a25b58d2b313d30ead567ddf8b6a73", null ],
+    [ "served_intervals", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#a84c3589af9ab5993c95b6b4428c0b2e6", null ],
     [ "working_orders_state_terminal", "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#acecc14b8d001a6e6c4ec8d353fd06223", null ]
 ];

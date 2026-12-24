@@ -62,6 +62,7 @@ var namespacealgotradelib_1_1backtest =
     [ "chain_results", "namespacealgotradelib_1_1backtest.html#ad9703600deeb9a37a7aa0e8edaf3b673", null ],
     [ "charge_unit", "namespacealgotradelib_1_1backtest.html#a2227e21b3f921370855ad2ead456f075", null ],
     [ "commission_model_from", "namespacealgotradelib_1_1backtest.html#a163a37b1cd1c3f7fbc9f2e50d654e5ab", null ],
+    [ "counted_periods_per_year", "namespacealgotradelib_1_1backtest.html#abbad0fb84db1fd841f9591e65e9f1b38", null ],
     [ "folds", "namespacealgotradelib_1_1backtest.html#adfbdbe9d4f52afbb81f7f25b68b672a3", null ],
     [ "interval_duration", "namespacealgotradelib_1_1backtest.html#acd73673d1e6bfa8aedfc949137724705", null ],
     [ "limit_fill_price_name", "namespacealgotradelib_1_1backtest.html#ab7b7b79afcb9e4c14e889430b9fb01ce", null ],

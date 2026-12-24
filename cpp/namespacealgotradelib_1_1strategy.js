@@ -127,7 +127,6 @@ var namespacealgotradelib_1_1strategy =
       [ "NOTIONAL", "namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f", null ],
       [ "TARGET_WEIGHT", "namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10baffe9ade900a768359ccb3217205ec61e", null ]
     ] ],
-    [ "bar_period_end", "namespacealgotradelib_1_1strategy.html#a6038c598825a5d7af21cae316410b12a", null ],
     [ "bar_period_start", "namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb", null ],
     [ "closes_toward_flat", "namespacealgotradelib_1_1strategy.html#a962acd3ecd7beb10a17cee0dbd226d2f", null ],
     [ "guard_reason_name", "namespacealgotradelib_1_1strategy.html#ab6f64a38cc5331834c188cba7fe11e13", null ],

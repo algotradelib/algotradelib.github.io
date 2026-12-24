@@ -329,10 +329,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:aad4773a1426ae7cc79cda2881cc6e9eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the session an instant belongs to, from the session hours filled in a calendar.  <br /></td></tr>
 <tr class="memitem:a335cd32ad059a2a7f8805e4e45940995" id="r_a335cd32ad059a2a7f8805e4e45940995"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1MarketSession.html">MarketSession</a>&#160;</td><td class="memItemRight"><a class="el" href="#a335cd32ad059a2a7f8805e4e45940995">window_market_session</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a> &amp;window, const <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &amp;calendar, std::chrono::system_clock::time_point now)</td></tr>
 <tr class="memdesc:a335cd32ad059a2a7f8805e4e45940995"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the session an instant belongs to, from a session window and the calendar's trading days.  <br /></td></tr>
-<tr class="memitem:a6038c598825a5d7af21cae316410b12a" id="r_a6038c598825a5d7af21cae316410b12a"><td class="memItemLeft">std::chrono::system_clock::time_point&#160;</td><td class="memItemRight"><a class="el" href="#a6038c598825a5d7af21cae316410b12a">bar_period_end</a> (const <a class="el" href="structalgotradelib_1_1Bar.html">Bar</a> &amp;bar, <a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, <a class="el" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp)</td></tr>
-<tr class="memdesc:a6038c598825a5d7af21cae316410b12a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the instant a bar's period ended.  <br /></td></tr>
-<tr class="memitem:a260ce20a00a13c5a743bd4c749e54d19" id="r_a260ce20a00a13c5a743bd4c749e54d19"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>&#160;</td><td class="memItemRight"><a class="el" href="#a260ce20a00a13c5a743bd4c749e54d19">make_bar_event</a> (<a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> instrument, <a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a> interval, <a class="el" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp, <a class="el" href="structalgotradelib_1_1Bar.html">Bar</a> bar)</td></tr>
-<tr class="memdesc:a260ce20a00a13c5a743bd4c749e54d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a bar event, computing its <span class="tt">period_end_</span> with <span class="tt"><a class="el" href="#a6038c598825a5d7af21cae316410b12a" title="Computes the instant a bar&#39;s period ended.">bar_period_end</a></span>.  <br /></td></tr>
+<tr class="memitem:a260ce20a00a13c5a743bd4c749e54d19" id="r_a260ce20a00a13c5a743bd4c749e54d19"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a>&#160;</td><td class="memItemRight"><a class="el" href="#a260ce20a00a13c5a743bd4c749e54d19">make_bar_event</a> (<a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> instrument, <a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a> interval, <a class="el" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a> stamp, <a class="el" href="structalgotradelib_1_1Bar.html">Bar</a> bar)</td></tr>
+<tr class="memdesc:a260ce20a00a13c5a743bd4c749e54d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a bar event, computing its <span class="tt">period_end_</span> with <span class="tt"><a class="el" href="namespacealgotradelib.html#ac91a4c65fb3677e234657b5be04e05c7" title="Computes the instant a bar&#39;s period ended.">bar_period_end</a></span>.  <br /></td></tr>
 <tr class="memitem:aacbcb4a7d302ea03146ce04a7803cfcb" id="r_aacbcb4a7d302ea03146ce04a7803cfcb"><td class="memItemLeft">std::optional&lt; std::chrono::system_clock::time_point &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aacbcb4a7d302ea03146ce04a7803cfcb">bar_period_start</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a> &amp;event, const <a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a> &amp;session)</td></tr>
 <tr class="memdesc:aacbcb4a7d302ea03146ce04a7803cfcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns when a bar's period began, where the bar says so.  <br /></td></tr>
 <tr class="memitem:ac097cc56d34112816ead3a1c0e755977" id="r_ac097cc56d34112816ead3a1c0e755977"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ac097cc56d34112816ead3a1c0e755977">size_kind_is_target</a> (<a class="el" href="#ad706c8d4f2f53a5249d5968937ddf10b">SizeKind</a> kind) noexcept</td></tr>
@@ -808,55 +806,6 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="a6038c598825a5d7af21cae316410b12a" name="a6038c598825a5d7af21cae316410b12a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6038c598825a5d7af21cae316410b12a">&#9670;&#160;</a></span>bar_period_end()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::chrono::system_clock::time_point algotradelib::strategy::bar_period_end </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1Bar.html">Bar</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>bar</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="namespacealgotradelib.html#a11debdaf7ef5c03954d44c204afff5bd">BarStamp</a></td>          <td class="paramname"><span class="paramname"><em>stamp</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Computes the instant a bar's period ended. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">bar</td><td>The bar. </td></tr>
-    <tr><td class="paramname">interval</td><td>The period length the bar covers. </td></tr>
-    <tr><td class="paramname">stamp</td><td>Whether <span class="tt">bar.timestamp_</span> marks the period's open or close. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd><span class="tt">bar.timestamp_</span> for a <span class="tt">CLOSE</span>-stamped bar; for an <span class="tt">OPEN</span>-stamped bar, the timestamp plus one interval. A month counts as 31 days and a year as 366, so for those intervals the result is an upper bound, not the exact end. So is an intraday bar cut short by the session's close (KRX's 15:00 hourly bar ends at 15:30, not 16:00): late, never early. </dd></dl>
-
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00441">441</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00441">bar_period_end()</a>, and <a class="el" href="event_8hpp_source.html#l00484">make_bar_event()</a>.</p>
-
-</div>
-</div>
 <a id="aacbcb4a7d302ea03146ce04a7803cfcb" name="aacbcb4a7d302ea03146ce04a7803cfcb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aacbcb4a7d302ea03146ce04a7803cfcb">&#9670;&#160;</a></span>bar_period_start()</h2>
 
@@ -885,7 +834,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Returns when a bar's period began, where the bar says so. </p>
-<p>An open-stamped bar states it; an intraday close-stamped bar began one interval before its end; a close-stamped daily bar began at its session's open, so one stamped at the open is an empty period, a single price at the open. A close-stamped weekly, monthly or yearly bar does not say.</p>
+<p>An open-stamped bar states it; an intraday close-stamped bar began one interval before its end; a close-stamped daily bar began at its session's open, so one stamped at the open is an empty period, a single price at the open. A longer close-stamped bar does not say.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">event</td><td>The bar. </td></tr>
@@ -895,9 +844,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The start, or <span class="tt">std::nullopt</span> when the bar does not say. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00505">505</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00460">460</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00505">bar_period_start()</a>, and <a class="el" href="event_8hpp_source.html#l00562">algotradelib::strategy::SessionEdges::next()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00460">bar_period_start()</a>, and <a class="el" href="event_8hpp_source.html#l00520">algotradelib::strategy::SessionEdges::next()</a>.</p>
 
 </div>
 </div>
@@ -1123,7 +1072,7 @@ template&lt;typename Broker&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacealgotradelib.html#ad822be21460535bed6354950db4e7dc4">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span>, </td>
+          <td class="paramtype"><a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a></td>          <td class="paramname"><span class="paramname"><em>interval</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -1143,7 +1092,7 @@ template&lt;typename Broker&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Makes a bar event, computing its <span class="tt">period_end_</span> with <span class="tt"><a class="el" href="#a6038c598825a5d7af21cae316410b12a" title="Computes the instant a bar&#39;s period ended.">bar_period_end</a></span>. </p>
+<p>Makes a bar event, computing its <span class="tt">period_end_</span> with <span class="tt"><a class="el" href="namespacealgotradelib.html#ac91a4c65fb3677e234657b5be04e05c7" title="Computes the instant a bar&#39;s period ended.">bar_period_end</a></span>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">instrument</td><td>The instrument the bar is for. </td></tr>
@@ -1155,9 +1104,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The event. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00484">484</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00439">439</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00484">make_bar_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00439">make_bar_event()</a>.</p>
 
 </div>
 </div>

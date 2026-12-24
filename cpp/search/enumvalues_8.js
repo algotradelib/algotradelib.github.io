@@ -9,5 +9,6 @@ var searchData=
   ['insufficient_5fbuying_5fpower_6',['INSUFFICIENT_BUYING_POWER',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badabae7f8c020019539328bd7b3c5b750b1',1,'algotradelib::strategy']]],
   ['interrupted_7',['INTERRUPTED',['../classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa658f2cadfdf09b6046246e9314f7cd43',1,'algotradelib::runner::FileLock::INTERRUPTED'],['../namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a658f2cadfdf09b6046246e9314f7cd43',1,'algotradelib::live::INTERRUPTED']]],
   ['intersection_8',['INTERSECTION',['../namespacealgotradelib_1_1analytics.html#af6f97fb805bc5968f1157db44a8d2020aa0494c90519e4a08049470357751e736',1,'algotradelib::analytics']]],
-  ['invalid_5fargument_9',['INVALID_ARGUMENT',['../namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6af295a0c3e37c94f078e1c5476479132d',1,'algotradelib']]]
+  ['interval_5funsupported_9',['INTERVAL_UNSUPPORTED',['../namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78aeea52b2f59f51b06c492fb5d58aef3d0',1,'algotradelib::live']]],
+  ['invalid_5fargument_10',['INVALID_ARGUMENT',['../namespacealgotradelib.html#a42bd74ca6739874d057d515b40a6e6d6af295a0c3e37c94f078e1c5476479132d',1,'algotradelib']]]
 ];
