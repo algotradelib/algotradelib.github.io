@@ -150,10 +150,12 @@ Static Public Member Functions</h2></td></tr>
 <td class="markdownTableBodyNone">host reboot under <span class="tt">systemd</span>  </td><td class="markdownTableBodyNone"><span class="tt">SIGTERM</span>, then <span class="tt">SIGKILL</span> after <span class="tt">TimeoutStopSec</span>  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">docker stop</span>  </td><td class="markdownTableBodyNone"><span class="tt">SIGTERM</span>, then <span class="tt">SIGKILL</span> after ten seconds  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Ctrl-Break or a closed console window (Windows)  </td><td class="markdownTableBodyNone"><span class="tt">SIGBREAK</span>; a closed window ends the process in five seconds  </td></tr>
 </table>
 <dl class="section warning"><dt>Warning</dt><dd>A supervisor's grace period must exceed one loop iteration plus one request timeout. Otherwise its <span class="tt">SIGKILL</span> can kill the process mid-request, leaving an order of unknown outcome that must be reconciled from the broker's order list before trading again. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="signal__stop_8hpp_source.html#l00030">30</a> of file <a class="el" href="signal__stop_8hpp_source.html">signal_stop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="signal__stop_8hpp_source.html#l00036">36</a> of file <a class="el" href="signal__stop_8hpp_source.html">signal_stop.hpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a5692aa8e544d3f7ccefbafb70e83df76" name="a5692aa8e544d3f7ccefbafb70e83df76"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5692aa8e544d3f7ccefbafb70e83df76">&#9670;&#160;</a></span>install()</h2>
@@ -187,7 +189,7 @@ Static Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="signal__stop_8hpp_source.html#l00040">40</a> of file <a class="el" href="signal__stop_8hpp_source.html">signal_stop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="signal__stop_8hpp_source.html#l00046">46</a> of file <a class="el" href="signal__stop_8hpp_source.html">signal_stop.hpp</a>.</p>
 
 </div>
 </div>
@@ -217,7 +219,7 @@ Static Public Member Functions</h2></td></tr>
 <p>Returns the installed source. </p>
 <dl class="section return"><dt>Returns</dt><dd>The source, or <span class="tt">nullptr</span> if none is installed. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="signal__stop_8hpp_source.html#l00064">64</a> of file <a class="el" href="signal__stop_8hpp_source.html">signal_stop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="signal__stop_8hpp_source.html#l00076">76</a> of file <a class="el" href="signal__stop_8hpp_source.html">signal_stop.hpp</a>.</p>
 
 </div>
 </div>
@@ -246,7 +248,7 @@ Static Public Member Functions</h2></td></tr>
 
 <p>Restores the default disposition of <span class="tt">SIGINT</span>, <span class="tt">SIGTERM</span> and (POSIX) <span class="tt">SIGHUP</span>, and forgets the source. </p>
 
-<p class="definition">Definition at line <a class="el" href="signal__stop_8hpp_source.html#l00051">51</a> of file <a class="el" href="signal__stop_8hpp_source.html">signal_stop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="signal__stop_8hpp_source.html#l00060">60</a> of file <a class="el" href="signal__stop_8hpp_source.html">signal_stop.hpp</a>.</p>
 
 </div>
 </div>
