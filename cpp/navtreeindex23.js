@@ -1,5 +1,13 @@
 var NAVTREEINDEX23 =
 {
+"structalgotradelib_1_1OrderRequest.html#abe90ef4813b7b68c880bdbfd9aa9aa23":[1,0,0,71,8],
+"structalgotradelib_1_1OrderRequest.html#abe90ef4813b7b68c880bdbfd9aa9aa23":[2,0,0,69,8],
+"structalgotradelib_1_1OrderRequest.html#aed0f926c0b74aba2f47da7642efd2a8b":[1,0,0,71,1],
+"structalgotradelib_1_1OrderRequest.html#aed0f926c0b74aba2f47da7642efd2a8b":[2,0,0,69,1],
+"structalgotradelib_1_1OrderRequest.html#aef21a14fd6532214163cbbad75f4c3a5":[1,0,0,71,9],
+"structalgotradelib_1_1OrderRequest.html#aef21a14fd6532214163cbbad75f4c3a5":[2,0,0,69,9],
+"structalgotradelib_1_1OrderShape.html":[1,0,0,72],
+"structalgotradelib_1_1OrderShape.html":[2,0,0,70],
 "structalgotradelib_1_1OrderShape.html#a05ca5273b0c2d57b2a741b6eff6f7fb1":[1,0,0,72,4],
 "structalgotradelib_1_1OrderShape.html#a05ca5273b0c2d57b2a741b6eff6f7fb1":[2,0,0,70,4],
 "structalgotradelib_1_1OrderShape.html#a4efcff852190da866b4de86a22767e63":[1,0,0,72,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX23 =
 "structalgotradelib_1_1WorkingOrders.html":[1,0,0,94],
 "structalgotradelib_1_1WorkingOrders.html":[2,0,0,92],
 "structalgotradelib_1_1WorkingOrders.html#ac85619fcc7968e970222e4b666f03753":[1,0,0,94,0],
-"structalgotradelib_1_1WorkingOrders.html#ac85619fcc7968e970222e4b666f03753":[2,0,0,92,0],
-"structalgotradelib_1_1WorkingOrders.html#afd0bee8d7930397087449196b499c13c":[1,0,0,94,1],
-"structalgotradelib_1_1WorkingOrders.html#afd0bee8d7930397087449196b499c13c":[2,0,0,92,1],
-"structalgotradelib_1_1adapter_1_1BasicAccount.html":[1,0,0,0,0],
-"structalgotradelib_1_1adapter_1_1BasicAccount.html":[2,0,0,0,0],
-"structalgotradelib_1_1adapter_1_1BasicLogin.html":[1,0,0,0,1],
-"structalgotradelib_1_1adapter_1_1BasicLogin.html":[2,0,0,0,1],
-"structalgotradelib_1_1adapter_1_1BasicLogin.html#a91ae3319d681080756b11f60c16be6be":[1,0,0,0,1,0],
-"structalgotradelib_1_1adapter_1_1BasicLogin.html#a91ae3319d681080756b11f60c16be6be":[2,0,0,0,1,0]
+"structalgotradelib_1_1WorkingOrders.html#ac85619fcc7968e970222e4b666f03753":[2,0,0,92,0]
 };

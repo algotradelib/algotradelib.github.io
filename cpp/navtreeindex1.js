@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"classalgotradelib_1_1BrokerSession.html#a4fe2cf723abede0815dddc88ca4cb673":[1,0,0,30,22],
 "classalgotradelib_1_1BrokerSession.html#a4fe2cf723abede0815dddc88ca4cb673":[2,0,0,28,22],
 "classalgotradelib_1_1BrokerSession.html#a545eb1a8b6ecf9edf3a0963e8af9e4de":[1,0,0,30,29],
 "classalgotradelib_1_1BrokerSession.html#a545eb1a8b6ecf9edf3a0963e8af9e4de":[2,0,0,28,29],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "classalgotradelib_1_1adapter_1_1HoldCheck.html":[1,0,0,0,3],
 "classalgotradelib_1_1adapter_1_1HoldCheck.html":[2,0,0,0,3],
 "classalgotradelib_1_1adapter_1_1HoldCheck.html#a0fd3490039f38fd4361413231134792f":[1,0,0,0,3,1],
-"classalgotradelib_1_1adapter_1_1HoldCheck.html#a0fd3490039f38fd4361413231134792f":[2,0,0,0,3,1],
-"classalgotradelib_1_1adapter_1_1HoldCheck.html#a8bd9b774c117ce7bc6285fa26f450eba":[1,0,0,0,3,0]
+"classalgotradelib_1_1adapter_1_1HoldCheck.html#a0fd3490039f38fd4361413231134792f":[2,0,0,0,3,1]
 };

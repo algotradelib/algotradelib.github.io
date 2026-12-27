@@ -1,5 +1,13 @@
 var NAVTREEINDEX26 =
 {
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#aed0eb3a7848f6cb3626a5983853a63b2":[1,0,0,3,34,2],
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#aed0eb3a7848f6cb3626a5983853a63b2":[2,0,0,3,34,2],
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#aeeb7b16c23683faac4d99d2b25deabbb":[1,0,0,3,34,7],
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#aeeb7b16c23683faac4d99d2b25deabbb":[2,0,0,3,34,7],
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#af280b06dd2ed73b36cfb30529d36df1f":[1,0,0,3,34,5],
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#af280b06dd2ed73b36cfb30529d36df1f":[2,0,0,3,34,5],
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#afe24a84a20fb08c18e6b40647ae921c7":[1,0,0,3,34,29],
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#afe24a84a20fb08c18e6b40647ae921c7":[2,0,0,3,34,29],
 "structalgotradelib_1_1backtest_1_1Returns.html":[1,0,0,3,35],
 "structalgotradelib_1_1backtest_1_1Returns.html":[2,0,0,3,35],
 "structalgotradelib_1_1backtest_1_1Returns.html#aa87c3c6f9aba23ec1a9bcab65ec43c8c":[1,0,0,3,35,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX26 =
 "structalgotradelib_1_1kis_1_1KisRest.html#a963ac14bb5cf271c5c033dc1ccce7bba":[2,0,0,7,16,0],
 "structalgotradelib_1_1kis_1_1KisRest.html#affeb268997a9176db8c3d8edaca099f5":[1,0,0,7,16,3],
 "structalgotradelib_1_1kis_1_1KisRest.html#affeb268997a9176db8c3d8edaca099f5":[2,0,0,7,16,3],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html":[1,0,0,7,17],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html":[2,0,0,7,17],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html#a51a0cf413be9ed008376fc12d87348db":[1,0,0,7,17,0],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html#a51a0cf413be9ed008376fc12d87348db":[2,0,0,7,17,0],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html#a52b054a16a6a3dcf8690c5933b030813":[1,0,0,7,17,1],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html#a52b054a16a6a3dcf8690c5933b030813":[2,0,0,7,17,1],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html#a966e508413a9219fbec248c4200bf819":[1,0,0,7,17,2],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html#a966e508413a9219fbec248c4200bf819":[2,0,0,7,17,2],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html#abccbdde0ec631273ec1d3f909854b26c":[1,0,0,7,17,4]
+"structalgotradelib_1_1kis_1_1KisWebsocket.html":[1,0,0,7,17]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"classalgotradelib_1_1runner_1_1Context.html":[2,0,0,13,5],
 "classalgotradelib_1_1runner_1_1Context.html#a0841475bb35045307896d88d78ad4d2b":[1,0,0,14,5,4],
 "classalgotradelib_1_1runner_1_1Context.html#a0841475bb35045307896d88d78ad4d2b":[2,0,0,13,5,4],
 "classalgotradelib_1_1runner_1_1Context.html#a109c605f78f27a8039d7f8a1cef98fc9":[1,0,0,14,5,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "classalgotradelib_1_1runner_1_1MemoryJournal.html#ad70b653d9d4f0297b0594455325f2341":[2,0,0,13,26,6],
 "classalgotradelib_1_1runner_1_1MemoryJournal.html#aed1cdb67e780cd6f012e7432625fd254":[1,0,0,14,26,1],
 "classalgotradelib_1_1runner_1_1MemoryJournal.html#aed1cdb67e780cd6f012e7432625fd254":[2,0,0,13,26,1],
-"classalgotradelib_1_1runner_1_1OrderIntent.html":[1,0,0,14,29],
-"classalgotradelib_1_1runner_1_1OrderIntent.html":[2,0,0,13,29]
+"classalgotradelib_1_1runner_1_1OrderIntent.html":[1,0,0,14,29]
 };

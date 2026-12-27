@@ -6,5 +6,8 @@ var searchData=
   ['lockidentity_3',['LockIdentity',['../structalgotradelib_1_1runner_1_1LockIdentity.html',1,'algotradelib::runner']]],
   ['log_4',['Log',['../classalgotradelib_1_1runner_1_1Context_1_1Log.html',1,'algotradelib::runner::Context&lt; BrokerTag, CapsType &gt;::Log'],['../classalgotradelib_1_1strategy_1_1ProbeContextT_1_1Log.html',1,'algotradelib::strategy::ProbeContextT&lt; CapsType &gt;::Log']]],
   ['loginfield_5',['LoginField',['../structalgotradelib_1_1LoginField.html',1,'algotradelib']]],
-  ['loopreport_6',['LoopReport',['../structalgotradelib_1_1runner_1_1LoopReport.html',1,'algotradelib::runner']]]
+  ['loginvariable_6',['LoginVariable',['../structalgotradelib_1_1network_1_1LoginVariable.html',1,'algotradelib::network']]],
+  ['loginvariablefield_7',['LoginVariableField',['../structalgotradelib_1_1network_1_1LoginVariableField.html',1,'algotradelib::network']]],
+  ['loginvariablerow_8',['LoginVariableRow',['../structalgotradelib_1_1network_1_1LoginVariableRow.html',1,'algotradelib::network']]],
+  ['loopreport_9',['LoopReport',['../structalgotradelib_1_1runner_1_1LoopReport.html',1,'algotradelib::runner']]]
 ];

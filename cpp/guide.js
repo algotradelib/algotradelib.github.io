@@ -142,6 +142,7 @@ var guide =
     [ "Talking to a broker directly", "broker-clients.html", [
       [ "Quote clients", "broker-clients.html#autotoc_md44", null ],
       [ "Account and holdings clients", "broker-clients.html#autotoc_md45", [
+        [ "Credentials from environment variables", "broker-clients.html#login-variables", null ],
         [ "Credentials from files", "broker-clients.html#autotoc_md46", null ],
         [ "Any built-in broker in one program", "broker-clients.html#autotoc_md47", null ],
         [ "Sharing a token between programs", "broker-clients.html#autotoc_md48", null ],

@@ -20,6 +20,7 @@ var searchData=
   ['from_20a_20few_20operations_17',['A broker from a few operations',['../broker-port.html#autotoc_md119',1,'']]],
   ['from_20a_20quote_20driven_20live_20run_18',['Quotes, and the one place a quote-driven replay differs from a quote-driven live run',['../reading-a-backtest.html#autotoc_md73',1,'']]],
   ['from_20a_20stream_19',['Books from a stream',['../running-a-strategy-live.html#autotoc_md106',1,'']]],
-  ['from_20files_20',['Credentials from files',['../broker-clients.html#autotoc_md46',1,'']]],
-  ['from_20outside_21',['How to stop one, from outside',['../running-a-strategy-live.html#autotoc_md97',1,'']]]
+  ['from_20environment_20variables_20',['Credentials from environment variables',['../broker-clients.html#login-variables',1,'']]],
+  ['from_20files_21',['Credentials from files',['../broker-clients.html#autotoc_md46',1,'']]],
+  ['from_20outside_22',['How to stop one, from outside',['../running-a-strategy-live.html#autotoc_md97',1,'']]]
 ];

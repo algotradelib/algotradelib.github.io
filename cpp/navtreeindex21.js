@@ -1,5 +1,13 @@
 var NAVTREEINDEX21 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a095ccd51977155c70bac38ad7c54ab88":[1,0,0,43,46],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a095ccd51977155c70bac38ad7c54ab88":[2,0,0,41,46],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a0bade2e039be2eb195629f3579d6fa54":[1,0,0,43,20],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a0bade2e039be2eb195629f3579d6fa54":[2,0,0,41,20],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a11201c8be88fdbe48c50c006720344ca":[1,0,0,43,4],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a11201c8be88fdbe48c50c006720344ca":[2,0,0,41,4],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a11fce209f9e9aa74421834adc92c12a4":[1,0,0,43,36],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a11fce209f9e9aa74421834adc92c12a4":[2,0,0,41,36],
 "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a155228dc656dac4c9bef69e8c5c32484":[1,0,0,43,31],
 "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a155228dc656dac4c9bef69e8c5c32484":[2,0,0,41,31],
 "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a16569aa477bd385391afaacec4662668":[1,0,0,43,65],
@@ -241,13 +249,5 @@ var NAVTREEINDEX21 =
 "structalgotradelib_1_1Date.html#a611ba98c72bec2ae82bbf086b81563ef":[1,0,0,50,0],
 "structalgotradelib_1_1Date.html#a611ba98c72bec2ae82bbf086b81563ef":[2,0,0,48,0],
 "structalgotradelib_1_1Date.html#a6f7678b6c851df8d3d27ab20593804bd":[1,0,0,50,3],
-"structalgotradelib_1_1Date.html#a6f7678b6c851df8d3d27ab20593804bd":[2,0,0,48,3],
-"structalgotradelib_1_1Date.html#a9b1fedede9661a77e437c78c54dcd210":[1,0,0,50,4],
-"structalgotradelib_1_1Date.html#a9b1fedede9661a77e437c78c54dcd210":[2,0,0,48,4],
-"structalgotradelib_1_1Date.html#a9ed28d197d72deb16bf1ddb9a31e0cfc":[1,0,0,50,2],
-"structalgotradelib_1_1Date.html#a9ed28d197d72deb16bf1ddb9a31e0cfc":[2,0,0,48,2],
-"structalgotradelib_1_1DepthLevel.html":[1,0,0,52],
-"structalgotradelib_1_1DepthLevel.html":[2,0,0,50],
-"structalgotradelib_1_1DepthLevel.html#aa22b1aa489e02ac2ac2b4c32429e964c":[1,0,0,52,1],
-"structalgotradelib_1_1DepthLevel.html#aa22b1aa489e02ac2ac2b4c32429e964c":[2,0,0,50,1]
+"structalgotradelib_1_1Date.html#a6f7678b6c851df8d3d27ab20593804bd":[2,0,0,48,3]
 };

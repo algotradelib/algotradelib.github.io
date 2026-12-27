@@ -1,5 +1,13 @@
 var NAVTREEINDEX27 =
 {
+"structalgotradelib_1_1kis_1_1KisWebsocket.html":[2,0,0,7,17],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#a51a0cf413be9ed008376fc12d87348db":[1,0,0,7,17,0],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#a51a0cf413be9ed008376fc12d87348db":[2,0,0,7,17,0],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#a52b054a16a6a3dcf8690c5933b030813":[1,0,0,7,17,1],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#a52b054a16a6a3dcf8690c5933b030813":[2,0,0,7,17,1],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#a966e508413a9219fbec248c4200bf819":[1,0,0,7,17,2],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#a966e508413a9219fbec248c4200bf819":[2,0,0,7,17,2],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#abccbdde0ec631273ec1d3f909854b26c":[1,0,0,7,17,4],
 "structalgotradelib_1_1kis_1_1KisWebsocket.html#abccbdde0ec631273ec1d3f909854b26c":[2,0,0,7,17,4],
 "structalgotradelib_1_1kis_1_1KisWebsocket.html#ad4dbf4a178cd7cd023d651669fc055d8":[1,0,0,7,17,3],
 "structalgotradelib_1_1kis_1_1KisWebsocket.html#ad4dbf4a178cd7cd023d651669fc055d8":[2,0,0,7,17,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX27 =
 "structalgotradelib_1_1live_1_1RunSettings.html#ab907a359003e196cdb956f1de71cbfa5":[2,0,0,9,6,8],
 "structalgotradelib_1_1live_1_1RunSettings.html#ac152635d86742ae78f49835ba4f8a515":[1,0,0,10,6,13],
 "structalgotradelib_1_1live_1_1RunSettings.html#ac152635d86742ae78f49835ba4f8a515":[2,0,0,9,6,13],
-"structalgotradelib_1_1live_1_1RunSettings.html#ac8c96d060839e4524c9385e1babab36c":[1,0,0,10,6,14],
-"structalgotradelib_1_1live_1_1RunSettings.html#ac8c96d060839e4524c9385e1babab36c":[2,0,0,9,6,14],
-"structalgotradelib_1_1live_1_1RunSettings.html#ad705100ade4396f2e722c20e37fdc694":[1,0,0,10,6,5],
-"structalgotradelib_1_1live_1_1RunSettings.html#ad705100ade4396f2e722c20e37fdc694":[2,0,0,9,6,5],
-"structalgotradelib_1_1live_1_1RunSettings.html#ae5de75b4a25a9a02a880f307a06e9326":[1,0,0,10,6,12],
-"structalgotradelib_1_1live_1_1RunSettings.html#ae5de75b4a25a9a02a880f307a06e9326":[2,0,0,9,6,12],
-"structalgotradelib_1_1live_1_1RunSettings.html#aff7882efeabf7abdfc44b31da979ec6b":[1,0,0,10,6,3],
-"structalgotradelib_1_1live_1_1RunSettings.html#aff7882efeabf7abdfc44b31da979ec6b":[2,0,0,9,6,3],
-"structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html":[1,0,0,10,8,2]
+"structalgotradelib_1_1live_1_1RunSettings.html#ac8c96d060839e4524c9385e1babab36c":[1,0,0,10,6,14]
 };

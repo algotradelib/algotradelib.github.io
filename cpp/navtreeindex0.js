@@ -59,11 +59,11 @@ var NAVTREEINDEX0 =
 "broker-clients.html":[0,21],
 "broker-clients.html#autotoc_md44":[0,21,0],
 "broker-clients.html#autotoc_md45":[0,21,1],
-"broker-clients.html#autotoc_md46":[0,21,1,0],
-"broker-clients.html#autotoc_md47":[0,21,1,1],
-"broker-clients.html#autotoc_md48":[0,21,1,2],
-"broker-clients.html#autotoc_md49":[0,21,1,3],
-"broker-clients.html#autotoc_md50":[0,21,1,4],
+"broker-clients.html#autotoc_md46":[0,21,1,1],
+"broker-clients.html#autotoc_md47":[0,21,1,2],
+"broker-clients.html#autotoc_md48":[0,21,1,3],
+"broker-clients.html#autotoc_md49":[0,21,1,4],
+"broker-clients.html#autotoc_md50":[0,21,1,5],
 "broker-clients.html#autotoc_md51":[0,21,2],
 "broker-clients.html#autotoc_md52":[0,21,2,0],
 "broker-clients.html#autotoc_md53":[0,21,2,1],
@@ -73,6 +73,7 @@ var NAVTREEINDEX0 =
 "broker-clients.html#autotoc_md57":[0,21,3],
 "broker-clients.html#autotoc_md58":[0,21,4],
 "broker-clients.html#autotoc_md59":[0,21,5],
+"broker-clients.html#login-variables":[0,21,1,0],
 "broker-port.html":[0,20],
 "broker-port.html#autotoc_md116":[0,20,0],
 "broker-port.html#autotoc_md117":[0,20,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "classalgotradelib_1_1BrokerSession.html#a3dca01a1b7b13da9b797fd6eb6b217bb":[1,0,0,30,12],
 "classalgotradelib_1_1BrokerSession.html#a3dca01a1b7b13da9b797fd6eb6b217bb":[2,0,0,28,12],
 "classalgotradelib_1_1BrokerSession.html#a3deb50a56a5fd687abe0c25450eb9c9c":[1,0,0,30,2],
-"classalgotradelib_1_1BrokerSession.html#a3deb50a56a5fd687abe0c25450eb9c9c":[2,0,0,28,2],
-"classalgotradelib_1_1BrokerSession.html#a4fe2cf723abede0815dddc88ca4cb673":[1,0,0,30,22]
+"classalgotradelib_1_1BrokerSession.html#a3deb50a56a5fd687abe0c25450eb9c9c":[2,0,0,28,2]
 };

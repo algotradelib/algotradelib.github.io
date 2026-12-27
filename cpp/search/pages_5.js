@@ -34,7 +34,8 @@ var searchData=
   ['count_20is_20the_20weakest_31',['Three units, and why one share count is the weakest',['../binding-a-broker.html#autotoc_md34',1,'']]],
   ['counters_32',['Reading the counters',['../transport-and-pacing.html#autotoc_md127',1,'']]],
   ['crash_33',['Recovering after a crash',['../recovering-after-a-crash.html',1,'guide']]],
-  ['credentials_20from_20files_34',['Credentials from files',['../broker-clients.html#autotoc_md46',1,'']]],
-  ['currency_20s_35',['The equity curve is one currency&apos;s',['../reading-a-backtest.html#autotoc_md80',1,'']]],
-  ['curve_20is_20one_20currency_20s_36',['The equity curve is one currency&apos;s',['../reading-a-backtest.html#autotoc_md80',1,'']]]
+  ['credentials_20from_20environment_20variables_34',['Credentials from environment variables',['../broker-clients.html#login-variables',1,'']]],
+  ['credentials_20from_20files_35',['Credentials from files',['../broker-clients.html#autotoc_md46',1,'']]],
+  ['currency_20s_36',['The equity curve is one currency&apos;s',['../reading-a-backtest.html#autotoc_md80',1,'']]],
+  ['curve_20is_20one_20currency_20s_37',['The equity curve is one currency&apos;s',['../reading-a-backtest.html#autotoc_md80',1,'']]]
 ];

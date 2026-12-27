@@ -1,5 +1,13 @@
 var NAVTREEINDEX18 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a3be173b8fae0120331d5bd01fd0dd480":[1,0,0,34,64],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a3be173b8fae0120331d5bd01fd0dd480":[2,0,0,32,64],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a3c7caeeedbdbc93d3b84c69b6d14cd4f":[1,0,0,34,21],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a3c7caeeedbdbc93d3b84c69b6d14cd4f":[2,0,0,32,21],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a3f4df5592cd32519169d616b694ac0db":[1,0,0,34,54],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a3f4df5592cd32519169d616b694ac0db":[2,0,0,32,54],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a4197f976ae7701dcc8f9958748f8c9f2":[1,0,0,34,35],
+"structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a4197f976ae7701dcc8f9958748f8c9f2":[2,0,0,32,35],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a42e2c386aeb6147e183d7a7095125e06":[1,0,0,34,7],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a42e2c386aeb6147e183d7a7095125e06":[2,0,0,32,7],
 "structalgotradelib_1_1BrokerTraits_3_01alpaca_1_1AlpacaBlockingClient_01_4.html#a522a5115997d9f411f774e3184cb982e":[1,0,0,34,51],
@@ -241,13 +249,5 @@ var NAVTREEINDEX18 =
 "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aecb4a48c4d21869e2fad765a82d02bce":[1,0,0,35,60],
 "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aecb4a48c4d21869e2fad765a82d02bce":[2,0,0,33,60],
 "structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aefe8188e25bf1cfae6917fca95101506":[1,0,0,35,3],
-"structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aefe8188e25bf1cfae6917fca95101506":[2,0,0,33,3],
-"structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#af391b97f4328ef2211cafaa9822448d1":[1,0,0,35,5],
-"structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#af391b97f4328ef2211cafaa9822448d1":[2,0,0,33,5],
-"structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#af55f70790616785199b133d5bf53a782":[1,0,0,35,2],
-"structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#af55f70790616785199b133d5bf53a782":[2,0,0,33,2],
-"structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html":[1,0,0,36],
-"structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html":[2,0,0,34],
-"structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a06f6948cbc07f3a74300bd8155dfdc2a":[1,0,0,36,0],
-"structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a06f6948cbc07f3a74300bd8155dfdc2a":[2,0,0,34,0]
+"structalgotradelib_1_1BrokerTraits_3_01binance_1_1Client_3_01binance_1_1Rest_01_4_01_4.html#aefe8188e25bf1cfae6917fca95101506":[2,0,0,33,3]
 };

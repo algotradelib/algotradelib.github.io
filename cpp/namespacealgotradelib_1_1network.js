@@ -11,6 +11,9 @@ var namespacealgotradelib_1_1network =
     [ "HttpClient", "classalgotradelib_1_1network_1_1HttpClient.html", "classalgotradelib_1_1network_1_1HttpClient" ],
     [ "HttpClientOptions", "structalgotradelib_1_1network_1_1HttpClientOptions.html", "structalgotradelib_1_1network_1_1HttpClientOptions" ],
     [ "HttpRequest", "structalgotradelib_1_1network_1_1HttpRequest.html", "structalgotradelib_1_1network_1_1HttpRequest" ],
+    [ "LoginVariable", "structalgotradelib_1_1network_1_1LoginVariable.html", "structalgotradelib_1_1network_1_1LoginVariable" ],
+    [ "LoginVariableField", "structalgotradelib_1_1network_1_1LoginVariableField.html", "structalgotradelib_1_1network_1_1LoginVariableField" ],
+    [ "LoginVariableRow", "structalgotradelib_1_1network_1_1LoginVariableRow.html", "structalgotradelib_1_1network_1_1LoginVariableRow" ],
     [ "OrderStreamSession", "classalgotradelib_1_1network_1_1OrderStreamSession.html", "classalgotradelib_1_1network_1_1OrderStreamSession" ],
     [ "RateLimitBudget", "structalgotradelib_1_1network_1_1RateLimitBudget.html", "structalgotradelib_1_1network_1_1RateLimitBudget" ],
     [ "RateLimitController", "classalgotradelib_1_1network_1_1RateLimitController.html", "classalgotradelib_1_1network_1_1RateLimitController" ],
@@ -37,7 +40,11 @@ var namespacealgotradelib_1_1network =
     [ "cache_folder", "namespacealgotradelib_1_1network.html#ace30e2a79c9d63884e94092eed41b5d8", null ],
     [ "calendar_cache_error", "namespacealgotradelib_1_1network.html#ab77606b91c006595fb6a445dd0d9e1dc", null ],
     [ "close_ssl_stream", "namespacealgotradelib_1_1network.html#a89ab64ee4c611c19a0d43fe6f3167e28", null ],
+    [ "covers_login", "namespacealgotradelib_1_1network.html#a776f42fbc66cdd9082e241023addef7a", null ],
     [ "file_stores", "namespacealgotradelib_1_1network.html#a22ef072c72391b7f4a88c48ae80bada7", null ],
+    [ "login_from_variables", "namespacealgotradelib_1_1network.html#a510bbfebc686152ce70ab1f20ba0229e", null ],
+    [ "login_variable_row", "namespacealgotradelib_1_1network.html#aea1a23505086f859eb78250352c22624", null ],
+    [ "login_variables", "namespacealgotradelib_1_1network.html#aae876625f1781b7c22a18e3af8eefb1d", null ],
     [ "make_client", "namespacealgotradelib_1_1network.html#ab500f94a106d4b7ad9b4b58efbd1e315", null ],
     [ "make_host_header", "namespacealgotradelib_1_1network.html#ad3e40597b613a8ad74c2f3a5b4c7d53d", null ],
     [ "make_private_folders", "namespacealgotradelib_1_1network.html#a95f969e7ffd679be4cf2d1a9d3f5fd5a", null ],
@@ -62,5 +69,6 @@ var namespacealgotradelib_1_1network =
     [ "verified_tls", "namespacealgotradelib_1_1network.html#a95ff2796cddd12ddcf8d381c2d2e5f2d", null ],
     [ "write_private_file", "namespacealgotradelib_1_1network.html#a87de5ce034629575ba3c3c3edf278516", null ],
     [ "all_rate_limit_groups", "namespacealgotradelib_1_1network.html#a7c168ac063af20e85ccdeec25f9bbacb", null ],
+    [ "BUILTIN_LOGIN_VARIABLES", "namespacealgotradelib_1_1network.html#a18fb5ffb4c7fdaffe216ae71e09de36b", null ],
     [ "rate_limit_group_count", "namespacealgotradelib_1_1network.html#abbef45142e4c629274d3d8f94b8dadb8", null ]
 ];

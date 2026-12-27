@@ -13,7 +13,7 @@ var searchData=
   ['value_5fnot_5fknown_10',['VALUE_NOT_KNOWN',['../namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badab8f593806ee7277ca27e51dfdd3216e2',1,'algotradelib::strategy']]],
   ['value_5ftype_11',['value_type',['../classalgotradelib_1_1backtest_1_1QueueingExecutor_1_1Queue_1_1const__iterator.html#ae374cfb7353cda489a8477ec5d661840',1,'algotradelib::backtest::QueueingExecutor::Queue::const_iterator']]],
   ['values_12',['values',['../classalgotradelib_1_1analytics_1_1SeriesFrame.html#a32d0cad5c26de8ef40f2a2e3a8e0dafa',1,'algotradelib::analytics::SeriesFrame::values()'],['../classalgotradelib_1_1analytics_1_1Panel.html#aa60383265f5de4362e8ff2348a18c39b',1,'algotradelib::analytics::Panel::values()']]],
-  ['variable_13',['variable',['../env__credentials_8hpp.html#a8196c6acb720260804b7b8079157cfe6',1,'env_credentials']]],
+  ['variables_13',['Credentials from environment variables',['../broker-clients.html#login-variables',1,'']]],
   ['vector_14',['Vector',['../namespacealgotradelib_1_1math.html#adf118231b3ea80c2ed968d2e848516f3',1,'algotradelib::math']]],
   ['venue_15',['Venue',['../namespacealgotradelib.html#ac78f755f933a0a9a9f38040d8e56828d',1,'algotradelib']]],
   ['venue_16',['venue',['../classalgotradelib_1_1VenueKey.html#aae3df70581428b64e785603526f63ea7',1,'algotradelib::VenueKey']]],

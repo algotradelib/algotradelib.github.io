@@ -1,5 +1,13 @@
 var NAVTREEINDEX24 =
 {
+"structalgotradelib_1_1WorkingOrders.html#afd0bee8d7930397087449196b499c13c":[1,0,0,94,1],
+"structalgotradelib_1_1WorkingOrders.html#afd0bee8d7930397087449196b499c13c":[2,0,0,92,1],
+"structalgotradelib_1_1adapter_1_1BasicAccount.html":[1,0,0,0,0],
+"structalgotradelib_1_1adapter_1_1BasicAccount.html":[2,0,0,0,0],
+"structalgotradelib_1_1adapter_1_1BasicLogin.html":[1,0,0,0,1],
+"structalgotradelib_1_1adapter_1_1BasicLogin.html":[2,0,0,0,1],
+"structalgotradelib_1_1adapter_1_1BasicLogin.html#a91ae3319d681080756b11f60c16be6be":[1,0,0,0,1,0],
+"structalgotradelib_1_1adapter_1_1BasicLogin.html#a91ae3319d681080756b11f60c16be6be":[2,0,0,0,1,0],
 "structalgotradelib_1_1adapter_1_1BasicLoginAccount.html":[1,0,0,0,2],
 "structalgotradelib_1_1adapter_1_1BasicLoginAccount.html":[2,0,0,0,2],
 "structalgotradelib_1_1adapter_1_1BasicLoginAccount.html#a3fb879b14370b25e13c8cb1d92319c6a":[1,0,0,0,2,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX24 =
 "structalgotradelib_1_1backtest_1_1QueuedOrder.html#a6e0cbbf0dd822246aa9753e2dd4f378c":[1,0,0,3,25,0],
 "structalgotradelib_1_1backtest_1_1QueuedOrder.html#a6e0cbbf0dd822246aa9753e2dd4f378c":[2,0,0,3,25,0],
 "structalgotradelib_1_1backtest_1_1QueuedOrder.html#a793efa3b465e1f2f6f8354510322bfe5":[1,0,0,3,25,1],
-"structalgotradelib_1_1backtest_1_1QueuedOrder.html#a793efa3b465e1f2f6f8354510322bfe5":[2,0,0,3,25,1],
-"structalgotradelib_1_1backtest_1_1QueuedOrder.html#a81ab41d8d44abe672424faebeb0cd4c5":[1,0,0,3,25,5],
-"structalgotradelib_1_1backtest_1_1QueuedOrder.html#a81ab41d8d44abe672424faebeb0cd4c5":[2,0,0,3,25,5],
-"structalgotradelib_1_1backtest_1_1QueuedOrder.html#ac1987f36781cf308518f4a15520a6de2":[1,0,0,3,25,9],
-"structalgotradelib_1_1backtest_1_1QueuedOrder.html#ac1987f36781cf308518f4a15520a6de2":[2,0,0,3,25,9],
-"structalgotradelib_1_1backtest_1_1QueuedOrder.html#ae66703dfab349b929983cc1a77c2d5f9":[1,0,0,3,25,4],
-"structalgotradelib_1_1backtest_1_1QueuedOrder.html#ae66703dfab349b929983cc1a77c2d5f9":[2,0,0,3,25,4],
-"structalgotradelib_1_1backtest_1_1RecordedBook.html":[1,0,0,3,27],
-"structalgotradelib_1_1backtest_1_1RecordedBook.html":[2,0,0,3,27]
+"structalgotradelib_1_1backtest_1_1QueuedOrder.html#a793efa3b465e1f2f6f8354510322bfe5":[2,0,0,3,25,1]
 };
