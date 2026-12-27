@@ -69,5 +69,5 @@ var searchData=
   ['outcome_5fof_66',['outcome_of',['../namespacealgotradelib_1_1runner.html#abb7dd5bdf9899706a917d69a7c633682',1,'algotradelib::runner']]],
   ['outside_67',['outside',['../classalgotradelib_1_1strategy_1_1SessionEdges.html#a7a125e7628d04d19aad67e3f79088962',1,'algotradelib::strategy::SessionEdges']]],
   ['overall_68',['overall',['../classalgotradelib_1_1strategy_1_1SellableConventionProbe.html#a5b5d382afcfe1048121f05f6a1e174e8',1,'algotradelib::strategy::SellableConventionProbe']]],
-  ['owned_5fprivately_69',['owned_privately',['../namespacealgotradelib_1_1network.html#a8abf1c89c62c10db56968db690063bc5',1,'algotradelib::network']]]
+  ['owned_5fprivately_69',['owned_privately',['../namespacealgotradelib_1_1network.html#a782f97148d08adafd20fa154dc9016e4',1,'algotradelib::network']]]
 ];

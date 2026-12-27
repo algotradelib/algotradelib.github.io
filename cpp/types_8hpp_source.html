@@ -1964,146 +1964,153 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('types_8hpp_sou
 </div>
 <div class="line"><a id="l02770" name="l02770"></a><span class="lineno"> 2770</span></div>
 <div class="foldopen" id="foldopen02776" data-start="{" data-end="}">
-<div class="line"><a id="l02776" name="l02776"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#af4b441ce3e349ea7e5bd7e5c80eea53c"> 2776</a></span><span class="keyword">inline</span> std::string <a class="code hl_function" href="namespacealgotradelib.html#af4b441ce3e349ea7e5bd7e5c80eea53c">format_iso8601_utc</a>(std::chrono::system_clock::time_point value) {</div>
-<div class="line"><a id="l02777" name="l02777"></a><span class="lineno"> 2777</span>  <span class="keyword">const</span> <span class="keyword">auto</span> seconds = std::chrono::time_point_cast&lt;std::chrono::seconds&gt;(value);</div>
-<div class="line"><a id="l02778" name="l02778"></a><span class="lineno"> 2778</span>  <span class="keyword">const</span> std::time_t raw = std::chrono::system_clock::to_time_t(seconds);</div>
-<div class="line"><a id="l02779" name="l02779"></a><span class="lineno"> 2779</span>  std::tm utc{};</div>
+<div class="line"><a id="l02776" name="l02776"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#ab43ac18799dc5fa07a626dc73705301d"> 2776</a></span><span class="keyword">inline</span> std::tm <a class="code hl_function" href="namespacealgotradelib.html#ab43ac18799dc5fa07a626dc73705301d">utc_parts</a>(std::chrono::system_clock::time_point value) {</div>
+<div class="line"><a id="l02777" name="l02777"></a><span class="lineno"> 2777</span>  <span class="keyword">const</span> std::time_t raw =</div>
+<div class="line"><a id="l02778" name="l02778"></a><span class="lineno"> 2778</span>    std::chrono::system_clock::to_time_t(std::chrono::time_point_cast&lt;std::chrono::seconds&gt;(value));</div>
+<div class="line"><a id="l02779" name="l02779"></a><span class="lineno"> 2779</span>  std::tm parts{};</div>
 <div class="line"><a id="l02780" name="l02780"></a><span class="lineno"> 2780</span><span class="preprocessor">#ifdef _WIN32</span></div>
-<div class="line"><a id="l02781" name="l02781"></a><span class="lineno"> 2781</span>  gmtime_s(&amp;utc, &amp;raw);</div>
+<div class="line"><a id="l02781" name="l02781"></a><span class="lineno"> 2781</span>  gmtime_s(&amp;parts, &amp;raw);</div>
 <div class="line"><a id="l02782" name="l02782"></a><span class="lineno"> 2782</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l02783" name="l02783"></a><span class="lineno"> 2783</span>  gmtime_r(&amp;raw, &amp;utc);</div>
+<div class="line"><a id="l02783" name="l02783"></a><span class="lineno"> 2783</span>  gmtime_r(&amp;raw, &amp;parts);</div>
 <div class="line"><a id="l02784" name="l02784"></a><span class="lineno"> 2784</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l02785" name="l02785"></a><span class="lineno"> 2785</span>  <span class="keywordtype">char</span> buffer[32];</div>
-<div class="line"><a id="l02786" name="l02786"></a><span class="lineno"> 2786</span>  <span class="keyword">const</span> <span class="keyword">auto</span> written = std::strftime(buffer, <span class="keyword">sizeof</span>(buffer), <span class="stringliteral">&quot;%Y-%m-%dT%H:%M:%SZ&quot;</span>, &amp;utc);</div>
-<div class="line"><a id="l02787" name="l02787"></a><span class="lineno"> 2787</span>  <span class="keywordflow">return</span> std::string(buffer, written);</div>
-<div class="line"><a id="l02788" name="l02788"></a><span class="lineno"> 2788</span>}</div>
+<div class="line"><a id="l02785" name="l02785"></a><span class="lineno"> 2785</span>  <span class="keywordflow">return</span> parts;</div>
+<div class="line"><a id="l02786" name="l02786"></a><span class="lineno"> 2786</span>}</div>
 </div>
-<div class="line"><a id="l02789" name="l02789"></a><span class="lineno"> 2789</span></div>
-<div class="foldopen" id="foldopen02801" data-start="{" data-end="}">
-<div class="line"><a id="l02801" name="l02801"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#a2f95c828e6b0e38b35ee39ac792b5978"> 2801</a></span><span class="keyword">inline</span> std::optional&lt;std::chrono::system_clock::time_point&gt; <a class="code hl_function" href="namespacealgotradelib.html#a2f95c828e6b0e38b35ee39ac792b5978">parse_iso8601_timestamp</a>(std::string_view value) {</div>
-<div class="line"><a id="l02802" name="l02802"></a><span class="lineno"> 2802</span>  <span class="comment">// The fixed layout first: `sscanf`&#39;s `%d` would accept signs, spaces and short fields.</span></div>
-<div class="line"><a id="l02803" name="l02803"></a><span class="lineno"> 2803</span>  <span class="keyword">const</span> <span class="keyword">auto</span> digits = [value](std::size_t from, std::size_t count) {</div>
-<div class="line"><a id="l02804" name="l02804"></a><span class="lineno"> 2804</span>    <span class="keywordflow">for</span> (std::size_t index = from; index &lt; from + count; ++index) {</div>
-<div class="line"><a id="l02805" name="l02805"></a><span class="lineno"> 2805</span>      <span class="keywordflow">if</span> (value[index] &lt; <span class="charliteral">&#39;0&#39;</span> || value[index] &gt; <span class="charliteral">&#39;9&#39;</span>) {</div>
-<div class="line"><a id="l02806" name="l02806"></a><span class="lineno"> 2806</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02807" name="l02807"></a><span class="lineno"> 2807</span>      }</div>
-<div class="line"><a id="l02808" name="l02808"></a><span class="lineno"> 2808</span>    }</div>
-<div class="line"><a id="l02809" name="l02809"></a><span class="lineno"> 2809</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l02810" name="l02810"></a><span class="lineno"> 2810</span>  };</div>
-<div class="line"><a id="l02811" name="l02811"></a><span class="lineno"> 2811</span>  <span class="keywordflow">if</span> (</div>
-<div class="line"><a id="l02812" name="l02812"></a><span class="lineno"> 2812</span>    value.size() &lt; 20 || !digits(0, 4) || value[4] != <span class="charliteral">&#39;-&#39;</span> || !digits(5, 2) || value[7] != <span class="charliteral">&#39;-&#39;</span> || !digits(8, 2) ||</div>
-<div class="line"><a id="l02813" name="l02813"></a><span class="lineno"> 2813</span>    value[10] != <span class="charliteral">&#39;T&#39;</span> || !digits(11, 2) || value[13] != <span class="charliteral">&#39;:&#39;</span> || !digits(14, 2) || value[16] != <span class="charliteral">&#39;:&#39;</span> || !digits(17, 2)</div>
-<div class="line"><a id="l02814" name="l02814"></a><span class="lineno"> 2814</span>  ) {</div>
-<div class="line"><a id="l02815" name="l02815"></a><span class="lineno"> 2815</span>    <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02816" name="l02816"></a><span class="lineno"> 2816</span>  }</div>
-<div class="line"><a id="l02817" name="l02817"></a><span class="lineno"> 2817</span>  <span class="keywordtype">int</span> year, month, day, hour, minute, second;</div>
-<div class="line"><a id="l02818" name="l02818"></a><span class="lineno"> 2818</span>  <span class="keywordflow">if</span> (std::sscanf(std::string(value).c_str(), <span class="stringliteral">&quot;%d-%d-%dT%d:%d:%d&quot;</span>, &amp;year, &amp;month, &amp;day, &amp;hour, &amp;minute, &amp;second) != 6) {</div>
-<div class="line"><a id="l02819" name="l02819"></a><span class="lineno"> 2819</span>    <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02820" name="l02820"></a><span class="lineno"> 2820</span>  }</div>
+<div class="line"><a id="l02787" name="l02787"></a><span class="lineno"> 2787</span></div>
+<div class="foldopen" id="foldopen02793" data-start="{" data-end="}">
+<div class="line"><a id="l02793" name="l02793"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#af4b441ce3e349ea7e5bd7e5c80eea53c"> 2793</a></span><span class="keyword">inline</span> std::string <a class="code hl_function" href="namespacealgotradelib.html#af4b441ce3e349ea7e5bd7e5c80eea53c">format_iso8601_utc</a>(std::chrono::system_clock::time_point value) {</div>
+<div class="line"><a id="l02794" name="l02794"></a><span class="lineno"> 2794</span>  <span class="keyword">const</span> <span class="keyword">auto</span> utc = <a class="code hl_function" href="namespacealgotradelib.html#ab43ac18799dc5fa07a626dc73705301d">utc_parts</a>(value);</div>
+<div class="line"><a id="l02795" name="l02795"></a><span class="lineno"> 2795</span>  <span class="keywordtype">char</span> buffer[32];</div>
+<div class="line"><a id="l02796" name="l02796"></a><span class="lineno"> 2796</span>  <span class="keyword">const</span> <span class="keyword">auto</span> written = std::strftime(buffer, <span class="keyword">sizeof</span>(buffer), <span class="stringliteral">&quot;%Y-%m-%dT%H:%M:%SZ&quot;</span>, &amp;utc);</div>
+<div class="line"><a id="l02797" name="l02797"></a><span class="lineno"> 2797</span>  <span class="keywordflow">return</span> std::string(buffer, written);</div>
+<div class="line"><a id="l02798" name="l02798"></a><span class="lineno"> 2798</span>}</div>
+</div>
+<div class="line"><a id="l02799" name="l02799"></a><span class="lineno"> 2799</span></div>
+<div class="foldopen" id="foldopen02811" data-start="{" data-end="}">
+<div class="line"><a id="l02811" name="l02811"></a><span class="lineno"><a class="line" href="namespacealgotradelib.html#a2f95c828e6b0e38b35ee39ac792b5978"> 2811</a></span><span class="keyword">inline</span> std::optional&lt;std::chrono::system_clock::time_point&gt; <a class="code hl_function" href="namespacealgotradelib.html#a2f95c828e6b0e38b35ee39ac792b5978">parse_iso8601_timestamp</a>(std::string_view value) {</div>
+<div class="line"><a id="l02812" name="l02812"></a><span class="lineno"> 2812</span>  <span class="comment">// The fixed layout first: `sscanf`&#39;s `%d` would accept signs, spaces and short fields.</span></div>
+<div class="line"><a id="l02813" name="l02813"></a><span class="lineno"> 2813</span>  <span class="keyword">const</span> <span class="keyword">auto</span> digits = [value](std::size_t from, std::size_t count) {</div>
+<div class="line"><a id="l02814" name="l02814"></a><span class="lineno"> 2814</span>    <span class="keywordflow">for</span> (std::size_t index = from; index &lt; from + count; ++index) {</div>
+<div class="line"><a id="l02815" name="l02815"></a><span class="lineno"> 2815</span>      <span class="keywordflow">if</span> (value[index] &lt; <span class="charliteral">&#39;0&#39;</span> || value[index] &gt; <span class="charliteral">&#39;9&#39;</span>) {</div>
+<div class="line"><a id="l02816" name="l02816"></a><span class="lineno"> 2816</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02817" name="l02817"></a><span class="lineno"> 2817</span>      }</div>
+<div class="line"><a id="l02818" name="l02818"></a><span class="lineno"> 2818</span>    }</div>
+<div class="line"><a id="l02819" name="l02819"></a><span class="lineno"> 2819</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l02820" name="l02820"></a><span class="lineno"> 2820</span>  };</div>
 <div class="line"><a id="l02821" name="l02821"></a><span class="lineno"> 2821</span>  <span class="keywordflow">if</span> (</div>
-<div class="line"><a id="l02822" name="l02822"></a><span class="lineno"> 2822</span>    !<a class="code hl_function" href="namespacealgotradelib.html#adc00701f34eddadb68c0adf22704eaea">is_valid_date</a>(<a class="code hl_struct" href="structalgotradelib_1_1Date.html">Date</a>{year, <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(month), <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(day)}) || hour &lt; 0 || hour &gt; 23 ||</div>
-<div class="line"><a id="l02823" name="l02823"></a><span class="lineno"> 2823</span>    minute &lt; 0 || minute &gt; 59 || second &lt; 0 || second &gt; 60</div>
+<div class="line"><a id="l02822" name="l02822"></a><span class="lineno"> 2822</span>    value.size() &lt; 20 || !digits(0, 4) || value[4] != <span class="charliteral">&#39;-&#39;</span> || !digits(5, 2) || value[7] != <span class="charliteral">&#39;-&#39;</span> || !digits(8, 2) ||</div>
+<div class="line"><a id="l02823" name="l02823"></a><span class="lineno"> 2823</span>    value[10] != <span class="charliteral">&#39;T&#39;</span> || !digits(11, 2) || value[13] != <span class="charliteral">&#39;:&#39;</span> || !digits(14, 2) || value[16] != <span class="charliteral">&#39;:&#39;</span> || !digits(17, 2)</div>
 <div class="line"><a id="l02824" name="l02824"></a><span class="lineno"> 2824</span>  ) {</div>
 <div class="line"><a id="l02825" name="l02825"></a><span class="lineno"> 2825</span>    <span class="keywordflow">return</span> std::nullopt;</div>
 <div class="line"><a id="l02826" name="l02826"></a><span class="lineno"> 2826</span>  }</div>
-<div class="line"><a id="l02827" name="l02827"></a><span class="lineno"> 2827</span> </div>
-<div class="line"><a id="l02828" name="l02828"></a><span class="lineno"> 2828</span>  <span class="comment">// An optional fraction of digits only, then the zone, then nothing.</span></div>
-<div class="line"><a id="l02829" name="l02829"></a><span class="lineno"> 2829</span>  std::size_t timezone_position = 19;</div>
-<div class="line"><a id="l02830" name="l02830"></a><span class="lineno"> 2830</span>  <span class="keywordflow">if</span> (value[19] == <span class="charliteral">&#39;.&#39;</span>) {</div>
-<div class="line"><a id="l02831" name="l02831"></a><span class="lineno"> 2831</span>    timezone_position = 20;</div>
-<div class="line"><a id="l02832" name="l02832"></a><span class="lineno"> 2832</span>    <span class="keywordflow">while</span> (timezone_position &lt; value.size() &amp;&amp; value[timezone_position] &gt;= <span class="charliteral">&#39;0&#39;</span> &amp;&amp; value[timezone_position] &lt;= <span class="charliteral">&#39;9&#39;</span>) {</div>
-<div class="line"><a id="l02833" name="l02833"></a><span class="lineno"> 2833</span>      ++timezone_position;</div>
-<div class="line"><a id="l02834" name="l02834"></a><span class="lineno"> 2834</span>    }</div>
-<div class="line"><a id="l02835" name="l02835"></a><span class="lineno"> 2835</span>    <span class="keywordflow">if</span> (timezone_position == 20) {</div>
-<div class="line"><a id="l02836" name="l02836"></a><span class="lineno"> 2836</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02837" name="l02837"></a><span class="lineno"> 2837</span>    }</div>
-<div class="line"><a id="l02838" name="l02838"></a><span class="lineno"> 2838</span>  }</div>
-<div class="line"><a id="l02839" name="l02839"></a><span class="lineno"> 2839</span>  <span class="keywordflow">if</span> (timezone_position &gt;= value.size()) {</div>
-<div class="line"><a id="l02840" name="l02840"></a><span class="lineno"> 2840</span>    <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02841" name="l02841"></a><span class="lineno"> 2841</span>  }</div>
-<div class="line"><a id="l02842" name="l02842"></a><span class="lineno"> 2842</span>  <span class="keyword">const</span> <span class="keywordtype">char</span> zone = value[timezone_position];</div>
-<div class="line"><a id="l02843" name="l02843"></a><span class="lineno"> 2843</span>  <span class="keywordflow">if</span> (zone == <span class="charliteral">&#39;Z&#39;</span>) {</div>
-<div class="line"><a id="l02844" name="l02844"></a><span class="lineno"> 2844</span>    <span class="keywordflow">if</span> (timezone_position + 1 != value.size()) {</div>
-<div class="line"><a id="l02845" name="l02845"></a><span class="lineno"> 2845</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02846" name="l02846"></a><span class="lineno"> 2846</span>    }</div>
-<div class="line"><a id="l02847" name="l02847"></a><span class="lineno"> 2847</span>  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (zone == <span class="charliteral">&#39;+&#39;</span> || zone == <span class="charliteral">&#39;-&#39;</span>) {</div>
-<div class="line"><a id="l02848" name="l02848"></a><span class="lineno"> 2848</span>    <span class="keywordflow">if</span> (</div>
-<div class="line"><a id="l02849" name="l02849"></a><span class="lineno"> 2849</span>      value.size() != timezone_position + 6 || !digits(timezone_position + 1, 2) ||</div>
-<div class="line"><a id="l02850" name="l02850"></a><span class="lineno"> 2850</span>      value[timezone_position + 3] != <span class="charliteral">&#39;:&#39;</span> || !digits(timezone_position + 4, 2)</div>
-<div class="line"><a id="l02851" name="l02851"></a><span class="lineno"> 2851</span>    ) {</div>
-<div class="line"><a id="l02852" name="l02852"></a><span class="lineno"> 2852</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02853" name="l02853"></a><span class="lineno"> 2853</span>    }</div>
-<div class="line"><a id="l02854" name="l02854"></a><span class="lineno"> 2854</span>  } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l02855" name="l02855"></a><span class="lineno"> 2855</span>    <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02856" name="l02856"></a><span class="lineno"> 2856</span>  }</div>
-<div class="line"><a id="l02857" name="l02857"></a><span class="lineno"> 2857</span> </div>
-<div class="line"><a id="l02858" name="l02858"></a><span class="lineno"> 2858</span>  std::tm time{};</div>
-<div class="line"><a id="l02859" name="l02859"></a><span class="lineno"> 2859</span>  time.tm_year = year - 1900;</div>
-<div class="line"><a id="l02860" name="l02860"></a><span class="lineno"> 2860</span>  time.tm_mon = month - 1;</div>
-<div class="line"><a id="l02861" name="l02861"></a><span class="lineno"> 2861</span>  time.tm_mday = day;</div>
-<div class="line"><a id="l02862" name="l02862"></a><span class="lineno"> 2862</span>  time.tm_hour = hour;</div>
-<div class="line"><a id="l02863" name="l02863"></a><span class="lineno"> 2863</span>  time.tm_min = minute;</div>
-<div class="line"><a id="l02864" name="l02864"></a><span class="lineno"> 2864</span>  time.tm_sec = second;</div>
-<div class="line"><a id="l02865" name="l02865"></a><span class="lineno"> 2865</span>  time.tm_isdst = 0;</div>
-<div class="line"><a id="l02866" name="l02866"></a><span class="lineno"> 2866</span><span class="preprocessor">#ifdef _WIN32</span></div>
-<div class="line"><a id="l02867" name="l02867"></a><span class="lineno"> 2867</span>  std::time_t utc = _mkgmtime(&amp;time);</div>
-<div class="line"><a id="l02868" name="l02868"></a><span class="lineno"> 2868</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l02869" name="l02869"></a><span class="lineno"> 2869</span>  std::time_t utc = timegm(&amp;time);</div>
-<div class="line"><a id="l02870" name="l02870"></a><span class="lineno"> 2870</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l02871" name="l02871"></a><span class="lineno"> 2871</span>  <span class="keywordflow">if</span> (utc == <span class="keyword">static_cast&lt;</span>std::time_t<span class="keyword">&gt;</span>(-1)) {</div>
-<div class="line"><a id="l02872" name="l02872"></a><span class="lineno"> 2872</span>    <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02873" name="l02873"></a><span class="lineno"> 2873</span>  }</div>
-<div class="line"><a id="l02874" name="l02874"></a><span class="lineno"> 2874</span> </div>
-<div class="line"><a id="l02875" name="l02875"></a><span class="lineno"> 2875</span>  <span class="keywordflow">if</span> (value[timezone_position] != <span class="charliteral">&#39;Z&#39;</span>) {</div>
-<div class="line"><a id="l02876" name="l02876"></a><span class="lineno"> 2876</span>    <span class="keywordtype">int</span> offset_hour, offset_minute;</div>
-<div class="line"><a id="l02877" name="l02877"></a><span class="lineno"> 2877</span>    <span class="keywordflow">if</span> (</div>
-<div class="line"><a id="l02878" name="l02878"></a><span class="lineno"> 2878</span>      std::sscanf(std::string(value.substr(timezone_position + 1)).c_str(), <span class="stringliteral">&quot;%d:%d&quot;</span>, &amp;offset_hour, &amp;offset_minute) != 2</div>
-<div class="line"><a id="l02879" name="l02879"></a><span class="lineno"> 2879</span>    ) {</div>
-<div class="line"><a id="l02880" name="l02880"></a><span class="lineno"> 2880</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02881" name="l02881"></a><span class="lineno"> 2881</span>    }</div>
-<div class="line"><a id="l02882" name="l02882"></a><span class="lineno"> 2882</span>    <span class="keywordflow">if</span> (offset_hour &gt; 23 || offset_minute &gt; 59) {</div>
-<div class="line"><a id="l02883" name="l02883"></a><span class="lineno"> 2883</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02884" name="l02884"></a><span class="lineno"> 2884</span>    }</div>
-<div class="line"><a id="l02885" name="l02885"></a><span class="lineno"> 2885</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> offset = offset_hour * 3600 + offset_minute * 60;</div>
-<div class="line"><a id="l02886" name="l02886"></a><span class="lineno"> 2886</span>    utc += value[timezone_position] == <span class="charliteral">&#39;+&#39;</span> ? -offset : offset;</div>
-<div class="line"><a id="l02887" name="l02887"></a><span class="lineno"> 2887</span>  }</div>
-<div class="line"><a id="l02888" name="l02888"></a><span class="lineno"> 2888</span> </div>
-<div class="line"><a id="l02889" name="l02889"></a><span class="lineno"> 2889</span>  <span class="keyword">auto</span> result = std::chrono::system_clock::from_time_t(utc);</div>
-<div class="line"><a id="l02890" name="l02890"></a><span class="lineno"> 2890</span>  <span class="keyword">const</span> <span class="keyword">auto</span> dot = value.find(<span class="charliteral">&#39;.&#39;</span>, 19);</div>
-<div class="line"><a id="l02891" name="l02891"></a><span class="lineno"> 2891</span>  <span class="keywordflow">if</span> (dot != std::string_view::npos &amp;&amp; dot &lt; timezone_position) {</div>
-<div class="line"><a id="l02892" name="l02892"></a><span class="lineno"> 2892</span>    std::uint32_t milliseconds = 0;</div>
-<div class="line"><a id="l02893" name="l02893"></a><span class="lineno"> 2893</span>    std::uint32_t factor = 100;</div>
-<div class="line"><a id="l02894" name="l02894"></a><span class="lineno"> 2894</span>    <span class="keywordflow">for</span> (std::size_t index = dot + 1; index &lt; timezone_position &amp;&amp; factor &gt; 0; ++index) {</div>
-<div class="line"><a id="l02895" name="l02895"></a><span class="lineno"> 2895</span>      <span class="keywordflow">if</span> (value[index] &lt; <span class="charliteral">&#39;0&#39;</span> || value[index] &gt; <span class="charliteral">&#39;9&#39;</span>) {</div>
-<div class="line"><a id="l02896" name="l02896"></a><span class="lineno"> 2896</span>        <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l02897" name="l02897"></a><span class="lineno"> 2897</span>      }</div>
-<div class="line"><a id="l02898" name="l02898"></a><span class="lineno"> 2898</span>      milliseconds += <span class="keyword">static_cast&lt;</span>std::uint32_t<span class="keyword">&gt;</span>(value[index] - <span class="charliteral">&#39;0&#39;</span>) * factor;</div>
-<div class="line"><a id="l02899" name="l02899"></a><span class="lineno"> 2899</span>      factor /= 10;</div>
-<div class="line"><a id="l02900" name="l02900"></a><span class="lineno"> 2900</span>    }</div>
-<div class="line"><a id="l02901" name="l02901"></a><span class="lineno"> 2901</span>    result += std::chrono::milliseconds(milliseconds);</div>
-<div class="line"><a id="l02902" name="l02902"></a><span class="lineno"> 2902</span>  }</div>
-<div class="line"><a id="l02903" name="l02903"></a><span class="lineno"> 2903</span>  <span class="keywordflow">return</span> result;</div>
-<div class="line"><a id="l02904" name="l02904"></a><span class="lineno"> 2904</span>}</div>
+<div class="line"><a id="l02827" name="l02827"></a><span class="lineno"> 2827</span>  <span class="keywordtype">int</span> year, month, day, hour, minute, second;</div>
+<div class="line"><a id="l02828" name="l02828"></a><span class="lineno"> 2828</span>  <span class="keywordflow">if</span> (std::sscanf(std::string(value).c_str(), <span class="stringliteral">&quot;%d-%d-%dT%d:%d:%d&quot;</span>, &amp;year, &amp;month, &amp;day, &amp;hour, &amp;minute, &amp;second) != 6) {</div>
+<div class="line"><a id="l02829" name="l02829"></a><span class="lineno"> 2829</span>    <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02830" name="l02830"></a><span class="lineno"> 2830</span>  }</div>
+<div class="line"><a id="l02831" name="l02831"></a><span class="lineno"> 2831</span>  <span class="keywordflow">if</span> (</div>
+<div class="line"><a id="l02832" name="l02832"></a><span class="lineno"> 2832</span>    !<a class="code hl_function" href="namespacealgotradelib.html#adc00701f34eddadb68c0adf22704eaea">is_valid_date</a>(<a class="code hl_struct" href="structalgotradelib_1_1Date.html">Date</a>{year, <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(month), <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(day)}) || hour &lt; 0 || hour &gt; 23 ||</div>
+<div class="line"><a id="l02833" name="l02833"></a><span class="lineno"> 2833</span>    minute &lt; 0 || minute &gt; 59 || second &lt; 0 || second &gt; 60</div>
+<div class="line"><a id="l02834" name="l02834"></a><span class="lineno"> 2834</span>  ) {</div>
+<div class="line"><a id="l02835" name="l02835"></a><span class="lineno"> 2835</span>    <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02836" name="l02836"></a><span class="lineno"> 2836</span>  }</div>
+<div class="line"><a id="l02837" name="l02837"></a><span class="lineno"> 2837</span> </div>
+<div class="line"><a id="l02838" name="l02838"></a><span class="lineno"> 2838</span>  <span class="comment">// An optional fraction of digits only, then the zone, then nothing.</span></div>
+<div class="line"><a id="l02839" name="l02839"></a><span class="lineno"> 2839</span>  std::size_t timezone_position = 19;</div>
+<div class="line"><a id="l02840" name="l02840"></a><span class="lineno"> 2840</span>  <span class="keywordflow">if</span> (value[19] == <span class="charliteral">&#39;.&#39;</span>) {</div>
+<div class="line"><a id="l02841" name="l02841"></a><span class="lineno"> 2841</span>    timezone_position = 20;</div>
+<div class="line"><a id="l02842" name="l02842"></a><span class="lineno"> 2842</span>    <span class="keywordflow">while</span> (timezone_position &lt; value.size() &amp;&amp; value[timezone_position] &gt;= <span class="charliteral">&#39;0&#39;</span> &amp;&amp; value[timezone_position] &lt;= <span class="charliteral">&#39;9&#39;</span>) {</div>
+<div class="line"><a id="l02843" name="l02843"></a><span class="lineno"> 2843</span>      ++timezone_position;</div>
+<div class="line"><a id="l02844" name="l02844"></a><span class="lineno"> 2844</span>    }</div>
+<div class="line"><a id="l02845" name="l02845"></a><span class="lineno"> 2845</span>    <span class="keywordflow">if</span> (timezone_position == 20) {</div>
+<div class="line"><a id="l02846" name="l02846"></a><span class="lineno"> 2846</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02847" name="l02847"></a><span class="lineno"> 2847</span>    }</div>
+<div class="line"><a id="l02848" name="l02848"></a><span class="lineno"> 2848</span>  }</div>
+<div class="line"><a id="l02849" name="l02849"></a><span class="lineno"> 2849</span>  <span class="keywordflow">if</span> (timezone_position &gt;= value.size()) {</div>
+<div class="line"><a id="l02850" name="l02850"></a><span class="lineno"> 2850</span>    <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02851" name="l02851"></a><span class="lineno"> 2851</span>  }</div>
+<div class="line"><a id="l02852" name="l02852"></a><span class="lineno"> 2852</span>  <span class="keyword">const</span> <span class="keywordtype">char</span> zone = value[timezone_position];</div>
+<div class="line"><a id="l02853" name="l02853"></a><span class="lineno"> 2853</span>  <span class="keywordflow">if</span> (zone == <span class="charliteral">&#39;Z&#39;</span>) {</div>
+<div class="line"><a id="l02854" name="l02854"></a><span class="lineno"> 2854</span>    <span class="keywordflow">if</span> (timezone_position + 1 != value.size()) {</div>
+<div class="line"><a id="l02855" name="l02855"></a><span class="lineno"> 2855</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02856" name="l02856"></a><span class="lineno"> 2856</span>    }</div>
+<div class="line"><a id="l02857" name="l02857"></a><span class="lineno"> 2857</span>  } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (zone == <span class="charliteral">&#39;+&#39;</span> || zone == <span class="charliteral">&#39;-&#39;</span>) {</div>
+<div class="line"><a id="l02858" name="l02858"></a><span class="lineno"> 2858</span>    <span class="keywordflow">if</span> (</div>
+<div class="line"><a id="l02859" name="l02859"></a><span class="lineno"> 2859</span>      value.size() != timezone_position + 6 || !digits(timezone_position + 1, 2) ||</div>
+<div class="line"><a id="l02860" name="l02860"></a><span class="lineno"> 2860</span>      value[timezone_position + 3] != <span class="charliteral">&#39;:&#39;</span> || !digits(timezone_position + 4, 2)</div>
+<div class="line"><a id="l02861" name="l02861"></a><span class="lineno"> 2861</span>    ) {</div>
+<div class="line"><a id="l02862" name="l02862"></a><span class="lineno"> 2862</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02863" name="l02863"></a><span class="lineno"> 2863</span>    }</div>
+<div class="line"><a id="l02864" name="l02864"></a><span class="lineno"> 2864</span>  } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l02865" name="l02865"></a><span class="lineno"> 2865</span>    <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02866" name="l02866"></a><span class="lineno"> 2866</span>  }</div>
+<div class="line"><a id="l02867" name="l02867"></a><span class="lineno"> 2867</span> </div>
+<div class="line"><a id="l02868" name="l02868"></a><span class="lineno"> 2868</span>  std::tm time{};</div>
+<div class="line"><a id="l02869" name="l02869"></a><span class="lineno"> 2869</span>  time.tm_year = year - 1900;</div>
+<div class="line"><a id="l02870" name="l02870"></a><span class="lineno"> 2870</span>  time.tm_mon = month - 1;</div>
+<div class="line"><a id="l02871" name="l02871"></a><span class="lineno"> 2871</span>  time.tm_mday = day;</div>
+<div class="line"><a id="l02872" name="l02872"></a><span class="lineno"> 2872</span>  time.tm_hour = hour;</div>
+<div class="line"><a id="l02873" name="l02873"></a><span class="lineno"> 2873</span>  time.tm_min = minute;</div>
+<div class="line"><a id="l02874" name="l02874"></a><span class="lineno"> 2874</span>  time.tm_sec = second;</div>
+<div class="line"><a id="l02875" name="l02875"></a><span class="lineno"> 2875</span>  time.tm_isdst = 0;</div>
+<div class="line"><a id="l02876" name="l02876"></a><span class="lineno"> 2876</span><span class="preprocessor">#ifdef _WIN32</span></div>
+<div class="line"><a id="l02877" name="l02877"></a><span class="lineno"> 2877</span>  std::time_t utc = _mkgmtime(&amp;time);</div>
+<div class="line"><a id="l02878" name="l02878"></a><span class="lineno"> 2878</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l02879" name="l02879"></a><span class="lineno"> 2879</span>  std::time_t utc = timegm(&amp;time);</div>
+<div class="line"><a id="l02880" name="l02880"></a><span class="lineno"> 2880</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l02881" name="l02881"></a><span class="lineno"> 2881</span>  <span class="keywordflow">if</span> (utc == <span class="keyword">static_cast&lt;</span>std::time_t<span class="keyword">&gt;</span>(-1)) {</div>
+<div class="line"><a id="l02882" name="l02882"></a><span class="lineno"> 2882</span>    <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02883" name="l02883"></a><span class="lineno"> 2883</span>  }</div>
+<div class="line"><a id="l02884" name="l02884"></a><span class="lineno"> 2884</span> </div>
+<div class="line"><a id="l02885" name="l02885"></a><span class="lineno"> 2885</span>  <span class="keywordflow">if</span> (value[timezone_position] != <span class="charliteral">&#39;Z&#39;</span>) {</div>
+<div class="line"><a id="l02886" name="l02886"></a><span class="lineno"> 2886</span>    <span class="keywordtype">int</span> offset_hour, offset_minute;</div>
+<div class="line"><a id="l02887" name="l02887"></a><span class="lineno"> 2887</span>    <span class="keywordflow">if</span> (</div>
+<div class="line"><a id="l02888" name="l02888"></a><span class="lineno"> 2888</span>      std::sscanf(std::string(value.substr(timezone_position + 1)).c_str(), <span class="stringliteral">&quot;%d:%d&quot;</span>, &amp;offset_hour, &amp;offset_minute) != 2</div>
+<div class="line"><a id="l02889" name="l02889"></a><span class="lineno"> 2889</span>    ) {</div>
+<div class="line"><a id="l02890" name="l02890"></a><span class="lineno"> 2890</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02891" name="l02891"></a><span class="lineno"> 2891</span>    }</div>
+<div class="line"><a id="l02892" name="l02892"></a><span class="lineno"> 2892</span>    <span class="keywordflow">if</span> (offset_hour &gt; 23 || offset_minute &gt; 59) {</div>
+<div class="line"><a id="l02893" name="l02893"></a><span class="lineno"> 2893</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02894" name="l02894"></a><span class="lineno"> 2894</span>    }</div>
+<div class="line"><a id="l02895" name="l02895"></a><span class="lineno"> 2895</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> offset = offset_hour * 3600 + offset_minute * 60;</div>
+<div class="line"><a id="l02896" name="l02896"></a><span class="lineno"> 2896</span>    utc += value[timezone_position] == <span class="charliteral">&#39;+&#39;</span> ? -offset : offset;</div>
+<div class="line"><a id="l02897" name="l02897"></a><span class="lineno"> 2897</span>  }</div>
+<div class="line"><a id="l02898" name="l02898"></a><span class="lineno"> 2898</span> </div>
+<div class="line"><a id="l02899" name="l02899"></a><span class="lineno"> 2899</span>  <span class="keyword">auto</span> result = std::chrono::system_clock::from_time_t(utc);</div>
+<div class="line"><a id="l02900" name="l02900"></a><span class="lineno"> 2900</span>  <span class="keyword">const</span> <span class="keyword">auto</span> dot = value.find(<span class="charliteral">&#39;.&#39;</span>, 19);</div>
+<div class="line"><a id="l02901" name="l02901"></a><span class="lineno"> 2901</span>  <span class="keywordflow">if</span> (dot != std::string_view::npos &amp;&amp; dot &lt; timezone_position) {</div>
+<div class="line"><a id="l02902" name="l02902"></a><span class="lineno"> 2902</span>    std::uint32_t milliseconds = 0;</div>
+<div class="line"><a id="l02903" name="l02903"></a><span class="lineno"> 2903</span>    std::uint32_t factor = 100;</div>
+<div class="line"><a id="l02904" name="l02904"></a><span class="lineno"> 2904</span>    <span class="keywordflow">for</span> (std::size_t index = dot + 1; index &lt; timezone_position &amp;&amp; factor &gt; 0; ++index) {</div>
+<div class="line"><a id="l02905" name="l02905"></a><span class="lineno"> 2905</span>      <span class="keywordflow">if</span> (value[index] &lt; <span class="charliteral">&#39;0&#39;</span> || value[index] &gt; <span class="charliteral">&#39;9&#39;</span>) {</div>
+<div class="line"><a id="l02906" name="l02906"></a><span class="lineno"> 2906</span>        <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l02907" name="l02907"></a><span class="lineno"> 2907</span>      }</div>
+<div class="line"><a id="l02908" name="l02908"></a><span class="lineno"> 2908</span>      milliseconds += <span class="keyword">static_cast&lt;</span>std::uint32_t<span class="keyword">&gt;</span>(value[index] - <span class="charliteral">&#39;0&#39;</span>) * factor;</div>
+<div class="line"><a id="l02909" name="l02909"></a><span class="lineno"> 2909</span>      factor /= 10;</div>
+<div class="line"><a id="l02910" name="l02910"></a><span class="lineno"> 2910</span>    }</div>
+<div class="line"><a id="l02911" name="l02911"></a><span class="lineno"> 2911</span>    result += std::chrono::milliseconds(milliseconds);</div>
+<div class="line"><a id="l02912" name="l02912"></a><span class="lineno"> 2912</span>  }</div>
+<div class="line"><a id="l02913" name="l02913"></a><span class="lineno"> 2913</span>  <span class="keywordflow">return</span> result;</div>
+<div class="line"><a id="l02914" name="l02914"></a><span class="lineno"> 2914</span>}</div>
 </div>
-<div class="line"><a id="l02905" name="l02905"></a><span class="lineno"> 2905</span> </div>
-<div class="line"><a id="l02906" name="l02906"></a><span class="lineno"> 2906</span>} <span class="comment">// namespace algotradelib</span></div>
-<div class="line"><a id="l02907" name="l02907"></a><span class="lineno"> 2907</span> </div>
-<div class="line"><a id="l02908" name="l02908"></a><span class="lineno"> 2908</span><span class="keyword">namespace </span>std {</div>
-<div class="line"><a id="l02909" name="l02909"></a><span class="lineno"> 2909</span></div>
-<div class="line"><a id="l02914" name="l02914"></a><span class="lineno"> 2914</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Broker&gt;</div>
-<div class="foldopen" id="foldopen02915" data-start="{" data-end="};">
-<div class="line"><a id="l02915" name="l02915"></a><span class="lineno"><a class="line" href="structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html"> 2915</a></span><span class="keyword">struct </span>hash&lt;<a class="code hl_namespace" href="namespacealgotradelib.html">algotradelib</a>::OrderRef&lt;Broker&gt;&gt; {</div>
-<div class="foldopen" id="foldopen02921" data-start="{" data-end="}">
-<div class="line"><a id="l02921" name="l02921"></a><span class="lineno"><a class="line" href="structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html#a8986298970cdfcc54832b22d4a08531a"> 2921</a></span>  std::size_t <a class="code hl_function" href="structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html#a8986298970cdfcc54832b22d4a08531a">operator()</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1OrderRef.html">algotradelib::OrderRef&lt;Broker&gt;</a>&amp; ref) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l02922" name="l02922"></a><span class="lineno"> 2922</span>    std::size_t seed = hash&lt;std::string&gt;{}(ref.primary_);</div>
-<div class="line"><a id="l02923" name="l02923"></a><span class="lineno"> 2923</span>    seed ^= hash&lt;std::string&gt;{}(ref.secondary_) + 0x9e3779b97f4a7c15ULL + (seed &lt;&lt; 6) + (seed &gt;&gt; 2);</div>
-<div class="line"><a id="l02924" name="l02924"></a><span class="lineno"> 2924</span>    <span class="keywordflow">return</span> seed;</div>
-<div class="line"><a id="l02925" name="l02925"></a><span class="lineno"> 2925</span>  }</div>
+<div class="line"><a id="l02915" name="l02915"></a><span class="lineno"> 2915</span> </div>
+<div class="line"><a id="l02916" name="l02916"></a><span class="lineno"> 2916</span>} <span class="comment">// namespace algotradelib</span></div>
+<div class="line"><a id="l02917" name="l02917"></a><span class="lineno"> 2917</span> </div>
+<div class="line"><a id="l02918" name="l02918"></a><span class="lineno"> 2918</span><span class="keyword">namespace </span>std {</div>
+<div class="line"><a id="l02919" name="l02919"></a><span class="lineno"> 2919</span></div>
+<div class="line"><a id="l02924" name="l02924"></a><span class="lineno"> 2924</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Broker&gt;</div>
+<div class="foldopen" id="foldopen02925" data-start="{" data-end="};">
+<div class="line"><a id="l02925" name="l02925"></a><span class="lineno"><a class="line" href="structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html"> 2925</a></span><span class="keyword">struct </span>hash&lt;<a class="code hl_namespace" href="namespacealgotradelib.html">algotradelib</a>::OrderRef&lt;Broker&gt;&gt; {</div>
+<div class="foldopen" id="foldopen02931" data-start="{" data-end="}">
+<div class="line"><a id="l02931" name="l02931"></a><span class="lineno"><a class="line" href="structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html#a8986298970cdfcc54832b22d4a08531a"> 2931</a></span>  std::size_t <a class="code hl_function" href="structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html#a8986298970cdfcc54832b22d4a08531a">operator()</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1OrderRef.html">algotradelib::OrderRef&lt;Broker&gt;</a>&amp; ref) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l02932" name="l02932"></a><span class="lineno"> 2932</span>    std::size_t seed = hash&lt;std::string&gt;{}(ref.primary_);</div>
+<div class="line"><a id="l02933" name="l02933"></a><span class="lineno"> 2933</span>    seed ^= hash&lt;std::string&gt;{}(ref.secondary_) + 0x9e3779b97f4a7c15ULL + (seed &lt;&lt; 6) + (seed &gt;&gt; 2);</div>
+<div class="line"><a id="l02934" name="l02934"></a><span class="lineno"> 2934</span>    <span class="keywordflow">return</span> seed;</div>
+<div class="line"><a id="l02935" name="l02935"></a><span class="lineno"> 2935</span>  }</div>
 </div>
-<div class="line"><a id="l02926" name="l02926"></a><span class="lineno"> 2926</span>};</div>
+<div class="line"><a id="l02936" name="l02936"></a><span class="lineno"> 2936</span>};</div>
 </div>
-<div class="line"><a id="l02927" name="l02927"></a><span class="lineno"> 2927</span> </div>
-<div class="line"><a id="l02928" name="l02928"></a><span class="lineno"> 2928</span>} <span class="comment">// namespace std</span></div>
+<div class="line"><a id="l02937" name="l02937"></a><span class="lineno"> 2937</span> </div>
+<div class="line"><a id="l02938" name="l02938"></a><span class="lineno"> 2938</span>} <span class="comment">// namespace std</span></div>
 <div class="ttc" id="aclassalgotradelib_1_1Code_html"><div class="ttname"><a href="classalgotradelib_1_1Code.html">algotradelib::Code</a></div><div class="ttdoc">A short uppercase code (letters, digits, _), stored inline without allocation.</div><div class="ttdef"><b>Definition</b> <a href="#l00259">types.hpp:259</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1Code_html_a4b5014d06ac5e45cabb39f49a034ee46"><div class="ttname"><a href="classalgotradelib_1_1Code.html#a4b5014d06ac5e45cabb39f49a034ee46">algotradelib::Code::empty</a></div><div class="ttdeci">bool empty() const noexcept</div><div class="ttdoc">Tests whether the code is empty.</div><div class="ttdef"><b>Definition</b> <a href="#l00328">types.hpp:328</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1Code_html_a64529bdad5c4a6ba9861d5f7517b2d4d"><div class="ttname"><a href="classalgotradelib_1_1Code.html#a64529bdad5c4a6ba9861d5f7517b2d4d">algotradelib::Code::operator!=</a></div><div class="ttdeci">friend bool operator!=(const Code &amp;lhs, const Code &amp;rhs)</div><div class="ttdoc">Compares two codes for inequality.</div><div class="ttdef"><b>Definition</b> <a href="#l00364">types.hpp:364</a></div></div>
@@ -2168,7 +2175,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('types_8hpp_sou
 <div class="ttc" id="anamespacealgotradelib_html_a2c629c60e8ee023bdd31bbc8b58a63d0"><div class="ttname"><a href="namespacealgotradelib.html#a2c629c60e8ee023bdd31bbc8b58a63d0">algotradelib::CommissionOrigin</a></div><div class="ttdeci">CommissionOrigin</div><div class="ttdoc">Where a commission schedule&#39;s numbers came from.</div><div class="ttdef"><b>Definition</b> <a href="#l01693">types.hpp:1693</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a2c629c60e8ee023bdd31bbc8b58a63d0ab8c3c0fd23e8475c72789dc7ac4ac8fb"><div class="ttname"><a href="namespacealgotradelib.html#a2c629c60e8ee023bdd31bbc8b58a63d0ab8c3c0fd23e8475c72789dc7ac4ac8fb">algotradelib::CommissionOrigin::CALLER_STATED</a></div><div class="ttdeci">@ CALLER_STATED</div><div class="ttdoc">The caller stated them, from a fee page or their own agreement.</div><div class="ttdef"><b>Definition</b> <a href="#l01697">types.hpp:1697</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a2c629c60e8ee023bdd31bbc8b58a63d0acec91e369cafe0d06fd0b00bdb49a230"><div class="ttname"><a href="namespacealgotradelib.html#a2c629c60e8ee023bdd31bbc8b58a63d0acec91e369cafe0d06fd0b00bdb49a230">algotradelib::CommissionOrigin::BROKER_PUBLISHED</a></div><div class="ttdeci">@ BROKER_PUBLISHED</div><div class="ttdoc">The broker published them, through an inquiry the library made.</div><div class="ttdef"><b>Definition</b> <a href="#l01695">types.hpp:1695</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a2f95c828e6b0e38b35ee39ac792b5978"><div class="ttname"><a href="namespacealgotradelib.html#a2f95c828e6b0e38b35ee39ac792b5978">algotradelib::parse_iso8601_timestamp</a></div><div class="ttdeci">std::optional&lt; std::chrono::system_clock::time_point &gt; parse_iso8601_timestamp(std::string_view value)</div><div class="ttdoc">Parses an ISO 8601 timestamp, YYYY-MM-DDTHH:MM:SS[.fraction] followed by Z or a +hh:mm/-hh:mm offset.</div><div class="ttdef"><b>Definition</b> <a href="#l02801">types.hpp:2801</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a2f95c828e6b0e38b35ee39ac792b5978"><div class="ttname"><a href="namespacealgotradelib.html#a2f95c828e6b0e38b35ee39ac792b5978">algotradelib::parse_iso8601_timestamp</a></div><div class="ttdeci">std::optional&lt; std::chrono::system_clock::time_point &gt; parse_iso8601_timestamp(std::string_view value)</div><div class="ttdoc">Parses an ISO 8601 timestamp, YYYY-MM-DDTHH:MM:SS[.fraction] followed by Z or a +hh:mm/-hh:mm offset.</div><div class="ttdef"><b>Definition</b> <a href="#l02811">types.hpp:2811</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a32b5107350c20fa608e39e43cb3372d5"><div class="ttname"><a href="namespacealgotradelib.html#a32b5107350c20fa608e39e43cb3372d5">algotradelib::commission_origin_names_tariff</a></div><div class="ttdeci">constexpr bool commission_origin_names_tariff(CommissionOrigin origin) noexcept</div><div class="ttdoc">Tests whether a schedule of this origin must name the tariff it was read from.</div><div class="ttdef"><b>Definition</b> <a href="#l01720">types.hpp:1720</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a33578d53c14c1cdf3c62eb42a2780996"><div class="ttname"><a href="namespacealgotradelib.html#a33578d53c14c1cdf3c62eb42a2780996">algotradelib::lists_every_value</a></div><div class="ttdeci">constexpr bool lists_every_value(const std::array&lt; Enum, N &gt; &amp;values, IsEnumerator is_enumerator) noexcept</div><div class="ttdoc">Tests whether a list holds every value of an enum exactly once, in any order.</div><div class="ttdef"><b>Definition</b> <a href="enum__values_8hpp_source.html#l00086">enum_values.hpp:86</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_a335ec3c766096d099ef665c6668b82cf"><div class="ttname"><a href="namespacealgotradelib.html#a335ec3c766096d099ef665c6668b82cf">algotradelib::decimal_add</a></div><div class="ttdeci">std::optional&lt; Decimal64 &gt; decimal_add(const Decimal64 &amp;lhs, const Decimal64 &amp;rhs)</div><div class="ttdoc">Adds two decimals exactly.</div><div class="ttdef"><b>Definition</b> <a href="#l00776">types.hpp:776</a></div></div>
@@ -2219,6 +2226,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('types_8hpp_sou
 <div class="ttc" id="anamespacealgotradelib_html_a9fc162948f78288f2fbe4f0ed8e1de5eaf3ea15f01999fd6406ecf9096b25cdbc"><div class="ttname"><a href="namespacealgotradelib.html#a9fc162948f78288f2fbe4f0ed8e1de5eaf3ea15f01999fd6406ecf9096b25cdbc">algotradelib::OrderSession::GTP</a></div><div class="ttdeci">@ GTP</div><div class="ttdoc">NXT&#39;s GTP session.</div><div class="ttdef"><b>Definition</b> <a href="#l02180">types.hpp:2180</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_aa050426106a5d5f6136ba01a636fe3e6"><div class="ttname"><a href="namespacealgotradelib.html#aa050426106a5d5f6136ba01a636fe3e6">algotradelib::commission_origin_is_broker</a></div><div class="ttdeci">constexpr bool commission_origin_is_broker(CommissionOrigin origin) noexcept</div><div class="ttdoc">Tests whether commission rates of this origin came from the broker.</div><div class="ttdef"><b>Definition</b> <a href="#l01705">types.hpp:1705</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_aa49b19dede2f29ad86b989492cebb3fa"><div class="ttname"><a href="namespacealgotradelib.html#aa49b19dede2f29ad86b989492cebb3fa">algotradelib::venue_name</a></div><div class="ttdeci">constexpr std::string_view venue_name(Venue venue) noexcept</div><div class="ttdoc">Returns a display name for a venue, such as &quot;KRX&quot;.</div><div class="ttdef"><b>Definition</b> <a href="#l00060">types.hpp:60</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_ab43ac18799dc5fa07a626dc73705301d"><div class="ttname"><a href="namespacealgotradelib.html#ab43ac18799dc5fa07a626dc73705301d">algotradelib::utc_parts</a></div><div class="ttdeci">std::tm utc_parts(std::chrono::system_clock::time_point value)</div><div class="ttdoc">Splits an instant into its calendar date and time of day in UTC.</div><div class="ttdef"><b>Definition</b> <a href="#l02776">types.hpp:2776</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_abb26206f7f47d73b0f4476af6af4537b"><div class="ttname"><a href="namespacealgotradelib.html#abb26206f7f47d73b0f4476af6af4537b">algotradelib::all_order_sides</a></div><div class="ttdeci">constexpr std::array&lt; OrderSide, 2 &gt; all_order_sides</div><div class="ttdoc">Every OrderSide, in declaration order.</div><div class="ttdef"><b>Definition</b> <a href="#l02006">types.hpp:2006</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_abbbdfc8d57f6d397cba4eb5fd4c46490"><div class="ttname"><a href="namespacealgotradelib.html#abbbdfc8d57f6d397cba4eb5fd4c46490">algotradelib::replace_with</a></div><div class="ttdeci">AmendInstruction replace_with(const WorkingOrder&lt; Broker &gt; &amp;order, OrderShape shape, std::optional&lt; Decimal64 &gt; quantity=std::nullopt)</div><div class="ttdoc">Makes an instruction changing a working order to a new shape.</div><div class="ttdef"><b>Definition</b> <a href="#l02741">types.hpp:2741</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_abe3d9c4a1548c2630799f32df94b2b91"><div class="ttname"><a href="namespacealgotradelib.html#abe3d9c4a1548c2630799f32df94b2b91">algotradelib::decimal_subtract</a></div><div class="ttdeci">std::optional&lt; Decimal64 &gt; decimal_subtract(const Decimal64 &amp;lhs, const Decimal64 &amp;rhs)</div><div class="ttdoc">Subtracts two decimals exactly.</div><div class="ttdef"><b>Definition</b> <a href="#l00799">types.hpp:799</a></div></div>
@@ -2240,7 +2248,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('types_8hpp_sou
 <div class="ttc" id="anamespacealgotradelib_html_ae2d6f37a7311b1956dac26c57b416067"><div class="ttname"><a href="namespacealgotradelib.html#ae2d6f37a7311b1956dac26c57b416067">algotradelib::OrderSide</a></div><div class="ttdeci">OrderSide</div><div class="ttdoc">The side of an order: its economic direction, buy or sell.</div><div class="ttdef"><b>Definition</b> <a href="#l02000">types.hpp:2000</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_ae5999a72e72c81f2a016fa0a7180e058a5b1d59b5451c06afb65ab1bc2713cfb4"><div class="ttname"><a href="namespacealgotradelib.html#ae5999a72e72c81f2a016fa0a7180e058a5b1d59b5451c06afb65ab1bc2713cfb4">algotradelib::BarUnit::DAY</a></div><div class="ttdeci">@ DAY</div><div class="ttdoc">A trading day, which is not 24 hours.</div><div class="ttdef"><b>Definition</b> <a href="market__data_8hpp_source.html#l00024">market_data.hpp:24</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_ae8cb581fc9d42e32c7e570348103c447"><div class="ttname"><a href="namespacealgotradelib.html#ae8cb581fc9d42e32c7e570348103c447">algotradelib::amended_trigger_price</a></div><div class="ttdeci">std::optional&lt; Decimal64 &gt; amended_trigger_price(const AmendInstruction &amp;instruction)</div><div class="ttdoc">Returns the trigger price an amendment leaves the order with.</div><div class="ttdef"><b>Definition</b> <a href="#l02598">types.hpp:2598</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_af4b441ce3e349ea7e5bd7e5c80eea53c"><div class="ttname"><a href="namespacealgotradelib.html#af4b441ce3e349ea7e5bd7e5c80eea53c">algotradelib::format_iso8601_utc</a></div><div class="ttdeci">std::string format_iso8601_utc(std::chrono::system_clock::time_point value)</div><div class="ttdoc">Formats an instant as an ISO 8601 timestamp in UTC, such as 2026-10-06T00:30:00Z.</div><div class="ttdef"><b>Definition</b> <a href="#l02776">types.hpp:2776</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_af4b441ce3e349ea7e5bd7e5c80eea53c"><div class="ttname"><a href="namespacealgotradelib.html#af4b441ce3e349ea7e5bd7e5c80eea53c">algotradelib::format_iso8601_utc</a></div><div class="ttdeci">std::string format_iso8601_utc(std::chrono::system_clock::time_point value)</div><div class="ttdoc">Formats an instant as an ISO 8601 timestamp in UTC, such as 2026-10-06T00:30:00Z.</div><div class="ttdef"><b>Definition</b> <a href="#l02793">types.hpp:2793</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_afafaa7889ff1f6a57522c986a3482629"><div class="ttname"><a href="namespacealgotradelib.html#afafaa7889ff1f6a57522c986a3482629">algotradelib::all_times_in_force</a></div><div class="ttdeci">constexpr std::array&lt; TimeInForce, 5 &gt; all_times_in_force</div><div class="ttdoc">Every TimeInForce, in declaration order.</div><div class="ttdef"><b>Definition</b> <a href="#l02130">types.hpp:2130</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_afc1c52a4ff48a22103c77ab744d53dd0"><div class="ttname"><a href="namespacealgotradelib.html#afc1c52a4ff48a22103c77ab744d53dd0">algotradelib::all_countries</a></div><div class="ttdeci">constexpr std::array&lt; Country, 2 &gt; all_countries</div><div class="ttdoc">Every Country, in declaration order.</div><div class="ttdef"><b>Definition</b> <a href="#l00038">types.hpp:38</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html_afd278b715ef040458d306305652e2aec"><div class="ttname"><a href="namespacealgotradelib.html#afd278b715ef040458d306305652e2aec">algotradelib::resting_shape</a></div><div class="ttdeci">OrderShape resting_shape(const WorkingOrder&lt; Broker &gt; &amp;order)</div><div class="ttdoc">Returns a working order&#39;s current shape.</div><div class="ttdef"><b>Definition</b> <a href="#l02672">types.hpp:2672</a></div></div>
@@ -2434,7 +2442,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('types_8hpp_sou
 <div class="ttc" id="astructalgotradelib_1_1WorkingOrders_html"><div class="ttname"><a href="structalgotradelib_1_1WorkingOrders.html">algotradelib::WorkingOrders</a></div><div class="ttdoc">The orders open to modification or cancellation at one point in time.</div><div class="ttdef"><b>Definition</b> <a href="#l02639">types.hpp:2639</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1WorkingOrders_html_ac85619fcc7968e970222e4b666f03753"><div class="ttname"><a href="structalgotradelib_1_1WorkingOrders.html#ac85619fcc7968e970222e4b666f03753">algotradelib::WorkingOrders&lt; binance::Broker &gt;::orders_</a></div><div class="ttdeci">std::vector&lt; WorkingOrder&lt; Broker &gt; &gt; orders_</div><div class="ttdef"><b>Definition</b> <a href="#l02641">types.hpp:2641</a></div></div>
 <div class="ttc" id="astructalgotradelib_1_1WorkingOrders_html_afd0bee8d7930397087449196b499c13c"><div class="ttname"><a href="structalgotradelib_1_1WorkingOrders.html#afd0bee8d7930397087449196b499c13c">algotradelib::WorkingOrders&lt; binance::Broker &gt;::received_at_</a></div><div class="ttdeci">std::chrono::system_clock::time_point received_at_</div><div class="ttdef"><b>Definition</b> <a href="#l02643">types.hpp:2643</a></div></div>
-<div class="ttc" id="astructstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4_html_a8986298970cdfcc54832b22d4a08531a"><div class="ttname"><a href="structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html#a8986298970cdfcc54832b22d4a08531a">std::hash&lt; algotradelib::OrderRef&lt; Broker &gt; &gt;::operator()</a></div><div class="ttdeci">std::size_t operator()(const algotradelib::OrderRef&lt; Broker &gt; &amp;ref) const noexcept</div><div class="ttdoc">Hashes both parts of the reference.</div><div class="ttdef"><b>Definition</b> <a href="#l02921">types.hpp:2921</a></div></div>
+<div class="ttc" id="astructstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4_html_a8986298970cdfcc54832b22d4a08531a"><div class="ttname"><a href="structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html#a8986298970cdfcc54832b22d4a08531a">std::hash&lt; algotradelib::OrderRef&lt; Broker &gt; &gt;::operator()</a></div><div class="ttdeci">std::size_t operator()(const algotradelib::OrderRef&lt; Broker &gt; &amp;ref) const noexcept</div><div class="ttdoc">Hashes both parts of the reference.</div><div class="ttdef"><b>Definition</b> <a href="#l02931">types.hpp:2931</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

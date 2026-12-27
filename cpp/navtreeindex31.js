@@ -1,5 +1,13 @@
 var NAVTREEINDEX31 =
 {
+"structalgotradelib_1_1runner_1_1RunRecord.html#a9d05c73885048992722c2bef84244fd9":[1,0,0,14,58,7],
+"structalgotradelib_1_1runner_1_1RunRecord.html#a9d05c73885048992722c2bef84244fd9":[2,0,0,13,58,7],
+"structalgotradelib_1_1runner_1_1RunRecord.html#acf8a89424778bda71477db5b1f0ce3be":[1,0,0,14,58,4],
+"structalgotradelib_1_1runner_1_1RunRecord.html#acf8a89424778bda71477db5b1f0ce3be":[2,0,0,13,58,4],
+"structalgotradelib_1_1runner_1_1RunRecord.html#aee0a9cd76227c6d7ccf0b5c90495563d":[1,0,0,14,58,5],
+"structalgotradelib_1_1runner_1_1RunRecord.html#aee0a9cd76227c6d7ccf0b5c90495563d":[2,0,0,13,58,5],
+"structalgotradelib_1_1runner_1_1RunRecoverySummary.html":[1,0,0,14,59],
+"structalgotradelib_1_1runner_1_1RunRecoverySummary.html":[2,0,0,13,59],
 "structalgotradelib_1_1runner_1_1RunRecoverySummary.html#a3c5cc354e3129f2fdf6089b9e331e120":[1,0,0,14,59,8],
 "structalgotradelib_1_1runner_1_1RunRecoverySummary.html#a3c5cc354e3129f2fdf6089b9e331e120":[2,0,0,13,59,8],
 "structalgotradelib_1_1runner_1_1RunRecoverySummary.html#a4bf391ae1d1f529dbd6e144de6c0831e":[1,0,0,14,59,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX31 =
 "structalgotradelib_1_1strategy_1_1DepthEvent.html#ae551557676b114861feef56af22a513a":[1,0,0,15,6,1],
 "structalgotradelib_1_1strategy_1_1DepthEvent.html#ae551557676b114861feef56af22a513a":[2,0,0,14,5,1],
 "structalgotradelib_1_1strategy_1_1Fill.html":[1,0,0,15,7],
-"structalgotradelib_1_1strategy_1_1Fill.html":[2,0,0,14,6],
-"structalgotradelib_1_1strategy_1_1Fill.html#a0874318925b56cbc41cc43b1e5f01c45":[1,0,0,15,7,0],
-"structalgotradelib_1_1strategy_1_1Fill.html#a0874318925b56cbc41cc43b1e5f01c45":[2,0,0,14,6,0],
-"structalgotradelib_1_1strategy_1_1Fill.html#a2c0787bcd3c5e2f511fc21b0f2ba00ae":[1,0,0,15,7,1],
-"structalgotradelib_1_1strategy_1_1Fill.html#a2c0787bcd3c5e2f511fc21b0f2ba00ae":[2,0,0,14,6,1],
-"structalgotradelib_1_1strategy_1_1Fill.html#a4604c0b692bf24afd834da9cf3f9e111":[1,0,0,15,7,6],
-"structalgotradelib_1_1strategy_1_1Fill.html#a4604c0b692bf24afd834da9cf3f9e111":[2,0,0,14,6,6],
-"structalgotradelib_1_1strategy_1_1Fill.html#a5d3f2ddd7dd4bf08c6e8802c9a8c3245":[1,0,0,15,7,5],
-"structalgotradelib_1_1strategy_1_1Fill.html#a5d3f2ddd7dd4bf08c6e8802c9a8c3245":[2,0,0,14,6,5]
+"structalgotradelib_1_1strategy_1_1Fill.html":[2,0,0,14,6]
 };

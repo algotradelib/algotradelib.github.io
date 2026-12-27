@@ -1,5 +1,13 @@
 var NAVTREEINDEX22 =
 {
+"structalgotradelib_1_1DepthSnapshot.html":[2,0,0,51],
+"structalgotradelib_1_1DepthSnapshot.html#a0b51258bb86760bc8226f6d0136e1bcd":[1,0,0,53,9],
+"structalgotradelib_1_1DepthSnapshot.html#a0b51258bb86760bc8226f6d0136e1bcd":[2,0,0,51,9],
+"structalgotradelib_1_1DepthSnapshot.html#a2236c5f0c329caf689e930345aa370e5":[1,0,0,53,4],
+"structalgotradelib_1_1DepthSnapshot.html#a2236c5f0c329caf689e930345aa370e5":[2,0,0,51,4],
+"structalgotradelib_1_1DepthSnapshot.html#a2eb1c2b816aac0d9f5a1f25b30ac38f2":[1,0,0,53,0],
+"structalgotradelib_1_1DepthSnapshot.html#a2eb1c2b816aac0d9f5a1f25b30ac38f2":[2,0,0,51,0],
+"structalgotradelib_1_1DepthSnapshot.html#a3d6a9728451294e18f7e8c7c4f5e6212":[1,0,0,53,13],
 "structalgotradelib_1_1DepthSnapshot.html#a3d6a9728451294e18f7e8c7c4f5e6212":[2,0,0,51,13],
 "structalgotradelib_1_1DepthSnapshot.html#a4559fbd4761e072b7ee8e173b7543e13":[1,0,0,53,7],
 "structalgotradelib_1_1DepthSnapshot.html#a4559fbd4761e072b7ee8e173b7543e13":[2,0,0,51,7],
@@ -241,13 +249,5 @@ var NAVTREEINDEX22 =
 "structalgotradelib_1_1OrderShape.html":[2,0,0,70],
 "structalgotradelib_1_1OrderShape.html#a05ca5273b0c2d57b2a741b6eff6f7fb1":[1,0,0,72,4],
 "structalgotradelib_1_1OrderShape.html#a05ca5273b0c2d57b2a741b6eff6f7fb1":[2,0,0,70,4],
-"structalgotradelib_1_1OrderShape.html#a4efcff852190da866b4de86a22767e63":[1,0,0,72,2],
-"structalgotradelib_1_1OrderShape.html#a4efcff852190da866b4de86a22767e63":[2,0,0,70,2],
-"structalgotradelib_1_1OrderShape.html#a701d9d27dba9bc8b964efa7ff4fa2f7f":[1,0,0,72,3],
-"structalgotradelib_1_1OrderShape.html#a701d9d27dba9bc8b964efa7ff4fa2f7f":[2,0,0,70,3],
-"structalgotradelib_1_1OrderShape.html#a8417659a82e22f113a2134431abbffca":[1,0,0,72,0],
-"structalgotradelib_1_1OrderShape.html#a8417659a82e22f113a2134431abbffca":[2,0,0,70,0],
-"structalgotradelib_1_1OrderShape.html#aab32f68e507bc81e1dea141b24d02213":[1,0,0,72,1],
-"structalgotradelib_1_1OrderShape.html#aab32f68e507bc81e1dea141b24d02213":[2,0,0,70,1],
-"structalgotradelib_1_1OrderShape.html#aaddbc6c3e1784e3ae61d0f3649fd9880":[1,0,0,72,5]
+"structalgotradelib_1_1OrderShape.html#a4efcff852190da866b4de86a22767e63":[1,0,0,72,2]
 };

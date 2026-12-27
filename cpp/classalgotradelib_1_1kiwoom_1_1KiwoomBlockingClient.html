@@ -183,7 +183,7 @@ Friends</h2></td></tr>
 <p>A call whose loop stops before the request completes returns a <span class="tt">TRANSPORT</span> error (<span class="tt">event_loop_stopped</span>).</p>
 <p>With a token store, clients on one key and environment share one token, in this process or others (<span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html" title="Where blocking broker clients on one key share its access token, across threads and processes.">network::TokenStore</a></span>); a Kiwoom token is bound to the address that requested it, so share it on one machine only. Every token is then requested under the store's lock before a call, and none during it: a call whose token stops being usable while it runs returns <span class="tt">token_unusable</span> (<span class="tt">AUTHENTICATION</span>, not sent), and the next call prepares one. A request authorized just before another program replaced the token can still be refused; it is not sent again. A program stopped after Kiwoom issued a token and before it was stored leaves the old one stored until Kiwoom refuses it. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03571">3571</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03555">3555</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a8752618d230cac6a6636cefbfc83e094" name="a8752618d230cac6a6636cefbfc83e094"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8752618d230cac6a6636cefbfc83e094">&#9670;&#160;</a></span>KiwoomBlockingClient()</h2>
@@ -233,7 +233,7 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03580">3580</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03564">3564</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -264,7 +264,7 @@ Friends</h2></td></tr>
 <p>Returns the one account the bound credential drives. </p>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03747">3747</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03731">3731</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00966">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::accounts()</a>.</p>
 
@@ -302,7 +302,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> if the token is empty or expires within five minutes. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03863">3863</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03847">3847</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -338,7 +338,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03666">3666</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03650">3650</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00947">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::bars()</a>.</p>
 
@@ -381,7 +381,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03703">3703</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03687">3687</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00991">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::buying_power()</a>.</p>
 
@@ -424,7 +424,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03795">3795</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03779">3779</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l01024">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::cancel_order()</a>.</p>
 
@@ -455,7 +455,7 @@ Friends</h2></td></tr>
 
 <p>Closes the client for good; see <span class="tt"><a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a00726f4c79810f45e851e3aaa7cc164a" title="Closes the client for good: pending requests, and later ones that would send, complete with CANCELLED...">KiwoomClient::close</a></span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03834">3834</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03818">3818</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -485,9 +485,9 @@ Friends</h2></td></tr>
 <p>Returns the configuration; see <span class="tt"><a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#aae42da009a97e7601a2c73f853b5f785" title="Returns the configuration (the session reads its holdings assertions from it).">KiwoomClient::config</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The configuration. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03679">3679</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03663">3663</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00976">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::holdings()</a>, and <a class="el" href="kiwoom_2client_8hpp_source.html#l03580">KiwoomBlockingClient()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00976">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::holdings()</a>, and <a class="el" href="kiwoom_2client_8hpp_source.html#l03564">KiwoomBlockingClient()</a>.</p>
 
 </div>
 </div>
@@ -517,7 +517,7 @@ Friends</h2></td></tr>
 <p>Returns Kiwoom's own fuller deposit detail. </p>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03716">3716</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03700">3700</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -553,7 +553,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03623">3623</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03607">3607</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00937">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::depth()</a>.</p>
 
@@ -591,7 +591,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03688">3688</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03672">3672</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00976">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::holdings()</a>.</p>
 
@@ -629,9 +629,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03652">3652</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03636">3636</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2client_8hpp_source.html#l03623">depth()</a>, <a class="el" href="kiwoom_2traits_8hpp_source.html#l00957">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::instrument()</a>, <a class="el" href="kiwoom_2client_8hpp_source.html#l03732">orderable_amount()</a>, <a class="el" href="kiwoom_2client_8hpp_source.html#l03609">price_limits()</a>, <a class="el" href="kiwoom_2client_8hpp_source.html#l03595">quote()</a>, and <a class="el" href="kiwoom_2client_8hpp_source.html#l03638">trades()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2client_8hpp_source.html#l03607">depth()</a>, <a class="el" href="kiwoom_2traits_8hpp_source.html#l00957">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::instrument()</a>, <a class="el" href="kiwoom_2client_8hpp_source.html#l03716">orderable_amount()</a>, <a class="el" href="kiwoom_2client_8hpp_source.html#l03593">price_limits()</a>, <a class="el" href="kiwoom_2client_8hpp_source.html#l03579">quote()</a>, and <a class="el" href="kiwoom_2client_8hpp_source.html#l03622">trades()</a>.</p>
 
 </div>
 </div>
@@ -667,7 +667,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03809">3809</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03793">3793</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l01034">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::working_orders()</a>.</p>
 
@@ -710,7 +710,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03824">3824</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03808">3808</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l01045">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::order_history()</a>.</p>
 
@@ -759,7 +759,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03732">3732</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03716">3716</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -800,7 +800,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03763">3763</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03747">3747</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l01002">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::place_order()</a>.</p>
 
@@ -838,7 +838,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03609">3609</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03593">3593</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00916">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::price_limits()</a>.</p>
 
@@ -876,7 +876,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03595">3595</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03579">3579</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00906">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::quote()</a>.</p>
 
@@ -909,7 +909,7 @@ Friends</h2></td></tr>
 <p>Read them on the client's strand or while no request is in progress (between calls on the blocking client).</p>
 <dl class="section return"><dt>Returns</dt><dd>The statistics, or null if the client has no rate-limit budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03846">3846</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03830">3830</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00896">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::rate_limit_stats()</a>.</p>
 
@@ -952,7 +952,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03779">3779</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03763">3763</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l01013">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::replace_order()</a>.</p>
 
@@ -984,9 +984,9 @@ Friends</h2></td></tr>
 <p>Returns the access token; see <span class="tt"><a class="el" href="classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a4c81104c0f9978a5f938d69fcdf7330b" title="Returns the access token the client holds, to reuse in another client or a later process (adopt_token...">KiwoomClient::token</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The token, empty until a request has obtained one. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03854">3854</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03838">3838</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kiwoom_2client_8hpp_source.html#l03863">adopt_token()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kiwoom_2client_8hpp_source.html#l03847">adopt_token()</a>.</p>
 
 </div>
 </div>
@@ -1027,7 +1027,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03638">3638</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03622">3622</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="kiwoom_2traits_8hpp_source.html#l00927">algotradelib::BrokerTraits&lt; kiwoom::KiwoomBlockingClient &gt;::trades()</a>.</p>
 
@@ -1054,7 +1054,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03868">3868</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kiwoom_2client_8hpp_source.html#l03852">3852</a> of file <a class="el" href="kiwoom_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>

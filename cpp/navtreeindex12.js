@@ -167,7 +167,8 @@ var NAVTREEINDEX12 =
 "dir_d28a4824dc47e487b107a5db32ef43c4.html":[3,0,1],
 "dir_d833487a14a5b0f07a00e027ea30dfc7.html":[3,0,0,0,1],
 "dir_f13168d1dcde8a2da55bdbfbc92a9891.html":[3,0,0,0,4],
-"dispatch_8hpp_source.html":[3,0,0,0,7,2],
+"disk__flush_8hpp_source.html":[3,0,0,0,7,2],
+"dispatch_8hpp_source.html":[3,0,0,0,7,3],
 "engine_8hpp.html":[3,0,0,0,1,4],
 "engine_8hpp_source.html":[3,0,0,0,1,4],
 "enum__values_8hpp.html":[3,0,0,0,3,9],
@@ -205,10 +206,10 @@ var NAVTREEINDEX12 =
 "example-tossinvest-auth_8cpp_source.html":[3,0,1,22],
 "example-tossinvest-orders_8cpp_source.html":[3,0,1,23],
 "example-tossinvest-quote_8cpp_source.html":[3,0,1,24],
-"execution_8hpp_source.html":[3,0,0,0,7,3],
+"execution_8hpp_source.html":[3,0,0,0,7,4],
 "file_8hpp_source.html":[3,0,0,0,2,5,3],
-"file__journal_8hpp_source.html":[3,0,0,0,7,4],
-"file__lock_8hpp_source.html":[3,0,0,0,7,5],
+"file__journal_8hpp_source.html":[3,0,0,0,7,5],
+"file__lock_8hpp_source.html":[3,0,0,0,7,6],
 "file__stores_8hpp_source.html":[3,0,0,0,6,2],
 "file__token__store_8hpp_source.html":[3,0,0,0,6,3],
 "files.html":[3,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "functions_func_s.html":[2,3,1,18],
 "functions_func_t.html":[2,3,1,19],
 "functions_func_u.html":[2,3,1,20],
-"functions_func_v.html":[2,3,1,21],
-"functions_func_w.html":[2,3,1,22]
+"functions_func_v.html":[2,3,1,21]
 };

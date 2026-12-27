@@ -163,10 +163,10 @@ Static Public Attributes</h2></td></tr>
 <p>For a program that runs once per command and trades the same account each time. Build it with the bars, settings and reference data the market was first built with: the file's first line holds a digest of them and of the rules the market fills by, and a file whose first line does not match is refused. The digest covers every series in the order given with every bar, the starting cash and instant, the fill model (the market-price rule, the limit price, the whole commission policy, the slippage and the sell tax; not the tariff's name), the session window's times, the market's calendar and each instrument's reference data. It detects a different market; it does not authenticate the file.</p>
 <p>Each later line records one change and its instant, never an answer: opening replays them, and the market answers again as it did. A change is made only once its whole line is written and flushed to disk. A line cut short (the process was killed while writing it) is never replayed, and opening removes it. Opening flushes the file and its folder before the market takes a change, and refuses a file it cannot flush. A file refused as another market's, of another format or rules, or damaged is left byte for byte as it was; an incomplete last line or header may be removed before an open that then fails, such as one whose flush fails. When a line cannot be written whole, the change is not made and the call answers as <span class="tt"><a class="el" href="classalgotradelib_1_1mock_1_1Market.html#a31c16ed8007ad2f4171e7d79939eb285" title="Places an order.">Market::place</a></span> documents (<span class="tt">state_not_written</span>); when it was written and flushing it failed, the change is not made here but reopening may make it (<span class="tt">state_unconfirmed</span>). After either, the market refuses every placement, cancellation and clock move until the file is opened again; reads answer as before. A market that halted reopens halted, at the bar it halted on.</p>
 <p>Only a market whose settings fully describe it can be kept: a fill model whose market orders are priced by a caller's own function is refused. Refused calls (an order the market refuses, a cancellation of no open order) change nothing and are not recorded. The file is replayed whole each time it is opened, so opening takes longer as its history grows. The client's scripted faults (<span class="tt"><a class="el" href="classalgotradelib_1_1mock_1_1MockClient.html#a45437870175034dae83fdbc229b90e26" title="Answers the next calls of a kind with an error instead of asking the market.">MockClient::fail_next</a></span>) are not kept.</p>
-<p>On POSIX the file is locked (<span class="tt">flock</span>) while it is open, so a second <span class="tt"><a class="el" href="classalgotradelib_1_1mock_1_1MarketFile.html" title="A mock market that keeps its account in a file: every placement, cancellation and clock move is writt...">MarketFile</a></span> on it, in any process, is refused; a process that forks without <span class="tt">exec</span> shares the lock with its child. Keep it on a local disk. Windows takes no lock and does not flush the file's folder. A file is opened only where the system clock counts in the unit it was written with.</p>
+<p>The file is locked while it is open, so a second <span class="tt"><a class="el" href="classalgotradelib_1_1mock_1_1MarketFile.html" title="A mock market that keeps its account in a file: every placement, cancellation and clock move is writt...">MarketFile</a></span> on it, in any process, is refused; a process that forks without <span class="tt">exec</span> shares the lock with its child. Keep it on a local disk. Windows does not flush the file's folder. A file is opened only where the system clock counts in the unit it was written with.</p>
 <p>Not copyable or movable: the market stays at one address while the file is open. </p>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00067">67</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00071">71</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ae8c8359e49fe7b83d0c26d165a3d84ae" name="ae8c8359e49fe7b83d0c26d165a3d84ae"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae8c8359e49fe7b83d0c26d165a3d84ae">&#9670;&#160;</a></span>MarketFile()</h2>
@@ -223,7 +223,7 @@ Static Public Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00091">91</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00095">95</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ac981204b796b5efc06dbfe762805c729">~MarketFile()</a>.</p>
 
@@ -256,7 +256,7 @@ Static Public Attributes</h2></td></tr>
 <p>Tests whether a line could not be written or flushed since the file opened. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if one could not; the market then refuses changes until the file is opened again. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00123">123</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00127">127</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
 </div>
 </div>
@@ -286,7 +286,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the kept market. </p>
 <dl class="section return"><dt>Returns</dt><dd>The market. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00156">156</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00160">160</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
 </div>
 </div>
@@ -316,7 +316,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the kept market, for <span class="tt"><a class="el" href="classalgotradelib_1_1mock_1_1MockClient.html" title="The mock broker&#39;s client: blocking, answering from a Market, after any faults scripted for the call.">MockClient</a></span> and <span class="tt"><a class="el" href="classalgotradelib_1_1mock_1_1MarketClock.html" title="The clock a loop waits on over a mock market: waiting moves the market.">MarketClock</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The market; copy it to try changes that are not recorded. Assigning to it or moving from it throws <span class="tt">std::logic_error</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00148">148</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00152">152</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
 </div>
 </div>
@@ -346,7 +346,7 @@ Static Public Attributes</h2></td></tr>
 <p>Tests whether the file opened and replayed. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if it did; changes are then recorded until one fails (<span class="tt"><a class="el" href="#ae9bd11023b557592c7db146eb060eafd" title="Tests whether a line could not be written or flushed since the file opened.">failed()</a></span>). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00115">115</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00119">119</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
 </div>
 </div>
@@ -376,9 +376,9 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the file's path. </p>
 <dl class="section return"><dt>Returns</dt><dd>The path. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00139">139</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00143">143</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file_8hpp_source.html#l00091">MarketFile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file_8hpp_source.html#l00095">MarketFile()</a>.</p>
 
 </div>
 </div>
@@ -408,7 +408,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns why the file did not open. </p>
 <dl class="section return"><dt>Returns</dt><dd>The reason, in fixed words, or empty if it opened. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00131">131</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00135">135</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
 </div>
 </div>
@@ -435,7 +435,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>The file format's number, on its first line. </p>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00070">70</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00074">74</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
 </div>
 </div>
@@ -461,7 +461,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>The number of the market's rules a file replays under, raised when a fill, cost, ledger, expiry or calendar rule changes how settings that were valid before replay; a new setting whose default replays as before, and is digested only when not at its default, leaves it. </p>
 
-<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00076">76</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file_8hpp_source.html#l00080">80</a> of file <a class="el" href="file_8hpp_source.html">file.hpp</a>.</p>
 
 </div>
 </div>

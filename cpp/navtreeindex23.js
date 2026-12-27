@@ -1,5 +1,13 @@
 var NAVTREEINDEX23 =
 {
+"structalgotradelib_1_1OrderShape.html#a4efcff852190da866b4de86a22767e63":[2,0,0,70,2],
+"structalgotradelib_1_1OrderShape.html#a701d9d27dba9bc8b964efa7ff4fa2f7f":[1,0,0,72,3],
+"structalgotradelib_1_1OrderShape.html#a701d9d27dba9bc8b964efa7ff4fa2f7f":[2,0,0,70,3],
+"structalgotradelib_1_1OrderShape.html#a8417659a82e22f113a2134431abbffca":[1,0,0,72,0],
+"structalgotradelib_1_1OrderShape.html#a8417659a82e22f113a2134431abbffca":[2,0,0,70,0],
+"structalgotradelib_1_1OrderShape.html#aab32f68e507bc81e1dea141b24d02213":[1,0,0,72,1],
+"structalgotradelib_1_1OrderShape.html#aab32f68e507bc81e1dea141b24d02213":[2,0,0,70,1],
+"structalgotradelib_1_1OrderShape.html#aaddbc6c3e1784e3ae61d0f3649fd9880":[1,0,0,72,5],
 "structalgotradelib_1_1OrderShape.html#aaddbc6c3e1784e3ae61d0f3649fd9880":[2,0,0,70,5],
 "structalgotradelib_1_1OrderShape.html#aff89ba6dbd87aaa880d9518bc52310c6":[1,0,0,72,6],
 "structalgotradelib_1_1OrderShape.html#aff89ba6dbd87aaa880d9518bc52310c6":[2,0,0,70,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX23 =
 "structalgotradelib_1_1adapter_1_1BasicLogin.html#a91ae3319d681080756b11f60c16be6be":[2,0,0,0,1,0],
 "structalgotradelib_1_1adapter_1_1BasicLoginAccount.html":[1,0,0,0,2],
 "structalgotradelib_1_1adapter_1_1BasicLoginAccount.html":[2,0,0,0,2],
-"structalgotradelib_1_1adapter_1_1BasicLoginAccount.html#a3fb879b14370b25e13c8cb1d92319c6a":[1,0,0,0,2,0],
-"structalgotradelib_1_1adapter_1_1BasicLoginAccount.html#a3fb879b14370b25e13c8cb1d92319c6a":[2,0,0,0,2,0],
-"structalgotradelib_1_1alpaca_1_1AlpacaAccount.html":[1,0,0,1,0],
-"structalgotradelib_1_1alpaca_1_1AlpacaAccount.html":[2,0,0,1,1],
-"structalgotradelib_1_1alpaca_1_1AlpacaAccount.html#aaab4747d36d7f26a0313d73cf32648d9":[1,0,0,1,0,0],
-"structalgotradelib_1_1alpaca_1_1AlpacaAccount.html#aaab4747d36d7f26a0313d73cf32648d9":[2,0,0,1,1,0],
-"structalgotradelib_1_1alpaca_1_1AlpacaAccountInfo.html":[1,0,0,1,1],
-"structalgotradelib_1_1alpaca_1_1AlpacaAccountInfo.html":[2,0,0,1,2],
-"structalgotradelib_1_1alpaca_1_1AlpacaAccountInfo.html#a21be605c82f14a7f8bbbf28a65a8bfbc":[1,0,0,1,1,0]
+"structalgotradelib_1_1adapter_1_1BasicLoginAccount.html#a3fb879b14370b25e13c8cb1d92319c6a":[1,0,0,0,2,0]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX29 =
 {
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#a8df873d6145a7e5f196c88b6abb98b2b":[1,0,0,14,3,6],
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#a8df873d6145a7e5f196c88b6abb98b2b":[2,0,0,13,3,6],
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#a99b20871eeaf43590459f243068a519b":[1,0,0,14,3,7],
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#a99b20871eeaf43590459f243068a519b":[2,0,0,13,3,7],
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#aba1949a7d48feab4a55b6eced1ef61de":[1,0,0,14,3,2],
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#aba1949a7d48feab4a55b6eced1ef61de":[2,0,0,13,3,2],
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#ad23542bdd2e68e7dde9f660b7553c37c":[1,0,0,14,3,5],
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#ad23542bdd2e68e7dde9f660b7553c37c":[2,0,0,13,3,5],
 "structalgotradelib_1_1runner_1_1ChargedCosts.html#ad5234e5ec6bad283811a115757bc8818":[1,0,0,14,3,3],
 "structalgotradelib_1_1runner_1_1ChargedCosts.html#ad5234e5ec6bad283811a115757bc8818":[2,0,0,13,3,3],
 "structalgotradelib_1_1runner_1_1ChargedCosts.html#ad53022a5acca5c39757b8158cfd4883f":[1,0,0,14,3,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX29 =
 "structalgotradelib_1_1runner_1_1LoopReport.html#aad7216cf550eefc1d54cbbc77a4fadc3":[1,0,0,14,22,27],
 "structalgotradelib_1_1runner_1_1LoopReport.html#aad7216cf550eefc1d54cbbc77a4fadc3":[2,0,0,13,22,27],
 "structalgotradelib_1_1runner_1_1LoopReport.html#aaf88ebe608bb0dffbb6cb0b2a4ce6408":[1,0,0,14,22,21],
-"structalgotradelib_1_1runner_1_1LoopReport.html#aaf88ebe608bb0dffbb6cb0b2a4ce6408":[2,0,0,13,22,21],
-"structalgotradelib_1_1runner_1_1LoopReport.html#ab21d4f87e3124b2b8dd5632b7dcbdb0c":[1,0,0,14,22,38],
-"structalgotradelib_1_1runner_1_1LoopReport.html#ab21d4f87e3124b2b8dd5632b7dcbdb0c":[2,0,0,13,22,38],
-"structalgotradelib_1_1runner_1_1LoopReport.html#ab4d52f4d56af491b2fc35111c99351ac":[1,0,0,14,22,35],
-"structalgotradelib_1_1runner_1_1LoopReport.html#ab4d52f4d56af491b2fc35111c99351ac":[2,0,0,13,22,35],
-"structalgotradelib_1_1runner_1_1LoopReport.html#ab9094d08508ca7407efe1eedd93040da":[1,0,0,14,22,54],
-"structalgotradelib_1_1runner_1_1LoopReport.html#ab9094d08508ca7407efe1eedd93040da":[2,0,0,13,22,54],
-"structalgotradelib_1_1runner_1_1LoopReport.html#abe085d568c97c4d6dd698d5ffc7370f5":[1,0,0,14,22,18],
-"structalgotradelib_1_1runner_1_1LoopReport.html#abe085d568c97c4d6dd698d5ffc7370f5":[2,0,0,13,22,18]
+"structalgotradelib_1_1runner_1_1LoopReport.html#aaf88ebe608bb0dffbb6cb0b2a4ce6408":[2,0,0,13,22,21]
 };

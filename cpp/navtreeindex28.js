@@ -1,5 +1,13 @@
 var NAVTREEINDEX28 =
 {
+"structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html#aa6f35a0874a87e64895a96350c4007e6":[1,0,0,10,8,2,1],
+"structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html#aa6f35a0874a87e64895a96350c4007e6":[2,0,0,9,8,2,1],
+"structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html":[1,0,0,10,8,1],
+"structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html":[2,0,0,9,8,1],
+"structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#a12410135bbe7448affd17c0ad37398cc":[1,0,0,10,8,1,0],
+"structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#a12410135bbe7448affd17c0ad37398cc":[2,0,0,9,8,1,0],
+"structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#a4d30b1764257b117fb324367d9be43c9":[1,0,0,10,8,1,1],
+"structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#a4d30b1764257b117fb324367d9be43c9":[2,0,0,9,8,1,1],
 "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#af115b413e8d0f3a2bd2cb9b7f121c411":[1,0,0,10,8,1,2],
 "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedCharge.html#af115b413e8d0f3a2bd2cb9b7f121c411":[2,0,0,9,8,1,2],
 "structalgotradelib_1_1live_1_1SessionSource_1_1ObservedFigure.html":[1,0,0,10,8,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX28 =
 "structalgotradelib_1_1runner_1_1ChargedCosts.html#a37f2992b038aee4294e94fffc252051a":[1,0,0,14,3,13],
 "structalgotradelib_1_1runner_1_1ChargedCosts.html#a37f2992b038aee4294e94fffc252051a":[2,0,0,13,3,13],
 "structalgotradelib_1_1runner_1_1ChargedCosts.html#a42007e2cf5222cd55ee9620fbe2b55ca":[1,0,0,14,3,1],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#a42007e2cf5222cd55ee9620fbe2b55ca":[2,0,0,13,3,1],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#a8df873d6145a7e5f196c88b6abb98b2b":[1,0,0,14,3,6],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#a8df873d6145a7e5f196c88b6abb98b2b":[2,0,0,13,3,6],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#a99b20871eeaf43590459f243068a519b":[1,0,0,14,3,7],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#a99b20871eeaf43590459f243068a519b":[2,0,0,13,3,7],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#aba1949a7d48feab4a55b6eced1ef61de":[1,0,0,14,3,2],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#aba1949a7d48feab4a55b6eced1ef61de":[2,0,0,13,3,2],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#ad23542bdd2e68e7dde9f660b7553c37c":[1,0,0,14,3,5],
-"structalgotradelib_1_1runner_1_1ChargedCosts.html#ad23542bdd2e68e7dde9f660b7553c37c":[2,0,0,13,3,5]
+"structalgotradelib_1_1runner_1_1ChargedCosts.html#a42007e2cf5222cd55ee9620fbe2b55ca":[2,0,0,13,3,1]
 };

@@ -256,6 +256,7 @@ var namespacealgotradelib =
     [ "sellable_source_name", "namespacealgotradelib.html#adb1f9156eb7506a8a9bd638ab2e8317a", null ],
     [ "time_in_force_expires_at_close", "namespacealgotradelib.html#ac4c49dc46d35b5db6bad0cb90f439424", null ],
     [ "trade_flow_matches", "namespacealgotradelib.html#a8b4250159702f894c4c7541faac08b45", null ],
+    [ "utc_parts", "namespacealgotradelib.html#ab43ac18799dc5fa07a626dc73705301d", null ],
     [ "value_named", "namespacealgotradelib.html#a2f3a0ff1cadb951cb32b04bd03402fe6", null ],
     [ "venue_key_kind_name", "namespacealgotradelib.html#acb1bdb317e47ebf5db6d010bff0818b4", null ],
     [ "venue_name", "namespacealgotradelib.html#aa49b19dede2f29ad86b989492cebb3fa", null ],

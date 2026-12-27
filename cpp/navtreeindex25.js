@@ -1,5 +1,13 @@
 var NAVTREEINDEX25 =
 {
+"structalgotradelib_1_1backtest_1_1RecordedBook.html#adabd32b7b55c4c6d8616991e726d5233":[2,0,0,3,27,1],
+"structalgotradelib_1_1backtest_1_1RecordedTrade.html":[1,0,0,3,28],
+"structalgotradelib_1_1backtest_1_1RecordedTrade.html":[2,0,0,3,28],
+"structalgotradelib_1_1backtest_1_1RecordedTrade.html#a0c450d352132b89e2136328a191e0be6":[1,0,0,3,28,6],
+"structalgotradelib_1_1backtest_1_1RecordedTrade.html#a0c450d352132b89e2136328a191e0be6":[2,0,0,3,28,6],
+"structalgotradelib_1_1backtest_1_1RecordedTrade.html#a1303167a5c8ae57bcfe0ce4339dfb6a3":[1,0,0,3,28,0],
+"structalgotradelib_1_1backtest_1_1RecordedTrade.html#a1303167a5c8ae57bcfe0ce4339dfb6a3":[2,0,0,3,28,0],
+"structalgotradelib_1_1backtest_1_1RecordedTrade.html#ab10bb4e0ac87414ee72bd7348b4910cf":[1,0,0,3,28,2],
 "structalgotradelib_1_1backtest_1_1RecordedTrade.html#ab10bb4e0ac87414ee72bd7348b4910cf":[2,0,0,3,28,2],
 "structalgotradelib_1_1backtest_1_1RecordedTrade.html#ab4b2a44f14bf07dc034ac2d3704c8c1b":[1,0,0,3,28,4],
 "structalgotradelib_1_1backtest_1_1RecordedTrade.html#ab4b2a44f14bf07dc034ac2d3704c8c1b":[2,0,0,3,28,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX25 =
 "structalgotradelib_1_1backtest_1_1ReportCaveats.html#afe24a84a20fb08c18e6b40647ae921c7":[2,0,0,3,34,29],
 "structalgotradelib_1_1backtest_1_1Returns.html":[1,0,0,3,35],
 "structalgotradelib_1_1backtest_1_1Returns.html":[2,0,0,3,35],
-"structalgotradelib_1_1backtest_1_1Returns.html#aa87c3c6f9aba23ec1a9bcab65ec43c8c":[1,0,0,3,35,0],
-"structalgotradelib_1_1backtest_1_1Returns.html#aa87c3c6f9aba23ec1a9bcab65ec43c8c":[2,0,0,3,35,0],
-"structalgotradelib_1_1backtest_1_1Rolling.html":[1,0,0,3,36],
-"structalgotradelib_1_1backtest_1_1Rolling.html":[2,0,0,3,36],
-"structalgotradelib_1_1backtest_1_1Rolling.html#a213dcf7813462fff1974660bcd1fd8a7":[1,0,0,3,36,0],
-"structalgotradelib_1_1backtest_1_1Rolling.html#a213dcf7813462fff1974660bcd1fd8a7":[2,0,0,3,36,0],
-"structalgotradelib_1_1backtest_1_1SellTax.html":[1,0,0,3,37],
-"structalgotradelib_1_1backtest_1_1SellTax.html":[2,0,0,3,37],
-"structalgotradelib_1_1backtest_1_1SellTax.html#a2ac264ca1780d85612c5dc23fcd63fd4":[1,0,0,3,37,0]
+"structalgotradelib_1_1backtest_1_1Returns.html#aa87c3c6f9aba23ec1a9bcab65ec43c8c":[1,0,0,3,35,0]
 };

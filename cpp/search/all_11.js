@@ -202,6 +202,6 @@ var searchData=
   ['owed_5forder_5flimit_5f_199',['owed_order_limit_',['../structalgotradelib_1_1live_1_1RunSettings.html#ae5de75b4a25a9a02a880f307a06e9326',1,'algotradelib::live::RunSettings::owed_order_limit_'],['../structlive__program_1_1Settings.html#ac87e9b434a22c4f35c217a50c055eb2b',1,'live_program::Settings::owed_order_limit_']]],
   ['owed_5fstop_5f_200',['owed_stop_',['../structalgotradelib_1_1runner_1_1LoopReport.html#a368d4810952c4e08bfce3be4b4a56593',1,'algotradelib::runner::LoopReport']]],
   ['own_201',['The price grid is the library&apos;s own',['../market-data.html#autotoc_md64',1,'']]],
-  ['owned_5fprivately_202',['owned_privately',['../namespacealgotradelib_1_1network.html#a8abf1c89c62c10db56968db690063bc5',1,'algotradelib::network']]],
+  ['owned_5fprivately_202',['owned_privately',['../namespacealgotradelib_1_1network.html#a782f97148d08adafd20fa154dc9016e4',1,'algotradelib::network']]],
   ['owner_20and_20where_20parallelism_20goes_203',['What is single-owner, and where parallelism goes',['../analytics-conventions.html#autotoc_md21',1,'']]]
 ];

@@ -1,5 +1,13 @@
 var NAVTREEINDEX26 =
 {
+"structalgotradelib_1_1backtest_1_1Returns.html#aa87c3c6f9aba23ec1a9bcab65ec43c8c":[2,0,0,3,35,0],
+"structalgotradelib_1_1backtest_1_1Rolling.html":[1,0,0,3,36],
+"structalgotradelib_1_1backtest_1_1Rolling.html":[2,0,0,3,36],
+"structalgotradelib_1_1backtest_1_1Rolling.html#a213dcf7813462fff1974660bcd1fd8a7":[1,0,0,3,36,0],
+"structalgotradelib_1_1backtest_1_1Rolling.html#a213dcf7813462fff1974660bcd1fd8a7":[2,0,0,3,36,0],
+"structalgotradelib_1_1backtest_1_1SellTax.html":[1,0,0,3,37],
+"structalgotradelib_1_1backtest_1_1SellTax.html":[2,0,0,3,37],
+"structalgotradelib_1_1backtest_1_1SellTax.html#a2ac264ca1780d85612c5dc23fcd63fd4":[1,0,0,3,37,0],
 "structalgotradelib_1_1backtest_1_1SellTax.html#a2ac264ca1780d85612c5dc23fcd63fd4":[2,0,0,3,37,0],
 "structalgotradelib_1_1backtest_1_1SellTax.html#a43974d1e112e89e56bedc98979a1a47e":[1,0,0,3,37,1],
 "structalgotradelib_1_1backtest_1_1SellTax.html#a43974d1e112e89e56bedc98979a1a47e":[2,0,0,3,37,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX26 =
 "structalgotradelib_1_1kis_1_1KisWebsocket.html#abccbdde0ec631273ec1d3f909854b26c":[1,0,0,7,17,4],
 "structalgotradelib_1_1kis_1_1KisWebsocket.html#abccbdde0ec631273ec1d3f909854b26c":[2,0,0,7,17,4],
 "structalgotradelib_1_1kis_1_1KisWebsocket.html#ad4dbf4a178cd7cd023d651669fc055d8":[1,0,0,7,17,3],
-"structalgotradelib_1_1kis_1_1KisWebsocket.html#ad4dbf4a178cd7cd023d651669fc055d8":[2,0,0,7,17,3],
-"structalgotradelib_1_1kiwoom_1_1Broker.html":[1,0,0,8,0],
-"structalgotradelib_1_1kiwoom_1_1Broker.html":[2,0,0,8,0],
-"structalgotradelib_1_1kiwoom_1_1Broker.html#a2b5e0a4411ccd2358ca7936e76e06676":[1,0,0,8,0,0],
-"structalgotradelib_1_1kiwoom_1_1Broker.html#a2b5e0a4411ccd2358ca7936e76e06676":[2,0,0,8,0,0],
-"structalgotradelib_1_1kiwoom_1_1Chart.html":[1,0,0,8,1],
-"structalgotradelib_1_1kiwoom_1_1Chart.html":[2,0,0,8,1],
-"structalgotradelib_1_1kiwoom_1_1Chart.html#a0c8cbffdf1a2cc354513a90b629abaf9":[1,0,0,8,1,0],
-"structalgotradelib_1_1kiwoom_1_1Chart.html#a0c8cbffdf1a2cc354513a90b629abaf9":[2,0,0,8,1,0]
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#ad4dbf4a178cd7cd023d651669fc055d8":[2,0,0,7,17,3]
 };

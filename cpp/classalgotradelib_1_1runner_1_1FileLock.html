@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 </div><!--header-->
 <div class="contents">
 
-<p>An exclusive <span class="tt">flock</span> on a file, held until destroyed; the file stays.  
+<p>An exclusive lock on a file, held until destroyed; the file stays.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="file__lock_8hpp_source.html">algotradelib/src/runner/file_lock.hpp</a>&gt;</code></p>
@@ -140,7 +140,7 @@ Public Types</h2></td></tr>
 , <a class="el" href="#afa7243f410bb7ab7799026830dea6d9fa4b0d434f38237207d4c173aaf9540050">LOCK_FAILED</a>
 <br />
  }</td></tr>
-<tr class="memdesc:afa7243f410bb7ab7799026830dea6d9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How <span class="tt"><a class="el" href="#ac410d0070cbcb88cbf2c6cd405db10ba" title="Takes the lock, trying flock every step; a file replaced at the path meanwhile is opened again.">acquire</a></span> ended.  <a href="#afa7243f410bb7ab7799026830dea6d9f">More...</a><br /></td></tr>
+<tr class="memdesc:afa7243f410bb7ab7799026830dea6d9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How <span class="tt"><a class="el" href="#ac410d0070cbcb88cbf2c6cd405db10ba" title="Takes the lock, trying every step; a file replaced at the path meanwhile is opened again.">acquire</a></span> ended.  <a href="#afa7243f410bb7ab7799026830dea6d9f">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -154,7 +154,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a67c8ff27dc3de9c02b66d4e19042b3bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the lock.  <br /></td></tr>
 <tr class="memitem:ac410d0070cbcb88cbf2c6cd405db10ba" id="r_ac410d0070cbcb88cbf2c6cd405db10ba"><td class="memTemplParams" colspan="2">template&lt;typename Interrupted, typename Refused&gt; </td></tr>
 <tr class="memitem:ac410d0070cbcb88cbf2c6cd405db10ba template"><td class="memItemLeft"><a class="el" href="#afa7243f410bb7ab7799026830dea6d9f">Outcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac410d0070cbcb88cbf2c6cd405db10ba">acquire</a> (std::chrono::milliseconds timeout, std::chrono::milliseconds step, Interrupted &amp;&amp;interrupted, Refused &amp;&amp;refused)</td></tr>
-<tr class="memdesc:ac410d0070cbcb88cbf2c6cd405db10ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Takes the lock, trying <span class="tt">flock</span> every <span class="tt">step</span>; a file replaced at the path meanwhile is opened again.  <br /></td></tr>
+<tr class="memdesc:ac410d0070cbcb88cbf2c6cd405db10ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Takes the lock, trying every <span class="tt">step</span>; a file replaced at the path meanwhile is opened again.  <br /></td></tr>
 <tr class="memitem:a1c4a379ebbf34e063ecc5f2056aeb3e1" id="r_a1c4a379ebbf34e063ecc5f2056aeb3e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1c4a379ebbf34e063ecc5f2056aeb3e1">held</a> () const noexcept</td></tr>
 <tr class="memdesc:a1c4a379ebbf34e063ecc5f2056aeb3e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this process holds it.  <br /></td></tr>
 <tr class="memitem:a8b7eee8a98ad16df0eb512855270a1eb" id="r_a8b7eee8a98ad16df0eb512855270a1eb"><td class="memItemLeft">const std::string &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a8b7eee8a98ad16df0eb512855270a1eb">path</a> () const noexcept</td></tr>
@@ -168,15 +168,15 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename Calls = PosixLockCalls&gt;<br />
-class algotradelib::runner::FileLock&lt; Calls &gt;</div><p>An exclusive <span class="tt">flock</span> on a file, held until destroyed; the file stays. </p>
+class algotradelib::runner::FileLock&lt; Calls &gt;</div><p>An exclusive lock on a file, held until destroyed; the file stays. </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Calls</td><td><span class="tt">open</span> and <span class="tt">fstat</span>, static (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html" title="The calls a FileLock makes: open and fstat.">PosixLockCalls</a></span>). </td></tr>
+    <tr><td class="paramname">Calls</td><td><span class="tt">open</span> and <span class="tt">fstat</span>, static (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html" title="The calls a FileLock makes: open and fstat.">PosixLockCalls</a></span>); not used on Windows. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00056">56</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00069">69</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="afa7243f410bb7ab7799026830dea6d9f" name="afa7243f410bb7ab7799026830dea6d9f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afa7243f410bb7ab7799026830dea6d9f">&#9670;&#160;</a></span>Outcome</h2>
@@ -200,7 +200,7 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>How <span class="tt"><a class="el" href="#ac410d0070cbcb88cbf2c6cd405db10ba" title="Takes the lock, trying flock every step; a file replaced at the path meanwhile is opened again.">acquire</a></span> ended. </p>
+<p>How <span class="tt"><a class="el" href="#ac410d0070cbcb88cbf2c6cd405db10ba" title="Takes the lock, trying every step; a file replaced at the path meanwhile is opened again.">acquire</a></span> ended. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="afa7243f410bb7ab7799026830dea6d9fab33343cae11179cc3df2575f7f6ddc33" name="afa7243f410bb7ab7799026830dea6d9fab33343cae11179cc3df2575f7f6ddc33"></a>HELD&#160;</td><td class="fielddoc"><p>Held. </p>
 </td></tr>
@@ -218,7 +218,7 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00059">59</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00072">72</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
 </div>
 </div>
@@ -256,7 +256,7 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00080">80</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00093">93</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
 </div>
 </div>
@@ -287,7 +287,7 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
 
 <p>Releases the lock. </p>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00086">86</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00099">99</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
 </div>
 </div>
@@ -333,7 +333,7 @@ template&lt;typename Interrupted, typename Refused&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Takes the lock, trying <span class="tt">flock</span> every <span class="tt">step</span>; a file replaced at the path meanwhile is opened again. </p>
+<p>Takes the lock, trying every <span class="tt">step</span>; a file replaced at the path meanwhile is opened again. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">timeout</td><td>How long to wait for another holder. </td></tr>
@@ -345,7 +345,7 @@ template&lt;typename Interrupted, typename Refused&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>How it ended. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00099">99</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00112">112</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
 </div>
 </div>
@@ -377,7 +377,7 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
 <p>The error number of the last failure. </p>
 <dl class="section return"><dt>Returns</dt><dd>It; 0 for none. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00184">184</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00214">214</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
 </div>
 </div>
@@ -409,9 +409,9 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
 <p>Whether this process holds it. </p>
 <dl class="section return"><dt>Returns</dt><dd>Whether it does. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00164">164</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00194">194</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__lock_8hpp_source.html#l00179">still_at_path()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__lock_8hpp_source.html#l00209">still_at_path()</a>.</p>
 
 </div>
 </div>
@@ -443,7 +443,7 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
 <p>The locked file's identity. </p>
 <dl class="section return"><dt>Returns</dt><dd>It; empty when not held. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00174">174</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00204">204</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
 </div>
 </div>
@@ -475,9 +475,9 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
 <p>The lock file. </p>
 <dl class="section return"><dt>Returns</dt><dd>The path. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00169">169</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00199">199</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__lock_8hpp_source.html#l00080">FileLock()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__lock_8hpp_source.html#l00093">FileLock()</a>.</p>
 
 </div>
 </div>
@@ -509,7 +509,7 @@ template&lt;typename Calls = PosixLockCalls&gt; </div>
 <p>Whether the held file is still the one at the path. </p>
 <dl class="section return"><dt>Returns</dt><dd>Whether it is; false when not held. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00179">179</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00209">209</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
 </div>
 </div>
