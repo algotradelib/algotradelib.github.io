@@ -415,7 +415,50 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pyatl</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>pyatl.login(<span class="st">"kis"</span>)  <span class="co"># the demo; a broker without one: pyatl.login("upbit", env="real")</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Without a stored login, where one login is enough, <code>trade()</code> reads the variables <code>&lt;BROKER&gt;_&lt;FIELD&gt;</code>, such as <code>UPBIT_ACCESS_KEY</code> and <code>UPBIT_SECRET_KEY</code>.</p>
+<p>Without a stored login, <code>trade()</code> reads the broker’s environment variables.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Broker</th>
+<th>Variables</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>KIS, the demo</td>
+<td><code>KIS_DEMO_API_KEY</code>, <code>KIS_DEMO_SECRET_KEY</code>, <code>KIS_DEMO_ACCOUNT_NUMBER</code></td>
+</tr>
+<tr class="even">
+<td>KIS, the real login that reads market data</td>
+<td><code>KIS_API_KEY</code>, <code>KIS_SECRET_KEY</code></td>
+</tr>
+<tr class="odd">
+<td>Kiwoom</td>
+<td><code>KIWOOM_DEMO_API_KEY</code>, <code>KIWOOM_DEMO_SECRET_KEY</code></td>
+</tr>
+<tr class="even">
+<td>Toss Securities</td>
+<td><code>TOSS_API_KEY</code> (the client ID), <code>TOSS_SECRET_KEY</code></td>
+</tr>
+<tr class="odd">
+<td>Alpaca</td>
+<td><code>ALPACA_DEMO_API_KEY</code>, <code>ALPACA_DEMO_SECRET_KEY</code></td>
+</tr>
+<tr class="even">
+<td>Upbit</td>
+<td><code>UPBIT_API_KEY</code> (the access key), <code>UPBIT_SECRET_KEY</code></td>
+</tr>
+<tr class="odd">
+<td>Binance</td>
+<td><code>BINANCE_DEMO_API_KEY</code>, <code>BINANCE_DEMO_SECRET_KEY</code></td>
+</tr>
+</tbody>
+</table>
+<p>The names are algotradelib’s: <a href="https://algotradelib.github.io/cpp/login__variables_8hpp.html"><code>login_variables.hpp</code></a> lists them all.</p>
 </section>
 <section id="a-run" class="level2">
 <h2 class="anchored" data-anchor-id="a-run">A run</h2>
@@ -448,7 +491,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="kis-kis" class="level3">
 <h3 class="anchored" data-anchor-id="kis-kis">KIS (<code>kis</code>)</h3>
 <ul>
-<li>The demo reads market data with a real login: store both, <code>pyatl.login("kis")</code> and <code>pyatl.login("kis", env="real")</code>.</li>
+<li>The demo reads market data with a real login: store both, <code>pyatl.login("kis")</code> and <code>pyatl.login("kis", env="real")</code>, or set both rows of variables.</li>
 <li>KIS gives one access token a minute: a start right after another waits that minute once.</li>
 </ul>
 </section>
@@ -487,7 +530,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="binance-binance" class="level3">
 <h3 class="anchored" data-anchor-id="binance-binance">Binance (<code>binance</code>)</h3>
 <ul>
-<li>The testnet only (<code>env="demo"</code>); the login is an API key and its Ed25519 private key. <code>pyatl.login()</code> takes the key’s whole base64 body if it fits on one line; otherwise its full PEM text goes through <code>BINANCE_SECRET_KEY</code>.</li>
+<li>The testnet only (<code>env="demo"</code>); the login is an API key and its Ed25519 private key. <code>pyatl.login()</code> takes the key’s whole base64 body if it fits on one line; otherwise its full PEM text goes through <code>BINANCE_DEMO_SECRET_KEY</code>.</li>
 <li>A limit is good until cancelled, but an order’s number may come back on another day: one resting past 00:00 UTC is no longer the run’s. Ctrl-C then raises, naming it; cancel it by hand.</li>
 </ul>
 </section>
@@ -520,6 +563,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> pyatl.trade(Hold(), [<span class="st">"005930"</span>], broker<span class="op">=</span>MyBroker(), interval<span class="op">=</span><span class="st">"1m"</span>, journal<span class="op">=</span><span class="st">"mybroker-demo.jsonl"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
+<li><code>connect</code> reads the broker’s own login, for example from environment variables; <code>env</code> says demo or real.</li>
 <li>A missing method, an <code>env</code> other than “demo” or “real”, or, without <code>calendar</code>, <code>intervals</code> without “1d” refuses the start before <code>connect</code>.</li>
 <li><code>calendar(start)</code> returns a <code>pyatl.TradingDay</code> for every market date from <code>start</code>, today in the market, a week or more; the run reads it every six hours. Its hours govern orders that open or increase a position; an order that only closes toward flat can still be sent outside them. An open day without hours takes <code>market</code>’s <code>open</code> and <code>close</code>; hours outside their own date, or a row that does not convert, fail the read, and each failed read is written to stderr.</li>
 <li>Without <code>buying_power</code>, the run needs <code>cash=</code>, and every buy a limit: give <code>limit_offset</code>, or <code>limit=</code> to <code>buy</code>.</li>
