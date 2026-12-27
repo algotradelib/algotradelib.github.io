@@ -325,6 +325,18 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#acf9bb5d24156a671ddad6f45253135c7a986496ca5b23669b8661171566a167c3">OPERATOR</a>
  }</td></tr>
 <tr class="memdesc:acf9bb5d24156a671ddad6f45253135c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a serialized runner still owes on an instrument (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#acc9c1329c5dc31eb563d3a6ad77391fe" title="Returns what a serialized runner still owes on an instrument.">Runner::obligation_state</a></span>).  <a href="#acf9bb5d24156a671ddad6f45253135c7">More...</a><br /></td></tr>
+<tr class="memitem:a199cbcb864e7ae32055b9c2cbac7aa4a" id="r_a199cbcb864e7ae32055b9c2cbac7aa4a"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4a">LockOutcome</a> { <br />
+&#160;&#160;<a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4aab33343cae11179cc3df2575f7f6ddc33">HELD</a>
+, <a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4">BUSY</a>
+, <a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4aa658f2cadfdf09b6046246e9314f7cd43">INTERRUPTED</a>
+, <a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4aa3678f9701a808ee615f0bfe923988b5b">OPEN_FAILED</a>
+, <br />
+&#160;&#160;<a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648">CHECK_FAILED</a>
+, <a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3">NOT_SINGLE</a>
+, <a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4aa4b0d434f38237207d4c173aaf9540050">LOCK_FAILED</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a199cbcb864e7ae32055b9c2cbac7aa4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">How <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1FileLock.html#ac410d0070cbcb88cbf2c6cd405db10ba" title="Takes the lock, trying every step; a file replaced at the path meanwhile is opened again.">FileLock::acquire</a></span> ended.  <a href="#a199cbcb864e7ae32055b9c2cbac7aa4a">More...</a><br /></td></tr>
 <tr class="memitem:ac6ce2dd3ddcfc9bddc4a003a65ad5835" id="r_ac6ce2dd3ddcfc9bddc4a003a65ad5835"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ac6ce2dd3ddcfc9bddc4a003a65ad5835">JournalAction</a> { <a class="el" href="#ac6ce2dd3ddcfc9bddc4a003a65ad5835a8c756b7e3daff6db3808a377b05a148f">PLACE</a>
 , <a class="el" href="#ac6ce2dd3ddcfc9bddc4a003a65ad5835a2027c027133e22c8929e2874dc44dd36">CANCEL</a>
 , <a class="el" href="#ac6ce2dd3ddcfc9bddc4a003a65ad5835a90edd2c2f8e60f79a1b54485b1efdba1">LEDGER</a>
@@ -584,6 +596,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a9567fb795a6007cb144a1a6665352dc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recovers a journal into a runner at startup: marks each instrument left owed, restores a serialized runner's orders not yet accounted for (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a9c383390777bf03c293996c08e048ca0" title="Restores the orders a previous process left unaccounted for; runner::recover_runner calls it,...">Runner::restore_obligations</a></span>), opens a budgeted runner's run from it, and halts the runner when damage names no instrument.  <br /></td></tr>
 <tr class="memitem:a29dfa5eb1ee7e9baec70055736edb3c6" id="r_a29dfa5eb1ee7e9baec70055736edb3c6"><td class="memItemLeft">std::optional&lt; std::size_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a29dfa5eb1ee7e9baec70055736edb3c6">latest_run_opening</a> (const <a class="el" href="structalgotradelib_1_1runner_1_1JournalReplay.html">JournalReplay</a> &amp;replay)</td></tr>
 <tr class="memdesc:a29dfa5eb1ee7e9baec70055736edb3c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds a journal's latest run opening, read under its lock: whether a run can be resumed.  <br /></td></tr>
+<tr class="memitem:a4703899e089d31928a7b98ae284bbd41" id="r_a4703899e089d31928a7b98ae284bbd41"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4703899e089d31928a7b98ae284bbd41">keep_handler</a> (int signal, void(*handler)(int)) noexcept</td></tr>
+<tr class="memdesc:a4703899e089d31928a7b98ae284bbd41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps a handler installed after its call; nothing to do on POSIX.  <br /></td></tr>
 <tr class="memitem:afd891a31046cdaea9e1674bb35e1523e" id="r_afd891a31046cdaea9e1674bb35e1523e"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#afd891a31046cdaea9e1674bb35e1523e">stop_intent_name</a> (<a class="el" href="#a9e46bc656c462267adcfa957a041d677">StopIntent</a> intent) noexcept</td></tr>
 <tr class="memdesc:afd891a31046cdaea9e1674bb35e1523e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a lowercase name for an intent, as written in the control file (<span class="tt">"withdraw"</span>).  <br /></td></tr>
 <tr class="memitem:a5870237f71f9b4b9f6657b476a59668e" id="r_a5870237f71f9b4b9f6657b476a59668e"><td class="memItemLeft">std::optional&lt; <a class="el" href="#a9e46bc656c462267adcfa957a041d677">StopIntent</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5870237f71f9b4b9f6657b476a59668e">stop_intent_from</a> (std::string_view text) noexcept</td></tr>
@@ -853,6 +867,48 @@ template&lt;typename Broker&gt; </div>
 </table>
 
 <p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00569">569</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a199cbcb864e7ae32055b9c2cbac7aa4a" name="a199cbcb864e7ae32055b9c2cbac7aa4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a199cbcb864e7ae32055b9c2cbac7aa4a">&#9670;&#160;</a></span>LockOutcome</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a199cbcb864e7ae32055b9c2cbac7aa4a">algotradelib::runner::LockOutcome</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>How <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1FileLock.html#ac410d0070cbcb88cbf2c6cd405db10ba" title="Takes the lock, trying every step; a file replaced at the path meanwhile is opened again.">FileLock::acquire</a></span> ended. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a199cbcb864e7ae32055b9c2cbac7aa4aab33343cae11179cc3df2575f7f6ddc33" name="a199cbcb864e7ae32055b9c2cbac7aa4aab33343cae11179cc3df2575f7f6ddc33"></a>HELD&#160;</td><td class="fielddoc"><p>Held. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4" name="a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4"></a>BUSY&#160;</td><td class="fielddoc"><p>Another holds it. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a199cbcb864e7ae32055b9c2cbac7aa4aa658f2cadfdf09b6046246e9314f7cd43" name="a199cbcb864e7ae32055b9c2cbac7aa4aa658f2cadfdf09b6046246e9314f7cd43"></a>INTERRUPTED&#160;</td><td class="fielddoc"><p><span class="tt">interrupted</span> said so. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a199cbcb864e7ae32055b9c2cbac7aa4aa3678f9701a808ee615f0bfe923988b5b" name="a199cbcb864e7ae32055b9c2cbac7aa4aa3678f9701a808ee615f0bfe923988b5b"></a>OPEN_FAILED&#160;</td><td class="fielddoc"><p>The file could not be opened (<span class="tt">error_number</span>). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648" name="a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648"></a>CHECK_FAILED&#160;</td><td class="fielddoc"><p>The file's status could not be read (<span class="tt">error_number</span>). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3" name="a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3"></a>NOT_SINGLE&#160;</td><td class="fielddoc"><p>The file is not a regular file with one name. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a199cbcb864e7ae32055b9c2cbac7aa4aa4b0d434f38237207d4c173aaf9540050" name="a199cbcb864e7ae32055b9c2cbac7aa4aa4b0d434f38237207d4c173aaf9540050"></a>LOCK_FAILED&#160;</td><td class="fielddoc"><p><span class="tt">flock</span> failed other than for another holder (<span class="tt">error_number</span>). </p>
+</td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00014">14</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
 
 </div>
 </div>
@@ -2028,7 +2084,7 @@ template&lt;typename Enum&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00102">102</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00102">journal_action_from()</a>, <a class="el" href="file__journal_8hpp_source.html#l01009">journal_entry_from_line()</a>, and <a class="el" href="file__journal_8hpp_source.html#l01253">salvage_journal_line()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00102">journal_action_from()</a>, <a class="el" href="file__journal_8hpp_source.html#l00899">journal_entry_from_line()</a>, and <a class="el" href="file__journal_8hpp_source.html#l01143">salvage_journal_line()</a>.</p>
 
 </div>
 </div>
@@ -2104,7 +2160,7 @@ template&lt;typename Enum&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00057">57</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00102">journal_action_from()</a>, <a class="el" href="journal_8hpp_source.html#l00057">journal_action_name()</a>, and <a class="el" href="file__journal_8hpp_source.html#l00775">journal_entry_to_line()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00102">journal_action_from()</a>, <a class="el" href="journal_8hpp_source.html#l00057">journal_action_name()</a>, and <a class="el" href="file__journal_8hpp_source.html#l00665">journal_entry_to_line()</a>.</p>
 
 </div>
 </div>
@@ -2140,9 +2196,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The entry, or <span class="tt">std::nullopt</span> if the line is not a readable journal entry: not JSON, its action, outcome or time missing or unreadable, its time outside 1970-01-02 to 2200-01-01 (after 2019 on a line without a checksum) unless it is an operator-only line at the epoch, an unknown field, or a checksum that does not match. If a field describing the order (symbol, country, venue, side, type, quantity, or a present condition, session, price or trigger) is missing or unreadable, the entry is operator-only, names no instrument, and its id is suffixed <span class="tt">~damaged</span>; it keeps its outcome. An unreadable route leaves the route unknown on an otherwise complete entry. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01009">1009</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00899">899</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01009">journal_entry_from_line()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00899">journal_entry_from_line()</a>.</p>
 
 </div>
 </div>
@@ -2178,9 +2234,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The line, without a newline. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00775">775</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00665">665</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01695">algotradelib::runner::FileJournal::append()</a>, and <a class="el" href="file__journal_8hpp_source.html#l00775">journal_entry_to_line()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01554">algotradelib::runner::FileJournal::append()</a>, and <a class="el" href="file__journal_8hpp_source.html#l00665">journal_entry_to_line()</a>.</p>
 
 </div>
 </div>
@@ -2210,9 +2266,9 @@ template&lt;typename Enum&gt; </div>
 <p>Returns the format name in a journal header's <span class="tt">journal</span> field. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">"algotradelib-order-journal"</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00642">642</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00532">532</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00642">journal_format_name()</a>, <a class="el" href="file__journal_8hpp_source.html#l00651">journal_header_line()</a>, and <a class="el" href="file__journal_8hpp_source.html#l00681">journal_header_scope()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00532">journal_format_name()</a>, <a class="el" href="file__journal_8hpp_source.html#l00541">journal_header_line()</a>, and <a class="el" href="file__journal_8hpp_source.html#l00571">journal_header_scope()</a>.</p>
 
 </div>
 </div>
@@ -2248,9 +2304,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if it declares <span class="tt">"integrity":"crc32"</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00666">666</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00556">556</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00666">journal_header_declares_checksums()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00556">journal_header_declares_checksums()</a>.</p>
 
 </div>
 </div>
@@ -2286,9 +2342,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The JSON line, without a newline. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00651">651</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00541">541</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00651">journal_header_line()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00541">journal_header_line()</a>.</p>
 
 </div>
 </div>
@@ -2324,9 +2380,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The scope, or <span class="tt">std::nullopt</span> if the line is not a journal header. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00681">681</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00571">571</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00681">journal_header_scope()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00571">journal_header_scope()</a>.</p>
 
 </div>
 </div>
@@ -2402,7 +2458,7 @@ template&lt;typename Enum&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00208">208</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01009">journal_entry_from_line()</a>, and <a class="el" href="journal_8hpp_source.html#l00208">journal_outcome_from()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00899">journal_entry_from_line()</a>, and <a class="el" href="journal_8hpp_source.html#l00208">journal_outcome_from()</a>.</p>
 
 </div>
 </div>
@@ -2554,7 +2610,7 @@ template&lt;typename Enum&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00171">171</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00775">journal_entry_to_line()</a>, <a class="el" href="journal_8hpp_source.html#l00208">journal_outcome_from()</a>, and <a class="el" href="journal_8hpp_source.html#l00171">journal_outcome_name()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00665">journal_entry_to_line()</a>, <a class="el" href="journal_8hpp_source.html#l00208">journal_outcome_from()</a>, and <a class="el" href="journal_8hpp_source.html#l00171">journal_outcome_name()</a>.</p>
 
 </div>
 </div>
@@ -2783,6 +2839,49 @@ template&lt;typename Enum&gt; </div>
 <p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00559">559</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00559">journal_run_of()</a>.</p>
+
+</div>
+</div>
+<a id="a4703899e089d31928a7b98ae284bbd41" name="a4703899e089d31928a7b98ae284bbd41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4703899e089d31928a7b98ae284bbd41">&#9670;&#160;</a></span>keep_handler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void algotradelib::runner::keep_handler </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>signal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void(*</td>          <td class="paramname"><span class="paramname"><em>handler&#160;</em></span>)(int)&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Keeps a handler installed after its call; nothing to do on POSIX. </p>
+<p>Keeps a handler installed after its call, and waits after a Ctrl-Break or a closed window.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">signal</td><td>The signal that called it. </td></tr>
+    <tr><td class="paramname">handler</td><td>The handler. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="signal__stop__posix_8hpp_source.html#l00013">13</a> of file <a class="el" href="signal__stop__posix_8hpp_source.html">signal_stop_posix.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="signal__stop__posix_8hpp_source.html#l00013">keep_handler()</a>.</p>
 
 </div>
 </div>
@@ -3380,9 +3479,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The replay. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01526">1526</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01416">1416</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01526">parse_journal_bytes()</a>, and <a class="el" href="file__journal_8hpp_source.html#l01538">read_journal_file()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01416">parse_journal_bytes()</a>, and <a class="el" href="file__journal_8hpp_source.html#l01428">read_journal_file()</a>.</p>
 
 </div>
 </div>
@@ -3538,9 +3637,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The bytes and <span class="tt">READ</span>; <span class="tt">MISSING</span> if there is no file (a first start, nothing owed); or <span class="tt">UNREADABLE</span> if it exists and could not be opened or read to the end. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01344">1344</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01234">1234</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01344">read_journal_bytes()</a>, and <a class="el" href="file__journal_8hpp_source.html#l01538">read_journal_file()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01234">read_journal_bytes()</a>, and <a class="el" href="file__journal_8hpp_source.html#l01428">read_journal_file()</a>.</p>
 
 </div>
 </div>
@@ -3576,9 +3675,9 @@ template&lt;typename Enum&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The replay; see <span class="tt"><a class="el" href="#a1f8e785b57695ba73f215691204e747c" title="Reads a journal file&#39;s bytes, without opening it for appending.">read_journal_bytes</a></span> and <span class="tt"><a class="el" href="#aff85b9cd21b41fd1859c73af4cce59fd" title="Parses a journal&#39;s bytes, salvaging a torn final line.">parse_journal_bytes</a></span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01538">1538</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01428">1428</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01538">read_journal_file()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01428">read_journal_file()</a>.</p>
 
 </div>
 </div>
@@ -4266,9 +4365,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if the field is damaged. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01233">1233</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01123">1123</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01233">salvage_damaged()</a>, and <a class="el" href="file__journal_8hpp_source.html#l01253">salvage_journal_line()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01123">salvage_damaged()</a>, and <a class="el" href="file__journal_8hpp_source.html#l01143">salvage_journal_line()</a>.</p>
 
 </div>
 </div>
@@ -4305,9 +4404,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The entry, or <span class="tt">std::nullopt</span> if the line does not even name a symbol. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01253">1253</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l01143">1143</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01253">salvage_journal_line()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01143">salvage_journal_line()</a>.</p>
 
 </div>
 </div>
@@ -4799,9 +4898,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The entry. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00829">829</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__journal_8hpp_source.html#l00719">719</a> of file <a class="el" href="file__journal_8hpp_source.html">file_journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l01009">journal_entry_from_line()</a>, <a class="el" href="file__journal_8hpp_source.html#l01253">salvage_journal_line()</a>, and <a class="el" href="file__journal_8hpp_source.html#l00829">unattributable_journal_entry()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__journal_8hpp_source.html#l00899">journal_entry_from_line()</a>, <a class="el" href="file__journal_8hpp_source.html#l01143">salvage_journal_line()</a>, and <a class="el" href="file__journal_8hpp_source.html#l00719">unattributable_journal_entry()</a>.</p>
 
 </div>
 </div>

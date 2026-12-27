@@ -168,7 +168,7 @@ var searchData=
   ['builtin_5fbrokers_165',['builtin_brokers',['../namespacealgotradelib.html#ae084882a26d398e3a49bd1efdabbed08',1,'algotradelib']]],
   ['burst_166',['burst',['../classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a8ec5b211d6d313fd1ab54fbfb9141b27',1,'algotradelib::network::BasicRateLimitBucket']]],
   ['burst_5f_167',['burst_',['../structalgotradelib_1_1network_1_1RateLimitBudget.html#a9bb5796e85d6a662cffccde28c370248',1,'algotradelib::network::RateLimitBudget::burst_'],['../structalgotradelib_1_1network_1_1RateLimitStats.html#ac07d0bc313055f964fc19076b6bc3e6e',1,'algotradelib::network::RateLimitStats::burst_']]],
-  ['busy_168',['BUSY',['../classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa802706a9238e2928077f97736854bad4',1,'algotradelib::runner::FileLock']]],
+  ['busy_168',['BUSY',['../namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4',1,'algotradelib::runner']]],
   ['buy_169',['BUY',['../namespacealgotradelib.html#a293a281826054d452cf1f17f93fba15eac45b496ec0828772c8088e4118f09b33',1,'algotradelib']]],
   ['buy_5f_170',['buy_',['../structalgotradelib_1_1TradeFlow.html#a4ee8b9b7bbca0822d2dbc5f16505aed0',1,'algotradelib::TradeFlow']]],
   ['buy_5ftotal_5f_171',['buy_total_',['../structalgotradelib_1_1TradeRow.html#a7e33667314b6e4da9b0057503ed735cc',1,'algotradelib::TradeRow']]],

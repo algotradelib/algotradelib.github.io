@@ -23,7 +23,7 @@ var searchData=
   ['not_5fplaced_20',['NOT_PLACED',['../namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6a42ddb795b78f1b508dae792c2b100c2e',1,'algotradelib::runner']]],
   ['not_5fpositive_21',['NOT_POSITIVE',['../namespacealgotradelib_1_1strategy.html#a456d94a8ec6487202fab2871393f450fad80d60fe6d4811ada5280be55443c29e',1,'algotradelib::strategy']]],
   ['not_5frepresentable_22',['NOT_REPRESENTABLE',['../namespacealgotradelib_1_1strategy.html#a456d94a8ec6487202fab2871393f450fa4c786ffea7d608153f2ededf8eab455b',1,'algotradelib::strategy::NOT_REPRESENTABLE'],['../namespacealgotradelib_1_1strategy.html#aae377ebdae21b45a09b6e1132773163fa4c786ffea7d608153f2ededf8eab455b',1,'algotradelib::strategy::NOT_REPRESENTABLE']]],
-  ['not_5fsingle_23',['NOT_SINGLE',['../classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9faa4018625fa978fda84c08c5de4bd75a3',1,'algotradelib::runner::FileLock']]],
+  ['not_5fsingle_23',['NOT_SINGLE',['../namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3',1,'algotradelib::runner']]],
   ['not_5fstarted_24',['NOT_STARTED',['../namespacealgotradelib_1_1live.html#a0b599c39eb44a810e16600a795ae2d78a06972acc3aafeb3a65dbd996c8dedc73',1,'algotradelib::live']]],
   ['not_5fstated_25',['NOT_STATED',['../classalgotradelib_1_1StatedDate.html#a0dfab292f116b371859c2abc62d7d614af1686678cb22f32699dd6c77841fafc4',1,'algotradelib::StatedDate']]],
   ['not_5fwritten_26',['NOT_WRITTEN',['../classalgotradelib_1_1mock_1_1MarketFileError.html#af8953c4d76746e3aad14035191ffa92daed57a430ad12f0b2ae1cc29611de8906',1,'algotradelib::mock::MarketFileError']]],

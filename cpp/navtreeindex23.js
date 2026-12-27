@@ -1,5 +1,8 @@
 var NAVTREEINDEX23 =
 {
+"structalgotradelib_1_1OrderShape.html#a05ca5273b0c2d57b2a741b6eff6f7fb1":[1,0,0,72,4],
+"structalgotradelib_1_1OrderShape.html#a05ca5273b0c2d57b2a741b6eff6f7fb1":[2,0,0,70,4],
+"structalgotradelib_1_1OrderShape.html#a4efcff852190da866b4de86a22767e63":[1,0,0,72,2],
 "structalgotradelib_1_1OrderShape.html#a4efcff852190da866b4de86a22767e63":[2,0,0,70,2],
 "structalgotradelib_1_1OrderShape.html#a701d9d27dba9bc8b964efa7ff4fa2f7f":[1,0,0,72,3],
 "structalgotradelib_1_1OrderShape.html#a701d9d27dba9bc8b964efa7ff4fa2f7f":[2,0,0,70,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX23 =
 "structalgotradelib_1_1adapter_1_1BasicLogin.html":[1,0,0,0,1],
 "structalgotradelib_1_1adapter_1_1BasicLogin.html":[2,0,0,0,1],
 "structalgotradelib_1_1adapter_1_1BasicLogin.html#a91ae3319d681080756b11f60c16be6be":[1,0,0,0,1,0],
-"structalgotradelib_1_1adapter_1_1BasicLogin.html#a91ae3319d681080756b11f60c16be6be":[2,0,0,0,1,0],
-"structalgotradelib_1_1adapter_1_1BasicLoginAccount.html":[1,0,0,0,2],
-"structalgotradelib_1_1adapter_1_1BasicLoginAccount.html":[2,0,0,0,2],
-"structalgotradelib_1_1adapter_1_1BasicLoginAccount.html#a3fb879b14370b25e13c8cb1d92319c6a":[1,0,0,0,2,0]
+"structalgotradelib_1_1adapter_1_1BasicLogin.html#a91ae3319d681080756b11f60c16be6be":[2,0,0,0,1,0]
 };

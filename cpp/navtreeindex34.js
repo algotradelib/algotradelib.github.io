@@ -1,5 +1,12 @@
 var NAVTREEINDEX34 =
 {
+"transport-and-pacing.html#autotoc_md128":[0,22,5],
+"types_8hpp_source.html":[3,0,0,0,3,14],
+"types__posix_8hpp_source.html":[3,0,0,0,3,15],
+"types__windows_8hpp_source.html":[3,0,0,0,3,16],
+"upbit_2auth_8hpp_source.html":[3,0,0,0,2,7,0],
+"upbit_2client_8hpp_source.html":[3,0,0,0,2,7,1],
+"upbit_2config_8hpp_source.html":[3,0,0,0,2,7,2],
 "upbit_2stream_8hpp_source.html":[3,0,0,0,2,7,3],
 "upbit_2traits_8hpp_source.html":[3,0,0,0,2,7,4],
 "us_8hpp_source.html":[3,0,0,0,2,2,4],
@@ -23,7 +30,7 @@ var NAVTREEINDEX34 =
 "writing-a-strategy.html#autotoc_md134":[0,13,6],
 "writing-a-strategy.html#autotoc_md135":[0,13,7],
 "writing-a-strategy.html#several-instruments":[0,13,1],
-"ws__session_8hpp_source.html":[3,0,0,0,6,10],
-"ws__session__base_8hpp_source.html":[3,0,0,0,6,11],
-"wss__session_8hpp_source.html":[3,0,0,0,6,12]
+"ws__session_8hpp_source.html":[3,0,0,0,6,12],
+"ws__session__base_8hpp_source.html":[3,0,0,0,6,13],
+"wss__session_8hpp_source.html":[3,0,0,0,6,14]
 };

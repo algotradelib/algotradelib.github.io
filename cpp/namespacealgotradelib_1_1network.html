@@ -219,20 +219,20 @@ Functions</h2></td></tr>
 <tr class="memdesc:a569c1d3e0a35b7a0927580d704c256c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">A user's folder for one kind of file: <span class="tt">$&lt;variable&gt;/&lt;relative&gt;</span> when that is absolute, else <span class="tt">$HOME/&lt;below_home&gt;/&lt;relative&gt;</span> (<span class="tt">$LOCALAPPDATA/&lt;relative&gt;</span> on Windows).  <br /></td></tr>
 <tr class="memitem:ace30e2a79c9d63884e94092eed41b5d8" id="r_ace30e2a79c9d63884e94092eed41b5d8"><td class="memItemLeft">std::optional&lt; std::string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ace30e2a79c9d63884e94092eed41b5d8">cache_folder</a> (const std::filesystem::path &amp;relative)</td></tr>
 <tr class="memdesc:ace30e2a79c9d63884e94092eed41b5d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">A folder in the user's cache: <span class="tt"><a class="el" href="#a569c1d3e0a35b7a0927580d704c256c2" title="A user&#39;s folder for one kind of file: $&lt;variable&gt;/&lt;relative&gt; when that is absolute,...">user_folder</a></span> with <span class="tt">XDG_CACHE_HOME</span> and <span class="tt">.cache</span>.  <br /></td></tr>
-<tr class="memitem:a95f969e7ffd679be4cf2d1a9d3f5fd5a" id="r_a95f969e7ffd679be4cf2d1a9d3f5fd5a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a">make_private_folders</a> (const std::filesystem::path &amp;folder)</td></tr>
-<tr class="memdesc:a95f969e7ffd679be4cf2d1a9d3f5fd5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a folder and its missing parents, each new one <span class="tt">0700</span>; on Windows with the parent's access list.  <br /></td></tr>
-<tr class="memitem:a782f97148d08adafd20fa154dc9016e4" id="r_a782f97148d08adafd20fa154dc9016e4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a782f97148d08adafd20fa154dc9016e4">owned_privately</a> (const std::filesystem::path &amp;path, std::filesystem::file_type type) noexcept</td></tr>
-<tr class="memdesc:a782f97148d08adafd20fa154dc9016e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a path, no link followed, is of <span class="tt">type</span>, the user's own, and closed to group and others.  <br /></td></tr>
 <tr class="memitem:ad2ebdb1f0f283b255e820e210f5f25d7" id="r_ad2ebdb1f0f283b255e820e210f5f25d7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad2ebdb1f0f283b255e820e210f5f25d7">names_private_file</a> (const std::string &amp;name) noexcept</td></tr>
 <tr class="memdesc:ad2ebdb1f0f283b255e820e210f5f25d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a name can name a store's file: letters, digits, <span class="tt">-</span> and <span class="tt">_</span>, at most 200.  <br /></td></tr>
 <tr class="memitem:a5a109db14d040e4a20de3d4ab500b158" id="r_a5a109db14d040e4a20de3d4ab500b158"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="#a5a109db14d040e4a20de3d4ab500b158">private_fault</a> (const std::filesystem::path &amp;path, std::filesystem::file_type type)</td></tr>
 <tr class="memdesc:a5a109db14d040e4a20de3d4ab500b158"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks a store's folder or file, no link followed; none is not a fault.  <br /></td></tr>
 <tr class="memitem:a7b71ad72129e83218b34faca4a2778b8" id="r_a7b71ad72129e83218b34faca4a2778b8"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="#a7b71ad72129e83218b34faca4a2778b8">prepare_private_folder</a> (const std::filesystem::path &amp;folder)</td></tr>
-<tr class="memdesc:a7b71ad72129e83218b34faca4a2778b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a store's folder with <span class="tt"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a" title="Creates a folder and its missing parents, each new one 0700; on Windows with the parent&#39;s access list...">make_private_folders</a></span> and checks it.  <br /></td></tr>
+<tr class="memdesc:a7b71ad72129e83218b34faca4a2778b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a store's folder with <span class="tt"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a" title="Creates a folder and its missing parents, each new one 0700.">make_private_folders</a></span> and checks it.  <br /></td></tr>
 <tr class="memitem:a92ec700116d0cb12d6dc4c178bdb0429" id="r_a92ec700116d0cb12d6dc4c178bdb0429"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="#a92ec700116d0cb12d6dc4c178bdb0429">read_private_file</a> (const std::filesystem::path &amp;file, std::streamoff limit, std::optional&lt; std::string &gt; &amp;text)</td></tr>
 <tr class="memdesc:a92ec700116d0cb12d6dc4c178bdb0429"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a store's file, checked.  <br /></td></tr>
 <tr class="memitem:a87de5ce034629575ba3c3c3edf278516" id="r_a87de5ce034629575ba3c3c3edf278516"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a87de5ce034629575ba3c3c3edf278516">write_private_file</a> (const std::filesystem::path &amp;file, const std::string &amp;text)</td></tr>
 <tr class="memdesc:a87de5ce034629575ba3c3c3edf278516"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a new file, private before its first byte, and flushes it to the disk; removed on a failure.  <br /></td></tr>
+<tr class="memitem:a95f969e7ffd679be4cf2d1a9d3f5fd5a" id="r_a95f969e7ffd679be4cf2d1a9d3f5fd5a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a">make_private_folders</a> (const std::filesystem::path &amp;folder)</td></tr>
+<tr class="memdesc:a95f969e7ffd679be4cf2d1a9d3f5fd5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a folder and its missing parents, each new one <span class="tt">0700</span>.  <br /></td></tr>
+<tr class="memitem:a782f97148d08adafd20fa154dc9016e4" id="r_a782f97148d08adafd20fa154dc9016e4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a782f97148d08adafd20fa154dc9016e4">owned_privately</a> (const std::filesystem::path &amp;path, std::filesystem::file_type type) noexcept</td></tr>
+<tr class="memdesc:a782f97148d08adafd20fa154dc9016e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a path, no link followed, is of <span class="tt">type</span>, the user's own, and closed to group and others.  <br /></td></tr>
 <tr class="memitem:a430c9c3332bda042ce8377d013be9b05" id="r_a430c9c3332bda042ce8377d013be9b05"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1BrokerError.html">BrokerError</a>&#160;</td><td class="memItemRight"><a class="el" href="#a430c9c3332bda042ce8377d013be9b05">transport_error</a> (std::string stage, beast::error_code ec)</td></tr>
 <tr class="memdesc:a430c9c3332bda042ce8377d013be9b05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts a transport error into a <span class="tt"><a class="el" href="structalgotradelib_1_1BrokerError.html" title="The error a broker or transport operation returns.">BrokerError</a></span>.  <br /></td></tr>
 <tr class="memitem:ad3e40597b613a8ad74c2f3a5b4c7d53d" id="r_ad3e40597b613a8ad74c2f3a5b4c7d53d"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ad3e40597b613a8ad74c2f3a5b4c7d53d">make_host_header</a> (const std::string &amp;host, const std::string &amp;port)</td></tr>
@@ -394,9 +394,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The folder, or none when neither variable is absolute. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00056">56</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00053">53</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00056">cache_folder()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00053">cache_folder()</a>.</p>
 
 </div>
 </div>
@@ -642,7 +642,8 @@ template&lt;typename Client, typename Config&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Creates a folder and its missing parents, each new one <span class="tt">0700</span>; on Windows with the parent's access list. </p>
+<p>Creates a folder and its missing parents, each new one <span class="tt">0700</span>. </p>
+<p>On Windows, each new folder gets its parent's access list.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">folder</td><td>The folder. </td></tr>
@@ -651,9 +652,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>0, or the error number. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00065">65</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders__posix_8hpp_source.html#l00027">27</a> of file <a class="el" href="folders__posix_8hpp_source.html">folders_posix.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00065">make_private_folders()</a>, and <a class="el" href="folders_8hpp_source.html#l00146">prepare_private_folder()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="folders__posix_8hpp_source.html#l00027">make_private_folders()</a>, and <a class="el" href="folders_8hpp_source.html#l00096">prepare_private_folder()</a>.</p>
 
 </div>
 </div>
@@ -689,9 +690,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it can. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00112">112</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00062">62</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00112">names_private_file()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00062">names_private_file()</a>.</p>
 
 </div>
 </div>
@@ -761,18 +762,19 @@ template&lt;typename Client, typename Config&gt; </div>
 </div><div class="memdoc">
 
 <p>Whether a path, no link followed, is of <span class="tt">type</span>, the user's own, and closed to group and others. </p>
+<p>Whether a path, no link followed, is of <span class="tt">type</span>; on Windows nothing else is checked.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">path</td><td>The path. </td></tr>
-    <tr><td class="paramname">type</td><td><span class="tt">directory</span> or <span class="tt">regular</span>; Windows checks nothing else. </td></tr>
+    <tr><td class="paramname">type</td><td><span class="tt">directory</span> or <span class="tt">regular</span>. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it is. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00095">95</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders__posix_8hpp_source.html#l00048">48</a> of file <a class="el" href="folders__posix_8hpp_source.html">folders_posix.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00095">owned_privately()</a>, and <a class="el" href="folders_8hpp_source.html#l00123">private_fault()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="folders__posix_8hpp_source.html#l00048">owned_privately()</a>, and <a class="el" href="folders_8hpp_source.html#l00073">private_fault()</a>.</p>
 
 </div>
 </div>
@@ -849,7 +851,7 @@ template&lt;typename Client, typename Config&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Creates a store's folder with <span class="tt"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a" title="Creates a folder and its missing parents, each new one 0700; on Windows with the parent&#39;s access list...">make_private_folders</a></span> and checks it. </p>
+<p>Creates a store's folder with <span class="tt"><a class="el" href="#a95f969e7ffd679be4cf2d1a9d3f5fd5a" title="Creates a folder and its missing parents, each new one 0700.">make_private_folders</a></span> and checks it. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">folder</td><td>The folder. </td></tr>
@@ -858,9 +860,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>What is wrong, to follow "the folder", or null. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00146">146</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00096">96</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00146">prepare_private_folder()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00096">prepare_private_folder()</a>.</p>
 
 </div>
 </div>
@@ -901,9 +903,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>What is wrong, to follow "the folder" or "the file", or null. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00123">123</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00073">73</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__token__store_8hpp_source.html#l00054">algotradelib::network::FileTokenStore::lock()</a>, <a class="el" href="folders_8hpp_source.html#l00146">prepare_private_folder()</a>, <a class="el" href="folders_8hpp_source.html#l00123">private_fault()</a>, <a class="el" href="calendar__cache_8hpp_source.html#l00115">algotradelib::network::FileCalendarCache::publish()</a>, and <a class="el" href="folders_8hpp_source.html#l00159">read_private_file()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__token__store_8hpp_source.html#l00054">algotradelib::network::FileTokenStore::lock()</a>, <a class="el" href="folders_8hpp_source.html#l00096">prepare_private_folder()</a>, <a class="el" href="folders_8hpp_source.html#l00073">private_fault()</a>, <a class="el" href="calendar__cache_8hpp_source.html#l00115">algotradelib::network::FileCalendarCache::publish()</a>, and <a class="el" href="folders_8hpp_source.html#l00109">read_private_file()</a>.</p>
 
 </div>
 </div>
@@ -1065,9 +1067,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>What is wrong, to follow "the file", or null. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00159">159</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00109">109</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="calendar__cache_8hpp_source.html#l00098">algotradelib::network::FileCalendarCache::load()</a>, and <a class="el" href="folders_8hpp_source.html#l00159">read_private_file()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="calendar__cache_8hpp_source.html#l00098">algotradelib::network::FileCalendarCache::load()</a>, and <a class="el" href="folders_8hpp_source.html#l00109">read_private_file()</a>.</p>
 
 </div>
 </div>
@@ -1209,7 +1211,7 @@ template&lt;typename Client, typename Config&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="token__store_8hpp_source.html#l00123">123</a> of file <a class="el" href="token__store_8hpp_source.html">token_store.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00202">algotradelib::kis::KisConfig::token_identity()</a>, <a class="el" href="kiwoom_2config_8hpp_source.html#l00292">algotradelib::kiwoom::KiwoomConfig::token_identity()</a>, <a class="el" href="token__store_8hpp_source.html#l00123">token_identity()</a>, and <a class="el" href="tossinvest_2config_8hpp_source.html#l00092">algotradelib::tossinvest::TossConfig::token_identity()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00199">algotradelib::kis::KisConfig::token_identity()</a>, <a class="el" href="kiwoom_2config_8hpp_source.html#l00288">algotradelib::kiwoom::KiwoomConfig::token_identity()</a>, <a class="el" href="token__store_8hpp_source.html#l00123">token_identity()</a>, and <a class="el" href="tossinvest_2config_8hpp_source.html#l00092">algotradelib::tossinvest::TossConfig::token_identity()</a>.</p>
 
 </div>
 </div>
@@ -1412,9 +1414,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The folder, or none when neither variable is absolute. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00031">31</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00032">32</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00056">cache_folder()</a>, and <a class="el" href="folders_8hpp_source.html#l00031">user_folder()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="folders_8hpp_source.html#l00053">cache_folder()</a>, and <a class="el" href="folders_8hpp_source.html#l00032">user_folder()</a>.</p>
 
 </div>
 </div>
@@ -1487,9 +1489,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>0, or the error number. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00188">188</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="folders_8hpp_source.html#l00138">138</a> of file <a class="el" href="folders_8hpp_source.html">folders.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="calendar__cache_8hpp_source.html#l00115">algotradelib::network::FileCalendarCache::publish()</a>, and <a class="el" href="folders_8hpp_source.html#l00188">write_private_file()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="calendar__cache_8hpp_source.html#l00115">algotradelib::network::FileCalendarCache::publish()</a>, and <a class="el" href="folders_8hpp_source.html#l00138">write_private_file()</a>.</p>
 
 </div>
 </div>

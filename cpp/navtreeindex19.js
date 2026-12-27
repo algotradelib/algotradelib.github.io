@@ -1,5 +1,8 @@
 var NAVTREEINDEX19 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a236cf16c197312b498cbbc6044fd5acf":[1,0,0,36,14],
+"structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a236cf16c197312b498cbbc6044fd5acf":[2,0,0,34,14],
+"structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a243bf5af8f1e6a7f679971422d493900":[1,0,0,36,10],
 "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a243bf5af8f1e6a7f679971422d493900":[2,0,0,34,10],
 "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a29c0130b3a924fb81d6183041966f992":[1,0,0,36,4],
 "structalgotradelib_1_1BrokerTraits_3_01kis_1_1KisBlockingClient_01_4.html#a29c0130b3a924fb81d6183041966f992":[2,0,0,34,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX19 =
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a1ddde8fc1889598192cb9af822a41fbe":[1,0,0,40,17],
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a1ddde8fc1889598192cb9af822a41fbe":[2,0,0,38,17],
 "structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2276d3f898402d07ca6db51aa90ee14b":[1,0,0,40,31],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2276d3f898402d07ca6db51aa90ee14b":[2,0,0,38,31],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a268f21cf3de9d54969f91d4c3a2a6540":[1,0,0,40,49],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a268f21cf3de9d54969f91d4c3a2a6540":[2,0,0,38,49],
-"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2a55decd855549da611f860f05a26c27":[1,0,0,40,23]
+"structalgotradelib_1_1BrokerTraits_3_01mock_1_1MockClient_01_4.html#a2276d3f898402d07ca6db51aa90ee14b":[2,0,0,38,31]
 };

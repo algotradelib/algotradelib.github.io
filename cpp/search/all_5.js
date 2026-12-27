@@ -68,7 +68,7 @@ var searchData=
   ['chart_5fof_65',['chart_of',['../namespacealgotradelib_1_1kiwoom.html#a137cbf40807805df8b1a6f4d36699862',1,'algotradelib::kiwoom']]],
   ['chased_66',['How finely a target is chased',['../binding-a-broker.html#autotoc_md33',1,'']]],
   ['check_67',['check',['../classalgotradelib_1_1strategy_1_1RiskGuard.html#ab0d1e430593b372f0f19438d0ba4ec34',1,'algotradelib::strategy::RiskGuard']]],
-  ['check_5ffailed_68',['CHECK_FAILED',['../classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa21c1fb493906693a1d560add2d425648',1,'algotradelib::runner::FileLock']]],
+  ['check_5ffailed_68',['CHECK_FAILED',['../namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648',1,'algotradelib::runner']]],
   ['checked_69',['checked',['../classalgotradelib_1_1strategy_1_1Price.html#a2bed0a4a8996dcb18e55140b656ae8a4',1,'algotradelib::strategy::Price']]],
   ['checking_20the_20version_70',['Checking the version',['../index.html#autotoc_md6',1,'']]],
   ['choices_20that_20are_20not_20stylistic_71',['Numerical choices that are not stylistic',['../analytics-conventions.html#autotoc_md17',1,'']]],

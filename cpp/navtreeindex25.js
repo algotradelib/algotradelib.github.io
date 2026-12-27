@@ -1,5 +1,8 @@
 var NAVTREEINDEX25 =
 {
+"structalgotradelib_1_1backtest_1_1RecordedBook.html#a7d6b31b33e1d6b3c78f1775ba82a7d52":[1,0,0,3,27,0],
+"structalgotradelib_1_1backtest_1_1RecordedBook.html#a7d6b31b33e1d6b3c78f1775ba82a7d52":[2,0,0,3,27,0],
+"structalgotradelib_1_1backtest_1_1RecordedBook.html#adabd32b7b55c4c6d8616991e726d5233":[1,0,0,3,27,1],
 "structalgotradelib_1_1backtest_1_1RecordedBook.html#adabd32b7b55c4c6d8616991e726d5233":[2,0,0,3,27,1],
 "structalgotradelib_1_1backtest_1_1RecordedTrade.html":[1,0,0,3,28],
 "structalgotradelib_1_1backtest_1_1RecordedTrade.html":[2,0,0,3,28],
@@ -246,8 +249,5 @@ var NAVTREEINDEX25 =
 "structalgotradelib_1_1backtest_1_1ReportCaveats.html#af280b06dd2ed73b36cfb30529d36df1f":[1,0,0,3,34,5],
 "structalgotradelib_1_1backtest_1_1ReportCaveats.html#af280b06dd2ed73b36cfb30529d36df1f":[2,0,0,3,34,5],
 "structalgotradelib_1_1backtest_1_1ReportCaveats.html#afe24a84a20fb08c18e6b40647ae921c7":[1,0,0,3,34,29],
-"structalgotradelib_1_1backtest_1_1ReportCaveats.html#afe24a84a20fb08c18e6b40647ae921c7":[2,0,0,3,34,29],
-"structalgotradelib_1_1backtest_1_1Returns.html":[1,0,0,3,35],
-"structalgotradelib_1_1backtest_1_1Returns.html":[2,0,0,3,35],
-"structalgotradelib_1_1backtest_1_1Returns.html#aa87c3c6f9aba23ec1a9bcab65ec43c8c":[1,0,0,3,35,0]
+"structalgotradelib_1_1backtest_1_1ReportCaveats.html#afe24a84a20fb08c18e6b40647ae921c7":[2,0,0,3,34,29]
 };

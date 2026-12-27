@@ -1,5 +1,8 @@
 var NAVTREEINDEX21 =
 {
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a155228dc656dac4c9bef69e8c5c32484":[1,0,0,43,31],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a155228dc656dac4c9bef69e8c5c32484":[2,0,0,41,31],
+"structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a16569aa477bd385391afaacec4662668":[1,0,0,43,65],
 "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a16569aa477bd385391afaacec4662668":[2,0,0,41,65],
 "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a187da4ceeb6f91f84c49b55e1c1bfe0d":[1,0,0,43,21],
 "structalgotradelib_1_1BrokerTraits_3_01upbit_1_1UpbitBlockingClient_01_4.html#a187da4ceeb6f91f84c49b55e1c1bfe0d":[2,0,0,41,21],
@@ -246,8 +249,5 @@ var NAVTREEINDEX21 =
 "structalgotradelib_1_1DepthLevel.html":[1,0,0,52],
 "structalgotradelib_1_1DepthLevel.html":[2,0,0,50],
 "structalgotradelib_1_1DepthLevel.html#aa22b1aa489e02ac2ac2b4c32429e964c":[1,0,0,52,1],
-"structalgotradelib_1_1DepthLevel.html#aa22b1aa489e02ac2ac2b4c32429e964c":[2,0,0,50,1],
-"structalgotradelib_1_1DepthLevel.html#af2b5d1f2752fe58575dc430413815c49":[1,0,0,52,0],
-"structalgotradelib_1_1DepthLevel.html#af2b5d1f2752fe58575dc430413815c49":[2,0,0,50,0],
-"structalgotradelib_1_1DepthSnapshot.html":[1,0,0,53]
+"structalgotradelib_1_1DepthLevel.html#aa22b1aa489e02ac2ac2b4c32429e964c":[2,0,0,50,1]
 };

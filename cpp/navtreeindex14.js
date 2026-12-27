@@ -1,13 +1,5 @@
 var NAVTREEINDEX14 =
 {
-"namespacealgotradelib.html#a9fc162948f78288f2fbe4f0ed8e1de5eadba7b3136a304491c02e8f18495437e5":[1,0,0,109,5],
-"namespacealgotradelib.html#a9fc162948f78288f2fbe4f0ed8e1de5eaf1cf8f0f60db87f162bb83d57ea89949":[1,0,0,109,3],
-"namespacealgotradelib.html#a9fc162948f78288f2fbe4f0ed8e1de5eaf3ea15f01999fd6406ecf9096b25cdbc":[1,0,0,109,7],
-"namespacealgotradelib.html#aa050426106a5d5f6136ba01a636fe3e6":[1,0,0,131],
-"namespacealgotradelib.html#aa49b19dede2f29ad86b989492cebb3fa":[1,0,0,171],
-"namespacealgotradelib.html#ab43ac18799dc5fa07a626dc73705301d":[1,0,0,168],
-"namespacealgotradelib.html#aba1fa39a1bf49ab9f92e280ec6fbbbe0":[1,0,0,150],
-"namespacealgotradelib.html#abb26206f7f47d73b0f4476af6af4537b":[1,0,0,176],
 "namespacealgotradelib.html#abbbdfc8d57f6d397cba4eb5fd4c46490":[1,0,0,159],
 "namespacealgotradelib.html#abe3d9c4a1548c2630799f32df94b2b91":[1,0,0,143],
 "namespacealgotradelib.html#abf5f311d89bed851714e57e4e0c8b951":[1,0,0,137],
@@ -249,5 +241,13 @@ var NAVTREEINDEX14 =
 "namespacealgotradelib_1_1live.html#aa65a45f1be7c7de25e2c730873c987c0":[1,0,0,10,16],
 "namespacealgotradelib_1_1live.html#abc67e7c7071a0c6ca24573b74bec3681":[1,0,0,10,30],
 "namespacealgotradelib_1_1live.html#ac4f8c120794b9394f371bc416b2dc8ea":[1,0,0,10,14],
-"namespacealgotradelib_1_1live.html#ad1fd89924cbff633a3d41f39ff591b2e":[1,0,0,10,24]
+"namespacealgotradelib_1_1live.html#ad1fd89924cbff633a3d41f39ff591b2e":[1,0,0,10,24],
+"namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2":[1,0,0,10,18],
+"namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a22aa2c50a6a97b9ef9a032a39a2780af":[1,0,0,10,18,4],
+"namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a658f2cadfdf09b6046246e9314f7cd43":[1,0,0,10,18,3],
+"namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a79521cdea3eff83f517d31c49f9082f5":[1,0,0,10,18,1],
+"namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a94c8aa2452bccd82ee129b46f7c4be79":[1,0,0,10,18,2],
+"namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2ab50339a10e1de285ac99d4c3990b8693":[1,0,0,10,18,0],
+"namespacealgotradelib_1_1live.html#aea02d9ab94447e310b80b8b65cbd7810":[1,0,0,10,29],
+"namespacealgotradelib_1_1live.html#af531075724b5c38aa848c5d8bbec48ed":[1,0,0,10,19]
 };

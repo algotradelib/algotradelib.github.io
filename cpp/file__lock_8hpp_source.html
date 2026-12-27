@@ -125,272 +125,171 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('file__lock_8hp
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;cerrno&gt;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;chrono&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;string&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;thread&gt;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;fcntl.h&gt;</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;sys/stat.h&gt;</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#if defined(_WIN32)</span></div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;cstdlib&gt;</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;io.h&gt;</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;share.h&gt;</span></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;winerror.h&gt;</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;sys/file.h&gt;</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;unistd.h&gt;</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib.html">algotradelib</a> {</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib_1_1runner.html">runner</a> {</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
-<div class="foldopen" id="foldopen00026" data-start="{" data-end="};">
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html">   26</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html">PosixLockCalls</a> {</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#if !defined(_WIN32)</span><span class="preprocessor"></span></div>
-<div class="foldopen" id="foldopen00029" data-start="{" data-end="}">
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html#a71026f1312f4e95f863077301ffb2b76">   29</a></span>  <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html#a71026f1312f4e95f863077301ffb2b76">open</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* path, <span class="keywordtype">int</span> flags, mode_t mode) {</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    return ::open(path, flags, mode);</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  }</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;optional&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;thread&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib.html">algotradelib</a> {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib_1_1runner.html">runner</a> {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span></div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4a">   14</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4a">LockOutcome</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aab33343cae11179cc3df2575f7f6ddc33">   16</a></span>  <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aab33343cae11179cc3df2575f7f6ddc33">HELD</a>,</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4">   18</a></span>  <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4">BUSY</a>,</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa658f2cadfdf09b6046246e9314f7cd43">   20</a></span>  INTERRUPTED,</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa3678f9701a808ee615f0bfe923988b5b">   22</a></span>  <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa3678f9701a808ee615f0bfe923988b5b">OPEN_FAILED</a>,</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648">   24</a></span>  <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648">CHECK_FAILED</a>,</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3">   26</a></span>  <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3">NOT_SINGLE</a>,</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa4b0d434f38237207d4c173aaf9540050">   28</a></span>  <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa4b0d434f38237207d4c173aaf9540050">LOCK_FAILED</a>,</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>};</div>
 </div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
-<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html#a366f0bde8cee549b8a240eca9ebcbd97">   33</a></span>  <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="structalgotradelib_1_1runner_1_1PosixLockCalls.html#a366f0bde8cee549b8a240eca9ebcbd97">fstat</a>(<span class="keywordtype">int</span> fd, <span class="keyword">struct</span> stat* info) {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    return ::fstat(fd, info);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  }</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>} <span class="comment">// namespace runner</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>} <span class="comment">// namespace algotradelib</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#if defined(_WIN32)</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;./file_lock_windows.hpp&quot;</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &quot;./file_lock_posix.hpp&quot;</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib.html">algotradelib</a> {</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib_1_1runner.html">runner</a> {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Calls = PosixLockCalls&gt;</div>
+<div class="foldopen" id="foldopen00048" data-start="{" data-end="};">
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html">   48</a></span><span class="keyword">class </span><a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">FileLock</a> {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#ab0c5848451a9dd6ad7a6676f16c1aefa">   51</a></span>  <span class="keyword">using </span><a class="code hl_typedef" href="classalgotradelib_1_1runner_1_1FileLock.html#ab0c5848451a9dd6ad7a6676f16c1aefa">Outcome</a> = <a class="code hl_enumeration" href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4a">LockOutcome</a>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">   57</a></span>  <span class="keyword">explicit</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">FileLock</a>(std::string <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">path</a>) : path_(std::move(<a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">path</a>)) {}</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">FileLock</a>(<span class="keyword">const</span> <a class="code hl_class" href="classalgotradelib_1_1runner_1_1FileLock.html">FileLock</a>&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <a class="code hl_class" href="classalgotradelib_1_1runner_1_1FileLock.html">FileLock</a>&amp; operator=(<span class="keyword">const</span> <a class="code hl_class" href="classalgotradelib_1_1runner_1_1FileLock.html">FileLock</a>&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
+<div class="foldopen" id="foldopen00063" data-start="{" data-end="}">
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a67c8ff27dc3de9c02b66d4e19042b3bd">   63</a></span>  <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a67c8ff27dc3de9c02b66d4e19042b3bd">~FileLock</a>() {</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    reset();</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>  }</div>
 </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>};</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Interrupted, <span class="keyword">typename</span> Refused&gt;</div>
+<div class="foldopen" id="foldopen00076" data-start="{" data-end="}">
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#ac410d0070cbcb88cbf2c6cd405db10ba">   76</a></span>  <a class="code hl_typedef" href="classalgotradelib_1_1runner_1_1FileLock.html#ab0c5848451a9dd6ad7a6676f16c1aefa">Outcome</a> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#ac410d0070cbcb88cbf2c6cd405db10ba">acquire</a>(</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    std::chrono::milliseconds timeout, std::chrono::milliseconds step, Interrupted&amp;&amp; interrupted, Refused&amp;&amp; refused</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  ) {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <span class="keyword">const</span> <span class="keyword">auto</span> until = std::chrono::steady_clock::now() + timeout;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordtype">bool</span> told = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    reset();</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>) {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>      <span class="keyword">const</span> <span class="keyword">auto</span> tried = file_lock_detail::try_lock&lt;Calls&gt;(path_, fd_, identity_);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>      <span class="keywordflow">if</span> (tried == Outcome::HELD) {</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        <span class="keywordflow">return</span> Outcome::HELD;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>      }</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>      <span class="keywordflow">if</span> (tried &amp;&amp; tried != Outcome::BUSY) {</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>        <span class="keywordflow">return</span> failed(*tried);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>      }</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>      <span class="keywordflow">if</span> (!tried) {</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        <span class="comment">// Another file is at the path: it is opened next, without a sleep.</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>        reset();</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>      }</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>      <span class="keywordflow">if</span> (interrupted()) {</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        reset();</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keywordflow">return</span> Outcome::INTERRUPTED;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>      }</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>      <span class="keywordflow">if</span> (tried &amp;&amp; !told) {</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        told = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        <span class="keywordflow">if</span> (!refused()) {</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>          reset();</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>          <span class="keywordflow">return</span> Outcome::BUSY;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        }</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>      }</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>      <span class="keywordflow">if</span> (std::chrono::steady_clock::now() &gt;= until) {</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        reset();</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>        <span class="keywordflow">return</span> Outcome::BUSY;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>      }</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>      <span class="keywordflow">if</span> (tried) {</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        std::this_thread::sleep_for(step);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>      }</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    }</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  }</div>
 </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
-<div class="foldopen" id="foldopen00040" data-start="{" data-end="};">
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1LockIdentity.html">   40</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structalgotradelib_1_1runner_1_1LockIdentity.html">LockIdentity</a> {</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7c9b233c4f9b2d1b8e29734aba9c240f">   42</a></span>  std::string <a class="code hl_variable" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7c9b233c4f9b2d1b8e29734aba9c240f">path_</a>;</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="preprocessor">#if !defined(_WIN32)</span><span class="preprocessor"></span></div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a80470ff91af1400c1ed58c054f5b1f12">   45</a></span>  dev_t <a class="code hl_variable" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a80470ff91af1400c1ed58c054f5b1f12">dev_</a>{0};</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7519b776fef46fd8070ace8e68026c6f">   47</a></span>  ino_t <a class="code hl_variable" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7519b776fef46fd8070ace8e68026c6f">ino_</a>{0};</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span></div>
-<div class="foldopen" id="foldopen00054" data-start="{" data-end="}">
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="structalgotradelib_1_1runner_1_1LockIdentity.html#aa30ffe92973cc5e73e1fbc743378e0ef">   54</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="structalgotradelib_1_1runner_1_1LockIdentity.html#aa30ffe92973cc5e73e1fbc743378e0ef">still_at_path</a>()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="preprocessor">#if defined(_WIN32)</span></div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordflow">return</span> !<a class="code hl_variable" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7c9b233c4f9b2d1b8e29734aba9c240f">path_</a>.empty();</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">struct </span>stat info{};</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordflow">return</span> !<a class="code hl_variable" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7c9b233c4f9b2d1b8e29734aba9c240f">path_</a>.empty() &amp;&amp; ::stat(<a class="code hl_variable" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7c9b233c4f9b2d1b8e29734aba9c240f">path_</a>.c_str(), &amp;info) == 0 &amp;&amp; info.st_dev == <a class="code hl_variable" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a80470ff91af1400c1ed58c054f5b1f12">dev_</a> &amp;&amp; info.st_ino == <a class="code hl_variable" href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7519b776fef46fd8070ace8e68026c6f">ino_</a>;</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  }</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span></div>
+<div class="foldopen" id="foldopen00116" data-start="{" data-end="}">
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a1c4a379ebbf34e063ecc5f2056aeb3e1">  116</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a1c4a379ebbf34e063ecc5f2056aeb3e1">held</a>() const noexcept {</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordflow">return</span> !identity_.path_.empty();</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  }</div>
 </div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>};</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span></div>
+<div class="foldopen" id="foldopen00121" data-start="{" data-end="}">
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">  121</a></span>  <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">path</a>() const noexcept {</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <span class="keywordflow">return</span> path_;</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>  }</div>
 </div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span></div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Calls = PosixLockCalls&gt;</div>
-<div class="foldopen" id="foldopen00069" data-start="{" data-end="};">
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html">   69</a></span><span class="keyword">class </span><a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">FileLock</a> {</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="keyword">public</span>:</div>
-<div class="foldopen" id="foldopen00072" data-start="{" data-end="};">
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9f">   72</a></span>  <span class="keyword">enum class</span> <a class="code hl_enumeration" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9f">Outcome</a> {</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fab33343cae11179cc3df2575f7f6ddc33">   74</a></span>    <a class="code hl_enumvalue" href="namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56eab33343cae11179cc3df2575f7f6ddc33">HELD</a>,</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa802706a9238e2928077f97736854bad4">   76</a></span>    BUSY,</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa658f2cadfdf09b6046246e9314f7cd43">   78</a></span>    INTERRUPTED,</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa3678f9701a808ee615f0bfe923988b5b">   80</a></span>    OPEN_FAILED,</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa21c1fb493906693a1d560add2d425648">   82</a></span>    CHECK_FAILED,</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9faa4018625fa978fda84c08c5de4bd75a3">   84</a></span>    NOT_SINGLE,</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa4b0d434f38237207d4c173aaf9540050">   86</a></span>    LOCK_FAILED,</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  };</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span></div>
+<div class="foldopen" id="foldopen00126" data-start="{" data-end="}">
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a28e8a98a47e14d22318cd5ddbe583352">  126</a></span>  <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1runner_1_1LockIdentity.html">LockIdentity</a>&amp; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a28e8a98a47e14d22318cd5ddbe583352">identity</a>() const noexcept {</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <span class="keywordflow">return</span> identity_;</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>  }</div>
 </div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span></div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">   93</a></span>  <span class="keyword">explicit</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">FileLock</a>(std::string <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">path</a>) : path_(std::move(<a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">path</a>)) {}</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">FileLock</a>(<span class="keyword">const</span> <a class="code hl_class" href="classalgotradelib_1_1runner_1_1FileLock.html">FileLock</a>&amp;) = <span class="keyword">delete</span>;</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  <a class="code hl_class" href="classalgotradelib_1_1runner_1_1FileLock.html">FileLock</a>&amp; operator=(<span class="keyword">const</span> <a class="code hl_class" href="classalgotradelib_1_1runner_1_1FileLock.html">FileLock</a>&amp;) = <span class="keyword">delete</span>;</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span></div>
-<div class="foldopen" id="foldopen00099" data-start="{" data-end="}">
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a67c8ff27dc3de9c02b66d4e19042b3bd">   99</a></span>  <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a67c8ff27dc3de9c02b66d4e19042b3bd">~FileLock</a>() {</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    reset();</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  }</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span></div>
+<div class="foldopen" id="foldopen00131" data-start="{" data-end="}">
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a150fa1d9bd184a470e0ed914f9742559">  131</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a150fa1d9bd184a470e0ed914f9742559">still_at_path</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a1c4a379ebbf34e063ecc5f2056aeb3e1">held</a>() &amp;&amp; identity_.still_at_path();</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>  }</div>
 </div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span></div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Interrupted, <span class="keyword">typename</span> Refused&gt;</div>
-<div class="foldopen" id="foldopen00112" data-start="{" data-end="}">
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#ac410d0070cbcb88cbf2c6cd405db10ba">  112</a></span>  <a class="code hl_enumeration" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9f">Outcome</a> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#ac410d0070cbcb88cbf2c6cd405db10ba">acquire</a>(</div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    std::chrono::milliseconds timeout, std::chrono::milliseconds step, Interrupted&amp;&amp; interrupted, Refused&amp;&amp; refused</div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>  ) {</div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="keyword">const</span> <span class="keyword">auto</span> until = std::chrono::steady_clock::now() + timeout;</div>
-<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <span class="keywordtype">bool</span> told = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>) {</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>      reset();</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="preprocessor">#if !defined(_WIN32)</span></div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>      fd_ = Calls::open(path_.c_str(), O_RDWR | O_CREAT | O_NOFOLLOW | O_NONBLOCK | O_CLOEXEC, 0600);</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>      <span class="keywordflow">if</span> (fd_ &lt; 0) {</div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        <span class="keywordflow">return</span> failed(<a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa3678f9701a808ee615f0bfe923988b5b">Outcome::OPEN_FAILED</a>);</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      }</div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>      <span class="keyword">struct </span>stat info{};</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>      <span class="keywordflow">if</span> (Calls::fstat(fd_, &amp;info) != 0) {</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>        <span class="keywordflow">return</span> failed(<a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa21c1fb493906693a1d560add2d425648">Outcome::CHECK_FAILED</a>);</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>      }</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>      <span class="keywordflow">if</span> (!S_ISREG(info.st_mode) || info.st_nlink != 1) {</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        error_ = 0;</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        reset();</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9faa4018625fa978fda84c08c5de4bd75a3">Outcome::NOT_SINGLE</a>;</div>
-<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>      }</div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>      <span class="keywordtype">bool</span> locked = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>      <span class="keywordflow">while</span> (<span class="keyword">true</span>) {</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="preprocessor">#if defined(_WIN32)</span></div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> flags = _O_RDWR | _O_CREAT | _O_NOINHERIT;</div>
-<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>        <span class="keywordflow">if</span> (::_sopen_s(&amp;fd_, path_.c_str(), flags, _SH_DENYRW, _S_IREAD | _S_IWRITE) == 0) {</div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>          identity_.path_ = path_;</div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>          <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fab33343cae11179cc3df2575f7f6ddc33">Outcome::HELD</a>;</div>
-<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>        }</div>
-<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>        <span class="keywordflow">if</span> (_doserrno != ERROR_SHARING_VIOLATION) {</div>
-<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>          <span class="keywordflow">return</span> failed(<a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa3678f9701a808ee615f0bfe923988b5b">Outcome::OPEN_FAILED</a>);</div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>        }</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>        <span class="keywordflow">if</span> (::flock(fd_, LOCK_EX | LOCK_NB) == 0) {</div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>          locked = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>          <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>        }</div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>        <span class="keywordflow">if</span> (errno != EWOULDBLOCK &amp;&amp; errno != EINTR) {</div>
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>          <span class="keywordflow">return</span> failed(<a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa4b0d434f38237207d4c173aaf9540050">Outcome::LOCK_FAILED</a>);</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>        }</div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>        <span class="keywordflow">if</span> (interrupted()) {</div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>          reset();</div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>          <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa658f2cadfdf09b6046246e9314f7cd43">Outcome::INTERRUPTED</a>;</div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>        }</div>
-<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>        <span class="keywordflow">if</span> (!told) {</div>
-<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>          told = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>          <span class="keywordflow">if</span> (!refused()) {</div>
-<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>            reset();</div>
-<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa802706a9238e2928077f97736854bad4">Outcome::BUSY</a>;</div>
-<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>          }</div>
-<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>        }</div>
-<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>        <span class="keywordflow">if</span> (std::chrono::steady_clock::now() &gt;= until) {</div>
-<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>          reset();</div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>          <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa802706a9238e2928077f97736854bad4">Outcome::BUSY</a>;</div>
-<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>        }</div>
-<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>        std::this_thread::sleep_for(step);</div>
-<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><span class="preprocessor">#if !defined(_WIN32)</span></div>
-<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>        <span class="keywordflow">if</span> (!same_file()) {</div>
-<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>          <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>        }</div>
-<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>      }</div>
-<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="preprocessor">#if !defined(_WIN32)</span></div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>      <span class="keyword">struct </span>stat by_fd{};</div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>      <span class="keywordflow">if</span> (locked &amp;&amp; Calls::fstat(fd_, &amp;by_fd) == 0 &amp;&amp; same_file()) {</div>
-<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>        identity_ = <a class="code hl_struct" href="structalgotradelib_1_1runner_1_1LockIdentity.html">LockIdentity</a>{path_, by_fd.st_dev, by_fd.st_ino};</div>
-<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fab33343cae11179cc3df2575f7f6ddc33">Outcome::HELD</a>;</div>
-<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>      }</div>
-<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>      reset();</div>
-<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>      <span class="keywordflow">if</span> (interrupted()) {</div>
-<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa658f2cadfdf09b6046246e9314f7cd43">Outcome::INTERRUPTED</a>;</div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>      }</div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>      <span class="keywordflow">if</span> (std::chrono::steady_clock::now() &gt;= until) {</div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa802706a9238e2928077f97736854bad4">Outcome::BUSY</a>;</div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>      }</div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>    }</div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>  }</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span></div>
+<div class="foldopen" id="foldopen00136" data-start="{" data-end="}">
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#abd7f2607ab0efb690748411dbc922cd0">  136</a></span>  <span class="keywordtype">int</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#abd7f2607ab0efb690748411dbc922cd0">error_number</a>() const noexcept {</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    <span class="keywordflow">return</span> error_;</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>  }</div>
 </div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span></div>
-<div class="foldopen" id="foldopen00194" data-start="{" data-end="}">
-<div class="line"><a id="l00194" name="l00194"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a1c4a379ebbf34e063ecc5f2056aeb3e1">  194</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a1c4a379ebbf34e063ecc5f2056aeb3e1">held</a>() const noexcept {</div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    <span class="keywordflow">return</span> !identity_.path_.empty();</div>
-<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  }</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span> </div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>  <a class="code hl_typedef" href="classalgotradelib_1_1runner_1_1FileLock.html#ab0c5848451a9dd6ad7a6676f16c1aefa">Outcome</a> failed(<a class="code hl_typedef" href="classalgotradelib_1_1runner_1_1FileLock.html#ab0c5848451a9dd6ad7a6676f16c1aefa">Outcome</a> outcome) {</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>    error_ = outcome == Outcome::NOT_SINGLE ? 0 : errno;</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    reset();</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    <span class="keywordflow">return</span> outcome;</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>  }</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span> </div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>  <span class="keywordtype">void</span> reset() noexcept {</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    <span class="keywordflow">if</span> (fd_ &gt;= 0) {</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>      file_lock_detail::close_descriptor(fd_);</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    }</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    fd_ = -1;</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    identity_ = LockIdentity{};</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>  }</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span> </div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>  std::string path_;</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>  <span class="keywordtype">int</span> fd_{-1};</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>  LockIdentity identity_;</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>  <span class="keywordtype">int</span> error_{0};</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>};</div>
 </div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span></div>
-<div class="foldopen" id="foldopen00199" data-start="{" data-end="}">
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">  199</a></span>  <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">path</a>() const noexcept {</div>
-<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>    <span class="keywordflow">return</span> path_;</div>
-<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>  }</div>
-</div>
-<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span></div>
-<div class="foldopen" id="foldopen00204" data-start="{" data-end="}">
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a28e8a98a47e14d22318cd5ddbe583352">  204</a></span>  <span class="keyword">const</span> <a class="code hl_struct" href="structalgotradelib_1_1runner_1_1LockIdentity.html">LockIdentity</a>&amp; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a28e8a98a47e14d22318cd5ddbe583352">identity</a>() const noexcept {</div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    <span class="keywordflow">return</span> identity_;</div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  }</div>
-</div>
-<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span></div>
-<div class="foldopen" id="foldopen00209" data-start="{" data-end="}">
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#a150fa1d9bd184a470e0ed914f9742559">  209</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a150fa1d9bd184a470e0ed914f9742559">still_at_path</a>()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#a1c4a379ebbf34e063ecc5f2056aeb3e1">held</a>() &amp;&amp; identity_.still_at_path();</div>
-<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>  }</div>
-</div>
-<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span></div>
-<div class="foldopen" id="foldopen00214" data-start="{" data-end="}">
-<div class="line"><a id="l00214" name="l00214"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileLock.html#abd7f2607ab0efb690748411dbc922cd0">  214</a></span>  <span class="keywordtype">int</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileLock.html#abd7f2607ab0efb690748411dbc922cd0">error_number</a>() const noexcept {</div>
-<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>    <span class="keywordflow">return</span> error_;</div>
-<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>  }</div>
-</div>
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span> </div>
-<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>  <a class="code hl_enumeration" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9f">Outcome</a> failed(<a class="code hl_enumeration" href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9f">Outcome</a> outcome) {</div>
-<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>    error_ = errno;</div>
-<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    reset();</div>
-<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    <span class="keywordflow">return</span> outcome;</div>
-<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>  }</div>
-<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span> </div>
-<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span><span class="preprocessor">#if !defined(_WIN32)</span></div>
-<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>  <span class="comment">// Whether the open descriptor is the file now at the path.</span></div>
-<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>  <span class="keywordtype">bool</span> same_file()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>    <span class="keyword">struct </span>stat by_fd{};</div>
-<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>    <span class="keyword">struct </span>stat by_path{};</div>
-<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    <span class="keywordflow">return</span> Calls::fstat(fd_, &amp;by_fd) == 0 &amp;&amp; ::stat(path_.c_str(), &amp;by_path) == 0 &amp;&amp; by_fd.st_dev == by_path.st_dev &amp;&amp;</div>
-<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>      by_fd.st_ino == by_path.st_ino;</div>
-<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>  }</div>
-<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span> </div>
-<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>  <span class="keywordtype">void</span> reset() noexcept {</div>
-<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>    <span class="keywordflow">if</span> (fd_ &gt;= 0) {</div>
-<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span><span class="preprocessor">#if defined(_WIN32)</span></div>
-<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>      ::_close(fd_);</div>
-<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>      ::close(fd_);</div>
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>    }</div>
-<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>    fd_ = -1;</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    identity_ = LockIdentity{};</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>  }</div>
-<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span> </div>
-<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>  std::string path_;</div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>  <span class="keywordtype">int</span> fd_{-1};</div>
-<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>  LockIdentity identity_;</div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>  <span class="keywordtype">int</span> error_{0};</div>
-<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>};</div>
-</div>
-<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span> </div>
-<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>} <span class="comment">// namespace runner</span></div>
-<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>} <span class="comment">// namespace algotradelib</span></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html">algotradelib::runner::FileLock</a></div><div class="ttdoc">An exclusive lock on a file, held until destroyed; the file stays.</div><div class="ttdef"><b>Definition</b> <a href="#l00069">file_lock.hpp:69</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a150fa1d9bd184a470e0ed914f9742559"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a150fa1d9bd184a470e0ed914f9742559">algotradelib::runner::FileLock::still_at_path</a></div><div class="ttdeci">bool still_at_path() const</div><div class="ttdoc">Whether the held file is still the one at the path.</div><div class="ttdef"><b>Definition</b> <a href="#l00209">file_lock.hpp:209</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a1c4a379ebbf34e063ecc5f2056aeb3e1"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a1c4a379ebbf34e063ecc5f2056aeb3e1">algotradelib::runner::FileLock::held</a></div><div class="ttdeci">bool held() const noexcept</div><div class="ttdoc">Whether this process holds it.</div><div class="ttdef"><b>Definition</b> <a href="#l00194">file_lock.hpp:194</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a28e8a98a47e14d22318cd5ddbe583352"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a28e8a98a47e14d22318cd5ddbe583352">algotradelib::runner::FileLock::identity</a></div><div class="ttdeci">const LockIdentity &amp; identity() const noexcept</div><div class="ttdoc">The locked file&#39;s identity.</div><div class="ttdef"><b>Definition</b> <a href="#l00204">file_lock.hpp:204</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a67c8ff27dc3de9c02b66d4e19042b3bd"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a67c8ff27dc3de9c02b66d4e19042b3bd">algotradelib::runner::FileLock::~FileLock</a></div><div class="ttdeci">~FileLock()</div><div class="ttdoc">Releases the lock.</div><div class="ttdef"><b>Definition</b> <a href="#l00099">file_lock.hpp:99</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a8b7eee8a98ad16df0eb512855270a1eb"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">algotradelib::runner::FileLock::path</a></div><div class="ttdeci">const std::string &amp; path() const noexcept</div><div class="ttdoc">The lock file.</div><div class="ttdef"><b>Definition</b> <a href="#l00199">file_lock.hpp:199</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_abd7f2607ab0efb690748411dbc922cd0"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#abd7f2607ab0efb690748411dbc922cd0">algotradelib::runner::FileLock::error_number</a></div><div class="ttdeci">int error_number() const noexcept</div><div class="ttdoc">The error number of the last failure.</div><div class="ttdef"><b>Definition</b> <a href="#l00214">file_lock.hpp:214</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_ac410d0070cbcb88cbf2c6cd405db10ba"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#ac410d0070cbcb88cbf2c6cd405db10ba">algotradelib::runner::FileLock::acquire</a></div><div class="ttdeci">Outcome acquire(std::chrono::milliseconds timeout, std::chrono::milliseconds step, Interrupted &amp;&amp;interrupted, Refused &amp;&amp;refused)</div><div class="ttdoc">Takes the lock, trying every step; a file replaced at the path meanwhile is opened again.</div><div class="ttdef"><b>Definition</b> <a href="#l00112">file_lock.hpp:112</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_ac8d33f412a9ed2d09319612a0eb8597c"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">algotradelib::runner::FileLock::FileLock</a></div><div class="ttdeci">FileLock(std::string path)</div><div class="ttdoc">Names the lock; nothing is opened yet.</div><div class="ttdef"><b>Definition</b> <a href="#l00093">file_lock.hpp:93</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_afa7243f410bb7ab7799026830dea6d9f"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9f">algotradelib::runner::FileLock::Outcome</a></div><div class="ttdeci">Outcome</div><div class="ttdoc">How acquire ended.</div><div class="ttdef"><b>Definition</b> <a href="#l00072">file_lock.hpp:72</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_afa7243f410bb7ab7799026830dea6d9fa21c1fb493906693a1d560add2d425648"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa21c1fb493906693a1d560add2d425648">algotradelib::runner::FileLock::Outcome::CHECK_FAILED</a></div><div class="ttdeci">@ CHECK_FAILED</div><div class="ttdoc">The file&#39;s status could not be read (error_number).</div><div class="ttdef"><b>Definition</b> <a href="#l00082">file_lock.hpp:82</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_afa7243f410bb7ab7799026830dea6d9fa3678f9701a808ee615f0bfe923988b5b"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa3678f9701a808ee615f0bfe923988b5b">algotradelib::runner::FileLock::Outcome::OPEN_FAILED</a></div><div class="ttdeci">@ OPEN_FAILED</div><div class="ttdoc">The file could not be opened (error_number).</div><div class="ttdef"><b>Definition</b> <a href="#l00080">file_lock.hpp:80</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_afa7243f410bb7ab7799026830dea6d9fa4b0d434f38237207d4c173aaf9540050"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa4b0d434f38237207d4c173aaf9540050">algotradelib::runner::FileLock::Outcome::LOCK_FAILED</a></div><div class="ttdeci">@ LOCK_FAILED</div><div class="ttdoc">flock failed other than for another holder (error_number).</div><div class="ttdef"><b>Definition</b> <a href="#l00086">file_lock.hpp:86</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_afa7243f410bb7ab7799026830dea6d9fa658f2cadfdf09b6046246e9314f7cd43"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa658f2cadfdf09b6046246e9314f7cd43">algotradelib::runner::FileLock::Outcome::INTERRUPTED</a></div><div class="ttdeci">@ INTERRUPTED</div><div class="ttdoc">interrupted said so.</div><div class="ttdef"><b>Definition</b> <a href="#l00078">file_lock.hpp:78</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_afa7243f410bb7ab7799026830dea6d9fa802706a9238e2928077f97736854bad4"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa802706a9238e2928077f97736854bad4">algotradelib::runner::FileLock::Outcome::BUSY</a></div><div class="ttdeci">@ BUSY</div><div class="ttdoc">Another holds it.</div><div class="ttdef"><b>Definition</b> <a href="#l00076">file_lock.hpp:76</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_afa7243f410bb7ab7799026830dea6d9faa4018625fa978fda84c08c5de4bd75a3"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9faa4018625fa978fda84c08c5de4bd75a3">algotradelib::runner::FileLock::Outcome::NOT_SINGLE</a></div><div class="ttdeci">@ NOT_SINGLE</div><div class="ttdoc">The file is not a regular file with one name.</div><div class="ttdef"><b>Definition</b> <a href="#l00084">file_lock.hpp:84</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_afa7243f410bb7ab7799026830dea6d9fab33343cae11179cc3df2575f7f6ddc33"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fab33343cae11179cc3df2575f7f6ddc33">algotradelib::runner::FileLock::Outcome::HELD</a></div><div class="ttdeci">@ HELD</div><div class="ttdoc">Held.</div><div class="ttdef"><b>Definition</b> <a href="#l00074">file_lock.hpp:74</a></div></div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span> </div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>} <span class="comment">// namespace runner</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>} <span class="comment">// namespace algotradelib</span></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html">algotradelib::runner::FileLock</a></div><div class="ttdoc">An exclusive lock on a file, held until destroyed; the file stays.</div><div class="ttdef"><b>Definition</b> <a href="#l00048">file_lock.hpp:48</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a150fa1d9bd184a470e0ed914f9742559"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a150fa1d9bd184a470e0ed914f9742559">algotradelib::runner::FileLock::still_at_path</a></div><div class="ttdeci">bool still_at_path() const</div><div class="ttdoc">Whether the held file is still the one at the path.</div><div class="ttdef"><b>Definition</b> <a href="#l00131">file_lock.hpp:131</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a1c4a379ebbf34e063ecc5f2056aeb3e1"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a1c4a379ebbf34e063ecc5f2056aeb3e1">algotradelib::runner::FileLock::held</a></div><div class="ttdeci">bool held() const noexcept</div><div class="ttdoc">Whether this process holds it.</div><div class="ttdef"><b>Definition</b> <a href="#l00116">file_lock.hpp:116</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a28e8a98a47e14d22318cd5ddbe583352"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a28e8a98a47e14d22318cd5ddbe583352">algotradelib::runner::FileLock::identity</a></div><div class="ttdeci">const LockIdentity &amp; identity() const noexcept</div><div class="ttdoc">The locked file&#39;s identity.</div><div class="ttdef"><b>Definition</b> <a href="#l00126">file_lock.hpp:126</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a67c8ff27dc3de9c02b66d4e19042b3bd"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a67c8ff27dc3de9c02b66d4e19042b3bd">algotradelib::runner::FileLock::~FileLock</a></div><div class="ttdeci">~FileLock()</div><div class="ttdoc">Releases the lock.</div><div class="ttdef"><b>Definition</b> <a href="#l00063">file_lock.hpp:63</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_a8b7eee8a98ad16df0eb512855270a1eb"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#a8b7eee8a98ad16df0eb512855270a1eb">algotradelib::runner::FileLock::path</a></div><div class="ttdeci">const std::string &amp; path() const noexcept</div><div class="ttdoc">The lock file.</div><div class="ttdef"><b>Definition</b> <a href="#l00121">file_lock.hpp:121</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_ab0c5848451a9dd6ad7a6676f16c1aefa"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#ab0c5848451a9dd6ad7a6676f16c1aefa">algotradelib::runner::FileLock::Outcome</a></div><div class="ttdeci">LockOutcome Outcome</div><div class="ttdoc">How acquire ended.</div><div class="ttdef"><b>Definition</b> <a href="#l00051">file_lock.hpp:51</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_abd7f2607ab0efb690748411dbc922cd0"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#abd7f2607ab0efb690748411dbc922cd0">algotradelib::runner::FileLock::error_number</a></div><div class="ttdeci">int error_number() const noexcept</div><div class="ttdoc">The error number of the last failure.</div><div class="ttdef"><b>Definition</b> <a href="#l00136">file_lock.hpp:136</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_ac410d0070cbcb88cbf2c6cd405db10ba"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#ac410d0070cbcb88cbf2c6cd405db10ba">algotradelib::runner::FileLock::acquire</a></div><div class="ttdeci">Outcome acquire(std::chrono::milliseconds timeout, std::chrono::milliseconds step, Interrupted &amp;&amp;interrupted, Refused &amp;&amp;refused)</div><div class="ttdoc">Takes the lock, trying every step; a file replaced at the path meanwhile is opened again.</div><div class="ttdef"><b>Definition</b> <a href="#l00076">file_lock.hpp:76</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileLock_html_ac8d33f412a9ed2d09319612a0eb8597c"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileLock.html#ac8d33f412a9ed2d09319612a0eb8597c">algotradelib::runner::FileLock::FileLock</a></div><div class="ttdeci">FileLock(std::string path)</div><div class="ttdoc">Names the lock; nothing is opened yet.</div><div class="ttdef"><b>Definition</b> <a href="#l00057">file_lock.hpp:57</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html">algotradelib::runner</a></div><div class="ttdoc">Runs a strategy: the runner, the polling loop, the order journal, and stopping.</div><div class="ttdef"><b>Definition</b> <a href="runner_2clock_8hpp_source.html#l00011">clock.hpp:11</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a9cc0e393ff3814afb3fc70c660f5b56eab33343cae11179cc3df2575f7f6ddc33"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56eab33343cae11179cc3df2575f7f6ddc33">algotradelib::runner::JournalOutcome::HELD</a></div><div class="ttdeci">@ HELD</div><div class="ttdoc">Evidence contradicted the placement (holdings moved past what it can explain), so only an operator ma...</div><div class="ttdef"><b>Definition</b> <a href="journal_8hpp_source.html#l00149">journal.hpp:149</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a199cbcb864e7ae32055b9c2cbac7aa4a"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4a">algotradelib::runner::LockOutcome</a></div><div class="ttdeci">LockOutcome</div><div class="ttdoc">How FileLock::acquire ended.</div><div class="ttdef"><b>Definition</b> <a href="#l00014">file_lock.hpp:14</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648">algotradelib::runner::LockOutcome::CHECK_FAILED</a></div><div class="ttdeci">@ CHECK_FAILED</div><div class="ttdoc">The file&#39;s status could not be read (error_number).</div><div class="ttdef"><b>Definition</b> <a href="#l00024">file_lock.hpp:24</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a199cbcb864e7ae32055b9c2cbac7aa4aa3678f9701a808ee615f0bfe923988b5b"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa3678f9701a808ee615f0bfe923988b5b">algotradelib::runner::LockOutcome::OPEN_FAILED</a></div><div class="ttdeci">@ OPEN_FAILED</div><div class="ttdoc">The file could not be opened (error_number).</div><div class="ttdef"><b>Definition</b> <a href="#l00022">file_lock.hpp:22</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a199cbcb864e7ae32055b9c2cbac7aa4aa4b0d434f38237207d4c173aaf9540050"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa4b0d434f38237207d4c173aaf9540050">algotradelib::runner::LockOutcome::LOCK_FAILED</a></div><div class="ttdeci">@ LOCK_FAILED</div><div class="ttdoc">flock failed other than for another holder (error_number).</div><div class="ttdef"><b>Definition</b> <a href="#l00028">file_lock.hpp:28</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4">algotradelib::runner::LockOutcome::BUSY</a></div><div class="ttdeci">@ BUSY</div><div class="ttdoc">Another holds it.</div><div class="ttdef"><b>Definition</b> <a href="#l00018">file_lock.hpp:18</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3">algotradelib::runner::LockOutcome::NOT_SINGLE</a></div><div class="ttdeci">@ NOT_SINGLE</div><div class="ttdoc">The file is not a regular file with one name.</div><div class="ttdef"><b>Definition</b> <a href="#l00026">file_lock.hpp:26</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1runner_html_a199cbcb864e7ae32055b9c2cbac7aa4aab33343cae11179cc3df2575f7f6ddc33"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aab33343cae11179cc3df2575f7f6ddc33">algotradelib::runner::LockOutcome::HELD</a></div><div class="ttdeci">@ HELD</div><div class="ttdoc">Held.</div><div class="ttdef"><b>Definition</b> <a href="#l00016">file_lock.hpp:16</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html"><div class="ttname"><a href="namespacealgotradelib.html">algotradelib</a></div><div class="ttdoc">The library: broker-neutral types (core), and the modules below.</div><div class="ttdef"><b>Definition</b> <a href="conversion_8hpp_source.html#l00015">conversion.hpp:15</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1runner_1_1LockIdentity_html"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1LockIdentity.html">algotradelib::runner::LockIdentity</a></div><div class="ttdoc">The file a held lock is on, by device and inode, so a check needs no descriptor of its own.</div><div class="ttdef"><b>Definition</b> <a href="#l00040">file_lock.hpp:40</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1runner_1_1LockIdentity_html_a7519b776fef46fd8070ace8e68026c6f"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7519b776fef46fd8070ace8e68026c6f">algotradelib::runner::LockIdentity::ino_</a></div><div class="ttdeci">ino_t ino_</div><div class="ttdoc">Its inode.</div><div class="ttdef"><b>Definition</b> <a href="#l00047">file_lock.hpp:47</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1runner_1_1LockIdentity_html_a7c9b233c4f9b2d1b8e29734aba9c240f"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1LockIdentity.html#a7c9b233c4f9b2d1b8e29734aba9c240f">algotradelib::runner::LockIdentity::path_</a></div><div class="ttdeci">std::string path_</div><div class="ttdoc">The lock&#39;s path.</div><div class="ttdef"><b>Definition</b> <a href="#l00042">file_lock.hpp:42</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1runner_1_1LockIdentity_html_a80470ff91af1400c1ed58c054f5b1f12"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1LockIdentity.html#a80470ff91af1400c1ed58c054f5b1f12">algotradelib::runner::LockIdentity::dev_</a></div><div class="ttdeci">dev_t dev_</div><div class="ttdoc">Its device.</div><div class="ttdef"><b>Definition</b> <a href="#l00045">file_lock.hpp:45</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1runner_1_1LockIdentity_html_aa30ffe92973cc5e73e1fbc743378e0ef"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1LockIdentity.html#aa30ffe92973cc5e73e1fbc743378e0ef">algotradelib::runner::LockIdentity::still_at_path</a></div><div class="ttdeci">bool still_at_path() const</div><div class="ttdoc">Whether the file at the lock&#39;s path is still the one that was locked.</div><div class="ttdef"><b>Definition</b> <a href="#l00054">file_lock.hpp:54</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1runner_1_1PosixLockCalls_html"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1PosixLockCalls.html">algotradelib::runner::PosixLockCalls</a></div><div class="ttdoc">The calls a FileLock makes: open and fstat.</div><div class="ttdef"><b>Definition</b> <a href="#l00026">file_lock.hpp:26</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1runner_1_1PosixLockCalls_html_a366f0bde8cee549b8a240eca9ebcbd97"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1PosixLockCalls.html#a366f0bde8cee549b8a240eca9ebcbd97">algotradelib::runner::PosixLockCalls::fstat</a></div><div class="ttdeci">static int fstat(int fd, struct stat *info)</div><div class="ttdoc">fstat(2).</div><div class="ttdef"><b>Definition</b> <a href="#l00033">file_lock.hpp:33</a></div></div>
-<div class="ttc" id="astructalgotradelib_1_1runner_1_1PosixLockCalls_html_a71026f1312f4e95f863077301ffb2b76"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1PosixLockCalls.html#a71026f1312f4e95f863077301ffb2b76">algotradelib::runner::PosixLockCalls::open</a></div><div class="ttdeci">static int open(const char *path, int flags, mode_t mode)</div><div class="ttdoc">open(2).</div><div class="ttdef"><b>Definition</b> <a href="#l00029">file_lock.hpp:29</a></div></div>
+<div class="ttc" id="astructalgotradelib_1_1runner_1_1LockIdentity_html"><div class="ttname"><a href="structalgotradelib_1_1runner_1_1LockIdentity.html">algotradelib::runner::LockIdentity</a></div><div class="ttdoc">The file a held lock is on, by device and inode, so a check needs no descriptor of its own.</div><div class="ttdef"><b>Definition</b> <a href="file__lock__posix_8hpp_source.html#l00028">file_lock_posix.hpp:28</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

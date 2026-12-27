@@ -110,6 +110,15 @@ var namespacealgotradelib_1_1runner =
       [ "READ", "namespacealgotradelib_1_1runner.html#a43af025ab97573c4b5223ac3677a70bfa3466fab4975481651940ed328aa990e4", null ],
       [ "UNREADABLE", "namespacealgotradelib_1_1runner.html#a43af025ab97573c4b5223ac3677a70bfa530cdbc1a6719fb4161814ac91a51dfc", null ]
     ] ],
+    [ "LockOutcome", "namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4a", [
+      [ "HELD", "namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aab33343cae11179cc3df2575f7f6ddc33", null ],
+      [ "BUSY", "namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa802706a9238e2928077f97736854bad4", null ],
+      [ "INTERRUPTED", "namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa658f2cadfdf09b6046246e9314f7cd43", null ],
+      [ "OPEN_FAILED", "namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa3678f9701a808ee615f0bfe923988b5b", null ],
+      [ "CHECK_FAILED", "namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa21c1fb493906693a1d560add2d425648", null ],
+      [ "NOT_SINGLE", "namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aaa4018625fa978fda84c08c5de4bd75a3", null ],
+      [ "LOCK_FAILED", "namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa4b0d434f38237207d4c173aaf9540050", null ]
+    ] ],
     [ "MarketPhase", "namespacealgotradelib_1_1runner.html#a268f818d283919cc59717ac4ea8fe18f", null ],
     [ "MatchVerdict", "namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6", [
       [ "MATCHED", "namespacealgotradelib_1_1runner.html#a01e2e7f5af1bc68031fd3e2f534c72f6ac568b03df166c70fa975411ac9400645", null ],
@@ -222,6 +231,7 @@ var namespacealgotradelib_1_1runner =
     [ "journal_outcome_requires_operator", "namespacealgotradelib_1_1runner.html#aaccb83d6a32a4ba8fa8e9f1fb8c67765", null ],
     [ "journal_read_status_name", "namespacealgotradelib_1_1runner.html#a7aa2b2a96cea126035ca40639493cd17", null ],
     [ "journal_run_of", "namespacealgotradelib_1_1runner.html#ac1a8013a0ea3301c23d87c8c6f72e8dd", null ],
+    [ "keep_handler", "namespacealgotradelib_1_1runner.html#a4703899e089d31928a7b98ae284bbd41", null ],
     [ "latest_run_opening", "namespacealgotradelib_1_1runner.html#a29dfa5eb1ee7e9baec70055736edb3c6", null ],
     [ "match_against", "namespacealgotradelib_1_1runner.html#aa394dc4435e3533c5fd6305c2fb90255", null ],
     [ "match_against", "namespacealgotradelib_1_1runner.html#ab13f9b8fd3aafbe1a013c0542f263671", null ],

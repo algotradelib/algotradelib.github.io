@@ -125,10 +125,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structalgotrad
 <p>The file a held lock is on, by device and inode, so a check needs no descriptor of its own.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="file__lock_8hpp_source.html">algotradelib/src/runner/file_lock.hpp</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="file__lock__posix_8hpp_source.html">algotradelib/src/runner/file_lock_posix.hpp</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:aa30ffe92973cc5e73e1fbc743378e0ef" id="r_aa30ffe92973cc5e73e1fbc743378e0ef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa30ffe92973cc5e73e1fbc743378e0ef">still_at_path</a> () const</td></tr>
+<tr class="memdesc:aa30ffe92973cc5e73e1fbc743378e0ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the file at the lock's path is still the one that was locked.  <br /></td></tr>
 <tr class="memitem:aa30ffe92973cc5e73e1fbc743378e0ef" id="r_aa30ffe92973cc5e73e1fbc743378e0ef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa30ffe92973cc5e73e1fbc743378e0ef">still_at_path</a> () const</td></tr>
 <tr class="memdesc:aa30ffe92973cc5e73e1fbc743378e0ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the file at the lock's path is still the one that was locked.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -143,11 +145,12 @@ Public Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The file a held lock is on, by device and inode, so a check needs no descriptor of its own. </p>
+<p>The file a held lock is on; Windows keeps a file that is open at its path. </p>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00040">40</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock__posix_8hpp_source.html#l00028">28</a> of file <a class="el" href="file__lock__posix_8hpp_source.html">file_lock_posix.hpp</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="aa30ffe92973cc5e73e1fbc743378e0ef" name="aa30ffe92973cc5e73e1fbc743378e0ef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa30ffe92973cc5e73e1fbc743378e0ef">&#9670;&#160;</a></span>still_at_path()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa30ffe92973cc5e73e1fbc743378e0ef">&#9670;&#160;</a></span>still_at_path() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -172,7 +175,37 @@ Public Attributes</h2></td></tr>
 <p>Whether the file at the lock's path is still the one that was locked. </p>
 <dl class="section return"><dt>Returns</dt><dd>Whether it is; false when the path cannot be read. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00054">54</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock__posix_8hpp_source.html#l00040">40</a> of file <a class="el" href="file__lock__posix_8hpp_source.html">file_lock_posix.hpp</a>.</p>
+
+</div>
+</div>
+<a id="aa30ffe92973cc5e73e1fbc743378e0ef" name="aa30ffe92973cc5e73e1fbc743378e0ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa30ffe92973cc5e73e1fbc743378e0ef">&#9670;&#160;</a></span>still_at_path() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::runner::LockIdentity::still_at_path </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the file at the lock's path is still the one that was locked. </p>
+<dl class="section return"><dt>Returns</dt><dd>Whether there is one. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="file__lock__windows_8hpp_source.html#l00028">28</a> of file <a class="el" href="file__lock__windows_8hpp_source.html">file_lock_windows.hpp</a>.</p>
 
 </div>
 </div>
@@ -191,9 +224,9 @@ Public Attributes</h2></td></tr>
 
 <p>Its device. </p>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00045">45</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock__posix_8hpp_source.html#l00032">32</a> of file <a class="el" href="file__lock__posix_8hpp_source.html">file_lock_posix.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__lock_8hpp_source.html#l00054">still_at_path()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__lock__posix_8hpp_source.html#l00040">still_at_path()</a>.</p>
 
 </div>
 </div>
@@ -211,9 +244,9 @@ Public Attributes</h2></td></tr>
 
 <p>Its inode. </p>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00047">47</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock__posix_8hpp_source.html#l00034">34</a> of file <a class="el" href="file__lock__posix_8hpp_source.html">file_lock_posix.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__lock_8hpp_source.html#l00054">still_at_path()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__lock__posix_8hpp_source.html#l00040">still_at_path()</a>.</p>
 
 </div>
 </div>
@@ -231,14 +264,15 @@ Public Attributes</h2></td></tr>
 
 <p>The lock's path. </p>
 
-<p class="definition">Definition at line <a class="el" href="file__lock_8hpp_source.html#l00042">42</a> of file <a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="file__lock__posix_8hpp_source.html#l00030">30</a> of file <a class="el" href="file__lock__posix_8hpp_source.html">file_lock_posix.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="file__lock_8hpp_source.html#l00054">still_at_path()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="file__lock__posix_8hpp_source.html#l00040">still_at_path()</a>.</p>
 
 </div>
 </div>
-<hr/>The documentation for this struct was generated from the following file:<ul>
-<li>algotradelib/src/runner/<a class="el" href="file__lock_8hpp_source.html">file_lock.hpp</a></li>
+<hr/>The documentation for this struct was generated from the following files:<ul>
+<li>algotradelib/src/runner/<a class="el" href="file__lock__posix_8hpp_source.html">file_lock_posix.hpp</a></li>
+<li>algotradelib/src/runner/<a class="el" href="file__lock__windows_8hpp_source.html">file_lock_windows.hpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

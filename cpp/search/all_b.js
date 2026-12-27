@@ -64,7 +64,7 @@ var searchData=
   ['intent_61',['intent',['../classalgotradelib_1_1runner_1_1StopSource.html#a6438720b9d65bdde2857073d39cf151a',1,'algotradelib::runner::StopSource']]],
   ['intent_2ehpp_62',['intent.hpp',['../intent_8hpp.html',1,'']]],
   ['intents_5fkept_5ffor_5fphase_63',['intents_kept_for_phase',['../classalgotradelib_1_1runner_1_1Runner.html#a0d1daff71a4a87190b439128b7b7ae4b',1,'algotradelib::runner::Runner']]],
-  ['interrupted_64',['INTERRUPTED',['../classalgotradelib_1_1runner_1_1FileLock.html#afa7243f410bb7ab7799026830dea6d9fa658f2cadfdf09b6046246e9314f7cd43',1,'algotradelib::runner::FileLock::INTERRUPTED'],['../namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a658f2cadfdf09b6046246e9314f7cd43',1,'algotradelib::live::INTERRUPTED']]],
+  ['interrupted_64',['INTERRUPTED',['../namespacealgotradelib_1_1live.html#ae1b987e0e898226a3d5e11d3e5810fe2a658f2cadfdf09b6046246e9314f7cd43',1,'algotradelib::live::INTERRUPTED'],['../namespacealgotradelib_1_1runner.html#a199cbcb864e7ae32055b9c2cbac7aa4aa658f2cadfdf09b6046246e9314f7cd43',1,'algotradelib::runner::INTERRUPTED']]],
   ['intersection_65',['INTERSECTION',['../namespacealgotradelib_1_1analytics.html#af6f97fb805bc5968f1157db44a8d2020aa0494c90519e4a08049470357751e736',1,'algotradelib::analytics']]],
   ['intersection_20expose_20the_20difference_66',['Normalize the intersection, expose the difference',['../architecture.html#autotoc_md27',1,'']]],
   ['interval_67',['interval',['../classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a39391e6c12262c1cb2b83d98109bc732',1,'algotradelib::network::BasicRateLimitBucket']]],

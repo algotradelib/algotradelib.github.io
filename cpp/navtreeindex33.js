@@ -1,5 +1,10 @@
 var NAVTREEINDEX33 =
 {
+"structalgotradelib_1_1strategy_1_1Rejection.html#a898db0307f516fc5a8d80b56d6410aca":[2,0,0,14,24,0],
+"structalgotradelib_1_1strategy_1_1Rejection.html#adc215a449d4b601986cc303f48a3fd33":[1,0,0,15,25,1],
+"structalgotradelib_1_1strategy_1_1Rejection.html#adc215a449d4b601986cc303f48a3fd33":[2,0,0,14,24,1],
+"structalgotradelib_1_1strategy_1_1Rejection.html#affe2409d85f80937152931736268e8b2":[1,0,0,15,25,2],
+"structalgotradelib_1_1strategy_1_1Rejection.html#affe2409d85f80937152931736268e8b2":[2,0,0,14,24,2],
 "structalgotradelib_1_1strategy_1_1RiskLimits.html":[1,0,0,15,27],
 "structalgotradelib_1_1strategy_1_1RiskLimits.html":[2,0,0,14,26],
 "structalgotradelib_1_1strategy_1_1RiskLimits.html#a0134a5cbaa1a04ead5b90fd739ea6edf":[1,0,0,15,27,1],
@@ -228,7 +233,7 @@ var NAVTREEINDEX33 =
 "structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html":[2,0,2,0],
 "structstd_1_1hash_3_01algotradelib_1_1OrderRef_3_01Broker_01_4_01_4.html#a8986298970cdfcc54832b22d4a08531a":[2,0,2,0,0],
 "time__index_8hpp_source.html":[3,0,0,0,0,7],
-"token__store_8hpp_source.html":[3,0,0,0,6,9],
+"token__store_8hpp_source.html":[3,0,0,0,6,11],
 "tossinvest_2auth_8hpp_source.html":[3,0,0,0,2,6,0],
 "tossinvest_2client_8hpp_source.html":[3,0,0,0,2,6,1],
 "tossinvest_2config_8hpp_source.html":[3,0,0,0,2,6,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX33 =
 "transport-and-pacing.html#autotoc_md124":[0,22,1],
 "transport-and-pacing.html#autotoc_md125":[0,22,2],
 "transport-and-pacing.html#autotoc_md126":[0,22,3],
-"transport-and-pacing.html#autotoc_md127":[0,22,4],
-"transport-and-pacing.html#autotoc_md128":[0,22,5],
-"types_8hpp_source.html":[3,0,0,0,3,14],
-"upbit_2auth_8hpp_source.html":[3,0,0,0,2,7,0],
-"upbit_2client_8hpp_source.html":[3,0,0,0,2,7,1],
-"upbit_2config_8hpp_source.html":[3,0,0,0,2,7,2]
+"transport-and-pacing.html#autotoc_md127":[0,22,4]
 };

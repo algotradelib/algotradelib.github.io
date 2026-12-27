@@ -1,5 +1,8 @@
 var NAVTREEINDEX27 =
 {
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#abccbdde0ec631273ec1d3f909854b26c":[2,0,0,7,17,4],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#ad4dbf4a178cd7cd023d651669fc055d8":[1,0,0,7,17,3],
+"structalgotradelib_1_1kis_1_1KisWebsocket.html#ad4dbf4a178cd7cd023d651669fc055d8":[2,0,0,7,17,3],
 "structalgotradelib_1_1kiwoom_1_1Broker.html":[1,0,0,8,0],
 "structalgotradelib_1_1kiwoom_1_1Broker.html":[2,0,0,8,0],
 "structalgotradelib_1_1kiwoom_1_1Broker.html#a2b5e0a4411ccd2358ca7936e76e06676":[1,0,0,8,0,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX27 =
 "structalgotradelib_1_1live_1_1RunSettings.html#ae5de75b4a25a9a02a880f307a06e9326":[2,0,0,9,6,12],
 "structalgotradelib_1_1live_1_1RunSettings.html#aff7882efeabf7abdfc44b31da979ec6b":[1,0,0,10,6,3],
 "structalgotradelib_1_1live_1_1RunSettings.html#aff7882efeabf7abdfc44b31da979ec6b":[2,0,0,9,6,3],
-"structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html":[1,0,0,10,8,2],
-"structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html":[2,0,0,9,8,2],
-"structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html#a382d50a03c02b051cc8db6261c3e8752":[1,0,0,10,8,2,0],
-"structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html#a382d50a03c02b051cc8db6261c3e8752":[2,0,0,9,8,2,0]
+"structalgotradelib_1_1live_1_1SessionSource_1_1MissingTop.html":[1,0,0,10,8,2]
 };
