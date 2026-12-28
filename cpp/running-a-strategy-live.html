@@ -193,8 +193,8 @@ The three stops, and what each leaves you holding</h1>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md98"></a>
 How to stop one, from outside</h1>
 <p><b>Signals</b>, which already reach a detached process every way you would want:</p>
-<div class="fragment"><div class="line">kill -TERM &lt;pid&gt;                              # anywhere</div>
-<div class="line">tmux send-keys -t trading:0.0 C-c             # into a tmux pane, from outside it</div>
+<div class="fragment"><div class="line">kill -TERM &lt;pid&gt; # anywhere</div>
+<div class="line">tmux send-keys -t trading:0.0 C-c # into a tmux pane, from outside it</div>
 </div><!-- fragment --><p>Both quiesce. Note the tmux form: a <span class="tt">Ctrl+C</span> typed in some <em>other</em> terminal does not reach the pane, which is the property you wanted when you ran it in tmux in the first place.</p>
 <p><b>A control file</b>, which is the only channel that can name an intent other than quiesce:</p>
 <div class="fragment"><div class="line">echo quiesce  &gt; /var/run/atl/stop</div>
