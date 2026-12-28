@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 </div><!--header-->
 <div class="contents">
 
-<p>How much an <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html" title="One order a strategy asks the runner to place.">OrderIntent</a></span> trades: a quantity, a notional amount, or a target weight.  
+<p>How much an <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html" title="One order a strategy asks the runner to place.">OrderIntent</a></span> trades: a quantity or a target weight.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="intent_8hpp_source.html">algotradelib/src/strategy/intent.hpp</a>&gt;</code></p>
@@ -135,8 +135,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7e8d9beec3c4f67ff2b2d016c105319d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how the size is expressed.  <br /></td></tr>
 <tr class="memitem:a6eaa5fb8e55cad540743a7016bf42747" id="r_a6eaa5fb8e55cad540743a7016bf42747"><td class="memItemLeft">const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a6eaa5fb8e55cad540743a7016bf42747">as_quantity</a> () const</td></tr>
 <tr class="memdesc:a6eaa5fb8e55cad540743a7016bf42747"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the quantity.  <br /></td></tr>
-<tr class="memitem:ad4c3f2cf9391ab371e89ddcd95fa6258" id="r_ad4c3f2cf9391ab371e89ddcd95fa6258"><td class="memItemLeft">const <a class="el" href="structalgotradelib_1_1Money.html">Money</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ad4c3f2cf9391ab371e89ddcd95fa6258">as_notional</a> () const</td></tr>
-<tr class="memdesc:ad4c3f2cf9391ab371e89ddcd95fa6258"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the notional amount.  <br /></td></tr>
 <tr class="memitem:a1dcca06b08c166bcd3b98d90845d6583" id="r_a1dcca06b08c166bcd3b98d90845d6583"><td class="memItemLeft">const <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a1dcca06b08c166bcd3b98d90845d6583">as_target_weight</a> () const</td></tr>
 <tr class="memdesc:a1dcca06b08c166bcd3b98d90845d6583"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the target weight.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -144,16 +142,14 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a6c0dcd8eec3c3e7916962283718201c6" id="r_a6c0dcd8eec3c3e7916962283718201c6"><td class="memItemLeft">static <a class="el" href="#aed1d3be0d681f434f6747e90ffff34fb">SizeSpec</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6c0dcd8eec3c3e7916962283718201c6">quantity</a> (<a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> amount)</td></tr>
 <tr class="memdesc:a6c0dcd8eec3c3e7916962283718201c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a size in shares or contracts.  <br /></td></tr>
-<tr class="memitem:a101f2fb5dc2ff4d1d5a6dc0a85129627" id="r_a101f2fb5dc2ff4d1d5a6dc0a85129627"><td class="memItemLeft">static <a class="el" href="#aed1d3be0d681f434f6747e90ffff34fb">SizeSpec</a>&#160;</td><td class="memItemRight"><a class="el" href="#a101f2fb5dc2ff4d1d5a6dc0a85129627">notional</a> (<a class="el" href="structalgotradelib_1_1Money.html">Money</a> amount)</td></tr>
-<tr class="memdesc:a101f2fb5dc2ff4d1d5a6dc0a85129627"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a size as an amount of money.  <br /></td></tr>
 <tr class="memitem:ae5c9ab3094215e702cb06e80fa938cbf" id="r_ae5c9ab3094215e702cb06e80fa938cbf"><td class="memItemLeft">static <a class="el" href="#aed1d3be0d681f434f6747e90ffff34fb">SizeSpec</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae5c9ab3094215e702cb06e80fa938cbf">target_weight</a> (<a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> fraction)</td></tr>
 <tr class="memdesc:ae5c9ab3094215e702cb06e80fa938cbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a size as a fraction of portfolio value to hold.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>How much an <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html" title="One order a strategy asks the runner to place.">OrderIntent</a></span> trades: a quantity, a notional amount, or a target weight. </p>
-<p>The runner converts a notional or a weight into a quantity, using a price and the portfolio. Read the value with the accessor that matches <span class="tt"><a class="el" href="#a7e8d9beec3c4f67ff2b2d016c105319d" title="Returns how the size is expressed.">kind()</a></span>; the others throw. </p>
+<div class="textblock"><p>How much an <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html" title="One order a strategy asks the runner to place.">OrderIntent</a></span> trades: a quantity or a target weight. </p>
+<p>The runner converts a weight into a quantity, using a price and the portfolio. Read the value with the accessor that matches <span class="tt"><a class="el" href="#a7e8d9beec3c4f67ff2b2d016c105319d" title="Returns how the size is expressed.">kind()</a></span>; the others throw. </p>
 
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00139">139</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00136">136</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aed1d3be0d681f434f6747e90ffff34fb" name="aed1d3be0d681f434f6747e90ffff34fb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aed1d3be0d681f434f6747e90ffff34fb">&#9670;&#160;</a></span>SizeSpec()</h2>
@@ -180,49 +176,11 @@ Static Public Member Functions</h2></td></tr>
 
 <p>Constructs a quantity of zero (reconciling it reports <span class="tt">QUANTITY_ROUNDS_TO_ZERO</span>). </p>
 
-<p class="reference">Referenced by <a class="el" href="intent_8hpp_source.html#l00161">notional()</a>, <a class="el" href="intent_8hpp_source.html#l00149">quantity()</a>, and <a class="el" href="intent_8hpp_source.html#l00189">target_weight()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="intent_8hpp_source.html#l00146">quantity()</a>, and <a class="el" href="intent_8hpp_source.html#l00174">target_weight()</a>.</p>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="ad4c3f2cf9391ab371e89ddcd95fa6258" name="ad4c3f2cf9391ab371e89ddcd95fa6258"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad4c3f2cf9391ab371e89ddcd95fa6258">&#9670;&#160;</a></span>as_notional()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const <a class="el" href="structalgotradelib_1_1Money.html">Money</a> &amp; algotradelib::strategy::SizeSpec::as_notional </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Returns the notional amount. </p>
-<dl class="section return"><dt>Returns</dt><dd>The amount of money. </dd></dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::logic_error</td><td>unless <span class="tt"><a class="el" href="#a7e8d9beec3c4f67ff2b2d016c105319d" title="Returns how the size is expressed.">kind()</a></span> is <span class="tt">NOTIONAL</span>. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00219">219</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>.</p>
-
-</div>
-</div>
 <a id="a6eaa5fb8e55cad540743a7016bf42747" name="a6eaa5fb8e55cad540743a7016bf42747"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6eaa5fb8e55cad540743a7016bf42747">&#9670;&#160;</a></span>as_quantity()</h2>
 
@@ -255,9 +213,9 @@ Static Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00209">209</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00194">194</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00773">algotradelib::strategy::reconcile()</a>.</p>
 
 </div>
 </div>
@@ -293,9 +251,9 @@ Static Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00229">229</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00204">204</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00773">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
 
 </div>
 </div>
@@ -325,45 +283,9 @@ Static Public Member Functions</h2></td></tr>
 <p>Returns how the size is expressed. </p>
 <dl class="section return"><dt>Returns</dt><dd>The kind, which selects the accessor to read. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00200">200</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00185">185</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>.</p>
-
-</div>
-</div>
-<a id="a101f2fb5dc2ff4d1d5a6dc0a85129627" name="a101f2fb5dc2ff4d1d5a6dc0a85129627"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a101f2fb5dc2ff4d1d5a6dc0a85129627">&#9670;&#160;</a></span>notional()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="#aed1d3be0d681f434f6747e90ffff34fb">SizeSpec</a> algotradelib::strategy::SizeSpec::notional </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="structalgotradelib_1_1Money.html">Money</a></td>          <td class="paramname"><span class="paramname"><em>amount</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Makes a size as an amount of money. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">amount</td><td>The amount; the runner divides it by a price to get a quantity. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>The size. </dd></dl>
-
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00161">161</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00773">algotradelib::strategy::reconcile()</a>, and <a class="el" href="runner_8hpp_source.html#l01747">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>.</p>
 
 </div>
 </div>
@@ -399,7 +321,9 @@ Static Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The size. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00149">149</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00146">146</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="context_8hpp_source.html#l00476">algotradelib::runner::Context&lt; BrokerTag, CapsType, SendsAmounts &gt;::submit()</a>.</p>
 
 </div>
 </div>
@@ -438,7 +362,7 @@ Static Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The size. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00189">189</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00174">174</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
 
 </div>
 </div>

@@ -202,6 +202,7 @@ var annotated_dup =
         [ "WssSession", "classalgotradelib_1_1network_1_1WssSession.html", "classalgotradelib_1_1network_1_1WssSession" ]
       ] ],
       [ "runner", "namespacealgotradelib_1_1runner.html", [
+        [ "AmountIntent", "structalgotradelib_1_1runner_1_1AmountIntent.html", "structalgotradelib_1_1runner_1_1AmountIntent" ],
         [ "BarEvent", "structalgotradelib_1_1runner_1_1BarEvent.html", "structalgotradelib_1_1runner_1_1BarEvent" ],
         [ "BrokerRefusal", "structalgotradelib_1_1runner_1_1BrokerRefusal.html", "structalgotradelib_1_1runner_1_1BrokerRefusal" ],
         [ "CancelIntent", "structalgotradelib_1_1runner_1_1CancelIntent.html", "structalgotradelib_1_1runner_1_1CancelIntent" ],
@@ -233,6 +234,7 @@ var annotated_dup =
         [ "OpenInstruction", "structalgotradelib_1_1runner_1_1OpenInstruction.html", "structalgotradelib_1_1runner_1_1OpenInstruction" ],
         [ "OrderIntent", "classalgotradelib_1_1runner_1_1OrderIntent.html", "classalgotradelib_1_1runner_1_1OrderIntent" ],
         [ "OrderMatch", "structalgotradelib_1_1runner_1_1OrderMatch.html", "structalgotradelib_1_1runner_1_1OrderMatch" ],
+        [ "OrderSettlement", "structalgotradelib_1_1runner_1_1OrderSettlement.html", "structalgotradelib_1_1runner_1_1OrderSettlement" ],
         [ "OrderUpdateWatch", "classalgotradelib_1_1runner_1_1OrderUpdateWatch.html", "classalgotradelib_1_1runner_1_1OrderUpdateWatch" ],
         [ "PollingLoop", "classalgotradelib_1_1runner_1_1PollingLoop.html", "classalgotradelib_1_1runner_1_1PollingLoop" ],
         [ "PollSchedule", "structalgotradelib_1_1runner_1_1PollSchedule.html", "structalgotradelib_1_1runner_1_1PollSchedule" ],
@@ -287,6 +289,7 @@ var annotated_dup =
       ] ],
       [ "strategy", "namespacealgotradelib_1_1strategy.html", [
         [ "AllCaps", "structalgotradelib_1_1strategy_1_1AllCaps.html", "structalgotradelib_1_1strategy_1_1AllCaps" ],
+        [ "AmountIntent", "structalgotradelib_1_1strategy_1_1AmountIntent.html", "structalgotradelib_1_1strategy_1_1AmountIntent" ],
         [ "BarEvent", "structalgotradelib_1_1strategy_1_1BarEvent.html", "structalgotradelib_1_1strategy_1_1BarEvent" ],
         [ "BarSlice", "structalgotradelib_1_1strategy_1_1BarSlice.html", "structalgotradelib_1_1strategy_1_1BarSlice" ],
         [ "CancelIntent", "structalgotradelib_1_1strategy_1_1CancelIntent.html", "structalgotradelib_1_1strategy_1_1CancelIntent" ],

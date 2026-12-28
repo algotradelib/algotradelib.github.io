@@ -134,6 +134,8 @@ Namespaces</h2></td></tr>
 Classes</h2></td></tr>
 <tr class="memitem:AllCaps" id="r_AllCaps"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1AllCaps.html">AllCaps</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A capability set in which the broker implements everything optional.  <a href="structalgotradelib_1_1strategy_1_1AllCaps.html#details">More...</a><br /></td></tr>
+<tr class="memitem:AmountIntent" id="r_AmountIntent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html">AmountIntent</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A market buy, good for the day, of as much as an amount of money pays for.  <a href="structalgotradelib_1_1strategy_1_1AmountIntent.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BarEvent" id="r_BarEvent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html">BarEvent</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One bar, delivered to <span class="tt">on_bar</span>.  <a href="structalgotradelib_1_1strategy_1_1BarEvent.html#details">More...</a><br /></td></tr>
 <tr class="memitem:BarSlice" id="r_BarSlice"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1BarSlice.html">BarSlice</a></td></tr>
@@ -147,7 +149,7 @@ Classes</h2></td></tr>
 <tr class="memitem:Fill" id="r_Fill"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1Fill.html">Fill</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One execution of an order the strategy placed, delivered to <span class="tt">on_fill</span>.  <a href="structalgotradelib_1_1strategy_1_1Fill.html#details">More...</a><br /></td></tr>
 <tr class="memitem:GuardDecision" id="r_GuardDecision"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1GuardDecision.html">GuardDecision</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1RiskGuard.html#af5bf29b25d94666402eedff4da58018e" title="Checks one planned order, and reports whether only the closing exception admitted it.">RiskGuard::evaluate</a></span> concluded about one order.  <a href="structalgotradelib_1_1strategy_1_1GuardDecision.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1RiskGuard.html#a2af6538557bbb3b87e99237c8359ee31" title="Checks one planned order, and reports whether only the closing exception admitted it.">RiskGuard::evaluate</a></span> concluded about one order.  <a href="structalgotradelib_1_1strategy_1_1GuardDecision.html#details">More...</a><br /></td></tr>
 <tr class="memitem:GuardInputs" id="r_GuardInputs"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1GuardInputs.html">GuardInputs</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1RiskGuard.html#ab0d1e430593b372f0f19438d0ba4ec34" title="Checks one planned order against the limits and holds.">RiskGuard::check</a></span> needs besides the order and the portfolio.  <a href="structalgotradelib_1_1strategy_1_1GuardInputs.html#details">More...</a><br /></td></tr>
 <tr class="memitem:GuardRejection" id="r_GuardRejection"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1GuardRejection.html">GuardRejection</a></td></tr>
@@ -199,7 +201,7 @@ Classes</h2></td></tr>
 <tr class="memitem:SessionWindow" id="r_SessionWindow"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">SessionWindow</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The intraday session of a market, as the operator states it.  <a href="structalgotradelib_1_1strategy_1_1SessionWindow.html#details">More...</a><br /></td></tr>
 <tr class="memitem:SizeSpec" id="r_SizeSpec"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1strategy_1_1SizeSpec.html">SizeSpec</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How much an <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html" title="One order a strategy asks the runner to place.">OrderIntent</a></span> trades: a quantity, a notional amount, or a target weight.  <a href="classalgotradelib_1_1strategy_1_1SizeSpec.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How much an <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html" title="One order a strategy asks the runner to place.">OrderIntent</a></span> trades: a quantity or a target weight.  <a href="classalgotradelib_1_1strategy_1_1SizeSpec.html#details">More...</a><br /></td></tr>
 <tr class="memitem:StrategyConformance" id="r_StrategyConformance"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1StrategyConformance.html">StrategyConformance</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The checks behind <span class="tt"><a class="el" href="concept_8hpp.html#acdb78967260163c74c8853d3e6d665bf" title="Asserts at compile time that S is a strategy a runner with context Ctx can drive.">ATL_ASSERT_STRATEGY</a></span>; instantiating it reports what is wrong with <span class="tt">S</span>.  <a href="structalgotradelib_1_1strategy_1_1StrategyConformance.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TargetPosition" id="r_TargetPosition"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1TargetPosition.html">TargetPosition</a></td></tr>
@@ -229,7 +231,6 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:a268f818d283919cc59717ac4ea8fe18f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the clock stands relative to the trading session.  <a href="#a268f818d283919cc59717ac4ea8fe18f">More...</a><br /></td></tr>
 <tr class="memitem:ad706c8d4f2f53a5249d5968937ddf10b" id="r_ad706c8d4f2f53a5249d5968937ddf10b"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ad706c8d4f2f53a5249d5968937ddf10b">SizeKind</a> { <a class="el" href="#ad706c8d4f2f53a5249d5968937ddf10bab973d85513045a36b3a08ca2dc4662d1">QUANTITY</a>
-, <a class="el" href="#ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f">NOTIONAL</a>
 , <a class="el" href="#ad706c8d4f2f53a5249d5968937ddf10baffe9ade900a768359ccb3217205ec61e">TARGET_WEIGHT</a>
  }</td></tr>
 <tr class="memdesc:ad706c8d4f2f53a5249d5968937ddf10b"><td class="mdescLeft">&#160;</td><td class="mdescRight">How an order's size is expressed.  <a href="#ad706c8d4f2f53a5249d5968937ddf10b">More...</a><br /></td></tr>
@@ -347,6 +348,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a9269739d3a462a0538e773f73c8cb022" id="r_a9269739d3a462a0538e773f73c8cb022"><td class="memTemplParams" colspan="2">template&lt;typename Broker&gt; </td></tr>
 <tr class="memitem:a9269739d3a462a0538e773f73c8cb022 template"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1Plan.html">Plan</a>&lt; Broker &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9269739d3a462a0538e773f73c8cb022">reconcile</a> (const <a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html">OrderIntent</a> &amp;intent, const <a class="el" href="structalgotradelib_1_1strategy_1_1Portfolio.html">Portfolio</a>&lt; Broker &gt; &amp;portfolio, const <a class="el" href="structalgotradelib_1_1strategy_1_1ReconcileInputs.html">ReconcileInputs</a> &amp;inputs)</td></tr>
 <tr class="memdesc:a9269739d3a462a0538e773f73c8cb022"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plans the order for one intent, without comparing against the portfolio.  <br /></td></tr>
+<tr class="memitem:a63739e678c3abad4b1ac141d3dc4885d" id="r_a63739e678c3abad4b1ac141d3dc4885d"><td class="memTemplParams" colspan="2">template&lt;typename Broker&gt; </td></tr>
+<tr class="memitem:a63739e678c3abad4b1ac141d3dc4885d template"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1Plan.html">Plan</a>&lt; Broker &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a63739e678c3abad4b1ac141d3dc4885d">reconcile</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html">AmountIntent</a> &amp;intent, const <a class="el" href="structalgotradelib_1_1strategy_1_1Portfolio.html">Portfolio</a>&lt; Broker &gt; &amp;, const <a class="el" href="structalgotradelib_1_1strategy_1_1ReconcileInputs.html">ReconcileInputs</a> &amp;inputs)</td></tr>
+<tr class="memdesc:a63739e678c3abad4b1ac141d3dc4885d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plans the market buy of one amount, for a broker that takes the amount itself.  <br /></td></tr>
 <tr class="memitem:a9f7ac198bfabe7c175a24def662c1618" id="r_a9f7ac198bfabe7c175a24def662c1618"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1WeightTarget.html">WeightTarget</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9f7ac198bfabe7c175a24def662c1618">weight_target</a> (const <a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html">OrderIntent</a> &amp;intent, const <a class="el" href="structalgotradelib_1_1strategy_1_1ReconcileInputs.html">ReconcileInputs</a> &amp;inputs)</td></tr>
 <tr class="memdesc:a9f7ac198bfabe7c175a24def662c1618"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts a weight-sized intent into the target position it states.  <br /></td></tr>
 <tr class="memitem:a7228fc16246626c17eff06ce08e8932c" id="r_a7228fc16246626c17eff06ce08e8932c"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a7228fc16246626c17eff06ce08e8932c">halt_blocks</a> (<a class="el" href="#aff76e0ec02bd1189fad25036355a2752">HaltReason</a> reason, <a class="el" href="#a983711d9234e9fae6e493d52f09dd50c">InstructionClass</a> klass) noexcept</td></tr>
@@ -369,6 +373,9 @@ Variables</h2></td></tr>
 <tr class="memitem:a1f014709bdc1ee6f7d47d4402c2b221b" id="r_a1f014709bdc1ee6f7d47d4402c2b221b"><td class="memTemplParams" colspan="2">template&lt;typename S&gt; </td></tr>
 <tr class="memitem:a1f014709bdc1ee6f7d47d4402c2b221b template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a1f014709bdc1ee6f7d47d4402c2b221b">reads_top_of_book_v</a> = strategy_detail::top_of_book_policy&lt;S&gt;::value</td></tr>
 <tr class="memdesc:a1f014709bdc1ee6f7d47d4402c2b221b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether <span class="tt">S</span> reads <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf" title="The top of the book as it stood at period_end_: from the last book published before it,...">BarEvent::top_of_book_</a></span>: <span class="tt">true</span> when it declares <span class="tt">static constexpr bool reads_top_of_book = true;</span> (inherited included), <span class="tt">false</span> without the declaration.  <br /></td></tr>
+<tr class="memitem:ae205083dc03b59ca6896e2cb63906e0f" id="r_ae205083dc03b59ca6896e2cb63906e0f"><td class="memTemplParams" colspan="2">template&lt;typename S&gt; </td></tr>
+<tr class="memitem:ae205083dc03b59ca6896e2cb63906e0f template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ae205083dc03b59ca6896e2cb63906e0f">sends_amounts_v</a> = strategy_detail::states_amounts&lt;S&gt;::value</td></tr>
+<tr class="memdesc:ae205083dc03b59ca6896e2cb63906e0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether <span class="tt">S</span> submits orders by amount (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html" title="A market buy, good for the day, of as much as an amount of money pays for.">AmountIntent</a></span>): <span class="tt">true</span> when it declares <span class="tt">static constexpr bool sends_amounts = true;</span> (inherited included), <span class="tt">false</span> without the declaration.  <br /></td></tr>
 <tr class="memitem:a372aca5260b4331d2ee74dc5d335fb03" id="r_a372aca5260b4331d2ee74dc5d335fb03"><td class="memItemLeft">constexpr std::array&lt; <a class="el" href="#a268f818d283919cc59717ac4ea8fe18f">MarketPhase</a>, 5 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a372aca5260b4331d2ee74dc5d335fb03">all_market_phases</a></td></tr>
 <tr class="memdesc:a372aca5260b4331d2ee74dc5d335fb03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every <span class="tt"><a class="el" href="#a268f818d283919cc59717ac4ea8fe18f" title="Where the clock stands relative to the trading session.">MarketPhase</a></span>, in declaration order.  <br /></td></tr>
 <tr class="memitem:afb533691e7f20b50ff3673a599b6078d" id="r_afb533691e7f20b50ff3673a599b6078d"><td class="memItemLeft">constexpr std::array&lt; <a class="el" href="#aff76e0ec02bd1189fad25036355a2752">HaltReason</a>, 8 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#afb533691e7f20b50ff3673a599b6078d">all_halt_reasons</a></td></tr>
@@ -393,7 +400,7 @@ Variables</h2></td></tr>
 
 <p>A probe context whose broker implements everything optional. </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00897">897</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00940">940</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -411,7 +418,7 @@ Variables</h2></td></tr>
 
 <p>A probe context whose broker implements nothing optional. </p>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00894">894</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00937">937</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>
@@ -445,7 +452,7 @@ Variables</h2></td></tr>
 </td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00589">589</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00599">599</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -725,8 +732,8 @@ Variables</h2></td></tr>
 </td></tr>
 <tr><td class="fieldname"><a id="aae377ebdae21b45a09b6e1132773163fa74cfecef4bb557a9c1ad569b21e83c5d" name="aae377ebdae21b45a09b6e1132773163fa74cfecef4bb557a9c1ad569b21e83c5d"></a>UNSUPPORTED_WEIGHT&#160;</td><td class="fielddoc"><p>A weight-sized intent with something a holding cannot express: a sell, a negative weight, a trigger, a validity other than <span class="tt">DAY</span>, or an idempotency key. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="aae377ebdae21b45a09b6e1132773163faafbbd269516b91973c8b1dd094dbe9e5" name="aae377ebdae21b45a09b6e1132773163faafbbd269516b91973c8b1dd094dbe9e5"></a>NEGATIVE_SIZE&#160;</td><td class="fielddoc"><p>An intent's size is negative: a quantity or a notional amount below zero. </p>
-<p>An intent carries its direction in its side, so a negative size is a sign error, and an order of -5 shares is not a sell of 5. With the inputs it needs available, a zero quantity or notional is <span class="tt">QUANTITY_ROUNDS_TO_ZERO</span>; a negative weight is <span class="tt">UNSUPPORTED_WEIGHT</span>. </p>
+<tr><td class="fieldname"><a id="aae377ebdae21b45a09b6e1132773163faafbbd269516b91973c8b1dd094dbe9e5" name="aae377ebdae21b45a09b6e1132773163faafbbd269516b91973c8b1dd094dbe9e5"></a>NEGATIVE_SIZE&#160;</td><td class="fielddoc"><p>An intent's size is negative: a quantity, or an <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html" title="A market buy, good for the day, of as much as an amount of money pays for.">AmountIntent</a></span>'s amount, below zero. </p>
+<p>An intent carries its direction in its side, so a negative size is a sign error, and an order of -5 shares is not a sell of 5. With the inputs it needs available, a zero quantity or amount is <span class="tt">QUANTITY_ROUNDS_TO_ZERO</span>; a negative weight is <span class="tt">UNSUPPORTED_WEIGHT</span>. </p>
 </td></tr>
 </table>
 
@@ -795,8 +802,6 @@ Variables</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad706c8d4f2f53a5249d5968937ddf10bab973d85513045a36b3a08ca2dc4662d1" name="ad706c8d4f2f53a5249d5968937ddf10bab973d85513045a36b3a08ca2dc4662d1"></a>QUANTITY&#160;</td><td class="fielddoc"><p>A number of shares or contracts. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f" name="ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f"></a>NOTIONAL&#160;</td><td class="fielddoc"><p>An amount of money; the runner divides it by a price. </p>
-</td></tr>
 <tr><td class="fieldname"><a id="ad706c8d4f2f53a5249d5968937ddf10baffe9ade900a768359ccb3217205ec61e" name="ad706c8d4f2f53a5249d5968937ddf10baffe9ade900a768359ccb3217205ec61e"></a>TARGET_WEIGHT&#160;</td><td class="fielddoc"><p>A fraction of portfolio value to hold; the runner trades the difference. </p>
 </td></tr>
 </table>
@@ -844,9 +849,9 @@ Variables</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The start, or <span class="tt">std::nullopt</span> when the bar does not say. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00460">460</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00458">458</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00460">bar_period_start()</a>, and <a class="el" href="event_8hpp_source.html#l00520">algotradelib::strategy::SessionEdges::next()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00458">bar_period_start()</a>, and <a class="el" href="event_8hpp_source.html#l00518">algotradelib::strategy::SessionEdges::next()</a>.</p>
 
 </div>
 </div>
@@ -891,9 +896,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether the order closes toward flat, or <span class="tt">std::nullopt</span> if that cannot be established (arithmetic that does not fit, or a working order filled beyond its quantity); treat <span class="tt">std::nullopt</span> as <span class="tt">false</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00797">797</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00800">800</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00797">closes_toward_flat()</a>, and <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00800">closes_toward_flat()</a>, and <a class="el" href="risk_8hpp_source.html#l01166">algotradelib::strategy::RiskGuard::evaluate()</a>.</p>
 
 </div>
 </div>
@@ -975,7 +980,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00119">119</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01032">algotradelib::strategy::RiskGuard::blocking_reason_for()</a>, and <a class="el" href="risk_8hpp_source.html#l00119">halt_blocks()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01033">algotradelib::strategy::RiskGuard::blocking_reason_for()</a>, and <a class="el" href="risk_8hpp_source.html#l00119">halt_blocks()</a>.</p>
 
 </div>
 </div>
@@ -1049,9 +1054,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for a stop order. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00541">541</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00545">545</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00541">is_stop_order()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00545">is_stop_order()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00577">reconcile()</a>.</p>
 
 </div>
 </div>
@@ -1104,9 +1109,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The event. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00439">439</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00437">437</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00439">make_bar_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00437">make_bar_event()</a>.</p>
 
 </div>
 </div>
@@ -1223,9 +1228,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether they differ. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00345">345</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00343">343</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00345">operator!=()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00343">operator!=()</a>.</p>
 
 </div>
 </div>
@@ -1266,9 +1271,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether phase, date and gap agree. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00335">335</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00333">333</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00335">operator==()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00333">operator==()</a>.</p>
 
 </div>
 </div>
@@ -1306,7 +1311,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="portfolio_8hpp_source.html#l00022">22</a> of file <a class="el" href="portfolio_8hpp_source.html">portfolio.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00797">closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01521">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="portfolio_8hpp_source.html#l00022">order_is_open()</a>, <a class="el" href="risk_8hpp_source.html#l00620">projected_gross_exposure()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00800">closes_toward_flat()</a>, <a class="el" href="runner_8hpp_source.html#l01667">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::confirm_from_history()</a>, <a class="el" href="portfolio_8hpp_source.html#l00022">order_is_open()</a>, <a class="el" href="risk_8hpp_source.html#l00630">projected_gross_exposure()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00577">reconcile()</a>.</p>
 
 </div>
 </div>
@@ -1372,14 +1377,61 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The exposure, or <span class="tt">std::nullopt</span> if it cannot be computed exactly: an instrument missing from <span class="tt">basis</span> or listed twice, a mark or price that is not positive, a working order filled beyond its quantity, or arithmetic that does not fit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00620">620</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00630">630</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01164">algotradelib::strategy::RiskGuard::evaluate()</a>, and <a class="el" href="risk_8hpp_source.html#l00620">projected_gross_exposure()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01166">algotradelib::strategy::RiskGuard::evaluate()</a>, and <a class="el" href="risk_8hpp_source.html#l00630">projected_gross_exposure()</a>.</p>
+
+</div>
+</div>
+<a id="a63739e678c3abad4b1ac141d3dc4885d" name="a63739e678c3abad4b1ac141d3dc4885d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63739e678c3abad4b1ac141d3dc4885d">&#9670;&#160;</a></span>reconcile() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Broker&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structalgotradelib_1_1strategy_1_1Plan.html">Plan</a>&lt; Broker &gt; algotradelib::strategy::reconcile </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html">AmountIntent</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>intent</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1Portfolio.html">Portfolio</a>&lt; Broker &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1ReconcileInputs.html">ReconcileInputs</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>inputs</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Plans the market buy of one amount, for a broker that takes the amount itself. </p>
+<p><span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html#aec3b07108a311e64eabd2530f26fa50a" title="The quantity, after rounding onto the lot.">PlannedOrder::quantity_</a></span> is an estimate, <span class="tt">amount / reference price</span> at nine decimals, rounded down; it may be zero.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Broker</td><td>The broker tag. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">intent</td><td>The buy. </td></tr>
+    <tr><td class="paramname">inputs</td><td>Reference data and the reference price. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A plan with one placement, or one <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1Rejection.html" title="One instruction that was not placed, and why.">Rejection</a></span>. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00883">883</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
 </div>
 </div>
 <a id="a9269739d3a462a0538e773f73c8cb022" name="a9269739d3a462a0538e773f73c8cb022"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9269739d3a462a0538e773f73c8cb022">&#9670;&#160;</a></span>reconcile() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9269739d3a462a0538e773f73c8cb022">&#9670;&#160;</a></span>reconcile() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1405,7 +1457,7 @@ template&lt;typename Broker&gt; </div>
 </div><div class="memdoc">
 
 <p>Plans the order for one intent, without comparing against the portfolio. </p>
-<p>An intent says "trade this much", so the portfolio is not consulted. A notional size is divided by the limit price (or the reference price); the quantity is rounded down onto the lot; a limit more aggressive than the band is clamped to it, and rounded onto the grid; a trigger must already be on the grid.</p>
+<p>An intent says "trade this much", so the portfolio is not consulted. The quantity is rounded down onto the lot; a limit more aggressive than the band is clamped to it, and rounded onto the grid; a trigger must already be on the grid.</p>
 <dl class="section note"><dt>Note</dt><dd>The runner plans a weight-sized intent with <span class="tt"><a class="el" href="#a9f7ac198bfabe7c175a24def662c1618" title="Converts a weight-sized intent into the target position it states.">weight_target</a></span> instead; called directly, this sizes the whole allocation as a trade.</dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -1423,12 +1475,12 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A plan with one placement, or one <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1Rejection.html" title="One instruction that was not placed, and why.">Rejection</a></span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00796">796</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00773">773</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
 </div>
 </div>
 <a id="ae6d4fd3d585a72c2c9481f8edb658904" name="ae6d4fd3d585a72c2c9481f8edb658904"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6d4fd3d585a72c2c9481f8edb658904">&#9670;&#160;</a></span>reconcile() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6d4fd3d585a72c2c9481f8edb658904">&#9670;&#160;</a></span>reconcile() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1482,9 +1534,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The plan. A refusal for any reason other than <span class="tt">STOP_ORDER_RESTING</span> clears the cancellations and placements and carries one <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1Rejection.html" title="One instruction that was not placed, and why.">Rejection</a></span>; with <span class="tt">STOP_ORDER_RESTING</span> the cancellations stay, and the caller should send them. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00573">573</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00577">577</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00883">reconcile()</a>, <a class="el" href="reconcile_8hpp_source.html#l00773">reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00577">reconcile()</a>.</p>
 
 </div>
 </div>
@@ -1594,11 +1646,11 @@ template&lt;typename Broker&gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">TARGET_WEIGHT</span>; <span class="tt">false</span> for <span class="tt">QUANTITY</span> and <span class="tt">NOTIONAL</span>. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> for <span class="tt">TARGET_WEIGHT</span>; <span class="tt">false</span> for <span class="tt">QUANTITY</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00122">122</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="intent_8hpp_source.html#l00120">120</a> of file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l01606">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, and <a class="el" href="intent_8hpp_source.html#l00122">size_kind_is_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="runner_8hpp_source.html#l01747">algotradelib::runner::Runner&lt; Strategy, CapsType, Tag, Executor &gt;::retry_retained_targets()</a>, and <a class="el" href="intent_8hpp_source.html#l00120">size_kind_is_target()</a>.</p>
 
 </div>
 </div>
@@ -1639,9 +1691,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The session; no date before the first span the calendar states. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00355">355</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00353">353</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00355">stated_market_session()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00353">stated_market_session()</a>.</p>
 
 </div>
 </div>
@@ -1694,9 +1746,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The phase by the rules above. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00258">258</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00256">256</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00355">stated_market_session()</a>, and <a class="el" href="event_8hpp_source.html#l00258">stated_session_phase()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00353">stated_market_session()</a>, and <a class="el" href="event_8hpp_source.html#l00256">stated_session_phase()</a>.</p>
 
 </div>
 </div>
@@ -1793,9 +1845,9 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The window's phase and local date. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00381">381</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="event_8hpp_source.html#l00379">379</a> of file <a class="el" href="event_8hpp_source.html">event.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00381">window_market_session()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="event_8hpp_source.html#l00379">window_market_session()</a>.</p>
 
 </div>
 </div>
@@ -1906,7 +1958,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00089">89</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01032">algotradelib::strategy::RiskGuard::blocking_reason_for()</a>, and <a class="el" href="risk_8hpp_source.html#l01055">algotradelib::strategy::RiskGuard::holds()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01033">algotradelib::strategy::RiskGuard::blocking_reason_for()</a>, and <a class="el" href="risk_8hpp_source.html#l01056">algotradelib::strategy::RiskGuard::holds()</a>.</p>
 
 </div>
 </div>
@@ -1940,7 +1992,41 @@ template&lt;typename S&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00264">264</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00267">267</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
+
+</div>
+</div>
+<a id="ae205083dc03b59ca6896e2cb63906e0f" name="ae205083dc03b59ca6896e2cb63906e0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae205083dc03b59ca6896e2cb63906e0f">&#9670;&#160;</a></span>sends_amounts_v</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename S&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool algotradelib::strategy::sends_amounts_v = strategy_detail::states_amounts&lt;S&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether <span class="tt">S</span> submits orders by amount (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html" title="A market buy, good for the day, of as much as an amount of money pays for.">AmountIntent</a></span>): <span class="tt">true</span> when it declares <span class="tt">static constexpr bool sends_amounts = true;</span> (inherited included), <span class="tt">false</span> without the declaration. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">S</td><td>The strategy type. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="concept_8hpp_source.html#l00285">285</a> of file <a class="el" href="concept_8hpp_source.html">concept.hpp</a>.</p>
 
 </div>
 </div>

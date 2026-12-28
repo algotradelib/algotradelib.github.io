@@ -138,7 +138,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ada0d25a5a16bc7cfc2027d5370cc12f3" id="r_ada0d25a5a16bc7cfc2027d5370cc12f3"><td class="memItemLeft">const <a class="el" href="structalgotradelib_1_1Instrument.html">Instrument</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ada0d25a5a16bc7cfc2027d5370cc12f3">instrument_</a> {nullptr}</td></tr>
 <tr class="memdesc:ada0d25a5a16bc7cfc2027d5370cc12f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The instrument's reference data (tick grid, lot size, currency); required.  <br /></td></tr>
 <tr class="memitem:a56af3aa90b936881105bf6ca5a053d5a" id="r_a56af3aa90b936881105bf6ca5a053d5a"><td class="memItemLeft">std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a56af3aa90b936881105bf6ca5a053d5a">reference_price_</a></td></tr>
-<tr class="memdesc:a56af3aa90b936881105bf6ca5a053d5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">A price to size a notional or weight against, such as the last trade.  <br /></td></tr>
+<tr class="memdesc:a56af3aa90b936881105bf6ca5a053d5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">A price to size a weight, or estimate an amount's quantity, against, such as the last trade.  <br /></td></tr>
 <tr class="memitem:a5fbbfccd5b40b78daa81d7bff7353762" id="r_a5fbbfccd5b40b78daa81d7bff7353762"><td class="memItemLeft">std::optional&lt; <a class="el" href="structalgotradelib_1_1PriceLimits.html">PriceLimits</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5fbbfccd5b40b78daa81d7bff7353762">limits_</a></td></tr>
 <tr class="memdesc:a5fbbfccd5b40b78daa81d7bff7353762"><td class="mdescLeft">&#160;</td><td class="mdescRight">The day's price band, if the broker publishes one.  <br /></td></tr>
 <tr class="memitem:ac73d303ff15f2d9c75fbee904c59a366" id="r_ac73d303ff15f2d9c75fbee904c59a366"><td class="memItemLeft">std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac73d303ff15f2d9c75fbee904c59a366">portfolio_value_</a></td></tr>
@@ -174,7 +174,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00260">260</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00883">algotradelib::strategy::reconcile()</a>, <a class="el" href="reconcile_8hpp_source.html#l00773">algotradelib::strategy::reconcile()</a>, <a class="el" href="reconcile_8hpp_source.html#l00577">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
 
 </div>
 </div>
@@ -194,7 +194,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00264">264</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00773">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00577">algotradelib::strategy::reconcile()</a>.</p>
 
 </div>
 </div>
@@ -214,7 +214,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00266">266</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00773">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
 
 </div>
 </div>
@@ -251,11 +251,11 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>A price to size a notional or weight against, such as the last trade. </p>
+<p>A price to size a weight, or estimate an amount's quantity, against, such as the last trade. </p>
 
 <p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00262">262</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00796">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00883">algotradelib::strategy::reconcile()</a>, <a class="el" href="reconcile_8hpp_source.html#l00773">algotradelib::strategy::reconcile()</a>, and <a class="el" href="reconcile_8hpp_source.html#l00936">algotradelib::strategy::weight_target()</a>.</p>
 
 </div>
 </div>
@@ -276,7 +276,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00283">283</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00577">algotradelib::strategy::reconcile()</a>.</p>
 
 </div>
 </div>
@@ -297,7 +297,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00290">290</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00577">algotradelib::strategy::reconcile()</a>.</p>
 
 </div>
 </div>
@@ -317,7 +317,7 @@ Public Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="reconcile_8hpp_source.html#l00269">269</a> of file <a class="el" href="reconcile_8hpp_source.html">reconcile.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00573">algotradelib::strategy::reconcile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile_8hpp_source.html#l00577">algotradelib::strategy::reconcile()</a>.</p>
 
 </div>
 </div>

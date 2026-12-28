@@ -164,7 +164,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aed4b6e329a2122570c024d504448c7c9" id="r_aed4b6e329a2122570c024d504448c7c9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aed4b6e329a2122570c024d504448c7c9">allow_absent_portfolio</a> ()</td></tr>
 <tr class="memdesc:aed4b6e329a2122570c024d504448c7c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lets the run place orders before holdings have ever been read (for a broker without a holdings inquiry, or a run deliberately without that poll).  <br /></td></tr>
 <tr class="memitem:a55d2b1c16de8c07aacb09dbcc34faf2e" id="r_a55d2b1c16de8c07aacb09dbcc34faf2e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a55d2b1c16de8c07aacb09dbcc34faf2e">set_session_window</a> (<a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">strategy::SessionWindow</a> window)</td></tr>
-<tr class="memdesc:a55d2b1c16de8c07aacb09dbcc34faf2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the session window the market phase is derived from (KRX by default, as in a backtest), and the one the strategy reads (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a8a8738023689c53c2db4633485351d3d" title="Returns the session window the runner derives phases from, for strategy::SessionEdges.">Context::session</a></span>).  <br /></td></tr>
+<tr class="memdesc:a55d2b1c16de8c07aacb09dbcc34faf2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the session window the market phase is derived from (KRX by default, as in a backtest), and the one the strategy reads (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a7eaeea232d358ba22a71bb0e4c5cf577" title="Returns the session window the runner derives phases from, for strategy::SessionEdges.">Context::session</a></span>).  <br /></td></tr>
 <tr class="memitem:afcf039d984a01f7a1117bb54dc533107" id="r_afcf039d984a01f7a1117bb54dc533107"><td class="memItemLeft">const <a class="el" href="structalgotradelib_1_1strategy_1_1SessionWindow.html">strategy::SessionWindow</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#afcf039d984a01f7a1117bb54dc533107">session_window</a> () const noexcept</td></tr>
 <tr class="memdesc:afcf039d984a01f7a1117bb54dc533107"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the session window.  <br /></td></tr>
 <tr class="memitem:a2ad123ef3aa0c0bbf1346446ad2b1801" id="r_a2ad123ef3aa0c0bbf1346446ad2b1801"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2ad123ef3aa0c0bbf1346446ad2b1801">set_failure_policy</a> (<a class="el" href="structalgotradelib_1_1runner_1_1FailurePolicy.html">FailurePolicy</a> policy)</td></tr>
@@ -199,7 +199,7 @@ class algotradelib::runner::PollingLoop&lt; Runner, Source, Clock &gt;</div><p>R
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01161">1161</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01151">1151</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ae7239741c5fe46cf63be8a4191fc372f" name="ae7239741c5fe46cf63be8a4191fc372f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae7239741c5fe46cf63be8a4191fc372f">&#9670;&#160;</a></span>PollingLoop()</h2>
@@ -251,9 +251,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01170">1170</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01160">1160</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01498">run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01475">run()</a>.</p>
 
 </div>
 </div>
@@ -286,7 +286,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Lets the run place orders before holdings have ever been read (for a broker without a holdings inquiry, or a run deliberately without that poll). </p>
 <p>It lifts the <span class="tt">PORTFOLIO_ABSENT</span> hold, but not an age limit on holdings that were read, and a plan that would cancel something is still held back until holdings are read. </p>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01405">1405</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01385">1385</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -319,9 +319,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>It does not lift the hold for holdings never read, nor the one for a runner whose working-order listing never arrives.</p>
 <dl class="section warning"><dt>Warning</dt><dd>A listing is then never too old. If account polls keep being refused for the rate limit (which never exhausts the failure budget), the loop keeps placing against the last listing, and sent orders can stay counted as working indefinitely. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01378">1378</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01358">1358</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="example-live-loop_8cpp_source.html#l00199">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="example-live-loop_8cpp_source.html#l00184">main()</a>.</p>
 
 </div>
 </div>
@@ -352,7 +352,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 
 <p>Applies price bands of any age (see <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html#a6674b37271739ba96b6d1bbf1fee7b2a" title="Applies price bands of any age (replacing a stated maximum).">Runner::allow_unbounded_price_limits_age</a></span>). </p>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01394">1394</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01374">1374</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -384,7 +384,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns the clock. </p>
 <dl class="section return"><dt>Returns</dt><dd>The clock. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01181">1181</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01169">1169</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -416,7 +416,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns the clock, for a test to advance. </p>
 <dl class="section return"><dt>Returns</dt><dd>The clock. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01188">1188</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01176">1176</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -448,7 +448,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns what the last iteration did. </p>
 <dl class="section return"><dt>Returns</dt><dd>The iteration report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01707">1707</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01639">1639</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -493,7 +493,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The run's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01498">1498</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01475">1475</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -525,9 +525,9 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns the schedule. </p>
 <dl class="section return"><dt>Returns</dt><dd>The schedule. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01196">1196</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01184">1184</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01170">PollingLoop()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01160">PollingLoop()</a>.</p>
 
 </div>
 </div>
@@ -559,7 +559,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 <p>Returns the session window. </p>
 <dl class="section return"><dt>Returns</dt><dd>The window. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01431">1431</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01408">1408</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -605,7 +605,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01310">1310</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01290">1290</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00313">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::loop()</a>.</p>
 
@@ -644,7 +644,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01473">1473</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01450">1450</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -683,7 +683,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01459">1459</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01436">1436</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -720,7 +720,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01439">1439</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01416">1416</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -758,7 +758,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l02566">2566</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l02216">2216</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 </div>
 </div>
@@ -796,7 +796,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01271">1271</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01255">1255</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00313">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::loop()</a>.</p>
 
@@ -835,7 +835,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01389">1389</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01369">1369</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00313">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::loop()</a>.</p>
 
@@ -879,7 +879,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01364">1364</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01344">1344</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00313">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::loop()</a>.</p>
 
@@ -910,7 +910,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
 </table>
 </div><div class="memdoc">
 
-<p>Sets the session window the market phase is derived from (KRX by default, as in a backtest), and the one the strategy reads (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a8a8738023689c53c2db4633485351d3d" title="Returns the session window the runner derives phases from, for strategy::SessionEdges.">Context::session</a></span>). </p>
+<p>Sets the session window the market phase is derived from (KRX by default, as in a backtest), and the one the strategy reads (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a7eaeea232d358ba22a71bb0e4c5cf577" title="Returns the session window the runner derives phases from, for strategy::SessionEdges.">Context::session</a></span>). </p>
 <p>The window gives the phase only for a source that does not declare <span class="tt">states_calendar_sessions</span>, and never over a calendar whose open days carry session hours.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -919,7 +919,7 @@ template&lt;typename <a class="el" href="classalgotradelib_1_1runner_1_1Runner.h
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01422">1422</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="loop_8hpp_source.html#l01399">1399</a> of file <a class="el" href="loop_8hpp_source.html">loop.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="trade_8hpp_source.html#l00313">algotradelib::live::LiveRun&lt; Strategy, Session, MarketData, Journal, Clock &gt;::loop()</a>.</p>
 

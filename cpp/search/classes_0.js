@@ -14,10 +14,11 @@ var searchData=
   ['alpacaorderstream_11',['AlpacaOrderStream',['../classalgotradelib_1_1alpaca_1_1AlpacaOrderStream.html',1,'algotradelib::alpaca']]],
   ['amendinstruction_12',['AmendInstruction',['../structalgotradelib_1_1AmendInstruction.html',1,'algotradelib']]],
   ['amendment_13',['Amendment',['../structalgotradelib_1_1binance_1_1Amendment.html',1,'algotradelib::binance']]],
-  ['appliedrate_14',['AppliedRate',['../structalgotradelib_1_1backtest_1_1AppliedRate.html',1,'algotradelib::backtest']]],
-  ['asynchttpclient_15',['AsyncHttpClient',['../classalgotradelib_1_1network_1_1AsyncHttpClient.html',1,'algotradelib::network']]],
-  ['authbody_16',['AuthBody',['../structalgotradelib_1_1network_1_1AuthBody.html',1,'algotradelib::network']]],
-  ['authbody_3c_20kisrest_20_3e_17',['AuthBody&lt; KisRest &gt;',['../structalgotradelib_1_1network_1_1AuthBody.html',1,'algotradelib::network']]],
-  ['authbody_3c_20kiwoomrest_20_3e_18',['AuthBody&lt; KiwoomRest &gt;',['../structalgotradelib_1_1network_1_1AuthBody.html',1,'algotradelib::network']]],
-  ['authbody_3c_20tossrest_20_3e_19',['AuthBody&lt; TossRest &gt;',['../structalgotradelib_1_1network_1_1AuthBody.html',1,'algotradelib::network']]]
+  ['amountintent_14',['AmountIntent',['../structalgotradelib_1_1runner_1_1AmountIntent.html',1,'algotradelib::runner::AmountIntent'],['../structalgotradelib_1_1strategy_1_1AmountIntent.html',1,'algotradelib::strategy::AmountIntent']]],
+  ['appliedrate_15',['AppliedRate',['../structalgotradelib_1_1backtest_1_1AppliedRate.html',1,'algotradelib::backtest']]],
+  ['asynchttpclient_16',['AsyncHttpClient',['../classalgotradelib_1_1network_1_1AsyncHttpClient.html',1,'algotradelib::network']]],
+  ['authbody_17',['AuthBody',['../structalgotradelib_1_1network_1_1AuthBody.html',1,'algotradelib::network']]],
+  ['authbody_3c_20kisrest_20_3e_18',['AuthBody&lt; KisRest &gt;',['../structalgotradelib_1_1network_1_1AuthBody.html',1,'algotradelib::network']]],
+  ['authbody_3c_20kiwoomrest_20_3e_19',['AuthBody&lt; KiwoomRest &gt;',['../structalgotradelib_1_1network_1_1AuthBody.html',1,'algotradelib::network']]],
+  ['authbody_3c_20tossrest_20_3e_20',['AuthBody&lt; TossRest &gt;',['../structalgotradelib_1_1network_1_1AuthBody.html',1,'algotradelib::network']]]
 ];

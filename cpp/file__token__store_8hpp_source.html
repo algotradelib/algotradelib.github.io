@@ -234,10 +234,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('file__token__s
 </div>
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span> </div>
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>  <span class="comment">// Larger token files are not well formed.</span></div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> std::streamoff MAXIMUM_TOKEN_FILE = 64 * 1024;</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span> </div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>  <span class="comment">// Each lock opens its file anew.</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span></div>
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>  <span class="keyword">struct </span>HeldLock : Lock {</div>
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    <span class="keyword">explicit</span> HeldLock(std::string path) : file_(std::move(path)) {}</div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span> </div>
@@ -275,8 +273,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('file__token__s
 <div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    }</div>
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>    <span class="keywordflow">return</span> std::nullopt;</div>
 <div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>  }</div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span> </div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>  <span class="comment">// Reads a token file&#39;s text; nothing unless it is a JSON object with a nonempty token and an expiry.</span></div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span></div>
 <div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>  <span class="keyword">static</span> std::optional&lt;StoredToken&gt; parse(<span class="keyword">const</span> std::string&amp; text) {</div>
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    boost::system::error_code ec;</div>
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    <span class="keyword">const</span> <span class="keyword">auto</span> document = boost::json::parse(text, ec);</div>
@@ -326,7 +323,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('file__token__s
 <div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span> </div>
 <div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>} <span class="comment">// namespace network</span></div>
 <div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>} <span class="comment">// namespace algotradelib</span></div>
-<div class="ttc" id="aclassalgotradelib_1_1Result_html"><div class="ttname"><a href="classalgotradelib_1_1Result.html">algotradelib::Result</a></div><div class="ttdoc">Either a value or a BrokerError.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01090">types.hpp:1090</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1Result_html"><div class="ttname"><a href="classalgotradelib_1_1Result.html">algotradelib::Result</a></div><div class="ttdoc">Either a value or a BrokerError.</div><div class="ttdef"><b>Definition</b> <a href="types_8hpp_source.html#l01084">types.hpp:1084</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1network_1_1FileTokenStore_html_a2590358f05304e29f8ad51c2d3bc2245"><div class="ttname"><a href="classalgotradelib_1_1network_1_1FileTokenStore.html#a2590358f05304e29f8ad51c2d3bc2245">algotradelib::network::FileTokenStore::load</a></div><div class="ttdeci">Result&lt; std::optional&lt; StoredToken &gt; &gt; load(const std::string &amp;identity) override</div><div class="ttdoc">Reads the identity&#39;s token file.</div><div class="ttdef"><b>Definition</b> <a href="#l00090">file_token_store.hpp:90</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1network_1_1FileTokenStore_html_a41645992977ccd157a91d3d0120ba74c"><div class="ttname"><a href="classalgotradelib_1_1network_1_1FileTokenStore.html#a41645992977ccd157a91d3d0120ba74c">algotradelib::network::FileTokenStore::discard</a></div><div class="ttdeci">std::optional&lt; BrokerError &gt; discard(const std::string &amp;identity, const std::string &amp;access_token) override</div><div class="ttdoc">Removes the identity&#39;s token file if it holds the given token.</div><div class="ttdef"><b>Definition</b> <a href="#l00121">file_token_store.hpp:121</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1network_1_1FileTokenStore_html_ab8e2d7513fd6381842254845461fe939"><div class="ttname"><a href="classalgotradelib_1_1network_1_1FileTokenStore.html#ab8e2d7513fd6381842254845461fe939">algotradelib::network::FileTokenStore::lock</a></div><div class="ttdeci">Result&lt; std::unique_ptr&lt; Lock &gt; &gt; lock(const std::string &amp;identity) override</div><div class="ttdoc">Takes the identity&#39;s lock, opening its lock file anew, so two callers in one process exclude each oth...</div><div class="ttdef"><b>Definition</b> <a href="#l00054">file_token_store.hpp:54</a></div></div>

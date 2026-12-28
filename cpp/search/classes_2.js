@@ -31,7 +31,8 @@ var searchData=
   ['connection_28',['Connection',['../structalgotradelib_1_1network_1_1WebSocketSessionBase_1_1Connection.html',1,'algotradelib::network::WebSocketSessionBase']]],
   ['const_5fiterator_29',['const_iterator',['../classalgotradelib_1_1backtest_1_1QueueingExecutor_1_1Queue_1_1const__iterator.html',1,'algotradelib::backtest::QueueingExecutor::Queue']]],
   ['context_30',['Context',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
-  ['context_3c_20drytag_2c_20strategy_3a_3anocaps_20_3e_31',['Context&lt; DryTag, strategy::NoCaps &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
-  ['context_3c_20tag_2c_20strategy_3a_3anocaps_20_3e_32',['Context&lt; Tag, strategy::NoCaps &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
-  ['currency_33',['Currency',['../classalgotradelib_1_1Currency.html',1,'algotradelib']]]
+  ['context_3c_20brokertag_2c_20capstype_2c_20caps_5fdetail_3a_3atakes_5famounts_3c_20capstype_20_3e_3a_3avalue_20_26_26strategy_3a_3asends_5famounts_5fv_3c_20strategy_20_3e_20_3e_31',['Context&lt; BrokerTag, CapsType, caps_detail::takes_amounts&lt; CapsType &gt;::value &amp;&amp;strategy::sends_amounts_v&lt; Strategy &gt; &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
+  ['context_3c_20drytag_2c_20strategy_3a_3anocaps_2c_20caps_5fdetail_3a_3atakes_5famounts_3c_20strategy_3a_3anocaps_20_3e_3a_3avalue_20_26_26strategy_3a_3asends_5famounts_5fv_3c_20strategy_20_3e_20_3e_32',['Context&lt; DryTag, strategy::NoCaps, caps_detail::takes_amounts&lt; strategy::NoCaps &gt;::value &amp;&amp;strategy::sends_amounts_v&lt; Strategy &gt; &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
+  ['context_3c_20tag_2c_20strategy_3a_3anocaps_2c_20caps_5fdetail_3a_3atakes_5famounts_3c_20strategy_3a_3anocaps_20_3e_3a_3avalue_20_26_26strategy_3a_3asends_5famounts_5fv_3c_20strategy_20_3e_20_3e_33',['Context&lt; Tag, strategy::NoCaps, caps_detail::takes_amounts&lt; strategy::NoCaps &gt;::value &amp;&amp;strategy::sends_amounts_v&lt; Strategy &gt; &gt;',['../classalgotradelib_1_1runner_1_1Context.html',1,'algotradelib::runner']]],
+  ['currency_34',['Currency',['../classalgotradelib_1_1Currency.html',1,'algotradelib']]]
 ];

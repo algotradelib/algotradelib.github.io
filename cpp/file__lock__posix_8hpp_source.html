@@ -167,8 +167,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('file__lock__po
 </div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keyword">namespace </span>file_lock_detail {</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment">// Whether the open descriptor is the file now at the path.</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Calls&gt;</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keywordtype">bool</span> same_file(<span class="keyword">const</span> std::string&amp; path, <span class="keywordtype">int</span> fd) {</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="keyword">struct </span>stat by_fd{};</div>
@@ -176,8 +175,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('file__lock__po
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  <span class="keywordflow">return</span> Calls::fstat(fd, &amp;by_fd) == 0 &amp;&amp; ::stat(path.c_str(), &amp;by_path) == 0 &amp;&amp; by_fd.st_dev == by_path.st_dev &amp;&amp;</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    by_fd.st_ino == by_path.st_ino;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>}</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment">// One try at the lock; a busy file stays open in `fd` for the next. None when another file is now at the path.</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Calls&gt;</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>std::optional&lt;LockOutcome&gt; try_lock(<span class="keyword">const</span> std::string&amp; path, <span class="keywordtype">int</span>&amp; fd, LockIdentity&amp; identity) {</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <span class="keywordflow">if</span> (fd &gt;= 0) {</div>

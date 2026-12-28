@@ -1,7 +1,8 @@
 var classalgotradelib_1_1runner_1_1Runner =
 [
-    [ "Context", "classalgotradelib_1_1runner_1_1Runner.html#a41b8cc861f4235eb681975bf30162274", null ],
+    [ "Context", "classalgotradelib_1_1runner_1_1Runner.html#a6731b3526fe2499b4a6eef5d10aa00c1", null ],
     [ "DataRecord", "classalgotradelib_1_1runner_1_1Runner.html#af4e2d523eaf6c4c1f97f54d1252dca3c", null ],
+    [ "Queued", "classalgotradelib_1_1runner_1_1Runner.html#aa32c7d36b3e94d412e33226d900fd2ab", null ],
     [ "Report", "classalgotradelib_1_1runner_1_1Runner.html#a9d9db7103115bb0766acacc943f85d08", null ],
     [ "Tag", "classalgotradelib_1_1runner_1_1Runner.html#a81b2c78d9771047b462b832fe1c92762", null ],
     [ "Runner", "classalgotradelib_1_1runner_1_1Runner.html#a71b17138d83b8f7b23b60780e2911149", null ],
@@ -24,6 +25,7 @@ var classalgotradelib_1_1runner_1_1Runner =
     [ "deferred_awaiting_evidence", "classalgotradelib_1_1runner_1_1Runner.html#afcdac04928e2cae8d3129fbac795c6ff", null ],
     [ "deferred_dropped_after_fill", "classalgotradelib_1_1runner_1_1Runner.html#abde4a34bdf0de82036a13c358713e609", null ],
     [ "deferred_targets", "classalgotradelib_1_1runner_1_1Runner.html#a968e395c4efcc070be878397e59382b0", null ],
+    [ "evidence_can_wait", "classalgotradelib_1_1runner_1_1Runner.html#a53faa6bc4c3df7e6ebd3c3f45644de19", null ],
     [ "executor", "classalgotradelib_1_1runner_1_1Runner.html#a704c58a878f4197105fa9634b0486007", null ],
     [ "executor", "classalgotradelib_1_1runner_1_1Runner.html#ab842e080e8595aab8a0571ba6b5fcd21", null ],
     [ "expect_books", "classalgotradelib_1_1runner_1_1Runner.html#a5cb4feda17afb1e59214054b1dd97335", null ],
@@ -125,11 +127,13 @@ var classalgotradelib_1_1runner_1_1Runner =
     [ "unconfirmed_orders", "classalgotradelib_1_1runner_1_1Runner.html#a9150672345e36b462343ef9c1e152154", null ],
     [ "warmup_instructions_discarded", "classalgotradelib_1_1runner_1_1Runner.html#a7d0532fe1ba2a56d8b52327755aebce2", null ],
     [ "withdrawal_accepted_for", "classalgotradelib_1_1runner_1_1Runner.html#aba317615a0a2fad38ccd4e5e0a3c8dda", null ],
+    [ "has_base_fee", "classalgotradelib_1_1runner_1_1Runner.html#ae48c0038029a694bef03c0f74bd90456", null ],
     [ "journals_to_a_broker", "classalgotradelib_1_1runner_1_1Runner.html#a1696453a3bd5830cfb37c83ea08fd0c9", null ],
     [ "keeps_sent_orders_until_listed", "classalgotradelib_1_1runner_1_1Runner.html#ae668d14d931ae5161cd54fe2b8238b18", null ],
     [ "on_fill_never_fires", "classalgotradelib_1_1runner_1_1Runner.html#a1cd4fdfee878b67f6bb50a449f45e678", null ],
     [ "reads_top_of_book", "classalgotradelib_1_1runner_1_1Runner.html#a8ceab6d9c3843f866d8aa126a4aebeee", null ],
     [ "records_bar_history", "classalgotradelib_1_1runner_1_1Runner.html#abc303e6ed583197c1b422bb3c095f589", null ],
+    [ "sends_amounts", "classalgotradelib_1_1runner_1_1Runner.html#aec2f454f8ac9754b549dd79a36ca7995", null ],
     [ "takes_bar_slices", "classalgotradelib_1_1runner_1_1Runner.html#a76eee3bb2ff0f70afe7df9ac1f96fc92", null ],
     [ "takes_records", "classalgotradelib_1_1runner_1_1Runner.html#ab1e4f5d86b704cbbb2ef4ac565b0a20b", null ]
 ];

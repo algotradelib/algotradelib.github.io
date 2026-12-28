@@ -137,10 +137,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 Public Types</h2></td></tr>
 <tr class="memitem:a81b2c78d9771047b462b832fe1c92762" id="r_a81b2c78d9771047b462b832fe1c92762"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a81b2c78d9771047b462b832fe1c92762">Tag</a> = BrokerTag</td></tr>
 <tr class="memdesc:a81b2c78d9771047b462b832fe1c92762"><td class="mdescLeft">&#160;</td><td class="mdescRight">The broker tag (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1DryTag.html" title="The broker tag of a dry run, whose order references reach no broker.">DryTag</a></span> for a dry run).  <br /></td></tr>
-<tr class="memitem:a41b8cc861f4235eb681975bf30162274" id="r_a41b8cc861f4235eb681975bf30162274"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a41b8cc861f4235eb681975bf30162274">Context</a> = <a class="el" href="classalgotradelib_1_1runner_1_1Context.html">runner::Context</a>&lt;BrokerTag, CapsType&gt;</td></tr>
-<tr class="memdesc:a41b8cc861f4235eb681975bf30162274"><td class="mdescLeft">&#160;</td><td class="mdescRight">The context type handed to the strategy's handlers.  <br /></td></tr>
+<tr class="memitem:a6731b3526fe2499b4a6eef5d10aa00c1" id="r_a6731b3526fe2499b4a6eef5d10aa00c1"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a6731b3526fe2499b4a6eef5d10aa00c1">Context</a></td></tr>
+<tr class="memdesc:a6731b3526fe2499b4a6eef5d10aa00c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The context type handed to the strategy's handlers.  <br /></td></tr>
 <tr class="memitem:a9d9db7103115bb0766acacc943f85d08" id="r_a9d9db7103115bb0766acacc943f85d08"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a9d9db7103115bb0766acacc943f85d08">Report</a> = <a class="el" href="structalgotradelib_1_1runner_1_1DryRunReport.html">DryRunReport</a>&lt;BrokerTag&gt;</td></tr>
 <tr class="memdesc:a9d9db7103115bb0766acacc943f85d08"><td class="mdescLeft">&#160;</td><td class="mdescRight">What one <span class="tt"><a class="el" href="#a162a5a1d9be49ce80a71ffac434700d9" title="Feeds one bar: caches it, sets the last price and the clock to the bar&#39;s period end,...">feed</a></span> returns.  <br /></td></tr>
+<tr class="memitem:aa32c7d36b3e94d412e33226d900fd2ab" id="r_aa32c7d36b3e94d412e33226d900fd2ab"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aa32c7d36b3e94d412e33226d900fd2ab">Queued</a> = typename <a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a30793fbb7d5c16d64c1254402600d153">Context::Queued</a></td></tr>
+<tr class="memdesc:aa32c7d36b3e94d412e33226d900fd2ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">One request the strategy queued.  <br /></td></tr>
 <tr class="memitem:af4e2d523eaf6c4c1f97f54d1252dca3c" id="r_af4e2d523eaf6c4c1f97f54d1252dca3c"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#af4e2d523eaf6c4c1f97f54d1252dca3c">DataRecord</a> = strategy::strategy_detail::data_record_t&lt;Strategy&gt;</td></tr>
 <tr class="memdesc:af4e2d523eaf6c4c1f97f54d1252dca3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The record type <span class="tt">on_data</span> takes (the strategy's <span class="tt">data_type</span>); a placeholder for a strategy without it.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -200,9 +202,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:af5e71152bdd7fea59c8986cc5b02d976"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the strategy, to read the state it kept.  <br /></td></tr>
 <tr class="memitem:a53d77a22b0739cacd060e90903b621ba" id="r_a53d77a22b0739cacd060e90903b621ba"><td class="memItemLeft">Strategy &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a53d77a22b0739cacd060e90903b621ba">strategy</a> () noexcept</td></tr>
 <tr class="memdesc:a53d77a22b0739cacd060e90903b621ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the strategy.  <br /></td></tr>
-<tr class="memitem:ab4b359e3a13f6e3039432f2043007bfa" id="r_ab4b359e3a13f6e3039432f2043007bfa"><td class="memItemLeft">const <a class="el" href="#a41b8cc861f4235eb681975bf30162274">Context</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ab4b359e3a13f6e3039432f2043007bfa">context</a> () const noexcept</td></tr>
+<tr class="memitem:ab4b359e3a13f6e3039432f2043007bfa" id="r_ab4b359e3a13f6e3039432f2043007bfa"><td class="memItemLeft">const <a class="el" href="#a6731b3526fe2499b4a6eef5d10aa00c1">Context</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ab4b359e3a13f6e3039432f2043007bfa">context</a> () const noexcept</td></tr>
 <tr class="memdesc:ab4b359e3a13f6e3039432f2043007bfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the context.  <br /></td></tr>
-<tr class="memitem:a6b54f10ce80bfd7ecd3942a77b5e0ed8" id="r_a6b54f10ce80bfd7ecd3942a77b5e0ed8"><td class="memItemLeft"><a class="el" href="#a41b8cc861f4235eb681975bf30162274">Context</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a6b54f10ce80bfd7ecd3942a77b5e0ed8">context</a> () noexcept</td></tr>
+<tr class="memitem:a6b54f10ce80bfd7ecd3942a77b5e0ed8" id="r_a6b54f10ce80bfd7ecd3942a77b5e0ed8"><td class="memItemLeft"><a class="el" href="#a6731b3526fe2499b4a6eef5d10aa00c1">Context</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a6b54f10ce80bfd7ecd3942a77b5e0ed8">context</a> () noexcept</td></tr>
 <tr class="memdesc:a6b54f10ce80bfd7ecd3942a77b5e0ed8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the context, to arrange its state (instruments, portfolio) before feeding events.  <br /></td></tr>
 <tr class="memitem:aa75264569eaa48592145cf76aa1882f0" id="r_aa75264569eaa48592145cf76aa1882f0"><td class="memItemLeft">const <a class="el" href="classalgotradelib_1_1strategy_1_1RiskGuard.html">strategy::RiskGuard</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aa75264569eaa48592145cf76aa1882f0">guard</a> () const noexcept</td></tr>
 <tr class="memdesc:aa75264569eaa48592145cf76aa1882f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the risk guard.  <br /></td></tr>
@@ -292,6 +294,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:acbb9b1d8424d0aa468ace01f6962e3cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns how many sent orders timed out unconfirmed; see <span class="tt"><a class="el" href="#a9abacd5d45e5821f64d6ab80f0367ecb" title="Sets how long a sent order&#39;s quantity may stay unexplained before it is counted as timed out (ten min...">set_confirmation_timeout</a></span>.  <br /></td></tr>
 <tr class="memitem:acdbfbd1f6df782e6541532fad71176c0" id="r_acdbfbd1f6df782e6541532fad71176c0"><td class="memItemLeft">std::optional&lt; std::chrono::system_clock::time_point &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acdbfbd1f6df782e6541532fad71176c0">unconfirmed_awaiting_evidence</a> ()</td></tr>
 <tr class="memdesc:acdbfbd1f6df782e6541532fad71176c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns from when the broker's order history must be read to settle sent orders.  <br /></td></tr>
+<tr class="memitem:a53faa6bc4c3df7e6ebd3c3f45644de19" id="r_a53faa6bc4c3df7e6ebd3c3f45644de19"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a53faa6bc4c3df7e6ebd3c3f45644de19">evidence_can_wait</a> () const noexcept</td></tr>
+<tr class="memdesc:a53faa6bc4c3df7e6ebd3c3f45644de19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the history <span class="tt"><a class="el" href="#acdbfbd1f6df782e6541532fad71176c0" title="Returns from when the broker&#39;s order history must be read to settle sent orders.">unconfirmed_awaiting_evidence</a></span> just asked for can wait: only for buys that may lack nothing but their fee (<span class="tt"><a class="el" href="#ae48c0038029a694bef03c0f74bd90456" title="true when a buy&#39;s fee can be taken from what it bought (BrokerCaps::has_base_fee; false for a capabil...">has_base_fee</a></span>). A read of it that fails is not a failed poll.  <br /></td></tr>
 <tr class="memitem:a48f6582bfb135319e41b6eb6cd3f41c9" id="r_a48f6582bfb135319e41b6eb6cd3f41c9"><td class="memItemLeft">std::vector&lt; <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a48f6582bfb135319e41b6eb6cd3f41c9">instruments_awaiting_evidence</a> () const</td></tr>
 <tr class="memdesc:a48f6582bfb135319e41b6eb6cd3f41c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the instruments <span class="tt"><a class="el" href="#afcdac04928e2cae8d3129fbac795c6ff" title="Returns from when the broker&#39;s order history must be read to decide waiting targets.">deferred_awaiting_evidence</a></span> and <span class="tt"><a class="el" href="#acdbfbd1f6df782e6541532fad71176c0" title="Returns from when the broker&#39;s order history must be read to settle sent orders.">unconfirmed_awaiting_evidence</a></span> need the order history of; call it after the latter.  <br /></td></tr>
 <tr class="memitem:aefa48249492aa80ec29ff992e1b9909d" id="r_aefa48249492aa80ec29ff992e1b9909d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aefa48249492aa80ec29ff992e1b9909d">confirm_from_history</a> (const std::vector&lt; <a class="el" href="structalgotradelib_1_1OrderSnapshot.html">OrderSnapshot</a> &gt; &amp;evidence)</td></tr>
@@ -407,6 +411,10 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:ae668d14d931ae5161cd54fe2b8238b18"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> when this runner keeps each order it sends in <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1Portfolio.html#a1c36c7bd2f875d05393065fde7471f57" title="Orders still outstanding at the broker.">Portfolio::working_</a></span> until a broker listing accounts for it: a live runner whose broker lists working orders (every shipped binding).  <br /></td></tr>
 <tr class="memitem:a1696453a3bd5830cfb37c83ea08fd0c9" id="r_a1696453a3bd5830cfb37c83ea08fd0c9"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a1696453a3bd5830cfb37c83ea08fd0c9">journals_to_a_broker</a></td></tr>
 <tr class="memdesc:a1696453a3bd5830cfb37c83ea08fd0c9"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> when this runner journals what it sends to a broker (a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html" title="An executor wrapper that records each instruction in a journal before sending it.">JournalingExecutor</a></span>), which makes it serialized unless <span class="tt"><a class="el" href="#a8c7fd29ede70c8b23448f94fa2e8d006" title="Lets several orders on one instrument be outstanding at once, as an unjournaled runner does,...">allow_overlapping_orders</a></span> is called; see <span class="tt"><a class="el" href="#aa5ce9952307cb427dddb906d925f2d84" title="Tests whether this runner is serialized: at most one order per instrument that holdings have not yet ...">serialized</a></span>.  <br /></td></tr>
+<tr class="memitem:ae48c0038029a694bef03c0f74bd90456" id="r_ae48c0038029a694bef03c0f74bd90456"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ae48c0038029a694bef03c0f74bd90456">has_base_fee</a> = runner_detail::takes_base_fee&lt;CapsType&gt;::value</td></tr>
+<tr class="memdesc:ae48c0038029a694bef03c0f74bd90456"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> when a buy's fee can be taken from what it bought (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#af9ab50803f1eec8d6f6b7a2afb687e56" title="Whether a buy&#39;s fee can be taken from what it bought, so that holdings show less than it filled.">BrokerCaps::has_base_fee</a></span>; <span class="tt">false</span> for a capability set without it). A serialized runner then accounts for such a buy by what it filled less the fee its history row states; an overlapping one leaves it owed.  <br /></td></tr>
+<tr class="memitem:aec2f454f8ac9754b549dd79a36ca7995" id="r_aec2f454f8ac9754b549dd79a36ca7995"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#aec2f454f8ac9754b549dd79a36ca7995">sends_amounts</a></td></tr>
+<tr class="memdesc:aec2f454f8ac9754b549dd79a36ca7995"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span> when an <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1AmountIntent.html" title="A market buy, good for the day, of as much as an amount of money pays for.">AmountIntent</a></span> can be sent as an amount: the strategy declares it (<span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#ae205083dc03b59ca6896e2cb63906e0f" title="Whether S submits orders by amount (AmountIntent): true when it declares static constexpr bool sends_...">strategy::sends_amounts_v</a></span>) and the broker takes one (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#a71518682b1e585a1256da32eb20e6a7e" title="Whether the adapter sends a market buy sized by OrderRequest::order_amount_; when false,...">BrokerCaps::has_amount_order</a></span>).  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename BrokerTag = DryTag, typename Executor = RecordingExecutor&lt;DryTag&gt;&gt;<br />
@@ -423,10 +431,10 @@ class algotradelib::runner::Runner&lt; Strategy, CapsType, BrokerTag, Executor &
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00307">307</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00401">401</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
-<a id="a41b8cc861f4235eb681975bf30162274" name="a41b8cc861f4235eb681975bf30162274"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a41b8cc861f4235eb681975bf30162274">&#9670;&#160;</a></span>Context</h2>
+<a id="a6731b3526fe2499b4a6eef5d10aa00c1" name="a6731b3526fe2499b4a6eef5d10aa00c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6731b3526fe2499b4a6eef5d10aa00c1">&#9670;&#160;</a></span>Context</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -434,14 +442,19 @@ class algotradelib::runner::Runner&lt; Strategy, CapsType, BrokerTag, Executor &
 template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename BrokerTag = DryTag, typename Executor = RecordingExecutor&lt;DryTag&gt;&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::Context = <a class="el" href="classalgotradelib_1_1runner_1_1Context.html">runner::Context</a>&lt;BrokerTag, CapsType&gt;</td>
+          <td class="memname">using <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::Context</td>
         </tr>
       </table>
 </div><div class="memdoc">
-
+<b>Initial value:</b><div class="fragment"><div class="line"><a class="code hl_class" href="classalgotradelib_1_1runner_1_1Context.html">runner::Context</a>&lt;</div>
+<div class="line">   BrokerTag, CapsType, caps_detail::takes_amounts&lt;CapsType&gt;::value &amp;&amp; <a class="code hl_variable" href="namespacealgotradelib_1_1strategy.html#ae205083dc03b59ca6896e2cb63906e0f">strategy::sends_amounts_v&lt;Strategy&gt;</a></div>
+<div class="line"> &gt;</div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1Context_html"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1Context.html">algotradelib::runner::Context</a></div><div class="ttdoc">What a strategy&#39;s handlers receive as ctx: everything the strategy may read, and where it queues what...</div><div class="ttdef"><b>Definition</b> <a href="context_8hpp_source.html#l00257">context.hpp:257</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_1_1strategy_html_ae205083dc03b59ca6896e2cb63906e0f"><div class="ttname"><a href="namespacealgotradelib_1_1strategy.html#ae205083dc03b59ca6896e2cb63906e0f">algotradelib::strategy::sends_amounts_v</a></div><div class="ttdeci">constexpr bool sends_amounts_v</div><div class="ttdoc">Whether S submits orders by amount (AmountIntent): true when it declares static constexpr bool sends_...</div><div class="ttdef"><b>Definition</b> <a href="concept_8hpp_source.html#l00285">concept.hpp:285</a></div></div>
+</div><!-- fragment -->
 <p>The context type handed to the strategy's handlers. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00312">312</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00406">406</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -461,7 +474,27 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>The record type <span class="tt">on_data</span> takes (the strategy's <span class="tt">data_type</span>); a placeholder for a strategy without it. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00319">319</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00417">417</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+
+</div>
+</div>
+<a id="aa32c7d36b3e94d412e33226d900fd2ab" name="aa32c7d36b3e94d412e33226d900fd2ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa32c7d36b3e94d412e33226d900fd2ab">&#9670;&#160;</a></span>Queued</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename BrokerTag = DryTag, typename Executor = RecordingExecutor&lt;DryTag&gt;&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::Queued = typename <a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a30793fbb7d5c16d64c1254402600d153">Context::Queued</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>One request the strategy queued. </p>
+
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00412">412</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -481,7 +514,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>What one <span class="tt"><a class="el" href="#a162a5a1d9be49ce80a71ffac434700d9" title="Feeds one bar: caches it, sets the last price and the clock to the bar&#39;s period end,...">feed</a></span> returns. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00314">314</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00410">410</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -501,7 +534,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>The broker tag (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1DryTag.html" title="The broker tag of a dry run, whose order references reach no broker.">DryTag</a></span> for a dry run). </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00310">310</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00404">404</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -562,7 +595,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00385">385</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00500">500</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -595,7 +628,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Lets this runner place orders before holdings have ever been read. </p>
 <p><span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html#aed4b6e329a2122570c024d504448c7c9" title="Lets the run place orders before holdings have ever been read (for a broker without a holdings inquir...">PollingLoop::allow_absent_portfolio</a></span> calls it. A plan that would cancel something is still held back until holdings are read. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00587">587</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00702">702</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -633,7 +666,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01239">1239</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01349">1349</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -664,7 +697,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>Applies price bands of any age (replacing a stated maximum). </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00763">763</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00875">875</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -695,7 +728,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>Says that the caller accepts <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1BarEvent.html#a0395e943a0f6e071eb88d1a8028372cf" title="The top of the book as it stood at period_end_: from the last book published before it,...">strategy::BarEvent::top_of_book_</a></span> undefined on every bar it feeds, which lets a strategy declaring <span class="tt"><a class="el" href="#a8ceab6d9c3843f866d8aa126a4aebeee" title="true when the strategy declares static constexpr bool reads_top_of_book = true; (strategy::reads_top_...">reads_top_of_book</a></span> take live bars without books. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02067">2067</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02204">2204</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -727,7 +760,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the session the pass being settled was decided in, under the intraday policy; an executor can compare it with <span class="tt"><a class="el" href="#a0e085ef1561036c39247f240131a73a6" title="Returns the market session now, under the intraday policy with a session clock set.">session_now</a></span> after its own reads. </p>
 <dl class="section return"><dt>Returns</dt><dd>The session, or nothing outside a pass, with the policy off, and in <span class="tt"><a class="el" href="#a8fcadfa4547e03d85e7f4d8da94e534b" title="Calls on_stop and settles what it asked for.">stop</a></span>'s pass; a closing pass or an old run's cleanup run from inside a callback sees the callback's. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00577">577</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00692">692</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -789,7 +822,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if booked; <span class="tt">false</span>, writing nothing, for a placement not released unbooked or a fill that does not fit it or the run, while the run's writes are closed, or when the record could not be written. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00957">957</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01069">1069</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -821,7 +854,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many cancellations had an unknown outcome (the order may or may not have been cancelled). </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01851">1851</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01989">1989</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -853,7 +886,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many cancellations a hold refused before sending. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01837">1837</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01975">1975</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -885,7 +918,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many cancellations were refused, by the broker or the binding (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1RejectedCancel.html#ac73c326638efe89318f8612f68575718" title="true if the broker refused it; false if it was refused before sending (by the binding,...">RejectedCancel::by_broker_</a></span> tells which). </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01830">1830</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01968">1968</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -917,7 +950,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many cancellations named an order the portfolio does not list. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01844">1844</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01982">1982</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -948,7 +981,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>Discards every target waiting on a resting stop (<span class="tt"><a class="el" href="#a968e395c4efcc070be878397e59382b0" title="Returns the targets waiting for a stop on their instrument to be cancelled (at most one per instrumen...">deferred_targets</a></span>). The orders this runner owes are not touched. <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> does this when stopping: nothing a strategy stated before a stop is to be released after it. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01755">1755</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01893">1893</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -979,7 +1012,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>Forgets the portfolio value, so weighted intents are refused again. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01925">1925</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02063">2063</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1010,7 +1043,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>Discards every retained target and kept intent (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> does this when stopping). </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01745">1745</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01883">1883</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1048,7 +1081,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01521">1521</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01667">1667</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1064,7 +1097,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="#a41b8cc861f4235eb681975bf30162274">Context</a> &amp; <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::context </td>
+          <td class="memname">const <a class="el" href="#a6731b3526fe2499b4a6eef5d10aa00c1">Context</a> &amp; <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::context </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -1080,7 +1113,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the context. </p>
 <dl class="section return"><dt>Returns</dt><dd>The context. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00694">694</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00807">807</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01054">algotradelib::runner::ManualSource&lt; Runner &gt;::poll()</a>.</p>
 
@@ -1098,7 +1131,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a41b8cc861f4235eb681975bf30162274">Context</a> &amp; <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::context </td>
+          <td class="memname"><a class="el" href="#a6731b3526fe2499b4a6eef5d10aa00c1">Context</a> &amp; <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::context </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -1114,7 +1147,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the context, to arrange its state (instruments, portfolio) before feeding events. </p>
 <dl class="section return"><dt>Returns</dt><dd>The context. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00701">701</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00814">814</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1146,7 +1179,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns from when the broker's order history must be read to decide waiting targets. </p>
 <dl class="section return"><dt>Returns</dt><dd>The earliest instant a target whose stops are all unlisted began waiting, or <span class="tt">std::nullopt</span> if none can be decided from history yet. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01071">1071</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01182">1182</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1178,7 +1211,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many waiting targets were dropped because a stop they waited on had filled. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01062">1062</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01173">1173</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1217,7 +1250,39 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Not journalled: a restart loses it.</p>
 <dl class="section return"><dt>Returns</dt><dd>The waiting targets. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01041">1041</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01152">1152</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a53faa6bc4c3df7e6ebd3c3f45644de19" name="a53faa6bc4c3df7e6ebd3c3f45644de19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53faa6bc4c3df7e6ebd3c3f45644de19">&#9670;&#160;</a></span>evidence_can_wait()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename BrokerTag = DryTag, typename Executor = RecordingExecutor&lt;DryTag&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::evidence_can_wait </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the history <span class="tt"><a class="el" href="#acdbfbd1f6df782e6541532fad71176c0" title="Returns from when the broker&#39;s order history must be read to settle sent orders.">unconfirmed_awaiting_evidence</a></span> just asked for can wait: only for buys that may lack nothing but their fee (<span class="tt"><a class="el" href="#ae48c0038029a694bef03c0f74bd90456" title="true when a buy&#39;s fee can be taken from what it bought (BrokerCaps::has_base_fee; false for a capabil...">has_base_fee</a></span>). A read of it that fails is not a failed poll. </p>
+<dl class="section return"><dt>Returns</dt><dd>Whether it can. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01619">1619</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1249,7 +1314,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the executor. </p>
 <dl class="section return"><dt>Returns</dt><dd>The executor. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00404">404</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00519">519</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1281,7 +1346,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the executor. </p>
 <dl class="section return"><dt>Returns</dt><dd>The executor. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00411">411</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00526">526</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1312,7 +1377,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p>Says that a source attaches tops to the bars it feeds (<span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> with a depth stream, a replay given books), which lets a strategy declaring <span class="tt"><a class="el" href="#a8ceab6d9c3843f866d8aa126a4aebeee" title="true when the strategy declares static constexpr bool reads_top_of_book = true; (strategy::reads_top_...">reads_top_of_book</a></span> take live bars. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02059">2059</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02196">2196</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1350,7 +1415,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02295">2295</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02432">2432</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1395,7 +1460,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02021">2021</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02158">2158</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1438,7 +1503,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02035">2035</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02172">2172</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1477,7 +1542,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02167">2167</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02304">2304</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1520,7 +1585,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02047">2047</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02184">2184</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1567,7 +1632,7 @@ template&lt;typename T&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02265">2265</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02402">2402</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1606,7 +1671,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report; empty for a strategy that does not declare <span class="tt">on_depth</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02241">2241</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02378">2378</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1644,7 +1709,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02283">2283</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02420">2420</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1682,7 +1747,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02223">2223</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02360">2360</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1720,7 +1785,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02307">2307</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02444">2444</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1763,7 +1828,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02319">2319</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02456">2456</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1809,7 +1874,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02117">2117</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02254">2254</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1848,7 +1913,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02184">2184</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02321">2321</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1893,7 +1958,7 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02198">2198</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02335">2335</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1925,7 +1990,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the risk guard. </p>
 <dl class="section return"><dt>Returns</dt><dd>The guard. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00709">709</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00822">822</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1957,7 +2022,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the risk guard, to halt or resume trading. </p>
 <dl class="section return"><dt>Returns</dt><dd>The guard. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00716">716</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00829">829</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -1995,9 +2060,9 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00613">613</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00728">728</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile__orders_8hpp_source.html#l01310">algotradelib::runner::recover_runner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile__orders_8hpp_source.html#l01256">algotradelib::runner::recover_runner()</a>.</p>
 
 </div>
 </div>
@@ -2029,7 +2094,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many instructions (placements and cancellations) were not sent because local machinery was unavailable; each leaves the <span class="tt">LOCAL_FAILURE</span> hold. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01822">1822</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01960">1960</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2061,7 +2126,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the instruments <span class="tt"><a class="el" href="#afcdac04928e2cae8d3129fbac795c6ff" title="Returns from when the broker&#39;s order history must be read to decide waiting targets.">deferred_awaiting_evidence</a></span> and <span class="tt"><a class="el" href="#acdbfbd1f6df782e6541532fad71176c0" title="Returns from when the broker&#39;s order history must be read to settle sent orders.">unconfirmed_awaiting_evidence</a></span> need the order history of; call it after the latter. </p>
 <dl class="section return"><dt>Returns</dt><dd>Each instrument once. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01487">1487</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01633">1633</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2093,7 +2158,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many order intents are kept for the market phase, an unreachable broker or a rate limit; see <span class="tt"><a class="el" href="#a841a15c9335ae77f562e54d69c5ee0e3" title="Re-submits retained targets and kept intents once they can be acted on, and settles them.">retry_retained_targets</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The number kept now. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01710">1710</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01848">1848</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2125,7 +2190,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Tests whether the intraday policy is on (<span class="tt"><a class="el" href="#aa89a59bfa308dd3a15e283c5c5f885a7" title="Turns on the policy for a strategy trading intraday bars; off by default.">set_intraday_live</a></span>). </p>
 <dl class="section return"><dt>Returns</dt><dd>Whether it is. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00524">524</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00639">639</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2157,7 +2222,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many kept intents were dropped at release, because the holding they were decided against had changed or a stop now rests. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01719">1719</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01857">1857</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2189,7 +2254,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the broker's code and message for the most recent order it refused (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccca9cc8ad3d99798c6726d4af0bd14e49d2" title="The broker refused the instruction (for a placement, the order does not exist); nothing needs reconci...">SendOutcome::REJECTED</a></span>; at KIS, Toss and Kiwoom most refusals are <span class="tt">INDETERMINATE</span> and not recorded here). </p>
 <dl class="section return"><dt>Returns</dt><dd>The refusal, or <span class="tt">std::nullopt</span> if none (or the executor cannot report errors, as in a dry run or replay). A refusal with no detail clears it, so a nonzero <span class="tt"><a class="el" href="#a433b0b3fd99b3c4458f51e1459e254bd" title="Returns how many orders the broker refused (SendOutcome::REJECTED; a request was spent); see last_bro...">orders_broker_refused</a></span> can sit beside an empty value. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01863">1863</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02001">2001</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2222,7 +2287,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>For example, a live weight-sized intent is refused <span class="tt">NO_PORTFOLIO_VALUE</span> on every pass unless <span class="tt"><a class="el" href="#a40563e29bc1aa6964365addd741e32b9" title="Sets the portfolio&#39;s total value, which a weight-sized intent needs live.">set_portfolio_value</a></span> was called.</p>
 <dl class="section return"><dt>Returns</dt><dd>The rejection, or <span class="tt">std::nullopt</span> if none. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01875">1875</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02013">2013</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2254,9 +2319,9 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the ledger of instruments withheld pending reconciliation or an operator: an order of unknown outcome, which a sweep of the broker's lists can resolve, or one that timed out unconfirmed or is held for an operator, which no listing clears (account for it with <span class="tt"><a class="el" href="#a949d60f8a08ac176f900a46b08eda827" title="Accounts for every order a serialized runner still owes on an instrument, on an operator&#39;s word.">release_obligations</a></span>, and clear the ledger entry yourself once the broker's state is read). </p>
 <dl class="section return"><dt>Returns</dt><dd>The ledger. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00422">422</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00537">537</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile__orders_8hpp_source.html#l01310">algotradelib::runner::recover_runner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile__orders_8hpp_source.html#l01256">algotradelib::runner::recover_runner()</a>.</p>
 
 </div>
 </div>
@@ -2288,7 +2353,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the ledger, so an operator who has read the broker's order list can clear an entry. </p>
 <dl class="section return"><dt>Returns</dt><dd>The ledger. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00429">429</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00544">544</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2321,7 +2386,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>The hold (<span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#aff76e0ec02bd1189fad25036355a2752a0a7253e3bb64d5d84d1ded4d45582839" title="Local machinery failed, such as the order journal not being writable; nothing is sent.">strategy::HaltReason::LOCAL_FAILURE</a></span>) stays until <span class="tt"><a class="el" href="#a0a42580a1a67d1ecb98e130d264519ef" title="Clears the local-failure hold, after an operator has fixed the cause.">resume_after_local_failure</a></span> (or a direct <span class="tt"><a class="el" href="#a7b9d359e09eaffbed27f22f5655cd6ac" title="Returns the risk guard, to halt or resume trading.">guard()</a>.resume</span>), even if the failure was transient. The detail is the first failure recorded through this runner.</p>
 <dl class="section return"><dt>Returns</dt><dd>The detail, or <span class="tt">std::nullopt</span> while sending works. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00441">441</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00556">556</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2353,7 +2418,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Records that a write to a budgeted runner's journal failed, which stops its writes for the process's life (<span class="tt"><a class="el" href="#a08a6b70c5f2065b7425cb0334a8e3b30" title="Tests whether a budgeted runner that keeps its run in a journal has stopped writing to it: its run is...">run_writes_closed</a></span>); does nothing without <span class="tt">RiskLimits::run_budget_</span>. </p>
 <p>The runner calls it for its own writes and its executor's; <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> for its reconciliations. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00938">938</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01050">1050</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2390,7 +2455,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00533">533</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00648">648</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2422,7 +2487,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Calls <span class="tt">on_stop</span> and settles what it asked for while <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span>'s <span class="tt">STOPPING</span> hold stands, so the strategy's parting orders are refused rather than sent beside the operator's closing orders. </p>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01986">1986</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02123">2123</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2460,7 +2525,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The most restrictive state of its orders not yet accounted for: <span class="tt">OPERATOR</span> over <span class="tt">UNNAMED</span> over <span class="tt">NAMED</span>; <span class="tt">NONE</span> if there are none or the runner is not serialized. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01255">1255</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01365">1365</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2492,7 +2557,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Lists every order a serialized runner still owes, on any instrument. </p>
 <dl class="section return"><dt>Returns</dt><dd>One entry per order, in the order sent; empty if none or the runner is not serialized. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01295">1295</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01405">1405</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2530,7 +2595,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>One entry per order, in the order sent; empty if none or the runner is not serialized. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01277">1277</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01387">1387</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2563,7 +2628,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>An order that is simply resting is not counted: only a withdrawal changes that. <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> reads this to decide whether a stop that closes should read again before its pass.</p>
 <dl class="section return"><dt>Returns</dt><dd>The count; zero for a runner that is not serialized. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01769">1769</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01907">1907</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2596,7 +2661,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p><span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> counts these as a closing pass begins and reports them, since the pass cannot see them.</p>
 <dl class="section return"><dt>Returns</dt><dd>The count; zero for a runner that is not serialized. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01414">1414</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01524">1524</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2628,7 +2693,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Shows the current portfolio to the sellable-convention probe, if it is on. </p>
 <p>Called on every pass and by <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> after it polls. Skipped while the working-order listing is newer than the holdings. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00658">658</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00773">773</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2660,7 +2725,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the instant last set by <span class="tt"><a class="el" href="#a4d661717f42861ca5c1fb11a73da6eb1" title="Sets the current wall-clock instant, used to measure the age of holdings and price bands.">set_observed_at</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The instant, or the epoch if never set. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00492">492</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00607">607</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2692,7 +2757,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many orders a serialized runner withheld because another order on the instrument was not yet accounted for, or the runner could not yet measure one; see <span class="tt"><a class="el" href="#aa5ce9952307cb427dddb906d925f2d84" title="Tests whether this runner is serialized: at most one order per instrument that holdings have not yet ...">serialized</a></span>. Whole plans withheld for it are in <span class="tt"><a class="el" href="#a4c8f295ba51f1296b72cb34ab5fcef96" title="Returns how many whole reconciliation plans were held back (any WithheldPlanReason: holdings absent,...">plans_withheld</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01402">1402</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01512">1512</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2724,7 +2789,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many orders the binding refused to send (no request made); see <span class="tt"><a class="el" href="#a77830aa700e732f0b2b507cfee389952" title="Returns how many orders reconciliation could not build (any strategy::RejectReason before sending,...">orders_unbuildable</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00992">992</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01103">1103</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2756,7 +2821,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many orders the broker refused (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccca9cc8ad3d99798c6726d4af0bd14e49d2" title="The broker refused the instruction (for a placement, the order does not exist); nothing needs reconci...">SendOutcome::REJECTED</a></span>; a request was spent); see <span class="tt"><a class="el" href="#a273b118db388eeead81bdd5d8247d1ae" title="Returns the broker&#39;s code and message for the most recent order it refused (SendOutcome::REJECTED; at...">last_broker_refusal</a></span>. At KIS, Toss and Kiwoom most refusals count as unknown outcomes instead. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01001">1001</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01112">1112</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2788,7 +2853,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many orders the risk guard refused, for a limit or a hold; see <span class="tt"><a class="el" href="#a77830aa700e732f0b2b507cfee389952" title="Returns how many orders reconciliation could not build (any strategy::RejectReason before sending,...">orders_unbuildable</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00834">834</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00946">946</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2820,7 +2885,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many orders had an unknown outcome (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccca717bb676b27571e4f5392a911194842a" title="The outcome is unknown (see outcome_of): the request failed in transit or was cancelled,...">SendOutcome::INDETERMINATE</a></span>, which at KIS, Toss and Kiwoom includes most of the broker's own refusals). </p>
 <dl class="section return"><dt>Returns</dt><dd>The count. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01009">1009</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01120">1120</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2852,7 +2917,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many orders were held back because the instrument was in the ledger (an order of unknown outcome, timed out unconfirmed, or held for an operator); see <span class="tt"><a class="el" href="#a77830aa700e732f0b2b507cfee389952" title="Returns how many orders reconciliation could not build (any strategy::RejectReason before sending,...">orders_unbuildable</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00827">827</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00939">939</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2885,7 +2950,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>One of eight counters of what became of placements: <span class="tt"><a class="el" href="#a77830aa700e732f0b2b507cfee389952" title="Returns how many orders reconciliation could not build (any strategy::RejectReason before sending,...">orders_unbuildable</a></span>, <span class="tt"><a class="el" href="#abfb1c8c54173a9877a429d20c6a99a9f" title="Returns how many orders were held back because the instrument was in the ledger (an order of unknown ...">orders_reconcile_withheld</a></span>, <span class="tt"><a class="el" href="#a699713b5b2e97bb1fa3779d75e3158ab" title="Returns how many orders a serialized runner withheld because another order on the instrument was not ...">orders_awaiting_confirmation</a></span>, <span class="tt"><a class="el" href="#a6073c04a4d4b1d657b6be32c84839b34" title="Returns how many orders the risk guard refused, for a limit or a hold; see orders_unbuildable.">orders_guard_refused</a></span>, <span class="tt"><a class="el" href="#abdc9bc572cd91c01cbcea462a356b9a0" title="Returns how many orders the binding refused to send (no request made); see orders_unbuildable.">orders_binding_refused</a></span>, <span class="tt"><a class="el" href="#a433b0b3fd99b3c4458f51e1459e254bd" title="Returns how many orders the broker refused (SendOutcome::REJECTED; a request was spent); see last_bro...">orders_broker_refused</a></span>, <span class="tt"><a class="el" href="#a86fd86d0a3c71f8acd5ee09babbcc679" title="Returns how many orders had an unknown outcome (SendOutcome::INDETERMINATE, which at KIS,...">orders_indeterminate</a></span> and <span class="tt"><a class="el" href="#acfb334a8425e5708ce9d4d5cb9ae5765" title="Returns how many instructions (placements and cancellations) were not sent because local machinery wa...">instructions_unavailable</a></span> (which counts cancellations too). All count over the runner's life, so a loop differences them; the per-instruction reasons are in each pass's <span class="tt"><a class="el" href="#a9d9db7103115bb0766acacc943f85d08" title="What one feed returns.">Report</a></span>. See also <span class="tt"><a class="el" href="#a9726f18be6e0933d47b85c948e11651e" title="Returns why reconciliation could not build the most recent instruction it refused.">last_unbuildable</a></span>.</p>
 <dl class="section return"><dt>Returns</dt><dd>The count. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00819">819</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00931">931</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2917,7 +2982,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many sent orders timed out unconfirmed; see <span class="tt"><a class="el" href="#a9abacd5d45e5821f64d6ab80f0367ecb" title="Sets how long a sent order&#39;s quantity may stay unexplained before it is counted as timed out (ten min...">set_confirmation_timeout</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01448">1448</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01559">1559</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2949,7 +3014,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many placements may have left an order at the broker (accepted or of unknown outcome). </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life; compare it before and after to tell whether a listing is out of date. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00621">621</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00736">736</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -2981,7 +3046,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many whole reconciliation plans were held back (any <span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a79d9bc0a47918cc1b2d8c91d044e0d2a" title="Why the runner held back a whole reconciliation plan (cancellations and placements) before sending an...">WithheldPlanReason</a></span>: holdings absent, stale or superseded, or a placement hold); the reasons are in each <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1DryRunReport.html#aaa5f9fb36d71a300b7455d4abc05f6a8" title="Whole plans (cancellations and placements) held back before any part was sent; see WithheldPlanReason...">Report::withheld_plans_</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01019">1019</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01130">1130</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3013,7 +3078,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many plans were built while a band was known for the instrument but not applied (counted per plan, not per order). </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00772">772</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00884">884</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3045,7 +3110,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Tests whether a price-band age policy has been stated (a maximum, or any age). </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if one has. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00780">780</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00892">892</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3083,7 +3148,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00648">648</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00763">763</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3127,7 +3192,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02136">2136</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02273">2273</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3171,7 +3236,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02152">2152</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02289">2289</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3203,7 +3268,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Rebuilds the reserved working rows against the portfolio as it is now. </p>
 <p>Every pass does this first; call it before reading <span class="tt">working_</span> outside a pass. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01127">1127</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01238">1238</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3247,7 +3312,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> if any line could not be written. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01330">1330</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01440">1440</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3285,7 +3350,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00601">601</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00716">716</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3341,7 +3406,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01149">1149</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01260">1260</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3380,9 +3445,9 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01379">1379</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01489">1489</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile__orders_8hpp_source.html#l01310">algotradelib::runner::recover_runner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile__orders_8hpp_source.html#l01256">algotradelib::runner::recover_runner()</a>.</p>
 
 </div>
 </div>
@@ -3414,7 +3479,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Clears the local-failure hold, after an operator has fixed the cause. </p>
 <p>It also acknowledges the journal failures seen so far, so the same failure does not halt again. Other holds, such as an operator's halt, stay. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00454">454</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00569">569</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3453,7 +3518,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The report of the settlement. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01093">1093</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01204">1204</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3486,7 +3551,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Only for a replay, whose ledger is the broker: a stop it withdrew cannot have filled. A live caller uses <span class="tt"><a class="el" href="#a505e0605ab453bac5ff1282fdd4d4fa8" title="Decides each waiting target against the broker&#39;s order history, and settles what it released.">retry_deferred</a></span>.</p>
 <dl class="section return"><dt>Returns</dt><dd>The report of the settlement. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01814">1814</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01952">1952</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3528,7 +3593,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Nothing is released while holdings were never read or predate the listing, or while any hold is in force. If this method runs while <span class="tt">OPERATOR</span> or <span class="tt">LOCAL_FAILURE</span> holds, it discards every kept intent and every target kept for the phase or the broker (targets kept for the account stay). Halting and resuming without calling it in between discards nothing, so the kept work can still go out after the resume; call <span class="tt"><a class="el" href="#ac01ffc4263d2ce0f1a5a28f6e7051bd9" title="Discards every retained target and kept intent (PollingLoop does this when stopping).">clear_retained_targets</a></span> to drop it. A later target or intent for the instrument replaces a retained one, one still queued on the context when this is called included. <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> calls this once per iteration; a program driving a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">Runner</a></span> itself must call it (or <span class="tt"><a class="el" href="#ac01ffc4263d2ce0f1a5a28f6e7051bd9" title="Discards every retained target and kept intent (PollingLoop does this when stopping).">clear_retained_targets</a></span>).</p>
 <dl class="section return"><dt>Returns</dt><dd>The report of the settlement, empty if nothing was released. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01606">1606</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01747">1747</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3561,7 +3626,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>The budget, plus deposits, less withdrawals, less what the run's fills spent, plus what its sells returned, less every fee; open orders do not lower it.</p>
 <dl class="section return"><dt>Returns</dt><dd>The cash, or <span class="tt">std::nullopt</span> without a budget or while no run is open (a runner that keeps its run in a journal opens it in <span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a9567fb795a6007cb144a1a6665352dc4" title="Recovers a journal into a runner at startup: marks each instrument left owed, restores a serialized r...">runner::recover_runner</a></span>, a new one once the old run's orders are accounted for). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00846">846</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00958">958</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3599,7 +3664,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>What the run's fills bought less what they sold (zero for an instrument it never traded), or <span class="tt">std::nullopt</span> without a budget or while no run is open. A placement on it held or released without a booking (<span class="tt"><a class="el" href="#a129dfc14a342e55396346d6d87967b2c" title="Lists the run&#39;s placements that leave its ledger unsettled: held for an operator, or released by one ...">run_unsettled</a></span>) is not counted. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00856">856</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00968">968</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3631,9 +3696,9 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how <span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a9567fb795a6007cb144a1a6665352dc4" title="Recovers a journal into a runner at startup: marks each instrument left owed, restores a serialized r...">runner::recover_runner</a></span> opened the run, or why it did not, or that a new run waits for the old run's open orders (<span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1RunRecoverySummary.html#a8754c03a67001acbf2d5b1f94741aa4a" title="Whether a new run waits for the old run&#39;s open orders to be accounted for: not opened yet (Runner::ru...">RunRecoverySummary::closing_</a></span>), and then how that went. </p>
 <dl class="section return"><dt>Returns</dt><dd>The summary, or <span class="tt">std::nullopt</span> for a runner that does not keep its run in a journal, without <span class="tt">RiskLimits::run_budget_</span>, or before recovery. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00910">910</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01022">1022</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="reconcile__orders_8hpp_source.html#l01310">algotradelib::runner::recover_runner()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="reconcile__orders_8hpp_source.html#l01256">algotradelib::runner::recover_runner()</a>.</p>
 
 </div>
 </div>
@@ -3666,7 +3731,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>While one is listed, every buy of the run is refused, and so are sells of its instrument (<span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1bada184abf310ed7c4b106a2890730ed7b13" title="The run&#39;s cash, or its shares of the instrument, is not known.">strategy::GuardReason::RUN_LEDGER_UNSETTLED</a></span>); <span class="tt"><a class="el" href="#a8d7835d1a14b71f53b517453cf5b02d3" title="Books, on an operator&#39;s word, what a placement of the run released without a booking filled.">book_run_fill</a></span> books a released one.</p>
 <dl class="section return"><dt>Returns</dt><dd>The placements; empty without a run. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00868">868</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00980">980</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3699,7 +3764,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>While it holds, the runner writes no line, accounts for no order, sends no cancellation, and refuses the run's buys and sells; <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> writes no reconciliation. A failed write stops it for the process's life, since the line may be on disk whole, in part or not at all; the next process's recovery reads what persisted.</p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> for any other runner. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00925">925</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01037">1037</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3731,7 +3796,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the sellable-convention probe. </p>
 <dl class="section return"><dt>Returns</dt><dd>What it has inferred, with its counts. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00671">671</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00784">784</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3764,7 +3829,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Counts sends, including ones the broker then rejected (likely outside a session). Not by itself a fault: it shows a flatten after the close, or a strategy restating a close every pass (limit that with <span class="tt">RiskLimits::max_orders_per_window_</span>).</p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00635">635</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00750">750</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3797,13 +3862,13 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>On by default for a runner that journals what it sends to a broker (<span class="tt"><a class="el" href="#a1696453a3bd5830cfb37c83ea08fd0c9" title="true when this runner journals what it sends to a broker (a JournalingExecutor), which makes it seria...">journals_to_a_broker</a></span>: <span class="tt"><a class="el" href="namespacealgotradelib_1_1live.html#a3ce65f98a5517b9dfdb8502d798508d7" title="Binds a strategy to a broker session, recording every instruction in a journal before it is sent.">live::bind_journaled</a></span>, or a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html" title="An executor wrapper that records each instruction in a journal before sending it.">JournalingExecutor</a></span> of your own). In this mode:</p><ul>
 <li>a plan that would place on an instrument is withheld whole, its derived cancellations included (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a79d9bc0a47918cc1b2d8c91d044e0d2aa886da2b51ba04f8819000d74fe863919" title="A serialized runner may not place on the instrument yet, so the plan&#39;s cancellations are held too: an...">WithheldPlanReason::AWAITING_CONFIRMATION</a></span>), while an order this runner placed there is not yet accounted for. So a protective stop cannot be placed beside an unconfirmed entry, a resting order holds its instrument until it has filled or been withdrawn and is accounted for, and a target cannot reprice its own order: cancel it with a <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1CancelIntent.html" title="A request to cancel one working order.">CancelIntent</a></span> and state the target again. A withheld target is kept and planned again after a newer holdings read; an order intent is reported, not kept. A target that would withdraw a resting stop and wait for it (<span class="tt"><a class="el" href="#a968e395c4efcc070be878397e59382b0" title="Returns the targets waiting for a stop on their instrument to be cancelled (at most one per instrumen...">deferred_targets</a></span>) is withheld the same way while the stop is this runner's unaccounted order: withdraw the stop with a <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1CancelIntent.html" title="A request to cancel one working order.">CancelIntent</a></span> first;</li>
 <li>an order is accounted for when a holdings read shows exactly the holding it was decided against plus what it filled (all of it, or what its own dated, ended history row says), or that row shows it ended with nothing filled. The journal records it (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56ea1e314c89b115f3a21ca40f76d231bcd0" title="A serialized runner accounted for the placement: holdings showed what it filled, its history showed i...">JournalOutcome::CONFIRMED</a></span>) before the instrument is free again. The read that accounted for it may size the next order, an older one may not; after a restart or an operator's release, only a read received later may;</li>
-<li>an order whose reply was lost is accounted for only once a sweep names it and a dated history row of its send confirms the name. A sweep that finds no order leaves it owed and unnamed, and <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> looks for its row again at every order-list read; only <span class="tt"><a class="el" href="#a949d60f8a08ac176f900a46b08eda827" title="Accounts for every order a serialized runner still owes on an instrument, on an operator&#39;s word.">release_obligations</a></span> ends one that is never found. Holdings that move past what an order can explain, or a history row of its own reporting more filled than it was for, hold it for an operator (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56eab33343cae11179cc3df2575f7f6ddc33" title="Evidence contradicted the placement (holdings moved past what it can explain), so only an operator ma...">JournalOutcome::HELD</a></span>); see <span class="tt"><a class="el" href="#a949d60f8a08ac176f900a46b08eda827" title="Accounts for every order a serialized runner still owes on an instrument, on an operator&#39;s word.">release_obligations</a></span>. A holdings read older than the one an order was decided against says nothing about it. A timeout is counted (<span class="tt"><a class="el" href="#acbb9b1d8424d0aa468ace01f6962e3cc" title="Returns how many sent orders timed out unconfirmed; see set_confirmation_timeout.">orders_unconfirmed_timed_out</a></span>) but releases nothing, and the order still withholds its instrument until it is accounted for; only one never named marks the ledger;</li>
+<li>an order whose reply was lost is accounted for only once a sweep names it and a dated history row of its send confirms the name. A sweep that finds no order leaves it owed and unnamed, and <span class="tt"><a class="el" href="classalgotradelib_1_1live_1_1SessionSource.html" title="The source a runner::PollingLoop polls: reads a broker session and feeds bars, quotes,...">live::SessionSource</a></span> looks for its row again at every order-list read; only <span class="tt"><a class="el" href="#a949d60f8a08ac176f900a46b08eda827" title="Accounts for every order a serialized runner still owes on an instrument, on an operator&#39;s word.">release_obligations</a></span> ends one that is never found. Holdings that move past what an order can explain, or a history row of its own reporting more filled than it was for, hold it for an operator (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a9cc0e393ff3814afb3fc70c660f5b56eab33343cae11179cc3df2575f7f6ddc33" title="Evidence contradicted the placement (holdings moved past what it can explain), so only an operator ma...">JournalOutcome::HELD</a></span>); see <span class="tt"><a class="el" href="#a949d60f8a08ac176f900a46b08eda827" title="Accounts for every order a serialized runner still owes on an instrument, on an operator&#39;s word.">release_obligations</a></span>. A buy sent by amount (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html" title="A market buy, good for the day, of as much as an amount of money pays for.">strategy::AmountIntent</a></span>) is accounted for only from its own ended row, which says what it filled, and one whose reply was lost is held for an operator at once, across a restart too. A holdings read older than the one an order was decided against says nothing about it. A timeout is counted (<span class="tt"><a class="el" href="#acbb9b1d8424d0aa468ace01f6962e3cc" title="Returns how many sent orders timed out unconfirmed; see set_confirmation_timeout.">orders_unconfirmed_timed_out</a></span>) but releases nothing, and the order still withholds its instrument until it is accounted for; only one never named marks the ledger;</li>
 <li><span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a9567fb795a6007cb144a1a6665352dc4" title="Recovers a journal into a runner at startup: marks each instrument left owed, restores a serialized r...">runner::recover_runner</a></span> restores every order a previous process left unaccounted for, so a restart cannot send it again, and nothing is placed before it has run. Orders from an overlapping or older journal, or two on one instrument, are restored for an operator to release.</li>
 </ul>
 <p>It assumes this runner is the only one trading the account, that a holdings read received later shows no older content, and that the journal's clock and the holdings' <span class="tt">as_of_</span> are one clock (as they are live; a simulated market must journal on its own clock). Orders placed any other way are outside it, as is an executor that drives this runner from inside its own <span class="tt">place</span>. A runner that journals to a broker but lacks what this needs (a broker that lists working orders, and an executor with <span class="tt">last_entry</span>, <span class="tt"><a class="el" href="#ab39cc16573ad8d0feaaf986bedaf918e" title="Prepares one bar for a slice: caches it and sets the last price and the clock to the bar&#39;s period end...">record</a></span> and <span class="tt">place(order, baseline)</span>, as <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html" title="An executor wrapper that records each instruction in a journal before sending it.">JournalingExecutor</a></span> has) places nothing until <span class="tt"><a class="el" href="#a8c7fd29ede70c8b23448f94fa2e8d006" title="Lets several orders on one instrument be outstanding at once, as an unjournaled runner does,...">allow_overlapping_orders</a></span> is called.</p>
 <dl class="section return"><dt>Returns</dt><dd>Whether serialized. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01223">1223</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01333">1333</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3835,7 +3900,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the market session now, under the intraday policy with a session clock set. </p>
 <dl class="section return"><dt>Returns</dt><dd>The session, or nothing. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00564">564</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00679">679</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3873,7 +3938,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01440">1440</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01551">1551</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3916,7 +3981,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00515">515</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00630">630</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3946,7 +4011,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </div><div class="memdoc">
 
 <p>Sets how old the holdings may be before a reconciliation plan computed from them is held back (<span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a79d9bc0a47918cc1b2d8c91d044e0d2aaac301c8088ae5ae2b2edddba510bb765" title="The holdings the plan was computed from are older than the configured maximum age.">WithheldPlanReason::PORTFOLIO_STALE</a></span>). </p>
-<p>It applies to every plan that would cancel something, and to placement-only plans while <span class="tt"><a class="el" href="#a31cb96c4ee087ad9de007feb56fe5632" title="Sets whether placing requires holdings to have been read and fresh.">require_known_portfolio</a></span> is on. It takes no hold on the guard. Age is that of the holdings, measured against the later of <span class="tt"><a class="el" href="#a40ca4c772ed8908a1a0242571598caac" title="Returns the instant last set by set_observed_at.">observed_at()</a></span> and <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a24ef43242ecd78c7f00258e4f1766960" title="Returns the instant the runner is acting at.">Context::now()</a></span>; under the intraday policy (<span class="tt"><a class="el" href="#aa89a59bfa308dd3a15e283c5c5f885a7" title="Turns on the policy for a strategy trading intraday bars; off by default.">set_intraday_live</a></span>), that of the older of the holdings and the working-order listing, measured when the plan is made.</p>
+<p>It applies to every plan that would cancel something, and to placement-only plans while <span class="tt"><a class="el" href="#a31cb96c4ee087ad9de007feb56fe5632" title="Sets whether placing requires holdings to have been read and fresh.">require_known_portfolio</a></span> is on. It takes no hold on the guard. Age is that of the holdings, measured against the later of <span class="tt"><a class="el" href="#a40ca4c772ed8908a1a0242571598caac" title="Returns the instant last set by set_observed_at.">observed_at()</a></span> and <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a551d38a085344199065cad3f0ca59305" title="Returns the instant the runner is acting at.">Context::now()</a></span>; under the intraday policy (<span class="tt"><a class="el" href="#aa89a59bfa308dd3a15e283c5c5f885a7" title="Turns on the policy for a strategy trading intraday bars; off by default.">set_intraday_live</a></span>), that of the older of the holdings and the working-order listing, measured when the plan is made.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">age</td><td>The maximum age, or <span class="tt">std::nullopt</span> for no limit. </td></tr>
@@ -3954,7 +4019,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00471">471</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00586">586</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -3993,7 +4058,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00756">756</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00869">869</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4031,7 +4096,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01894">1894</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02032">2032</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4061,7 +4126,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </div><div class="memdoc">
 
 <p>Sets the current wall-clock instant, used to measure the age of holdings and price bands. </p>
-<p><span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> sets it each iteration. Without it, age is measured against <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a24ef43242ecd78c7f00258e4f1766960" title="Returns the instant the runner is acting at.">Context::now()</a></span>, which for a daily bar is its period end and understates age. The epoch (<span class="tt">time_point{}</span>) is reserved for "no reading": a clock of your own should not start there (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1ManualClock.html" title="A clock for tests: wait_for advances it instead of sleeping.">ManualClock</a>{}</span> does; give it a start).</p>
+<p><span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> sets it each iteration. Without it, age is measured against <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a551d38a085344199065cad3f0ca59305" title="Returns the instant the runner is acting at.">Context::now()</a></span>, which for a daily bar is its period end and understates age. The epoch (<span class="tt">time_point{}</span>) is reserved for "no reading": a clock of your own should not start there (<span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1ManualClock.html" title="A clock for tests: wait_for advances it instead of sleeping.">ManualClock</a>{}</span> does; give it a start).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">at</td><td>The instant. </td></tr>
@@ -4069,7 +4134,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00484">484</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00599">599</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4107,7 +4172,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01906">1906</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02044">2044</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4145,7 +4210,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01919">1919</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02057">2057</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4179,7 +4244,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </div><div class="memdoc">
 
 <p>Records an instrument's price band for today, used to clamp order prices. </p>
-<p>The band is dated by the earlier of the exchange's timestamp, where the broker gave one (Toss, Kiwoom), and the instant last set with <span class="tt"><a class="el" href="#a4d661717f42861ca5c1fb11a73da6eb1" title="Sets the current wall-clock instant, used to measure the age of holdings and price bands.">set_observed_at</a></span> (the only date of a KIS band); a future exchange timestamp cannot make it fresher. A band recorded before any instant was set is dated at the epoch, so any realistic age limit rejects it. Its age is measured against the later of <span class="tt"><a class="el" href="#a40ca4c772ed8908a1a0242571598caac" title="Returns the instant last set by set_observed_at.">observed_at()</a></span> and <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a24ef43242ecd78c7f00258e4f1766960" title="Returns the instant the runner is acting at.">Context::now()</a></span>; a band dated after that instant is never applied, whatever the policy. Whether a band is applied depends on <span class="tt"><a class="el" href="#a92675d84f24da840a475893a500610f9" title="Sets how old a price band may be and still be applied to an order&#39;s price.">set_maximum_price_limits_age</a></span>.</p>
+<p>The band is dated by the earlier of the exchange's timestamp, where the broker gave one (Toss, Kiwoom), and the instant last set with <span class="tt"><a class="el" href="#a4d661717f42861ca5c1fb11a73da6eb1" title="Sets the current wall-clock instant, used to measure the age of holdings and price bands.">set_observed_at</a></span> (the only date of a KIS band); a future exchange timestamp cannot make it fresher. A band recorded before any instant was set is dated at the epoch, so any realistic age limit rejects it. Its age is measured against the later of <span class="tt"><a class="el" href="#a40ca4c772ed8908a1a0242571598caac" title="Returns the instant last set by set_observed_at.">observed_at()</a></span> and <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Context.html#a551d38a085344199065cad3f0ca59305" title="Returns the instant the runner is acting at.">Context::now()</a></span>; a band dated after that instant is never applied, whatever the policy. Whether a band is applied depends on <span class="tt"><a class="el" href="#a92675d84f24da840a475893a500610f9" title="Sets how old a price band may be and still be applied to an order&#39;s price.">set_maximum_price_limits_age</a></span>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">id</td><td>The instrument (bands are kept per full identity, venue included). </td></tr>
@@ -4188,7 +4253,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00733">733</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00846">846</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01054">algotradelib::runner::ManualSource&lt; Runner &gt;::poll()</a>.</p>
 
@@ -4235,7 +4300,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00884">884</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00996">996</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4272,7 +4337,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00556">556</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00671">671</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4309,7 +4374,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01883">1883</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02021">2021</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4346,7 +4411,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00547">547</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00662">662</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4379,7 +4444,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p><span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> queues its closing orders and settles them with this.</p>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01999">1999</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02136">2136</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4413,7 +4478,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p><span class="tt"><a class="el" href="classalgotradelib_1_1backtest_1_1Backtester.html" title="Replays bars (and quotes) through one strategy, with a ledger and a fill model.">backtest::Backtester</a></span> and <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> call it before their first event. A caller driving a runner directly calls it before the first <span class="tt"><a class="el" href="#a162a5a1d9be49ce80a71ffac434700d9" title="Feeds one bar: caches it, sets the last price and the clock to the bar&#39;s period end,...">feed</a></span>, <span class="tt"><a class="el" href="#a6a4a112cb3ec60b20a7a6664af452573" title="Feeds one bar as history: like feed, but whatever the strategy asks for is discarded (counted in warm...">feed_warmup</a></span> or <span class="tt"><a class="el" href="#ab39cc16573ad8d0feaaf986bedaf918e" title="Prepares one bar for a slice: caches it and sets the last price and the clock to the bar&#39;s period end...">record</a></span>; otherwise the strategy decides before it was set up.</p>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01943">1943</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02081">2081</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4445,7 +4510,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Tests whether <span class="tt"><a class="el" href="#a72ad5263968ff073424caea9538bffb2" title="Calls on_start and settles what it asked for, the first time it is called.">start</a></span> has been called. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> once <span class="tt"><a class="el" href="#a72ad5263968ff073424caea9538bffb2" title="Calls on_start and settles what it asked for, the first time it is called.">start</a></span> has run. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01962">1962</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02099">2099</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4478,7 +4543,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>For a caller driving a runner directly; <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> uses <span class="tt"><a class="el" href="#a27df75d9928c3802bd2b97e279043478" title="Calls on_stop and settles what it asked for while PollingLoop&#39;s STOPPING hold stands,...">notify_stop</a></span> during a stop instead. It calls <span class="tt">on_stop</span> whether or not <span class="tt"><a class="el" href="#a72ad5263968ff073424caea9538bffb2" title="Calls on_start and settles what it asked for, the first time it is called.">start</a></span> was called.</p>
 <dl class="section return"><dt>Returns</dt><dd>The pass's report. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01974">1974</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02111">2111</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4510,7 +4575,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the strategy, to read the state it kept. </p>
 <dl class="section return"><dt>Returns</dt><dd>The strategy. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00679">679</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00792">792</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4542,7 +4607,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns the strategy. </p>
 <dl class="section return"><dt>Returns</dt><dd>The strategy. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00686">686</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00799">799</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4574,7 +4639,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many targets have waited for a stop's cancellation; see <span class="tt"><a class="el" href="#a968e395c4efcc070be878397e59382b0" title="Returns the targets waiting for a stop on their instrument to be cancelled (at most one per instrumen...">deferred_targets</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01054">1054</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01165">1165</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4606,7 +4671,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many targets are retained, for any reason; see <span class="tt"><a class="el" href="#a841a15c9335ae77f562e54d69c5ee0e3" title="Re-submits retained targets and kept intents once they can be acted on, and settles them.">retry_retained_targets</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The number retained now. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01727">1727</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01865">1865</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4638,7 +4703,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many retained targets wait for the market phase, an unreachable broker or a rate limit. </p>
 <dl class="section return"><dt>Returns</dt><dd>The number retained now. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01736">1736</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01874">1874</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4670,7 +4735,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many orders carrying a price a withheld band would have clamped were refused before sending (by the risk guard or the binding; not counting <span class="tt">UNAVAILABLE</span>). </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00802">802</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00914">914</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4703,7 +4768,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Co-occurrence, not proof that the band caused the refusal. Orders refused before sending are in <span class="tt"><a class="el" href="#ad3e46eaba920a676b9a606b85609dd3e" title="Returns how many orders carrying a price a withheld band would have clamped were refused before sendi...">unclamped_orders_refused</a></span>.</p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00793">793</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00905">905</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4733,10 +4798,10 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </div><div class="memdoc">
 
 <p>Returns from when the broker's order history must be read to settle sent orders. </p>
-<p>An order needs it when part of it is unexplained and either it passed the confirmation timeout (listed or not), or no listing carries it and it was listed before, its cancellation was accepted, or it was restored at startup. In a serialized runner, an order a sweep named and no dated row has confirmed always needs it. Excluded: an order the history already settled; one whose history had no answer after the timeout (until a later listing or holdings explain it again); an order held for an operator; in a serialized runner, an order with no name; and, overlapping, an order of unknown outcome with no reference while its instrument is in the ledger.</p>
+<p>An order needs it when part of it is unexplained and either it passed the confirmation timeout (listed or not), or no listing carries it and it was listed before, its cancellation was accepted, or it was restored at startup. In a serialized runner, an order a sweep named and no dated row has confirmed always needs it, and with <span class="tt"><a class="el" href="#ae48c0038029a694bef03c0f74bd90456" title="true when a buy&#39;s fee can be taken from what it bought (BrokerCaps::has_base_fee; false for a capabil...">has_base_fee</a></span>, when no other order does, a buy off the book that holdings show in part, three times at most (<span class="tt"><a class="el" href="#a53faa6bc4c3df7e6ebd3c3f45644de19" title="Whether the history unconfirmed_awaiting_evidence just asked for can wait: only for buys that may lac...">evidence_can_wait</a></span>). Excluded: an order the history already settled; one whose history had no answer after the timeout (until a later listing or holdings explain it again); an order held for an operator; in a serialized runner, an order with no name; and, overlapping, an order of unknown outcome with no reference while its instrument is in the ledger.</p>
 <dl class="section return"><dt>Returns</dt><dd>The earliest such order's send instant, or <span class="tt">std::nullopt</span> if none needs history. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01465">1465</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01577">1577</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4770,7 +4835,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>An accepted order not tracked (no reference, or sent before holdings were read, as <span class="tt"><a class="el" href="#a7a942a483981c0cfaed8ff8707981733" title="Lets this runner place orders before holdings have ever been read.">allow_absent_portfolio</a></span> permits) has no such protection: its reservation lasts only until the next listing. An order of unknown outcome not tracked (an executor without <span class="tt">last_ref()</span>) gets no reservation at all once the ledger entry is resolved. Only orders sent in this process are tracked, and a restart starts with none, unless the runner is serialized (<span class="tt"><a class="el" href="#aa5ce9952307cb427dddb906d925f2d84" title="Tests whether this runner is serialized: at most one order per instrument that holdings have not yet ...">serialized</a></span>).</p>
 <dl class="section return"><dt>Returns</dt><dd>The number of such orders. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01118">1118</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01229">1229</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4802,7 +4867,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p>Returns how many instructions <span class="tt"><a class="el" href="#a6a4a112cb3ec60b20a7a6664af452573" title="Feeds one bar as history: like feed, but whatever the strategy asks for is discarded (counted in warm...">feed_warmup</a></span> discarded. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count over the runner's life. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02214">2214</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l02351">2351</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4841,11 +4906,39 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if this runner's accepted withdrawal of that order is on record. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01791">1791</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l01929">1929</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="ae48c0038029a694bef03c0f74bd90456" name="ae48c0038029a694bef03c0f74bd90456"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae48c0038029a694bef03c0f74bd90456">&#9670;&#160;</a></span>has_base_fee</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename BrokerTag = DryTag, typename Executor = RecordingExecutor&lt;DryTag&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::has_base_fee = runner_detail::takes_base_fee&lt;CapsType&gt;::value</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt">true</span> when a buy's fee can be taken from what it bought (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#af9ab50803f1eec8d6f6b7a2afb687e56" title="Whether a buy&#39;s fee can be taken from what it bought, so that holdings show less than it filled.">BrokerCaps::has_base_fee</a></span>; <span class="tt">false</span> for a capability set without it). A serialized runner then accounts for such a buy by what it filled less the fee its history row states; an overlapping one leaves it owed. </p>
+
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00475">475</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a1696453a3bd5830cfb37c83ea08fd0c9" name="a1696453a3bd5830cfb37c83ea08fd0c9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1696453a3bd5830cfb37c83ea08fd0c9">&#9670;&#160;</a></span>journals_to_a_broker</h2>
 
@@ -4872,7 +4965,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 </div><!-- fragment -->
 <p><span class="tt">true</span> when this runner journals what it sends to a broker (a <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html" title="An executor wrapper that records each instruction in a journal before sending it.">JournalingExecutor</a></span>), which makes it serialized unless <span class="tt"><a class="el" href="#a8c7fd29ede70c8b23448f94fa2e8d006" title="Lets several orders on one instrument be outstanding at once, as an unjournaled runner does,...">allow_overlapping_orders</a></span> is called; see <span class="tt"><a class="el" href="#aa5ce9952307cb427dddb906d925f2d84" title="Tests whether this runner is serialized: at most one order per instrument that holdings have not yet ...">serialized</a></span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00369">369</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00467">467</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4903,7 +4996,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p><span class="tt">true</span> when this runner keeps each order it sends in <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1Portfolio.html#a1c36c7bd2f875d05393065fde7471f57" title="Orders still outstanding at the broker.">Portfolio::working_</a></span> until a broker listing accounts for it: a live runner whose broker lists working orders (every shipped binding). </p>
 <p><span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> then requires the working-order poll (see <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1PollSchedule.html#a9f6e565645309dcdf9ad661fd5ab9615" title="How often to read the working orders.">PollSchedule::working_orders_</a></span>). </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00362">362</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00460">460</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4934,7 +5027,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 <p><span class="tt">true</span> when this runner sends to a broker and the strategy defines <span class="tt">on_fill</span>, which then never fires (no shipped live source produces fills). </p>
 <p>Nothing is refused; <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">PollingLoop</a></span> puts a note in its report. A program that feeds <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1Fill.html" title="One execution of an order the strategy placed, delivered to on_fill.">Fill</a></span> events itself does reach <span class="tt">on_fill</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00331">331</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00429">429</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4962,7 +5055,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p><span class="tt">true</span> when the strategy declares <span class="tt">static constexpr bool <a class="el" href="#a8ceab6d9c3843f866d8aa126a4aebeee" title="true when the strategy declares static constexpr bool reads_top_of_book = true; (strategy::reads_top_...">reads_top_of_book</a> = true;</span> (<span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#a1f014709bdc1ee6f7d47d4402c2b221b" title="Whether S reads BarEvent::top_of_book_: true when it declares static constexpr bool reads_top_of_book...">strategy::reads_top_of_book_v</a></span>). The live bar overloads of <span class="tt"><a class="el" href="#a162a5a1d9be49ce80a71ffac434700d9" title="Feeds one bar: caches it, sets the last price and the clock to the bar&#39;s period end,...">feed</a></span> then throw <span class="tt">std::logic_error</span> until <span class="tt"><a class="el" href="#a5cb4feda17afb1e59214054b1dd97335" title="Says that a source attaches tops to the bars it feeds (live::SessionSource with a depth stream,...">expect_books</a></span> or <span class="tt"><a class="el" href="#a1e6de3edbb07464e20d9aa7debce86e8" title="Says that the caller accepts strategy::BarEvent::top_of_book_ undefined on every bar it feeds,...">allow_undefined_book</a></span> is called. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00353">353</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00451">451</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -4990,7 +5083,38 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p><span class="tt">true</span> unless the strategy declares <span class="tt">static constexpr bool reads_bar_history = false;</span>. When <span class="tt">false</span> this runner keeps no bar history: <span class="tt"><a class="el" href="#a6b54f10ce80bfd7ecd3942a77b5e0ed8" title="Returns the context, to arrange its state (instruments, portfolio) before feeding events.">context()</a>.bars()</span> throws <span class="tt">std::logic_error</span>, and each bar fed is still refused unless later than its series' last. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00346">346</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00444">444</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+
+</div>
+</div>
+<a id="aec2f454f8ac9754b549dd79a36ca7995" name="aec2f454f8ac9754b549dd79a36ca7995"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec2f454f8ac9754b549dd79a36ca7995">&#9670;&#160;</a></span>sends_amounts</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename BrokerTag = DryTag, typename Executor = RecordingExecutor&lt;DryTag&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classalgotradelib_1_1runner_1_1Runner.html">algotradelib::runner::Runner</a>&lt; Strategy, CapsType, BrokerTag, Executor &gt;::sends_amounts</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">                                  =</div>
+<div class="line">caps_detail::takes_amounts&lt;CapsType&gt;::value &amp;&amp; <a class="code hl_variable" href="namespacealgotradelib_1_1strategy.html#ae205083dc03b59ca6896e2cb63906e0f">strategy::sends_amounts_v&lt;Strategy&gt;</a></div>
+</div><!-- fragment -->
+<p><span class="tt">true</span> when an <span class="tt"><a class="el" href="structalgotradelib_1_1runner_1_1AmountIntent.html" title="A market buy, good for the day, of as much as an amount of money pays for.">AmountIntent</a></span> can be sent as an amount: the strategy declares it (<span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#ae205083dc03b59ca6896e2cb63906e0f" title="Whether S submits orders by amount (AmountIntent): true when it declares static constexpr bool sends_...">strategy::sends_amounts_v</a></span>) and the broker takes one (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#a71518682b1e585a1256da32eb20e6a7e" title="Whether the adapter sends a market buy sized by OrderRequest::order_amount_; when false,...">BrokerCaps::has_amount_order</a></span>). </p>
+<p>Only a serialized runner sends one to a broker; any other that reaches a broker refuses it (<span class="tt">RejectReason::BINDING_REFUSED</span>), and one that reaches none places its estimated quantity. </p>
+
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00484">484</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -5018,7 +5142,7 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p><span class="tt">true</span> when the strategy declares <span class="tt">on_bars</span>: bars are then fed with <span class="tt"><a class="el" href="#ab39cc16573ad8d0feaaf986bedaf918e" title="Prepares one bar for a slice: caches it and sets the last price and the clock to the bar&#39;s period end...">record</a></span> and delivered with <span class="tt"><a class="el" href="#a162a5a1d9be49ce80a71ffac434700d9" title="Feeds one bar: caches it, sets the last price and the clock to the bar&#39;s period end,...">feed</a>(const <a class="el" href="structalgotradelib_1_1strategy_1_1BarSlice.html" title="Every instrument&#39;s bar of one interval for one period end, delivered to on_bars.">strategy::BarSlice</a>&amp;)</span> (or <span class="tt"><a class="el" href="#a6a4a112cb3ec60b20a7a6664af452573" title="Feeds one bar as history: like feed, but whatever the strategy asks for is discarded (counted in warm...">feed_warmup</a></span> of one), and the single-bar <span class="tt"><a class="el" href="#a162a5a1d9be49ce80a71ffac434700d9" title="Feeds one bar: caches it, sets the last price and the clock to the bar&#39;s period end,...">feed</a></span> and <span class="tt"><a class="el" href="#a6a4a112cb3ec60b20a7a6664af452573" title="Feeds one bar as history: like feed, but whatever the strategy asks for is discarded (counted in warm...">feed_warmup</a></span> do not compile. </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00339">339</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00437">437</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
 </div>
 </div>
@@ -5046,9 +5170,9 @@ template&lt;typename Strategy, typename CapsType = strategy::NoCaps, typename Br
 
 <p><span class="tt">true</span> when the strategy declares <span class="tt">on_data</span>, so records may be fed (<span class="tt"><a class="el" href="#a162a5a1d9be49ce80a71ffac434700d9" title="Feeds one bar: caches it, sets the last price and the clock to the bar&#39;s period end,...">feed</a>(const <a class="el" href="structalgotradelib_1_1runner_1_1DataEvent.html" title="A record of data from outside the broker, delivered to on_data.">DataEvent</a>&amp;)</span>). </p>
 
-<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00322">322</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="runner_8hpp_source.html#l00420">420</a> of file <a class="el" href="runner_8hpp_source.html">runner.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01459">algotradelib::runner::PollingLoop&lt; Runner, Source, Clock &gt;::set_data_poll()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="loop_8hpp_source.html#l01436">algotradelib::runner::PollingLoop&lt; Runner, Source, Clock &gt;::set_data_poll()</a>.</p>
 
 </div>
 </div>

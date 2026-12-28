@@ -13,6 +13,7 @@ var namespacealgotradelib_1_1strategy =
       [ "stop", "namespacealgotradelib_1_1strategy_1_1dispatch.html#a1de504dc4ff9a2ce56060a8ce4ac727b", null ]
     ] ],
     [ "AllCaps", "structalgotradelib_1_1strategy_1_1AllCaps.html", "structalgotradelib_1_1strategy_1_1AllCaps" ],
+    [ "AmountIntent", "structalgotradelib_1_1strategy_1_1AmountIntent.html", "structalgotradelib_1_1strategy_1_1AmountIntent" ],
     [ "BarEvent", "structalgotradelib_1_1strategy_1_1BarEvent.html", "structalgotradelib_1_1strategy_1_1BarEvent" ],
     [ "BarSlice", "structalgotradelib_1_1strategy_1_1BarSlice.html", "structalgotradelib_1_1strategy_1_1BarSlice" ],
     [ "CancelIntent", "structalgotradelib_1_1strategy_1_1CancelIntent.html", "structalgotradelib_1_1strategy_1_1CancelIntent" ],
@@ -124,7 +125,6 @@ var namespacealgotradelib_1_1strategy =
     ] ],
     [ "SizeKind", "namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10b", [
       [ "QUANTITY", "namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10bab973d85513045a36b3a08ca2dc4662d1", null ],
-      [ "NOTIONAL", "namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f", null ],
       [ "TARGET_WEIGHT", "namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10baffe9ade900a768359ccb3217205ec61e", null ]
     ] ],
     [ "bar_period_start", "namespacealgotradelib_1_1strategy.html#aacbcb4a7d302ea03146ce04a7803cfcb", null ],
@@ -140,6 +140,7 @@ var namespacealgotradelib_1_1strategy =
     [ "operator==", "namespacealgotradelib_1_1strategy.html#afa08e2fa181fb60b2c325827acc7a2d0", null ],
     [ "order_is_open", "namespacealgotradelib_1_1strategy.html#a91995669e8d9df29185503ac1b714d90", null ],
     [ "projected_gross_exposure", "namespacealgotradelib_1_1strategy.html#a856e034baa4972b2c7f9de0be810aa33", null ],
+    [ "reconcile", "namespacealgotradelib_1_1strategy.html#a63739e678c3abad4b1ac141d3dc4885d", null ],
     [ "reconcile", "namespacealgotradelib_1_1strategy.html#a9269739d3a462a0538e773f73c8cb022", null ],
     [ "reconcile", "namespacealgotradelib_1_1strategy.html#ae6d4fd3d585a72c2c9481f8edb658904", null ],
     [ "reject_reason_name", "namespacealgotradelib_1_1strategy.html#a7441fcdd2f2661fa34ae88bea734b3c7", null ],
@@ -152,5 +153,6 @@ var namespacealgotradelib_1_1strategy =
     [ "all_halt_reasons", "namespacealgotradelib_1_1strategy.html#afb533691e7f20b50ff3673a599b6078d", null ],
     [ "all_market_phases", "namespacealgotradelib_1_1strategy.html#a372aca5260b4331d2ee74dc5d335fb03", null ],
     [ "halt_reason_count", "namespacealgotradelib_1_1strategy.html#a632a39df2a6691e73477d12ef4bd4c5e", null ],
-    [ "reads_top_of_book_v", "namespacealgotradelib_1_1strategy.html#a1f014709bdc1ee6f7d47d4402c2b221b", null ]
+    [ "reads_top_of_book_v", "namespacealgotradelib_1_1strategy.html#a1f014709bdc1ee6f7d47d4402c2b221b", null ],
+    [ "sends_amounts_v", "namespacealgotradelib_1_1strategy.html#ae205083dc03b59ca6896e2cb63906e0f", null ]
 ];

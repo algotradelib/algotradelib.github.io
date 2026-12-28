@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structalgotrad
 </div><!--header-->
 <div class="contents">
 
-<p>The <span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span> adapter for <span class="tt"><a class="el" href="classalgotradelib_1_1binance_1_1Client.html" title="A blocking client for Binance Spot&#39;s USDT markets on the Spot testnet.">binance::Client</a>&lt;<a class="el" href="structalgotradelib_1_1binance_1_1Rest.html" title="The REST transport, the only one shipped.">binance::Rest</a>&gt;</span>, on the Spot testnet.  
+<p>The <span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span> adapter for <span class="tt"><a class="el" href="classalgotradelib_1_1binance_1_1Client.html" title="A blocking client for Binance Spot&#39;s USDT markets, on the Spot testnet or a real account.">binance::Client</a>&lt;<a class="el" href="structalgotradelib_1_1binance_1_1Rest.html" title="The REST transport, the only one shipped.">binance::Rest</a>&gt;</span>.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="binance_2traits_8hpp_source.html">algotradelib/src/brokers/binance/traits.hpp</a>&gt;</code></p>
@@ -162,6 +162,8 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a04cb2873be598f6595b8108f0b62b515" id="r_a04cb2873be598f6595b8108f0b62b515"><td class="memItemLeft">static std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a04cb2873be598f6595b8108f0b62b515">base_currency</a> (const <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &amp;instrument)</td></tr>
+<tr class="memdesc:a04cb2873be598f6595b8108f0b62b515"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns what an order buys, the coin Binance takes a buy's commission in unless it is paid in BNB.  <br /></td></tr>
 <tr class="memitem:a16e6752b42786691d94b2b1fae220343" id="r_a16e6752b42786691d94b2b1fae220343"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a16e6752b42786691d94b2b1fae220343">supports_interval</a> (<a class="el" href="classalgotradelib_1_1BarInterval.html">BarInterval</a> interval)</td></tr>
 <tr class="memdesc:a16e6752b42786691d94b2b1fae220343"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether this adapter serves bars at an interval.  <br /></td></tr>
 <tr class="memitem:aa946288f7a7ae1a2045dd45a604d9a8d" id="r_aa946288f7a7ae1a2045dd45a604d9a8d"><td class="memItemLeft">static constexpr <a class="el" href="namespacealgotradelib.html#ac78f755f933a0a9a9f38040d8e56828d">Venue</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa946288f7a7ae1a2045dd45a604d9a8d">effective_route</a> (<a class="el" href="namespacealgotradelib.html#ac78f755f933a0a9a9f38040d8e56828d">Venue</a>) noexcept</td></tr>
@@ -237,8 +239,10 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:acecc14b8d001a6e6c4ec8d353fd06223"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: the open listing shows open orders only.  <br /></td></tr>
 <tr class="memitem:a6f514d3a702a529a4e56650e59d0e250" id="r_a6f514d3a702a529a4e56650e59d0e250"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a6f514d3a702a529a4e56650e59d0e250">has_trigger_price</a> = false</td></tr>
 <tr class="memdesc:a6f514d3a702a529a4e56650e59d0e250"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: this adapter sends no stop orders.  <br /></td></tr>
-<tr class="memitem:a8f9497ce37c462695a903d468b91595d" id="r_a8f9497ce37c462695a903d468b91595d"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a8f9497ce37c462695a903d468b91595d">has_notional_order</a> = false</td></tr>
-<tr class="memdesc:a8f9497ce37c462695a903d468b91595d"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: orders are sized by quantity only.  <br /></td></tr>
+<tr class="memitem:a304288027f67eea2e789f6bc01769ee4" id="r_a304288027f67eea2e789f6bc01769ee4"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a304288027f67eea2e789f6bc01769ee4">has_amount_order</a> = false</td></tr>
+<tr class="memdesc:a304288027f67eea2e789f6bc01769ee4"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: orders are sized by quantity only.  <br /></td></tr>
+<tr class="memitem:a6ec6d08fc57f789cc4c5709708eb3e13" id="r_a6ec6d08fc57f789cc4c5709708eb3e13"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a6ec6d08fc57f789cc4c5709708eb3e13">has_fractional_quantity</a> = true</td></tr>
+<tr class="memdesc:a6ec6d08fc57f789cc4c5709708eb3e13"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span>: to the market's step.  <br /></td></tr>
 <tr class="memitem:ac22f3024cf3dccdf6c62bb2dfe5d17ed" id="r_ac22f3024cf3dccdf6c62bb2dfe5d17ed"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ac22f3024cf3dccdf6c62bb2dfe5d17ed">has_order_by_id</a> = true</td></tr>
 <tr class="memdesc:ac22f3024cf3dccdf6c62bb2dfe5d17ed"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span>: <span class="tt">/api/v3/order</span> by <span class="tt">SYMBOL:orderId</span>.  <br /></td></tr>
 <tr class="memitem:a7c0fcd307dd8b77da466fdc2a0774b55" id="r_a7c0fcd307dd8b77da466fdc2a0774b55"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a7c0fcd307dd8b77da466fdc2a0774b55">has_partial_cancel</a> = false</td></tr>
@@ -285,7 +289,7 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:a84c3589af9ab5993c95b6b4428c0b2e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The intervals this adapter serves bars at.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The <span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span> adapter for <span class="tt"><a class="el" href="classalgotradelib_1_1binance_1_1Client.html" title="A blocking client for Binance Spot&#39;s USDT markets on the Spot testnet.">binance::Client</a>&lt;<a class="el" href="structalgotradelib_1_1binance_1_1Rest.html" title="The REST transport, the only one shipped.">binance::Rest</a>&gt;</span>, on the Spot testnet. </p>
+<div class="textblock"><p>The <span class="tt"><a class="el" href="classalgotradelib_1_1BrokerSession.html" title="An asynchronous broker client bound to one account, with broker-neutral operations.">BrokerSession</a></span> adapter for <span class="tt"><a class="el" href="classalgotradelib_1_1binance_1_1Client.html" title="A blocking client for Binance Spot&#39;s USDT markets, on the Spot testnet or a real account.">binance::Client</a>&lt;<a class="el" href="structalgotradelib_1_1binance_1_1Rest.html" title="The REST transport, the only one shipped.">binance::Rest</a>&gt;</span>. </p>
 <p>A USDT market is <span class="tt"><a class="el" href="structalgotradelib_1_1InstrumentId.html" title="Identifies an instrument: its country, venue and symbol.">InstrumentId</a>{Country::KR, Venue::UNSPECIFIED, "BTCUSDT"}</span>, in USDT. Every placement is checked by <span class="tt">binance::detail::validate_order</span> (this traits' <span class="tt"><a class="el" href="#a7e63449a8f6157ae6d1cd01c0e594378" title="Refuses an order this adapter does not send as described, before any I/O; the same check the client&#39;s...">validate_place</a></span> and the client's own <span class="tt"><a class="el" href="#aa83fcdc8b54e0f9d9b9adcd79879d44b" title="Places an order.">place_order</a></span> alike). A target's <span class="tt">DAY</span> limit is sent good till cancelled: Binance has no day order. Order history is asked per symbol and UTC date, and returns the orders created on it. Replacements are refused: cancel and place instead, as a runner does. </p>
 
 <p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00038">38</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
@@ -490,7 +494,43 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00290">290</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00302">302</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a04cb2873be598f6595b8108f0b62b515" name="a04cb2873be598f6595b8108f0b62b515"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04cb2873be598f6595b8108f0b62b515">&#9670;&#160;</a></span>base_currency()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1binance_1_1Client.html">binance::Client</a>&lt; <a class="el" href="structalgotradelib_1_1binance_1_1Rest.html">binance::Rest</a> &gt; &gt;::base_currency </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>instrument</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns what an order buys, the coin Binance takes a buy's commission in unless it is paid in BNB. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument</td><td>The market. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Its symbol without <span class="tt">USDT</span>. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00132">132</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -537,7 +577,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00332">332</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00344">344</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -584,7 +624,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00311">311</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00323">323</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -631,7 +671,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00362">362</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00374">374</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -659,9 +699,9 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Returns the account's display name: one key drives one account, which has no number to show. </p>
-<dl class="section return"><dt>Returns</dt><dd><span class="tt">"<a class="el" href="namespacealgotradelib_1_1binance.html" title="The Binance Spot REST API client: USDT markets on the Spot testnet.">binance</a>"</span>. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">"<a class="el" href="namespacealgotradelib_1_1binance.html" title="The Binance Spot REST API client: USDT markets, on the Spot testnet unless a real account is stated.">binance</a>"</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00252">252</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00264">264</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -691,7 +731,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns where an order goes: Binance has one book, and no venue can be asked for. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">Venue::UNSPECIFIED</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00141">141</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00153">153</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -732,7 +772,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00321">321</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00333">333</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -773,9 +813,9 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00300">300</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00312">312</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00270">quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00132">base_currency()</a>, and <a class="el" href="binance_2traits_8hpp_source.html#l00282">quote()</a>.</p>
 
 </div>
 </div>
@@ -811,7 +851,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The placed order, or the error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00185">185</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00197">197</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -847,7 +887,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The working orders, or the error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00202">202</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00214">214</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -894,7 +934,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00383">383</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00395">395</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -941,7 +981,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00394">394</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00406">406</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -988,7 +1028,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00343">343</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00355">355</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1029,7 +1069,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00280">280</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00292">292</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1070,7 +1110,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00270">270</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00282">282</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1106,7 +1146,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The statistics, or null if the connection has no budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00260">260</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00272">272</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1145,7 +1185,7 @@ Static Public Attributes</h2></td></tr>
 <p>Refuses a replacement; <span class="tt"><a class="el" href="#aa2eba80048fbe8ff3e3f6f8ef93e41f3" title="Refuses every replacement: cancel and place instead, as a runner does.">to_replacement</a></span> refuses first, so a session never calls it. </p>
 <dl class="section return"><dt>Returns</dt><dd>An <span class="tt">INVALID_ARGUMENT</span> error (<span class="tt">replace_unsupported</span>, not sent). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00351">351</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00363">363</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1181,7 +1221,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether <span class="tt"><a class="el" href="#a84c3589af9ab5993c95b6b4428c0b2e6" title="The intervals this adapter serves bars at.">served_intervals</a></span> lists it. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00133">133</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00145">145</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1222,7 +1262,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The amendment, or an <span class="tt">INVALID_ARGUMENT</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00220">220</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00232">232</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1262,7 +1302,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The query, or an <span class="tt">INVALID_ARGUMENT</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00241">241</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00253">253</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1296,7 +1336,7 @@ Static Public Attributes</h2></td></tr>
 <p>Refuses every replacement: cancel and place instead, as a runner does. </p>
 <dl class="section return"><dt>Returns</dt><dd>An <span class="tt">INVALID_ARGUMENT</span> error (<span class="tt">replace_unsupported</span>, not sent). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00210">210</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00222">222</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1332,7 +1372,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An error if refused (nothing is sent), otherwise <span class="tt">std::nullopt</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00150">150</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00162">162</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1373,7 +1413,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An error if refused, otherwise <span class="tt">std::nullopt</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00160">160</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00172">172</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1409,7 +1449,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An error if refused (nothing is sent), otherwise <span class="tt">std::nullopt</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00176">176</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00188">188</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1450,7 +1490,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00372">372</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00384">384</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1559,6 +1599,32 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a304288027f67eea2e789f6bc01769ee4" name="a304288027f67eea2e789f6bc01769ee4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a304288027f67eea2e789f6bc01769ee4">&#9670;&#160;</a></span>has_amount_order</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1binance_1_1Client.html">binance::Client</a>&lt; <a class="el" href="structalgotradelib_1_1binance_1_1Rest.html">binance::Rest</a> &gt; &gt;::has_amount_order = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt">false</span>: orders are sized by quantity only. </p>
+
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00081">81</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+
+</div>
+</div>
 <a id="ad78d8e8448e6787ceca5c744ecb42b08" name="ad78d8e8448e6787ceca5c744ecb42b08"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad78d8e8448e6787ceca5c744ecb42b08">&#9670;&#160;</a></span>has_batch_prices</h2>
 
@@ -1581,7 +1647,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: <span class="tt">/api/v3/ticker/price?symbols=</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00105">105</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00107">107</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1607,7 +1673,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: one instrument a call. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00117">117</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00119">119</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1633,7 +1699,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: the free USDT. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00107">107</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00109">109</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1659,7 +1725,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: the figure is in USDT only. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00109">109</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00111">111</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1685,7 +1751,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: built locally, every day open. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00119">119</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00121">121</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1711,7 +1777,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: one call covers three days. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00121">121</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00123">123</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1737,7 +1803,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: each day's session is the whole UTC day, so a live loop stays open across midnight. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00123">123</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00125">125</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1789,7 +1855,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: the commission is per trade, not read here. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00113">113</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00115">115</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1815,7 +1881,33 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: served by Binance, not adapted. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00099">99</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00101">101</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a6ec6d08fc57f789cc4c5709708eb3e13" name="a6ec6d08fc57f789cc4c5709708eb3e13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ec6d08fc57f789cc4c5709708eb3e13">&#9670;&#160;</a></span>has_fractional_quantity</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1binance_1_1Client.html">binance::Client</a>&lt; <a class="el" href="structalgotradelib_1_1binance_1_1Rest.html">binance::Rest</a> &gt; &gt;::has_fractional_quantity = true</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt">true</span>: to the market's step. </p>
+
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00083">83</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1841,7 +1933,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: a full page carries the next order id. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00089">89</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00091">91</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1867,7 +1959,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: up to <span class="tt"><a class="el" href="#ac05ef0ca8cbc9d0ad4eb64dc433d4cc8" title="The most rows one history page may ask for.">history_limit</a></span> rows a page. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00091">91</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00093">93</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1893,33 +1985,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: the symbol names the market asked. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00095">95</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
-
-</div>
-</div>
-<a id="a8f9497ce37c462695a903d468b91595d" name="a8f9497ce37c462695a903d468b91595d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8f9497ce37c462695a903d468b91595d">&#9670;&#160;</a></span>has_notional_order</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1binance_1_1Client.html">binance::Client</a>&lt; <a class="el" href="structalgotradelib_1_1binance_1_1Rest.html">binance::Rest</a> &gt; &gt;::has_notional_order = false</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><span class="tt">false</span>: orders are sized by quantity only. </p>
-
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00081">81</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00097">97</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1945,7 +2011,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: <span class="tt">/api/v3/order</span> by <span class="tt">SYMBOL:orderId</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00083">83</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00085">85</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1971,7 +2037,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: Binance cancels the whole order. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00085">85</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00087">87</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1997,7 +2063,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: Binance publishes no daily price band. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00101">101</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00103">103</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2023,7 +2089,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: <span class="tt">/api/v3/exchangeInfo</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00115">115</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00117">117</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2049,7 +2115,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: served by Binance, not adapted. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00103">103</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00105">105</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2127,7 +2193,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>The most rows one history page may ask for. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00093">93</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00095">95</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2153,7 +2219,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: asked one UTC date at a time. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00087">87</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00089">89</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2179,7 +2245,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: <span class="tt">/api/v3/allOrders</span> requires a symbol. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00097">97</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00099">99</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2283,7 +2349,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">HOLDINGS</span>: each asset's <span class="tt">free</span>, with the basis <span class="tt"><a class="el" href="classalgotradelib_1_1binance_1_1Client.html#acda4e6468967e96bcafef9c84b3f947e" title="Returns the assets held as USDT markets (/api/v3/account): quantity free plus locked,...">binance::Client::holdings</a></span> states. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00111">111</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00113">113</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2309,9 +2375,9 @@ Static Public Attributes</h2></td></tr>
 
 <p>The intervals this adapter serves bars at. </p>
 
-<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00126">126</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2traits_8hpp_source.html#l00138">138</a> of file <a class="el" href="binance_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00133">supports_interval()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00145">supports_interval()</a>.</p>
 
 </div>
 </div>

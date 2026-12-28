@@ -266,88 +266,83 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('stop_8hpp_sour
 </div>
 <div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span> </div>
 <div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  <span class="comment">// Negative means no request; otherwise a `StopIntent`.</span></div>
 <div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>  std::atomic&lt;int&gt; requested_{-1};</div>
 <div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span> </div>
-<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  <span class="comment">// Asserted rather than assumed, because the signal-safety argument above rests entirely on it. If</span></div>
-<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>  <span class="comment">// this ever fails on some platform, `request()` is no longer callable from a handler and the</span></div>
-<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>  <span class="comment">// signal installer is unsound -- which is worth a compile error rather than a subtle deadlock in a</span></div>
-<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>  <span class="comment">// handler that fires once a month.</span></div>
-<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>  <span class="keyword">static_assert</span>(</div>
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    std::atomic&lt;int&gt;::is_always_lock_free, <span class="stringliteral">&quot;StopSource requires a lock-free atomic&lt;int&gt; to stay signal-safe&quot;</span></div>
-<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>  );</div>
-<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>};</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  <span class="keyword">static_assert</span>(</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>    std::atomic&lt;int&gt;::is_always_lock_free, <span class="stringliteral">&quot;StopSource requires a lock-free atomic&lt;int&gt; to stay signal-safe&quot;</span></div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>  );</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>};</div>
 </div>
-<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span></div>
-<div class="foldopen" id="foldopen00235" data-start="{" data-end="};">
-<div class="line"><a id="l00235" name="l00235"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html">  235</a></span><span class="keyword">class </span><a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a1e748ab02e23f880fee65077777d12b6">FileStopChannel</a> {</div>
-<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a1e748ab02e23f880fee65077777d12b6">  241</a></span>  <span class="keyword">explicit</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a1e748ab02e23f880fee65077777d12b6">FileStopChannel</a>(std::string <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">path</a> = {}) : path_(std::move(<a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">path</a>)) {}</div>
-<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span></div>
-<div class="foldopen" id="foldopen00247" data-start="{" data-end="}">
-<div class="line"><a id="l00247" name="l00247"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a23d9f05df32311cac7c6509b973f58a3">  247</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a23d9f05df32311cac7c6509b973f58a3">enabled</a>() const noexcept {</div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>    <span class="keywordflow">return</span> !path_.empty();</div>
-<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>  }</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span></div>
+<div class="foldopen" id="foldopen00231" data-start="{" data-end="};">
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html">  231</a></span><span class="keyword">class </span><a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a1e748ab02e23f880fee65077777d12b6">FileStopChannel</a> {</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a1e748ab02e23f880fee65077777d12b6">  237</a></span>  <span class="keyword">explicit</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a1e748ab02e23f880fee65077777d12b6">FileStopChannel</a>(std::string <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">path</a> = {}) : path_(std::move(<a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">path</a>)) {}</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span></div>
+<div class="foldopen" id="foldopen00243" data-start="{" data-end="}">
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a23d9f05df32311cac7c6509b973f58a3">  243</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a23d9f05df32311cac7c6509b973f58a3">enabled</a>() const noexcept {</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    <span class="keywordflow">return</span> !path_.empty();</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>  }</div>
 </div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span></div>
-<div class="foldopen" id="foldopen00255" data-start="{" data-end="}">
-<div class="line"><a id="l00255" name="l00255"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">  255</a></span>  <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">path</a>() const noexcept {</div>
-<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>    <span class="keywordflow">return</span> path_;</div>
-<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>  }</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span></div>
+<div class="foldopen" id="foldopen00251" data-start="{" data-end="}">
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">  251</a></span>  <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">path</a>() const noexcept {</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    <span class="keywordflow">return</span> path_;</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>  }</div>
 </div>
-<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span></div>
-<div class="foldopen" id="foldopen00264" data-start="{" data-end="}">
-<div class="line"><a id="l00264" name="l00264"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#adb11eead4bad6b00b0afa19cc41f7803">  264</a></span>  std::optional&lt;StopIntent&gt; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#adb11eead4bad6b00b0afa19cc41f7803">poll</a>() {</div>
-<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    unrecognized_.clear();</div>
-<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    <span class="keywordflow">if</span> (path_.empty()) {</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span></div>
+<div class="foldopen" id="foldopen00260" data-start="{" data-end="}">
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#adb11eead4bad6b00b0afa19cc41f7803">  260</a></span>  std::optional&lt;StopIntent&gt; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#adb11eead4bad6b00b0afa19cc41f7803">poll</a>() {</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>    unrecognized_.clear();</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>    <span class="keywordflow">if</span> (path_.empty()) {</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>    }</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    std::FILE* handle = std::fopen(path_.c_str(), <span class="stringliteral">&quot;rb&quot;</span>);</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    <span class="keywordflow">if</span> (handle == <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>      <span class="keywordflow">return</span> std::nullopt;</div>
 <div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>    }</div>
-<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>    std::FILE* handle = std::fopen(path_.c_str(), <span class="stringliteral">&quot;rb&quot;</span>);</div>
-<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>    <span class="keywordflow">if</span> (handle == <span class="keyword">nullptr</span>) {</div>
-<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>    }</div>
-<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>    <span class="keywordtype">char</span> buffer[64] = {};</div>
-<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>    <span class="keyword">const</span> std::size_t read = std::fread(buffer, 1, <span class="keyword">sizeof</span>(buffer) - 1, handle);</div>
-<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>    std::fclose(handle);</div>
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span> </div>
-<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    std::string_view text(buffer, read);</div>
-<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>    <span class="keyword">const</span> <span class="keyword">auto</span> begin = text.find_first_not_of(<span class="stringliteral">&quot; \t\r\n&quot;</span>);</div>
-<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    <span class="keywordflow">if</span> (begin == std::string_view::npos) {</div>
-<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    }</div>
-<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    text.remove_prefix(begin);</div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    <span class="keyword">const</span> <span class="keyword">auto</span> end = text.find_first_of(<span class="stringliteral">&quot; \t\r\n&quot;</span>);</div>
-<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>    <span class="keywordflow">if</span> (end != std::string_view::npos) {</div>
-<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>      text = text.substr(0, end);</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>    <span class="keywordtype">char</span> buffer[64] = {};</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>    <span class="keyword">const</span> std::size_t read = std::fread(buffer, 1, <span class="keyword">sizeof</span>(buffer) - 1, handle);</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>    std::fclose(handle);</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span> </div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>    std::string_view text(buffer, read);</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>    <span class="keyword">const</span> <span class="keyword">auto</span> begin = text.find_first_not_of(<span class="stringliteral">&quot; \t\r\n&quot;</span>);</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>    <span class="keywordflow">if</span> (begin == std::string_view::npos) {</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    }</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>    text.remove_prefix(begin);</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    <span class="keyword">const</span> <span class="keyword">auto</span> end = text.find_first_of(<span class="stringliteral">&quot; \t\r\n&quot;</span>);</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>    <span class="keywordflow">if</span> (end != std::string_view::npos) {</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>      text = text.substr(0, end);</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    }</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span> </div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>    <span class="keywordflow">if</span> (<span class="keyword">auto</span> intent = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a5870237f71f9b4b9f6657b476a59668e">stop_intent_from</a>(text)) {</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>      <span class="keywordflow">return</span> intent;</div>
 <div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>    }</div>
-<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span> </div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>    <span class="keywordflow">if</span> (<span class="keyword">auto</span> intent = <a class="code hl_function" href="namespacealgotradelib_1_1runner.html#a5870237f71f9b4b9f6657b476a59668e">stop_intent_from</a>(text)) {</div>
-<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>      <span class="keywordflow">return</span> intent;</div>
-<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>    }</div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>    unrecognized_.assign(text);</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>    <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>  }</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    unrecognized_.assign(text);</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>    <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>  }</div>
 </div>
-<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span></div>
-<div class="foldopen" id="foldopen00299" data-start="{" data-end="}">
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ae436ed2ed53f5f1c619678304685405d">  299</a></span>  <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ae436ed2ed53f5f1c619678304685405d">unrecognized</a>() const noexcept {</div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    <span class="keywordflow">return</span> unrecognized_;</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>  }</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span></div>
+<div class="foldopen" id="foldopen00295" data-start="{" data-end="}">
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno"><a class="line" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ae436ed2ed53f5f1c619678304685405d">  295</a></span>  <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ae436ed2ed53f5f1c619678304685405d">unrecognized</a>() const noexcept {</div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>    <span class="keywordflow">return</span> unrecognized_;</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>  }</div>
 </div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span> </div>
-<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>  std::string path_;</div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>  std::string unrecognized_;</div>
-<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>};</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span> </div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>  std::string path_;</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>  std::string unrecognized_;</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>};</div>
 </div>
-<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span> </div>
-<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>} <span class="comment">// namespace runner</span></div>
-<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>} <span class="comment">// namespace algotradelib</span></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_a1e748ab02e23f880fee65077777d12b6"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a1e748ab02e23f880fee65077777d12b6">algotradelib::runner::FileStopChannel::FileStopChannel</a></div><div class="ttdeci">FileStopChannel(std::string path={})</div><div class="ttdoc">Constructs a channel.</div><div class="ttdef"><b>Definition</b> <a href="#l00241">stop.hpp:241</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_a23d9f05df32311cac7c6509b973f58a3"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a23d9f05df32311cac7c6509b973f58a3">algotradelib::runner::FileStopChannel::enabled</a></div><div class="ttdeci">bool enabled() const noexcept</div><div class="ttdoc">Tests whether a path was configured.</div><div class="ttdef"><b>Definition</b> <a href="#l00247">stop.hpp:247</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_ab7f08d57560a57415d12e10d38dd1ae5"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">algotradelib::runner::FileStopChannel::path</a></div><div class="ttdeci">const std::string &amp; path() const noexcept</div><div class="ttdoc">Returns the watched path.</div><div class="ttdef"><b>Definition</b> <a href="#l00255">stop.hpp:255</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_adb11eead4bad6b00b0afa19cc41f7803"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#adb11eead4bad6b00b0afa19cc41f7803">algotradelib::runner::FileStopChannel::poll</a></div><div class="ttdeci">std::optional&lt; StopIntent &gt; poll()</div><div class="ttdoc">Reads the file&#39;s first word.</div><div class="ttdef"><b>Definition</b> <a href="#l00264">stop.hpp:264</a></div></div>
-<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_ae436ed2ed53f5f1c619678304685405d"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ae436ed2ed53f5f1c619678304685405d">algotradelib::runner::FileStopChannel::unrecognized</a></div><div class="ttdeci">const std::string &amp; unrecognized() const noexcept</div><div class="ttdoc">Returns the word the last poll did not recognize.</div><div class="ttdef"><b>Definition</b> <a href="#l00299">stop.hpp:299</a></div></div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span> </div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>} <span class="comment">// namespace runner</span></div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>} <span class="comment">// namespace algotradelib</span></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_a1e748ab02e23f880fee65077777d12b6"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a1e748ab02e23f880fee65077777d12b6">algotradelib::runner::FileStopChannel::FileStopChannel</a></div><div class="ttdeci">FileStopChannel(std::string path={})</div><div class="ttdoc">Constructs a channel.</div><div class="ttdef"><b>Definition</b> <a href="#l00237">stop.hpp:237</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_a23d9f05df32311cac7c6509b973f58a3"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#a23d9f05df32311cac7c6509b973f58a3">algotradelib::runner::FileStopChannel::enabled</a></div><div class="ttdeci">bool enabled() const noexcept</div><div class="ttdoc">Tests whether a path was configured.</div><div class="ttdef"><b>Definition</b> <a href="#l00243">stop.hpp:243</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_ab7f08d57560a57415d12e10d38dd1ae5"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ab7f08d57560a57415d12e10d38dd1ae5">algotradelib::runner::FileStopChannel::path</a></div><div class="ttdeci">const std::string &amp; path() const noexcept</div><div class="ttdoc">Returns the watched path.</div><div class="ttdef"><b>Definition</b> <a href="#l00251">stop.hpp:251</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_adb11eead4bad6b00b0afa19cc41f7803"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#adb11eead4bad6b00b0afa19cc41f7803">algotradelib::runner::FileStopChannel::poll</a></div><div class="ttdeci">std::optional&lt; StopIntent &gt; poll()</div><div class="ttdoc">Reads the file&#39;s first word.</div><div class="ttdef"><b>Definition</b> <a href="#l00260">stop.hpp:260</a></div></div>
+<div class="ttc" id="aclassalgotradelib_1_1runner_1_1FileStopChannel_html_ae436ed2ed53f5f1c619678304685405d"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1FileStopChannel.html#ae436ed2ed53f5f1c619678304685405d">algotradelib::runner::FileStopChannel::unrecognized</a></div><div class="ttdeci">const std::string &amp; unrecognized() const noexcept</div><div class="ttdoc">Returns the word the last poll did not recognize.</div><div class="ttdef"><b>Definition</b> <a href="#l00295">stop.hpp:295</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1runner_1_1StopSource_html"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1StopSource.html">algotradelib::runner::StopSource</a></div><div class="ttdoc">A stop request the loop polls; safe to set from a signal handler.</div><div class="ttdef"><b>Definition</b> <a href="#l00163">stop.hpp:163</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1runner_1_1StopSource_html_a6438720b9d65bdde2857073d39cf151a"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1StopSource.html#a6438720b9d65bdde2857073d39cf151a">algotradelib::runner::StopSource::intent</a></div><div class="ttdeci">std::optional&lt; StopIntent &gt; intent() const noexcept</div><div class="ttdoc">Returns the requested intent.</div><div class="ttdef"><b>Definition</b> <a href="#l00195">stop.hpp:195</a></div></div>
 <div class="ttc" id="aclassalgotradelib_1_1runner_1_1StopSource_html_aa15e4a2b6310b8c9bc65794683078c9b"><div class="ttname"><a href="classalgotradelib_1_1runner_1_1StopSource.html#aa15e4a2b6310b8c9bc65794683078c9b">algotradelib::runner::StopSource::requested</a></div><div class="ttdeci">bool requested() const noexcept</div><div class="ttdoc">Tests whether a stop has been requested.</div><div class="ttdef"><b>Definition</b> <a href="#l00187">stop.hpp:187</a></div></div>
@@ -367,8 +362,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('stop_8hpp_sour
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html_af8ed3614e22fc15ca8c229be183d8503"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#af8ed3614e22fc15ca8c229be183d8503">algotradelib::runner::stop_intent_closes</a></div><div class="ttdeci">constexpr bool stop_intent_closes(StopIntent intent) noexcept</div><div class="ttdoc">Tests whether a stop intent asks for a closing pass (cancellations, and for FLATTEN closing orders) a...</div><div class="ttdef"><b>Definition</b> <a href="#l00119">stop.hpp:119</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1runner_html_afd891a31046cdaea9e1674bb35e1523e"><div class="ttname"><a href="namespacealgotradelib_1_1runner.html#afd891a31046cdaea9e1674bb35e1523e">algotradelib::runner::stop_intent_name</a></div><div class="ttdeci">constexpr std::string_view stop_intent_name(StopIntent intent) noexcept</div><div class="ttdoc">Returns a lowercase name for an intent, as written in the control file (&quot;withdraw&quot;).</div><div class="ttdef"><b>Definition</b> <a href="#l00061">stop.hpp:61</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_html"><div class="ttname"><a href="namespacealgotradelib.html">algotradelib</a></div><div class="ttdoc">The library: broker-neutral types (core), and the modules below.</div><div class="ttdef"><b>Definition</b> <a href="conversion_8hpp_source.html#l00015">conversion.hpp:15</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a2f3a0ff1cadb951cb32b04bd03402fe6"><div class="ttname"><a href="namespacealgotradelib.html#a2f3a0ff1cadb951cb32b04bd03402fe6">algotradelib::value_named</a></div><div class="ttdeci">constexpr std::optional&lt; Enum &gt; value_named(const std::array&lt; Enum, N &gt; &amp;values, Name name, std::string_view text) noexcept</div><div class="ttdoc">Returns the value of a list whose name is text, so a parser reads exactly what its writer writes.</div><div class="ttdef"><b>Definition</b> <a href="enum__values_8hpp_source.html#l00129">enum_values.hpp:129</a></div></div>
-<div class="ttc" id="anamespacealgotradelib_html_a33578d53c14c1cdf3c62eb42a2780996"><div class="ttname"><a href="namespacealgotradelib.html#a33578d53c14c1cdf3c62eb42a2780996">algotradelib::lists_every_value</a></div><div class="ttdeci">constexpr bool lists_every_value(const std::array&lt; Enum, N &gt; &amp;values, IsEnumerator is_enumerator) noexcept</div><div class="ttdoc">Tests whether a list holds every value of an enum exactly once, in any order.</div><div class="ttdef"><b>Definition</b> <a href="enum__values_8hpp_source.html#l00086">enum_values.hpp:86</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a2f3a0ff1cadb951cb32b04bd03402fe6"><div class="ttname"><a href="namespacealgotradelib.html#a2f3a0ff1cadb951cb32b04bd03402fe6">algotradelib::value_named</a></div><div class="ttdeci">constexpr std::optional&lt; Enum &gt; value_named(const std::array&lt; Enum, N &gt; &amp;values, Name name, std::string_view text) noexcept</div><div class="ttdoc">Returns the value of a list whose name is text, so a parser reads exactly what its writer writes.</div><div class="ttdef"><b>Definition</b> <a href="enum__values_8hpp_source.html#l00131">enum_values.hpp:131</a></div></div>
+<div class="ttc" id="anamespacealgotradelib_html_a33578d53c14c1cdf3c62eb42a2780996"><div class="ttname"><a href="namespacealgotradelib.html#a33578d53c14c1cdf3c62eb42a2780996">algotradelib::lists_every_value</a></div><div class="ttdeci">constexpr bool lists_every_value(const std::array&lt; Enum, N &gt; &amp;values, IsEnumerator is_enumerator) noexcept</div><div class="ttdoc">Tests whether a list holds every value of an enum exactly once, in any order.</div><div class="ttdef"><b>Definition</b> <a href="enum__values_8hpp_source.html#l00088">enum_values.hpp:88</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

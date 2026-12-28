@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 </div><!--header-->
 <div class="contents">
 
-<p>A blocking client for Binance Spot's USDT markets on the Spot testnet.  
+<p>A blocking client for Binance Spot's USDT markets, on the Spot testnet or a real account.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="binance_2client_8hpp_source.html">algotradelib/src/brokers/binance/client.hpp</a>&gt;</code></p>
@@ -177,8 +177,8 @@ Friends</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename Transport = Rest&gt;<br />
-class algotradelib::binance::Client&lt; Transport &gt;</div><p>A blocking client for Binance Spot's USDT markets on the Spot testnet. </p>
-<p>One <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1AsyncHttpClient.html" title="An asynchronous HTTP/1.1 client over TLS that keeps one connection to one host, used by the broker cl...">network::AsyncHttpClient</a></span> to <span class="tt"><a class="el" href="structalgotradelib_1_1binance_1_1Config.html#ac67397b934d612182b3a52467ab55a59" title="The Spot testnet&#39;s REST host; the library has no other.">Config::host()</a></span>, driven per call on a private event loop; not thread-safe. <a class="el" href="structalgotradelib_1_1binance_1_1Account.html" title="The Binance account selector, which is empty: the API key names the account.">Account</a> and order requests carry an Ed25519 signature; market data is unsigned. Orders and cancellations are sent once, never again.</p>
+class algotradelib::binance::Client&lt; Transport &gt;</div><p>A blocking client for Binance Spot's USDT markets, on the Spot testnet or a real account. </p>
+<p>One <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1AsyncHttpClient.html" title="An asynchronous HTTP/1.1 client over TLS that keeps one connection to one host, used by the broker cl...">network::AsyncHttpClient</a></span> to <span class="tt"><a class="el" href="structalgotradelib_1_1binance_1_1Config.html#ac67397b934d612182b3a52467ab55a59" title="The REST host.">Config::host()</a></span>, driven per call on a private event loop; not thread-safe. <a class="el" href="structalgotradelib_1_1binance_1_1Account.html" title="The Binance account selector, which is empty: the API key names the account.">Account</a> and order requests carry an Ed25519 signature; market data is unsigned. Orders and cancellations are sent once, never again.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Transport</td><td><span class="tt"><a class="el" href="structalgotradelib_1_1binance_1_1Rest.html" title="The REST transport, the only one shipped.">Rest</a></span>, the only transport shipped. </td></tr>
@@ -186,7 +186,7 @@ class algotradelib::binance::Client&lt; Transport &gt;</div><p>A blocking client
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00779">779</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00777">777</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a880d61ebb2fed0442c8566d035cc4432" name="a880d61ebb2fed0442c8566d035cc4432"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a880d61ebb2fed0442c8566d035cc4432">&#9670;&#160;</a></span>Client()</h2>
@@ -239,12 +239,12 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>if <span class="tt">config.is_demo_</span> is <span class="tt">false</span>; std::runtime_error if <span class="tt"><a class="el" href="#a7b413572c5ac1020494780fc87613388" title="Returns the configuration.">config</a></span> holds no key, as a default <span class="tt"><a class="el" href="structalgotradelib_1_1binance_1_1Config.html" title="Binance Spot testnet credentials: the API key and its Ed25519 private key.">Config</a></span> does. </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>if <span class="tt"><a class="el" href="#a7b413572c5ac1020494780fc87613388" title="Returns the configuration.">config</a></span> holds no key, as a default <span class="tt"><a class="el" href="structalgotradelib_1_1binance_1_1Config.html" title="Binance Spot credentials: the API key and its Ed25519 private key.">Config</a></span> does. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00792">792</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00789">789</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -284,9 +284,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The klines, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00967">967</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00964">964</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00290">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::bars()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00302">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::bars()</a>.</p>
 
 </div>
 </div>
@@ -329,9 +329,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The figure, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00878">878</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00875">875</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00332">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::buying_power()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00344">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::buying_power()</a>.</p>
 
 </div>
 </div>
@@ -374,9 +374,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The calendar, or a refusal. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01123">1123</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01120">1120</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00311">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::calendar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00323">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::calendar()</a>.</p>
 
 </div>
 </div>
@@ -419,9 +419,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01185">1185</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01182">1182</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00362">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::cancel_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00374">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::cancel_order()</a>.</p>
 
 </div>
 </div>
@@ -453,7 +453,7 @@ template&lt;typename Transport = Rest&gt; </div>
 <p>Returns the configuration. </p>
 <dl class="section return"><dt>Returns</dt><dd>The configuration. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00817">817</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00814">814</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -485,7 +485,7 @@ template&lt;typename Transport = Rest&gt; </div>
 <p>The pacing the connection gets when the caller sets none. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">RateLimitBudget{10, 1, 2}</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00809">809</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00806">806</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -523,9 +523,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The holdings, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00836">836</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00833">833</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00321">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::holdings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00333">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::holdings()</a>.</p>
 
 </div>
 </div>
@@ -563,9 +563,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instrument, or an error; a market whose base asset is longer than 8 characters, or whose filters lack the step or tick, is refused (reached). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01057">1057</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01054">1054</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00300">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::instrument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00312">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::instrument()</a>.</p>
 
 </div>
 </div>
@@ -608,9 +608,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The order, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01266">1266</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01263">1263</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00383">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::order_by_id()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00395">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::order_by_id()</a>.</p>
 
 </div>
 </div>
@@ -654,9 +654,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The page, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01309">1309</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01306">1306</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00394">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::order_history()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00406">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::order_history()</a>.</p>
 
 </div>
 </div>
@@ -700,9 +700,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01156">1156</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01153">1153</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00343">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::place_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00355">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::place_order()</a>.</p>
 
 </div>
 </div>
@@ -740,9 +740,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The quotes, or an error; a market missing from the reply is a <span class="tt">PROTOCOL</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00915">915</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00912">912</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00280">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::prices()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00292">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::prices()</a>.</p>
 
 </div>
 </div>
@@ -780,9 +780,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The quote, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00902">902</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00899">899</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00270">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00282">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::quote()</a>.</p>
 
 </div>
 </div>
@@ -814,9 +814,9 @@ template&lt;typename Transport = Rest&gt; </div>
 <p>Returns the connection's rate-limit statistics; read them between calls. </p>
 <dl class="section return"><dt>Returns</dt><dd>The statistics, or null if the connection has no budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00825">825</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l00822">822</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00260">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::rate_limit_stats()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00272">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::rate_limit_stats()</a>.</p>
 
 </div>
 </div>
@@ -854,9 +854,9 @@ template&lt;typename Transport = Rest&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The orders, or an error; an order listed twice is a <span class="tt">PROTOCOL</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01228">1228</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01225">1225</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00372">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::working_orders()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="binance_2traits_8hpp_source.html#l00384">algotradelib::BrokerTraits&lt; binance::Client&lt; binance::Rest &gt; &gt;::working_orders()</a>.</p>
 
 </div>
 </div>
@@ -883,7 +883,7 @@ template&lt;typename Transport = Rest&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01405">1405</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="binance_2client_8hpp_source.html#l01401">1401</a> of file <a class="el" href="binance_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>

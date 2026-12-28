@@ -156,7 +156,7 @@ Public Attributes</h2></td></tr>
 <div class="textblock"><p>The limits the operator sets for <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1RiskGuard.html" title="Checks planned orders against RiskLimits, holds trading stopped, and counts orders sent.">RiskGuard</a></span>. </p>
 <p>Every limit is optional and absent means unlimited, except <span class="tt"><a class="el" href="#ae7ebe64324f594d53b35de6496000819" title="The market phases in which a position may be opened or increased; absent means any.">permitted_phases_</a></span>, which by default permits opening positions only while the market is <span class="tt">OPEN</span>, and <span class="tt"><a class="el" href="#a0134a5cbaa1a04ead5b90fd739ea6edf" title="Whether to refuse a sell larger than the broker&#39;s sellable quantity.">enforce_sellable_quantity_</a></span>, which is on by default. Holds (halts) are not limits; they are taken on the guard itself. </p>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00413">413</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00411">411</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a0af48d7dd5e99dc03fa0a217e977692f" name="a0af48d7dd5e99dc03fa0a217e977692f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0af48d7dd5e99dc03fa0a217e977692f">&#9670;&#160;</a></span>enforce_buying_power_</h2>
@@ -210,7 +210,7 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The largest gross exposure the portfolio may reach, in the order's currency. </p>
-<p>Checked against the exposure if this order and every outstanding order filled, each valued at the highest price that could apply (see <span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#a856e034baa4972b2c7f9de0be810aa33" title="Computes the gross exposure in one currency if every outstanding order (and a candidate) filled.">projected_gross_exposure</a></span>). The ceiling applies to each currency separately; there is no account-wide converted cap.</p>
+<p>Checked against the exposure if this order and every outstanding order filled, each valued at the highest price that could apply (see <span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#a856e034baa4972b2c7f9de0be810aa33" title="Computes the gross exposure in one currency if every outstanding order (and a candidate) filled.">projected_gross_exposure</a></span>). The ceiling applies to each currency separately; there is no account-wide converted cap. A buy sent by amount counts as for <span class="tt"><a class="el" href="#a4a2292256e35bc5143ebc657dac7f4af" title="The largest absolute position, in shares, any instrument may reach.">max_position_quantity_</a></span>.</p>
 <p>An order that does not raise this projection is permitted at any size, so an exit (a sell up to flat against a long) is allowed even when the account is over the ceiling. A sell that goes through flat into a short raises it and can be refused. To cap one order's size, use <span class="tt"><a class="el" href="#ab9fc3b4ca5baf8ae3a6e0ead2082886b" title="The largest value one order may have, in its own currency.">max_order_notional_</a></span>. An order that cannot be valued, or an incomplete <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1GuardInputs.html#ab3d2dcc31ead5cfc9c5cee17f38dcbce" title="The currency and mark of every instrument held or working, plus the order&#39;s.">GuardInputs::exposure_basis_</a></span>, is refused with <span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#a1c6d25b5684ed353484950ead20c1badab8f593806ee7277ca27e51dfdd3216e2" title="A limit needed a value that is not known.">GuardReason::VALUE_NOT_KNOWN</a></span>. </p>
 
 <p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00436">436</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
@@ -231,7 +231,7 @@ Public Attributes</h2></td></tr>
 
 <p>The largest value one order may have, in its own currency. </p>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00415">415</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00413">413</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -266,9 +266,9 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The largest absolute position, in shares, any instrument may reach. </p>
-<p>Checked against the net held quantity (all rows) plus everything working on the order's side plus the order, as if all of it filled. </p>
+<p>Checked against the net held quantity (all rows) plus everything working on the order's side plus the order, as if all of it filled. A buy sent by amount (<span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html" title="A market buy, good for the day, of as much as an amount of money pays for.">AmountIntent</a></span>) counts as its estimated quantity, <span class="tt">amount / last price</span>, so its fill can pass the limit by the price's move. </p>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00422">422</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00421">421</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>

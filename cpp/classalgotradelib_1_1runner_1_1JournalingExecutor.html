@@ -146,12 +146,16 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a577364e48886056d5bf474898ac3eb42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the venue to record for an order: the binding's route, or the venue asked for.  <br /></td></tr>
 <tr class="memitem:a9e7000c1eca093a25721704d13abc11e" id="r_a9e7000c1eca093a25721704d13abc11e"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc">SendOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9e7000c1eca093a25721704d13abc11e">place</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order)</td></tr>
 <tr class="memdesc:a9e7000c1eca093a25721704d13abc11e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records and places one order.  <br /></td></tr>
-<tr class="memitem:ab2d340d6d115dcddec6d126a69c1dfb5" id="r_ab2d340d6d115dcddec6d126a69c1dfb5"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc">SendOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab2d340d6d115dcddec6d126a69c1dfb5">place</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order, std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt; baseline)</td></tr>
-<tr class="memdesc:ab2d340d6d115dcddec6d126a69c1dfb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records and places one order, stating the holding it was decided against (a serialized <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">Runner</a></span> calls this).  <br /></td></tr>
+<tr class="memitem:a2b20d8fcd75b5a6a851c4f9438ee13d5" id="r_a2b20d8fcd75b5a6a851c4f9438ee13d5"><td class="memTemplParams" colspan="2">template&lt;typename... Amount&gt; </td></tr>
+<tr class="memitem:a2b20d8fcd75b5a6a851c4f9438ee13d5 template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a2b20d8fcd75b5a6a851c4f9438ee13d5">place</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order, std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt; baseline, const Amount &amp;... amount) -&gt; decltype(std::declval&lt; Inner &amp; &gt;().place(order, amount...))</td></tr>
+<tr class="memdesc:a2b20d8fcd75b5a6a851c4f9438ee13d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records and places one order, stating the holding it was decided against (a serialized <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">Runner</a></span> calls this).  <br /></td></tr>
 <tr class="memitem:a377880bbfa2bde0494ec7e8a4256928a" id="r_a377880bbfa2bde0494ec7e8a4256928a"><td class="memItemLeft">const std::optional&lt; <a class="el" href="structalgotradelib_1_1runner_1_1JournalEntry.html">JournalEntry</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a377880bbfa2bde0494ec7e8a4256928a">last_entry</a> () const noexcept</td></tr>
 <tr class="memdesc:a377880bbfa2bde0494ec7e8a4256928a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the answering line last written (or attempted) for a placement the wrapped executor was asked to place, sent or refused before sending.  <br /></td></tr>
 <tr class="memitem:ad0a562e51c69e721f98123be72587270" id="r_ad0a562e51c69e721f98123be72587270"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad0a562e51c69e721f98123be72587270">record</a> (<a class="el" href="structalgotradelib_1_1runner_1_1JournalEntry.html">JournalEntry</a> &amp;entry)</td></tr>
 <tr class="memdesc:ad0a562e51c69e721f98123be72587270"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends a line the caller built, such as a serialized <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">Runner</a></span>'s <span class="tt">CONFIRMED</span> line.  <br /></td></tr>
+<tr class="memitem:afd74ff39c59dc9fb83bc11a55d4896c2" id="r_afd74ff39c59dc9fb83bc11a55d4896c2"><td class="memTemplParams" colspan="2">template&lt;typename J = Journal&gt; </td></tr>
+<tr class="memitem:afd74ff39c59dc9fb83bc11a55d4896c2 template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#afd74ff39c59dc9fb83bc11a55d4896c2">record</a> (<a class="el" href="structalgotradelib_1_1runner_1_1JournalEntry.html">JournalEntry</a> &amp;entry, const <a class="el" href="structalgotradelib_1_1runner_1_1OrderSettlement.html">OrderSettlement</a> &amp;settlement) -&gt; decltype(std::declval&lt; J &amp; &gt;().append(entry, settlement))</td></tr>
+<tr class="memdesc:afd74ff39c59dc9fb83bc11a55d4896c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends a closing line with what the order's history row said, for a journal that takes both.  <br /></td></tr>
 <tr class="memitem:a18f0a0707621b01507aee400b4d64eee" id="r_a18f0a0707621b01507aee400b4d64eee"><td class="memTemplParams" colspan="2">template&lt;typename BrokerTag&gt; </td></tr>
 <tr class="memitem:a18f0a0707621b01507aee400b4d64eee template"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc">SendOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#a18f0a0707621b01507aee400b4d64eee">cancel</a> (const <a class="el" href="structalgotradelib_1_1WorkingOrder.html">WorkingOrder</a>&lt; BrokerTag &gt; &amp;working)</td></tr>
 <tr class="memdesc:a18f0a0707621b01507aee400b4d64eee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records and sends one cancellation.  <br /></td></tr>
@@ -195,6 +199,7 @@ Static Public Attributes</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt;<br />
 class algotradelib::runner::JournalingExecutor&lt; Inner, Journal, Clock &gt;</div><p>An executor wrapper that records each instruction in a journal before sending it. </p>
 <p><span class="tt"><a class="el" href="#a9e7000c1eca093a25721704d13abc11e" title="Records and places one order.">place</a></span> and <span class="tt"><a class="el" href="#a18f0a0707621b01507aee400b4d64eee" title="Records and sends one cancellation.">cancel</a></span> append a <span class="tt">PENDING</span> line, call the wrapped executor only if the append succeeded, and append its outcome. The line is as durable as the journal makes it before <span class="tt">append</span> returns: <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1FileJournal.html" title="The order journal on disk: one JSON object per line, appended and flushed to disk (fsync) before appe...">FileJournal</a></span> flushes it to disk, <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1MemoryJournal.html" title="A journal held in memory, lost when the process exits; for tests and dry runs.">MemoryJournal</a></span> (for tests and dry runs) loses it at exit. A journal of your own must write durably before returning success if it is to be recovered from after a crash. The wrapped executor's outcome is returned unchanged, except that <b>if the <span class="tt">PENDING</span> line cannot be written, nothing is sent</b> and the outcome is <span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccca084f4ca2c0fe703e46514a144b4d6ead" title="Local machinery failed (such as the order journal not being writable), so nothing was sent.">SendOutcome::UNAVAILABLE</a></span> (which stops the runner). If only the answering line fails, the send has happened; the failure is recorded and the instruction will look unresolved to recovery. A backtest does not use it.</p>
+<p>A journal may also declare <span class="tt">bool append(const <a class="el" href="structalgotradelib_1_1runner_1_1JournalEntry.html" title="One journal line: an instruction and what was known about it when the line was written.">JournalEntry</a>&amp;, const <a class="el" href="structalgotradelib_1_1runner_1_1OrderSettlement.html" title="What an order&#39;s own history row said when it settled the order.">OrderSettlement</a>&amp;)</span>: where the broker can take a fee from what a buy bought (<span class="tt"><a class="el" href="structalgotradelib_1_1BrokerCaps.html#af9ab50803f1eec8d6f6b7a2afb687e56" title="Whether a buy&#39;s fee can be taken from what it bought, so that holdings show less than it filled.">BrokerCaps::has_base_fee</a></span>), a closing line whose order a history row settled goes through it.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Inner</td><td>The wrapped executor. </td></tr>
@@ -204,7 +209,7 @@ class algotradelib::runner::JournalingExecutor&lt; Inner, Journal, Clock &gt;</d
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00842">842</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00863">863</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="afe6e2a9af0450f0eb3fd7a224341f3d2" name="afe6e2a9af0450f0eb3fd7a224341f3d2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afe6e2a9af0450f0eb3fd7a224341f3d2">&#9670;&#160;</a></span>JournalingExecutor()</h2>
@@ -250,7 +255,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00853">853</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00874">874</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -297,7 +302,7 @@ template&lt;typename BrokerTag&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The wrapped executor's outcome, or <span class="tt">UNAVAILABLE</span> if the <span class="tt">PENDING</span> line could not be written. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01022">1022</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01073">1073</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -335,9 +340,9 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The venue. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00930">930</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00951">951</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00950">place()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00975">place()</a>.</p>
 
 </div>
 </div>
@@ -369,9 +374,9 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <p>Returns the wrapped executor. </p>
 <dl class="section return"><dt>Returns</dt><dd>The executor. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01055">1055</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01106">1106</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00853">JournalingExecutor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00874">JournalingExecutor()</a>.</p>
 
 </div>
 </div>
@@ -403,7 +408,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <p>Returns the wrapped executor. </p>
 <dl class="section return"><dt>Returns</dt><dd>The executor. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01062">1062</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01113">1113</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -435,9 +440,9 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <p>Returns the journal. </p>
 <dl class="section return"><dt>Returns</dt><dd>The journal. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01070">1070</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01121">1121</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00853">JournalingExecutor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00874">JournalingExecutor()</a>.</p>
 
 </div>
 </div>
@@ -469,7 +474,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <p>Returns how many journal writes have failed; <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">Runner</a></span> compares it with the count it last acknowledged to tell a new failure from an old one. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01095">1095</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01146">1146</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -501,7 +506,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <p>Returns the answering line last written (or attempted) for a placement the wrapped executor was asked to place, sent or refused before sending. </p>
 <dl class="section return"><dt>Returns</dt><dd>The line, or <span class="tt">std::nullopt</span> before any placement was asked for. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00993">993</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01026">1026</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -541,9 +546,9 @@ template&lt;typename Executor = Inner&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The error, if the wrapped executor reports one. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01126">1126</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01177">1177</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l01126">last_error()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l01177">last_error()</a>.</p>
 
 </div>
 </div>
@@ -575,7 +580,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <p>Returns the first journal failure's description. </p>
 <dl class="section return"><dt>Returns</dt><dd>The description, or empty if no write has failed; never cleared. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01078">1078</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01129">1129</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -615,9 +620,9 @@ template&lt;typename Executor = Inner&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The reference, if the wrapped executor reports one. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01116">1116</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01167">1167</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l01116">last_ref()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l01167">last_ref()</a>.</p>
 
 </div>
 </div>
@@ -649,7 +654,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <p>Returns a new id for a run budget's ledger line: <span class="tt">run-</span>, the prefix, a hyphen and the counter. </p>
 <dl class="section return"><dt>Returns</dt><dd>The id; never one this executor returned before. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00895">895</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00916">916</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -687,32 +692,39 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The wrapped executor's outcome, or <span class="tt">UNAVAILABLE</span> if the <span class="tt">PENDING</span> line could not be written. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00939">939</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00960">960</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00939">place()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00960">place()</a>.</p>
 
 </div>
 </div>
-<a id="ab2d340d6d115dcddec6d126a69c1dfb5" name="ab2d340d6d115dcddec6d126a69c1dfb5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab2d340d6d115dcddec6d126a69c1dfb5">&#9670;&#160;</a></span>place() <span class="overload">[2/2]</span></h2>
+<a id="a2b20d8fcd75b5a6a851c4f9438ee13d5" name="a2b20d8fcd75b5a6a851c4f9438ee13d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b20d8fcd75b5a6a851c4f9438ee13d5">&#9670;&#160;</a></span>place() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
 template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; </div>
+<div class="memtemplate">
+template&lt;typename... Amount&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc">SendOutcome</a> <a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html">algotradelib::runner::JournalingExecutor</a>&lt; Inner, Journal, Clock &gt;::place </td>
+          <td class="memname">auto <a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html">algotradelib::runner::JournalingExecutor</a>&lt; Inner, Journal, Clock &gt;::place </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>order</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>baseline</em></span>&#160;)</td>
+          <td class="paramtype">std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>baseline</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Amount &amp;...</td>          <td class="paramname"><span class="paramname"><em>amount</em></span>&#160;) -&gt; decltype(std::declval&lt; Inner &amp; &gt;().place(order, amount...))</td>
         </tr>
       </table>
   </td>
@@ -723,21 +735,28 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 </div><div class="memdoc">
 
 <p>Records and places one order, stating the holding it was decided against (a serialized <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1Runner.html" title="Runs one strategy: feeds it events, reconciles what it asks for, checks the risk limits,...">Runner</a></span> calls this). </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Amount</td><td>Nothing, or <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html" title="A market buy, good for the day, of as much as an amount of money pays for.">strategy::AmountIntent</a></span>. </td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">order</td><td>The order. </td></tr>
     <tr><td class="paramname">baseline</td><td>The instrument's net holding, written on every line for the order. </td></tr>
+    <tr><td class="paramname">amount</td><td>For an order by amount, its intent, passed on to a wrapped executor that takes one; both lines' <span class="tt">detail_</span> starts with it. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The wrapped executor's outcome, or <span class="tt">UNAVAILABLE</span> if the <span class="tt">PENDING</span> line could not be written. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00950">950</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00975">975</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
 <a id="ad0a562e51c69e721f98123be72587270" name="ad0a562e51c69e721f98123be72587270"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad0a562e51c69e721f98123be72587270">&#9670;&#160;</a></span>record()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0a562e51c69e721f98123be72587270">&#9670;&#160;</a></span>record() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -771,9 +790,60 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it was written. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01006">1006</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01039">1039</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00881">set_run()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00902">set_run()</a>.</p>
+
+</div>
+</div>
+<a id="afd74ff39c59dc9fb83bc11a55d4896c2" name="afd74ff39c59dc9fb83bc11a55d4896c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd74ff39c59dc9fb83bc11a55d4896c2">&#9670;&#160;</a></span>record() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; </div>
+<div class="memtemplate">
+template&lt;typename J = Journal&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto <a class="el" href="classalgotradelib_1_1runner_1_1JournalingExecutor.html">algotradelib::runner::JournalingExecutor</a>&lt; Inner, Journal, Clock &gt;::record </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structalgotradelib_1_1runner_1_1JournalEntry.html">JournalEntry</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>entry</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1runner_1_1OrderSettlement.html">OrderSettlement</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settlement</em></span>&#160;) -&gt; decltype(std::declval&lt; J &amp; &gt;().append(entry, settlement))</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Appends a closing line with what the order's history row said, for a journal that takes both. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">J</td><td>The journal type. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">entry</td><td>The line, as for <span class="tt">record(entry)</span>. </td></tr>
+    <tr><td class="paramname">settlement</td><td>What the row said. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether it was written. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01056">1056</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -819,7 +889,7 @@ template&lt;typename Executor = Inner&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The venue it routes to. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01106">1106</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01157">1157</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -870,9 +940,9 @@ template&lt;typename E = Inner&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The wrapped executor's <span class="tt">effective_route</span> for the order's venue. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00910">910</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00931">931</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00930">effective_route_of()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="journal_8hpp_source.html#l00951">effective_route_of()</a>.</p>
 
 </div>
 </div>
@@ -914,7 +984,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">order.venue_</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00921">921</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00942">942</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -954,7 +1024,7 @@ template&lt;typename Executor = Inner&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The wrapped executor's basis. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01148">1148</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01199">1199</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -1000,7 +1070,7 @@ template&lt;typename Executor = Inner&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The wrapped executor's answer. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01137">1137</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01188">1188</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -1038,7 +1108,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00868">868</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00889">889</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -1076,7 +1146,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00881">881</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00902">902</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -1108,7 +1178,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 <p>Returns how many instructions were not sent because their <span class="tt">PENDING</span> line could not be written. </p>
 <dl class="section return"><dt>Returns</dt><dd>The count. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01086">1086</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l01137">1137</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>
@@ -1137,7 +1207,7 @@ template&lt;typename Inner, typename Journal, typename Clock = SteadyClock&gt; <
 
 <p>Whether the wrapped executor reaches a broker. </p>
 
-<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00845">845</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="journal_8hpp_source.html#l00866">866</a> of file <a class="el" href="journal_8hpp_source.html">journal.hpp</a>.</p>
 
 </div>
 </div>

@@ -1,9 +1,11 @@
 var structalgotradelib_1_1strategy_1_1AllCaps =
 [
     [ "supports_interval", "structalgotradelib_1_1strategy_1_1AllCaps.html#a163ca5ef8f685afb7005b18b8f373e13", null ],
+    [ "takes_amount", "structalgotradelib_1_1strategy_1_1AllCaps.html#a3ec24adb5aeb5c0930b9d2134d5dedc1", null ],
     [ "data_only", "structalgotradelib_1_1strategy_1_1AllCaps.html#ae44a680005edda6e6a3cf5e5281a713a", null ],
     [ "has_account_discovery", "structalgotradelib_1_1strategy_1_1AllCaps.html#ab86c9ddf1c2341c7a210e2b718142079", null ],
     [ "has_amendable_quantity", "structalgotradelib_1_1strategy_1_1AllCaps.html#a48da7d408e29d1e9cc2999afb066005c", null ],
+    [ "has_amount_order", "structalgotradelib_1_1strategy_1_1AllCaps.html#a31937214b025e3fc888afba6f262fb03", null ],
     [ "has_batch_prices", "structalgotradelib_1_1strategy_1_1AllCaps.html#a26f7bec1cad72a763dff93720c4a9e92", null ],
     [ "has_batch_reference_data", "structalgotradelib_1_1strategy_1_1AllCaps.html#a004e265390cad3acabfb12be388103d3", null ],
     [ "has_buying_power", "structalgotradelib_1_1strategy_1_1AllCaps.html#ab53b217ede4837e167612acd8a0d4d8e", null ],
@@ -17,7 +19,6 @@ var structalgotradelib_1_1strategy_1_1AllCaps =
     [ "has_history_cursor", "structalgotradelib_1_1strategy_1_1AllCaps.html#af7114ce4f195434c0c746d59d478328f", null ],
     [ "has_history_limit", "structalgotradelib_1_1strategy_1_1AllCaps.html#a1e59ae0fed17dbc80e0d571e10d646bd", null ],
     [ "has_history_symbol_filter", "structalgotradelib_1_1strategy_1_1AllCaps.html#ae9c8435aca4776fb7e99e887e0edc647", null ],
-    [ "has_notional_order", "structalgotradelib_1_1strategy_1_1AllCaps.html#a93d09c76359998152b3664482b201a27", null ],
     [ "has_order_by_id", "structalgotradelib_1_1strategy_1_1AllCaps.html#ad67c36724c3800acaa6910fd32f49fb6", null ],
     [ "has_partial_cancel", "structalgotradelib_1_1strategy_1_1AllCaps.html#a747f81c858aa993fa15e5299ddad5636", null ],
     [ "has_price_limits", "structalgotradelib_1_1strategy_1_1AllCaps.html#a409aacb5389f8a1af67d2044cfa43938", null ],

@@ -174,16 +174,16 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab0d1e430593b372f0f19438d0ba4ec34" id="r_ab0d1e430593b372f0f19438d0ba4ec34"><td class="memTemplParams" colspan="2">template&lt;typename Broker&gt; </td></tr>
 <tr class="memitem:ab0d1e430593b372f0f19438d0ba4ec34 template"><td class="memItemLeft">std::optional&lt; <a class="el" href="structalgotradelib_1_1strategy_1_1GuardRejection.html">GuardRejection</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab0d1e430593b372f0f19438d0ba4ec34">check</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">PlannedOrder</a> &amp;order, const <a class="el" href="structalgotradelib_1_1strategy_1_1Portfolio.html">Portfolio</a>&lt; Broker &gt; &amp;portfolio, const <a class="el" href="structalgotradelib_1_1strategy_1_1GuardInputs.html">GuardInputs</a> &amp;inputs) const</td></tr>
 <tr class="memdesc:ab0d1e430593b372f0f19438d0ba4ec34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks one planned order against the limits and holds.  <br /></td></tr>
-<tr class="memitem:af5bf29b25d94666402eedff4da58018e" id="r_af5bf29b25d94666402eedff4da58018e"><td class="memTemplParams" colspan="2">template&lt;typename Broker&gt; </td></tr>
-<tr class="memitem:af5bf29b25d94666402eedff4da58018e template"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1GuardDecision.html">GuardDecision</a>&#160;</td><td class="memItemRight"><a class="el" href="#af5bf29b25d94666402eedff4da58018e">evaluate</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">PlannedOrder</a> &amp;order, const <a class="el" href="structalgotradelib_1_1strategy_1_1Portfolio.html">Portfolio</a>&lt; Broker &gt; &amp;portfolio, const <a class="el" href="structalgotradelib_1_1strategy_1_1GuardInputs.html">GuardInputs</a> &amp;inputs) const</td></tr>
-<tr class="memdesc:af5bf29b25d94666402eedff4da58018e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks one planned order, and reports whether only the closing exception admitted it.  <br /></td></tr>
+<tr class="memitem:a2af6538557bbb3b87e99237c8359ee31" id="r_a2af6538557bbb3b87e99237c8359ee31"><td class="memTemplParams" colspan="2">template&lt;typename Broker, typename... Amount&gt; </td></tr>
+<tr class="memitem:a2af6538557bbb3b87e99237c8359ee31 template"><td class="memItemLeft"><a class="el" href="structalgotradelib_1_1strategy_1_1GuardDecision.html">GuardDecision</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2af6538557bbb3b87e99237c8359ee31">evaluate</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">PlannedOrder</a> &amp;order, const <a class="el" href="structalgotradelib_1_1strategy_1_1Portfolio.html">Portfolio</a>&lt; Broker &gt; &amp;portfolio, const <a class="el" href="structalgotradelib_1_1strategy_1_1GuardInputs.html">GuardInputs</a> &amp;inputs, const Amount &amp;... amount) const</td></tr>
+<tr class="memdesc:a2af6538557bbb3b87e99237c8359ee31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks one planned order, and reports whether only the closing exception admitted it.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Checks planned orders against <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1RiskLimits.html" title="The limits the operator sets for RiskGuard.">RiskLimits</a></span>, holds trading stopped, and counts orders sent. </p>
 <p>The rate limit counts what was recorded with <span class="tt"><a class="el" href="#a180aca7b518a84c6ea0960a2392c6c68" title="Records that a request was sent, for the rate limit.">note_sent</a></span>. The runner records every placement or cancellation that was sent or may have been sent: accepted, rejected by the broker, or of unknown outcome. A request refused before sending (by this guard, the binding or the adapter) is not recorded, so it uses no budget.</p>
 <dl class="section note"><dt>Note</dt><dd>Not thread-safe; one guard belongs to one runner. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00880">880</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00881">881</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a5bfbbcead4b71e31b167bc1737079df2" name="a5bfbbcead4b71e31b167bc1737079df2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5bfbbcead4b71e31b167bc1737079df2">&#9670;&#160;</a></span>RiskGuard() <span class="overload">[1/3]</span></h2>
@@ -216,9 +216,9 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00886">886</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00887">887</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00914">operator=()</a>, <a class="el" href="#a9e69e9f38e83a7b3eecc1b2cbc809f74">operator=()</a>, <a class="el" href="#a8ae8832ed76712c0ec06327a48b024f7">RiskGuard()</a>, and <a class="el" href="#a174ce6fda4e1d1311354f624815250e5">RiskGuard()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00915">operator=()</a>, <a class="el" href="#a9e69e9f38e83a7b3eecc1b2cbc809f74">operator=()</a>, <a class="el" href="#a8ae8832ed76712c0ec06327a48b024f7">RiskGuard()</a>, and <a class="el" href="#a174ce6fda4e1d1311354f624815250e5">RiskGuard()</a>.</p>
 
 </div>
 </div>
@@ -315,9 +315,9 @@ Public Member Functions</h2></td></tr>
 <p>Returns the hold that stops placements, the most fundamental first. </p>
 <dl class="section return"><dt>Returns</dt><dd>The first held reason in <span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#aff76e0ec02bd1189fad25036355a2752" title="Who or what is holding trading stopped.">HaltReason</a></span> order, or <span class="tt">std::nullopt</span> if none. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01023">1023</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01024">1024</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01164">evaluate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01166">evaluate()</a>.</p>
 
 </div>
 </div>
@@ -353,9 +353,9 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The first held reason that stops <span class="tt">klass</span>, or <span class="tt">std::nullopt</span> if none. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01032">1032</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01033">1033</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01023">blocking_reason()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01024">blocking_reason()</a>.</p>
 
 </div>
 </div>
@@ -409,19 +409,19 @@ template&lt;typename Broker&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Why the order is refused, or <span class="tt">std::nullopt</span> if it is permitted. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#af5bf29b25d94666402eedff4da58018e" title="Checks one planned order, and reports whether only the closing exception admitted it.">evaluate</a>, which also reports whether the order was admitted by the closing exception. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a2af6538557bbb3b87e99237c8359ee31" title="Checks one planned order, and reports whether only the closing exception admitted it.">evaluate</a>, which also reports whether the order was admitted by the closing exception. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01136">1136</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
-<a id="af5bf29b25d94666402eedff4da58018e" name="af5bf29b25d94666402eedff4da58018e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af5bf29b25d94666402eedff4da58018e">&#9670;&#160;</a></span>evaluate()</h2>
+<a id="a2af6538557bbb3b87e99237c8359ee31" name="a2af6538557bbb3b87e99237c8359ee31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2af6538557bbb3b87e99237c8359ee31">&#9670;&#160;</a></span>evaluate()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename Broker&gt; </div>
+template&lt;typename Broker, typename... Amount&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -439,7 +439,12 @@ template&lt;typename Broker&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1GuardInputs.html">GuardInputs</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>inputs</em></span>&#160;) const</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1GuardInputs.html">GuardInputs</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>inputs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Amount &amp;...</td>          <td class="paramname"><span class="paramname"><em>amount</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -455,6 +460,7 @@ template&lt;typename Broker&gt; </div>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">Broker</td><td>The portfolio's broker tag. </td></tr>
+    <tr><td class="paramname">Amount</td><td>Nothing, or <span class="tt">const AmountIntent*</span>. </td></tr>
   </table>
   </dd>
 </dl>
@@ -463,12 +469,13 @@ template&lt;typename Broker&gt; </div>
     <tr><td class="paramname">order</td><td>The order to check. </td></tr>
     <tr><td class="paramname">portfolio</td><td>The current positions and working orders. </td></tr>
     <tr><td class="paramname">inputs</td><td>The instant, phase, prices and currencies the checks need. </td></tr>
+    <tr><td class="paramname">amount</td><td>The intent of an order sent by amount, whose amount is then the order's value; null for another. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The decision. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01164">1164</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01166">1166</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01136">check()</a>.</p>
 
@@ -535,9 +542,9 @@ template&lt;typename Broker&gt; </div>
 <p>Takes the operator's hold (<span class="tt"><a class="el" href="namespacealgotradelib_1_1strategy.html#aff76e0ec02bd1189fad25036355a2752a986496ca5b23669b8661171566a167c3" title="A person stopped trading with RiskGuard::halt(); only RiskGuard::resume() clears it.">HaltReason::OPERATOR</a></span>): no order or cancellation is sent until <span class="tt"><a class="el" href="#a6bfd79ecdbb68172b49d805ea5e7f56b" title="Releases the operator&#39;s hold; other holds, if any, still stop trading.">resume()</a></span>. </p>
 <p>This only stops sending ("quiesce"): working orders and positions are left as they are. To also cancel working orders or close positions, use <span class="tt"><a class="el" href="namespacealgotradelib_1_1runner.html#a9e46bc656c462267adcfa957a041d677" title="What an operator asks for when stopping a running loop.">runner::StopIntent</a></span> with <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span>, or a strategy that flattens from <span class="tt">on_phase</span>. The hold is in memory; <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1FileStopChannel.html" title="A control file an operator writes to stop a running loop with a given intent.">runner::FileStopChannel</a></span> and <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1SignalStop.html" title="Routes SIGINT and SIGTERM to a StopSource as a quiesce, and ignores SIGHUP where it exists (POSIX); o...">runner::SignalStop</a></span> stop a running process from outside. </p>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00957">957</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00958">958</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00979">halt()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00980">halt()</a>.</p>
 
 </div>
 </div>
@@ -572,7 +579,7 @@ template&lt;typename Broker&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00979">979</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00980">980</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -613,7 +620,7 @@ template&lt;typename Broker&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00970">970</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00971">971</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -643,7 +650,7 @@ template&lt;typename Broker&gt; </div>
 <p>Tests whether any hold is in force. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if at least one hold is held. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01001">1001</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01002">1002</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -679,7 +686,7 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if it is held. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01015">1015</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01016">1016</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -709,7 +716,7 @@ template&lt;typename Broker&gt; </div>
 <p>Returns every hold in force. </p>
 <dl class="section return"><dt>Returns</dt><dd>The held reasons, most fundamental first. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01055">1055</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01056">1056</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -739,9 +746,9 @@ template&lt;typename Broker&gt; </div>
 <p>Returns the limits. </p>
 <dl class="section return"><dt>Returns</dt><dd>The limits in force. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00927">927</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00928">928</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00886">RiskGuard()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00887">RiskGuard()</a>.</p>
 
 </div>
 </div>
@@ -777,7 +784,7 @@ template&lt;typename Broker&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01073">1073</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01074">1074</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -819,7 +826,7 @@ template&lt;typename Broker&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00914">914</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00915">915</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -889,7 +896,7 @@ template&lt;typename Broker&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">true</span> if <span class="tt"><a class="el" href="structalgotradelib_1_1strategy_1_1RiskLimits.html#ae7ebe64324f594d53b35de6496000819" title="The market phases in which a position may be opened or increased; absent means any.">RiskLimits::permitted_phases_</a></span> is absent or contains <span class="tt">phase</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00936">936</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00937">937</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>
@@ -927,7 +934,7 @@ template&lt;typename Broker&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l01100">1100</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01164">evaluate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l01166">evaluate()</a>.</p>
 
 </div>
 </div>
@@ -956,9 +963,9 @@ template&lt;typename Broker&gt; </div>
 
 <p>Releases the operator's hold; other holds, if any, still stop trading. </p>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00984">984</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00985">985</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00984">resume()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="risk_8hpp_source.html#l00985">resume()</a>.</p>
 
 </div>
 </div>
@@ -993,7 +1000,7 @@ template&lt;typename Broker&gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00992">992</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="risk_8hpp_source.html#l00993">993</a> of file <a class="el" href="risk_8hpp_source.html">risk.hpp</a>.</p>
 
 </div>
 </div>

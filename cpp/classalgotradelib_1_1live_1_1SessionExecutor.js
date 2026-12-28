@@ -9,6 +9,7 @@ var classalgotradelib_1_1live_1_1SessionExecutor =
     [ "last_error", "classalgotradelib_1_1live_1_1SessionExecutor.html#ab91aee80f949f46c57d63f24eb5df82e", null ],
     [ "last_ref", "classalgotradelib_1_1live_1_1SessionExecutor.html#a08adb1f5eefc1c0e7ce90b2f253f7ff5", null ],
     [ "place", "classalgotradelib_1_1live_1_1SessionExecutor.html#a1fb751d3ce45721f7a4e3a2cb6062808", null ],
+    [ "place", "classalgotradelib_1_1live_1_1SessionExecutor.html#a293c3cbadb9b94eae0248e3179960aa6", null ],
     [ "requested_route", "classalgotradelib_1_1live_1_1SessionExecutor.html#a14452f18787aeb2e0e2ddc46ce872e19", null ],
     [ "sellable_inquiry_basis", "classalgotradelib_1_1live_1_1SessionExecutor.html#aca2272e0cb207ce3da97587eddfd4835", null ],
     [ "sellable_quantity", "classalgotradelib_1_1live_1_1SessionExecutor.html#a03a130299b099cae2c0917cfa45c489a", null ],

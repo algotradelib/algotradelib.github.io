@@ -132,7 +132,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6f27184fab84f68d31f0d06cbd8783a6" id="r_a6f27184fab84f68d31f0d06cbd8783a6"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6f27184fab84f68d31f0d06cbd8783a6">TossBlockingClient</a> (ssl::context &amp;context, <a class="el" href="structalgotradelib_1_1tossinvest_1_1TossConfig.html">TossConfig</a> config, <a class="el" href="structalgotradelib_1_1network_1_1HttpClientOptions.html">network::HttpClientOptions</a> options={}, std::shared_ptr&lt; <a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html">network::TokenStore</a> &gt; store=nullptr)</td></tr>
 <tr class="memdesc:a6f27184fab84f68d31f0d06cbd8783a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a blocking Toss Securities client.  <br /></td></tr>
 <tr class="memitem:acf4c478538aea964af268c77e3950bd4" id="r_acf4c478538aea964af268c77e3950bd4"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1QuoteSnapshot.html">QuoteSnapshot</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acf4c478538aea964af268c77e3950bd4">quote</a> (<a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> instrument)</td></tr>
-<tr class="memdesc:acf4c478538aea964af268c77e3950bd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a quote for a Korean instrument (a US instrument is refused; use <span class="tt"><a class="el" href="#ac2a4ed311b6ac67f7e5b34b635686838" title="Returns a quote for every instrument in one request.">prices</a></span>).  <br /></td></tr>
+<tr class="memdesc:acf4c478538aea964af268c77e3950bd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a quote for a Korean or US instrument.  <br /></td></tr>
 <tr class="memitem:af069f766127751c602ff8489c440a2bb" id="r_af069f766127751c602ff8489c440a2bb"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; std::vector&lt; <a class="el" href="structalgotradelib_1_1tossinvest_1_1TossAccount.html">TossAccount</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af069f766127751c602ff8489c440a2bb">accounts</a> ()</td></tr>
 <tr class="memdesc:af069f766127751c602ff8489c440a2bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Discovers the brokerage accounts available to the current credentials.  <br /></td></tr>
 <tr class="memitem:a700328fc7c89d118e8a021170fad958e" id="r_a700328fc7c89d118e8a021170fad958e"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1Instrument.html">Instrument</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a700328fc7c89d118e8a021170fad958e">instrument</a> (<a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> subject)</td></tr>
@@ -182,7 +182,7 @@ Friends</h2></td></tr>
 <div class="textblock"><p>Blocking facade that drives <span class="tt"><a class="el" href="classalgotradelib_1_1tossinvest_1_1TossClient.html" title="The asynchronous Toss Securities REST client: market data, accounts and orders.">TossClient</a></span> on a private event loop. </p>
 <p>With a token store, clients on one key share one token, in this process or others (<span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1TokenStore.html" title="Where blocking broker clients on one key share its access token, across threads and processes.">network::TokenStore</a></span>): issuing a token revokes the one issued before it with the same key. Every token is then requested under the store's lock before a call, and none during it: a call whose token stops being usable while it runs returns <span class="tt">token_unusable</span> (<span class="tt">AUTHENTICATION</span>, not sent), and the next call prepares one. A request authorized just before another program replaced the token can still be refused (Toss answers 401 <span class="tt">token-revoked</span>); it is not sent again. A program stopped after Toss issued a token and before it was stored leaves the old one stored until Toss refuses it. </p>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03617">3617</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03393">3393</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a6f27184fab84f68d31f0d06cbd8783a6" name="a6f27184fab84f68d31f0d06cbd8783a6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6f27184fab84f68d31f0d06cbd8783a6">&#9670;&#160;</a></span>TossBlockingClient()</h2>
@@ -232,7 +232,7 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03626">3626</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03402">3402</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -263,9 +263,9 @@ Friends</h2></td></tr>
 <p>Discovers the brokerage accounts available to the current credentials. </p>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03654">3654</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03430">3430</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00873">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::accounts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00870">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::accounts()</a>.</p>
 
 </div>
 </div>
@@ -301,7 +301,7 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">false</span> if the token is empty or expires within five minutes. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03923">3923</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03699">3699</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -337,9 +337,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03754">3754</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03530">3530</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00854">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::bars()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00851">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::bars()</a>.</p>
 
 </div>
 </div>
@@ -380,9 +380,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03783">3783</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03559">3559</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00894">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::buying_power()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00891">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::buying_power()</a>.</p>
 
 </div>
 </div>
@@ -423,9 +423,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03683">3683</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03459">3459</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00803">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::calendar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00800">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::calendar()</a>.</p>
 
 </div>
 </div>
@@ -466,9 +466,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03864">3864</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03640">3640</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00948">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::cancel_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00945">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::cancel_order()</a>.</p>
 
 </div>
 </div>
@@ -504,9 +504,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03812">3812</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03588">3588</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00915">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::commissions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00912">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::commissions()</a>.</p>
 
 </div>
 </div>
@@ -542,9 +542,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03740">3740</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03516">3516</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00844">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::depth()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00841">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::depth()</a>.</p>
 
 </div>
 </div>
@@ -580,9 +580,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03768">3768</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03544">3544</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00883">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::holdings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00880">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::holdings()</a>.</p>
 
 </div>
 </div>
@@ -618,9 +618,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03668">3668</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03444">3444</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2client_8hpp_source.html#l03740">depth()</a>, <a class="el" href="tossinvest_2traits_8hpp_source.html#l00792">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::instrument()</a>, <a class="el" href="tossinvest_2client_8hpp_source.html#l03697">price_limits()</a>, <a class="el" href="tossinvest_2client_8hpp_source.html#l03641">quote()</a>, <a class="el" href="tossinvest_2client_8hpp_source.html#l03798">sellable_quantity()</a>, and <a class="el" href="tossinvest_2client_8hpp_source.html#l03712">trades()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2client_8hpp_source.html#l03516">depth()</a>, <a class="el" href="tossinvest_2traits_8hpp_source.html#l00789">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::instrument()</a>, <a class="el" href="tossinvest_2client_8hpp_source.html#l03473">price_limits()</a>, <a class="el" href="tossinvest_2client_8hpp_source.html#l03417">quote()</a>, <a class="el" href="tossinvest_2client_8hpp_source.html#l03574">sellable_quantity()</a>, and <a class="el" href="tossinvest_2client_8hpp_source.html#l03488">trades()</a>.</p>
 
 </div>
 </div>
@@ -661,9 +661,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03893">3893</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03669">3669</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00982">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::order_by_id()</a>, and <a class="el" href="tossinvest_2client_8hpp_source.html#l03832">place_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00979">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::order_by_id()</a>, and <a class="el" href="tossinvest_2client_8hpp_source.html#l03608">place_order()</a>.</p>
 
 </div>
 </div>
@@ -699,9 +699,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03878">3878</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03654">3654</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00969">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::order_history()</a>, and <a class="el" href="tossinvest_2traits_8hpp_source.html#l00958">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::working_orders()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00966">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::order_history()</a>, and <a class="el" href="tossinvest_2traits_8hpp_source.html#l00955">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::working_orders()</a>.</p>
 
 </div>
 </div>
@@ -743,9 +743,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03832">3832</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03608">3608</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00926">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::place_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00923">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::place_order()</a>.</p>
 
 </div>
 </div>
@@ -781,9 +781,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03697">3697</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03473">3473</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00813">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::price_limits()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00810">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::price_limits()</a>.</p>
 
 </div>
 </div>
@@ -819,9 +819,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03726">3726</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03502">3502</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00834">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::prices()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00831">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::prices()</a>.</p>
 
 </div>
 </div>
@@ -848,7 +848,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Returns a quote for a Korean instrument (a US instrument is refused; use <span class="tt"><a class="el" href="#ac2a4ed311b6ac67f7e5b34b635686838" title="Returns a quote for every instrument in one request.">prices</a></span>). </p>
+<p>Returns a quote for a Korean or US instrument. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">instrument</td><td>The instrument. </td></tr>
@@ -857,9 +857,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03641">3641</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03417">3417</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00864">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00861">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::quote()</a>.</p>
 
 </div>
 </div>
@@ -889,9 +889,9 @@ Friends</h2></td></tr>
 <p>Returns the rate limiter's statistics (safe to read between calls). </p>
 <dl class="section return"><dt>Returns</dt><dd>The statistics, or null if the client has no rate-limit budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03906">3906</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03682">3682</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00782">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::rate_limit_stats()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00779">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::rate_limit_stats()</a>.</p>
 
 </div>
 </div>
@@ -932,9 +932,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03848">3848</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03624">3624</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00937">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::replace_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00934">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::replace_order()</a>.</p>
 
 </div>
 </div>
@@ -975,9 +975,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03798">3798</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03574">3574</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00905">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::sellable_quantity()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00902">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::sellable_quantity()</a>.</p>
 
 </div>
 </div>
@@ -1007,9 +1007,9 @@ Friends</h2></td></tr>
 <p>Returns the access token; see <span class="tt"><a class="el" href="classalgotradelib_1_1tossinvest_1_1TossClient.html#ac2c70b06c93d6fc1826c3bb558decd5f" title="Returns the access token the client holds, to reuse in another client or a later process (adopt_token...">TossClient::token</a></span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>The token, empty until a request has obtained one. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03914">3914</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03690">3690</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2client_8hpp_source.html#l03923">adopt_token()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2client_8hpp_source.html#l03699">adopt_token()</a>.</p>
 
 </div>
 </div>
@@ -1050,9 +1050,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03712">3712</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03488">3488</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00824">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::trades()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="tossinvest_2traits_8hpp_source.html#l00821">algotradelib::BrokerTraits&lt; tossinvest::TossBlockingClient &gt;::trades()</a>.</p>
 
 </div>
 </div>
@@ -1077,7 +1077,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03928">3928</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="tossinvest_2client_8hpp_source.html#l03704">3704</a> of file <a class="el" href="tossinvest_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>

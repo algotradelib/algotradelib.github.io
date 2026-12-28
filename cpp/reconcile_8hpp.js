@@ -22,6 +22,7 @@ var reconcile_8hpp =
       [ "algotradelib::strategy::RejectReason::NEGATIVE_SIZE", "namespacealgotradelib_1_1strategy.html#aae377ebdae21b45a09b6e1132773163faafbbd269516b91973c8b1dd094dbe9e5", null ]
     ] ],
     [ "algotradelib::strategy::is_stop_order", "namespacealgotradelib_1_1strategy.html#ac721589ebf85b2415505c8f7079ff1ff", null ],
+    [ "algotradelib::strategy::reconcile", "namespacealgotradelib_1_1strategy.html#a63739e678c3abad4b1ac141d3dc4885d", null ],
     [ "algotradelib::strategy::reconcile", "namespacealgotradelib_1_1strategy.html#a9269739d3a462a0538e773f73c8cb022", null ],
     [ "algotradelib::strategy::reconcile", "namespacealgotradelib_1_1strategy.html#ae6d4fd3d585a72c2c9481f8edb658904", null ],
     [ "algotradelib::strategy::reject_reason_name", "namespacealgotradelib_1_1strategy.html#a7441fcdd2f2661fa34ae88bea734b3c7", null ],

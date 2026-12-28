@@ -256,6 +256,8 @@ Functions</h2></td></tr>
 <tr class="memitem:aae876625f1781b7c22a18e3af8eefb1d" id="r_aae876625f1781b7c22a18e3af8eefb1d"><td class="memTemplParams" colspan="2">template&lt;typename Client&gt; </td></tr>
 <tr class="memitem:aae876625f1781b7c22a18e3af8eefb1d template"><td class="memItemLeft">std::vector&lt; <a class="el" href="structalgotradelib_1_1network_1_1LoginVariable.html">LoginVariable</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aae876625f1781b7c22a18e3af8eefb1d">login_variables</a> (bool demo, const <a class="el" href="structalgotradelib_1_1network_1_1LoginVariableRow.html">LoginVariableRow</a> &amp;row=<a class="el" href="#aea1a23505086f859eb78250352c22624">login_variable_row</a>&lt; Client &gt;())</td></tr>
 <tr class="memdesc:aae876625f1781b7c22a18e3af8eefb1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The variables of a broker's login.  <br /></td></tr>
+<tr class="memitem:af5d7d4ded3e0b8c707d019575379e8e7" id="r_af5d7d4ded3e0b8c707d019575379e8e7"><td class="memItemLeft">std::optional&lt; std::string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af5d7d4ded3e0b8c707d019575379e8e7">login_from_variables</a> (const std::vector&lt; <a class="el" href="structalgotradelib_1_1network_1_1LoginVariable.html">LoginVariable</a> &gt; &amp;variables, std::optional&lt; bool &gt; demo=std::nullopt)</td></tr>
+<tr class="memdesc:af5d7d4ded3e0b8c707d019575379e8e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a login from environment variables; an empty variable counts as unset.  <br /></td></tr>
 <tr class="memitem:a510bbfebc686152ce70ab1f20ba0229e" id="r_a510bbfebc686152ce70ab1f20ba0229e"><td class="memTemplParams" colspan="2">template&lt;typename Client&gt; </td></tr>
 <tr class="memitem:a510bbfebc686152ce70ab1f20ba0229e template"><td class="memItemLeft">std::optional&lt; std::string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a510bbfebc686152ce70ab1f20ba0229e">login_from_variables</a> (bool demo, const <a class="el" href="structalgotradelib_1_1network_1_1LoginVariableRow.html">LoginVariableRow</a> &amp;row=<a class="el" href="#aea1a23505086f859eb78250352c22624">login_variable_row</a>&lt; Client &gt;())</td></tr>
 <tr class="memdesc:a510bbfebc686152ce70ab1f20ba0229e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a broker's login from its environment variables; an empty variable counts as unset.  <br /></td></tr>
@@ -585,7 +587,7 @@ template&lt;typename Client&gt; </div>
 </div>
 </div>
 <a id="a510bbfebc686152ce70ab1f20ba0229e" name="a510bbfebc686152ce70ab1f20ba0229e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a510bbfebc686152ce70ab1f20ba0229e">&#9670;&#160;</a></span>login_from_variables()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a510bbfebc686152ce70ab1f20ba0229e">&#9670;&#160;</a></span>login_from_variables() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -621,9 +623,50 @@ template&lt;typename Client&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The credential document for the config's <span class="tt">from_json_text</span>, and for the account's where the variables of the fields only trading needs are set; none if a variable every login needs is unset. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="login__variables_8hpp_source.html#l00145">145</a> of file <a class="el" href="login__variables_8hpp_source.html">login_variables.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="login__variables_8hpp_source.html#l00172">172</a> of file <a class="el" href="login__variables_8hpp_source.html">login_variables.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="env__credentials_8hpp_source.html#l00042">env_credentials::login()</a>, and <a class="el" href="login__variables_8hpp_source.html#l00145">login_from_variables()</a>.</p>
+</div>
+</div>
+<a id="af5d7d4ded3e0b8c707d019575379e8e7" name="af5d7d4ded3e0b8c707d019575379e8e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5d7d4ded3e0b8c707d019575379e8e7">&#9670;&#160;</a></span>login_from_variables() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; std::string &gt; algotradelib::network::login_from_variables </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structalgotradelib_1_1network_1_1LoginVariable.html">LoginVariable</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>variables</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; bool &gt;</td>          <td class="paramname"><span class="paramname"><em>demo</em></span><span class="paramdefsep"> = </span><span class="paramdefval">std::nullopt</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads a login from environment variables; an empty variable counts as unset. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">variables</td><td>The variables, such as a generated adapter's <span class="tt">login_variables(demo)</span>. </td></tr>
+    <tr><td class="paramname">demo</td><td>What the document's <span class="tt">demo</span> says; none for a document without it. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The credential document; none if a variable every login needs is unset, or all are. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="login__variables_8hpp_source.html#l00142">142</a> of file <a class="el" href="login__variables_8hpp_source.html">login_variables.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="env__credentials_8hpp_source.html#l00042">env_credentials::login()</a>, <a class="el" href="login__variables_8hpp_source.html#l00172">login_from_variables()</a>, and <a class="el" href="login__variables_8hpp_source.html#l00142">login_from_variables()</a>.</p>
 
 </div>
 </div>
@@ -663,7 +706,7 @@ template&lt;typename Client&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="login__variables_8hpp_source.html#l00074">74</a> of file <a class="el" href="login__variables_8hpp_source.html">login_variables.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="login__variables_8hpp_source.html#l00145">login_from_variables()</a>, <a class="el" href="login__variables_8hpp_source.html#l00074">login_variable_row()</a>, and <a class="el" href="login__variables_8hpp_source.html#l00119">login_variables()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="login__variables_8hpp_source.html#l00172">login_from_variables()</a>, <a class="el" href="login__variables_8hpp_source.html#l00074">login_variable_row()</a>, and <a class="el" href="login__variables_8hpp_source.html#l00119">login_variables()</a>.</p>
 
 </div>
 </div>
@@ -706,7 +749,7 @@ template&lt;typename Client&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="login__variables_8hpp_source.html#l00119">119</a> of file <a class="el" href="login__variables_8hpp_source.html">login_variables.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="login__variables_8hpp_source.html#l00145">login_from_variables()</a>, <a class="el" href="login__variables_8hpp_source.html#l00119">login_variables()</a>, and <a class="el" href="env__credentials_8hpp_source.html#l00024">env_credentials::names()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="login__variables_8hpp_source.html#l00172">login_from_variables()</a>, <a class="el" href="login__variables_8hpp_source.html#l00119">login_variables()</a>, and <a class="el" href="env__credentials_8hpp_source.html#l00024">env_credentials::names()</a>.</p>
 
 </div>
 </div>
@@ -920,9 +963,9 @@ template&lt;typename Client, typename Config&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The options. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00235">235</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="order__stream__base_8hpp_source.html#l00236">236</a> of file <a class="el" href="order__stream__base_8hpp_source.html">order_stream_base.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00235">order_stream_options()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="order__stream__base_8hpp_source.html#l00236">order_stream_options()</a>.</p>
 
 </div>
 </div>
@@ -1403,7 +1446,7 @@ template&lt;typename Client, typename Config&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="token__store_8hpp_source.html#l00123">123</a> of file <a class="el" href="token__store_8hpp_source.html">token_store.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00199">algotradelib::kis::KisConfig::token_identity()</a>, <a class="el" href="kiwoom_2config_8hpp_source.html#l00288">algotradelib::kiwoom::KiwoomConfig::token_identity()</a>, <a class="el" href="token__store_8hpp_source.html#l00123">token_identity()</a>, and <a class="el" href="tossinvest_2config_8hpp_source.html#l00092">algotradelib::tossinvest::TossConfig::token_identity()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kis_2config_8hpp_source.html#l00190">algotradelib::kis::KisConfig::token_identity()</a>, <a class="el" href="kiwoom_2config_8hpp_source.html#l00284">algotradelib::kiwoom::KiwoomConfig::token_identity()</a>, <a class="el" href="token__store_8hpp_source.html#l00123">token_identity()</a>, and <a class="el" href="tossinvest_2config_8hpp_source.html#l00087">algotradelib::tossinvest::TossConfig::token_identity()</a>.</p>
 
 </div>
 </div>
@@ -1640,7 +1683,7 @@ template&lt;typename Client, typename Config&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="client__stores_8hpp_source.html#l00026">26</a> of file <a class="el" href="client__stores_8hpp_source.html">client_stores.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="example-live-program_8cpp_source.html#l00510">main()</a>, and <a class="el" href="client__stores_8hpp_source.html#l00026">verified_tls()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="example-live-program_8cpp_source.html#l00485">main()</a>, and <a class="el" href="client__stores_8hpp_source.html#l00026">verified_tls()</a>.</p>
 
 </div>
 </div>

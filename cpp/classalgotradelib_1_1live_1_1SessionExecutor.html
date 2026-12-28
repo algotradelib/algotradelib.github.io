@@ -146,6 +146,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:adbdadfd1a5d440e95722f8f6fdaeb0f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the route an order is sent with, for the journal to record before sending (for SOR, <span class="tt">COMBINED</span>, not the venue it executes on).  <br /></td></tr>
 <tr class="memitem:a1fb751d3ce45721f7a4e3a2cb6062808" id="r_a1fb751d3ce45721f7a4e3a2cb6062808"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc">runner::SendOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1fb751d3ce45721f7a4e3a2cb6062808">place</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order)</td></tr>
 <tr class="memdesc:a1fb751d3ce45721f7a4e3a2cb6062808"><td class="mdescLeft">&#160;</td><td class="mdescRight">Places one order.  <br /></td></tr>
+<tr class="memitem:a293c3cbadb9b94eae0248e3179960aa6" id="r_a293c3cbadb9b94eae0248e3179960aa6"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc">runner::SendOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#a293c3cbadb9b94eae0248e3179960aa6">place</a> (const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;order, const <a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html">strategy::AmountIntent</a> &amp;intent)</td></tr>
+<tr class="memdesc:a293c3cbadb9b94eae0248e3179960aa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Places one market buy by amount.  <br /></td></tr>
 <tr class="memitem:aafedb37b081ec0af91ed9b86ad32fe25" id="r_aafedb37b081ec0af91ed9b86ad32fe25"><td class="memItemLeft"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc">runner::SendOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#aafedb37b081ec0af91ed9b86ad32fe25">cancel</a> (const <a class="el" href="structalgotradelib_1_1WorkingOrder.html">WorkingOrder</a>&lt; <a class="el" href="#a0d86bd960f60ba30d7f4a72c77824bcd">BrokerTag</a> &gt; &amp;working)</td></tr>
 <tr class="memdesc:aafedb37b081ec0af91ed9b86ad32fe25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cancels the whole remaining quantity of a working order.  <br /></td></tr>
 <tr class="memitem:a03a130299b099cae2c0917cfa45c489a" id="r_a03a130299b099cae2c0917cfa45c489a"><td class="memItemLeft">std::optional&lt; <a class="el" href="classalgotradelib_1_1Decimal64.html">Decimal64</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a03a130299b099cae2c0917cfa45c489a">sellable_quantity</a> (const <a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> &amp;instrument)</td></tr>
@@ -299,7 +301,7 @@ template&lt;typename Session&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The outcome (accepted means the request was accepted, not that the order is gone). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00160">160</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00182">182</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
 
 </div>
 </div>
@@ -407,7 +409,7 @@ template&lt;typename Session&gt; </div>
 <p>Returns why the last instruction failed. </p>
 <dl class="section return"><dt>Returns</dt><dd>The error, or empty if the last instruction succeeded. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00238">238</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00249">249</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
 
 </div>
 </div>
@@ -439,12 +441,12 @@ template&lt;typename Session&gt; </div>
 <p>Returns the reference the broker issued for the last accepted order. </p>
 <dl class="section return"><dt>Returns</dt><dd>The reference, or empty if no order was accepted yet. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00230">230</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00241">241</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
 
 </div>
 </div>
 <a id="a1fb751d3ce45721f7a4e3a2cb6062808" name="a1fb751d3ce45721f7a4e3a2cb6062808"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1fb751d3ce45721f7a4e3a2cb6062808">&#9670;&#160;</a></span>place()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fb751d3ce45721f7a4e3a2cb6062808">&#9670;&#160;</a></span>place() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -479,6 +481,49 @@ template&lt;typename Session&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>The outcome; on failure <span class="tt"><a class="el" href="#ab91aee80f949f46c57d63f24eb5df82e" title="Returns why the last instruction failed.">last_error()</a></span> says why, and on success <span class="tt"><a class="el" href="#a08adb1f5eefc1c0e7ce90b2f253f7ff5" title="Returns the reference the broker issued for the last accepted order.">last_ref()</a></span> is the broker's reference. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00109">109</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a293c3cbadb9b94eae0248e3179960aa6" name="a293c3cbadb9b94eae0248e3179960aa6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a293c3cbadb9b94eae0248e3179960aa6">&#9670;&#160;</a></span>place() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Session&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacealgotradelib_1_1runner.html#a79785df27a6d83da887dd61a78218ccc">runner::SendOutcome</a> <a class="el" href="classalgotradelib_1_1live_1_1SessionExecutor.html">algotradelib::live::SessionExecutor</a>&lt; Session &gt;::place </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1PlannedOrder.html">strategy::PlannedOrder</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>order</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html">strategy::AmountIntent</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>intent</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Places one market buy by amount. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">order</td><td>The order; its quantity, an estimate, is not sent. </td></tr>
+    <tr><td class="paramname">intent</td><td>The amount to spend. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>As for <span class="tt">place(order)</span>. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00154">154</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
 
 </div>
 </div>
@@ -518,7 +563,7 @@ template&lt;typename Session&gt; </div>
 
 <p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00081">81</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="session__executor_8hpp_source.html#l00095">effective_route()</a>, and <a class="el" href="session__executor_8hpp_source.html#l00109">place()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="session__executor_8hpp_source.html#l00095">effective_route()</a>, <a class="el" href="session__executor_8hpp_source.html#l00109">place()</a>, and <a class="el" href="session__executor_8hpp_source.html#l00154">place()</a>.</p>
 
 </div>
 </div>
@@ -550,7 +595,7 @@ template&lt;typename Session&gt; </div>
 <p>Returns what the broker's sellable-quantity inquiry establishes, recorded with each figure. </p>
 <dl class="section return"><dt>Returns</dt><dd>The basis. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00220">220</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00232">232</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
 
 </div>
 </div>
@@ -589,7 +634,7 @@ template&lt;typename Session&gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The quantity, or <span class="tt">std::nullopt</span> if not asked or the inquiry failed (<span class="tt"><a class="el" href="#ab91aee80f949f46c57d63f24eb5df82e" title="Returns why the last instruction failed.">last_error()</a></span> says why); the runner treats an unknown quantity as nothing sellable. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00198">198</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00210">210</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
 
 </div>
 </div>
@@ -618,7 +663,7 @@ template&lt;typename Session&gt; </div>
 
 <p><span class="tt">true</span> if the sellable quantity is a separate inquiry (one request per instrument sold). </p>
 
-<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00214">214</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="session__executor_8hpp_source.html#l00226">226</a> of file <a class="el" href="session__executor_8hpp_source.html">session_executor.hpp</a>.</p>
 
 </div>
 </div>

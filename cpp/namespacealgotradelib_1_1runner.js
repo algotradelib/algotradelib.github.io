@@ -1,5 +1,6 @@
 var namespacealgotradelib_1_1runner =
 [
+    [ "AmountIntent", "structalgotradelib_1_1runner_1_1AmountIntent.html", "structalgotradelib_1_1runner_1_1AmountIntent" ],
     [ "BarEvent", "structalgotradelib_1_1runner_1_1BarEvent.html", "structalgotradelib_1_1runner_1_1BarEvent" ],
     [ "BrokerRefusal", "structalgotradelib_1_1runner_1_1BrokerRefusal.html", "structalgotradelib_1_1runner_1_1BrokerRefusal" ],
     [ "CancelIntent", "structalgotradelib_1_1runner_1_1CancelIntent.html", "structalgotradelib_1_1runner_1_1CancelIntent" ],
@@ -31,6 +32,7 @@ var namespacealgotradelib_1_1runner =
     [ "OpenInstruction", "structalgotradelib_1_1runner_1_1OpenInstruction.html", "structalgotradelib_1_1runner_1_1OpenInstruction" ],
     [ "OrderIntent", "classalgotradelib_1_1runner_1_1OrderIntent.html", "classalgotradelib_1_1runner_1_1OrderIntent" ],
     [ "OrderMatch", "structalgotradelib_1_1runner_1_1OrderMatch.html", "structalgotradelib_1_1runner_1_1OrderMatch" ],
+    [ "OrderSettlement", "structalgotradelib_1_1runner_1_1OrderSettlement.html", "structalgotradelib_1_1runner_1_1OrderSettlement" ],
     [ "OrderUpdateWatch", "classalgotradelib_1_1runner_1_1OrderUpdateWatch.html", "classalgotradelib_1_1runner_1_1OrderUpdateWatch" ],
     [ "PollingLoop", "classalgotradelib_1_1runner_1_1PollingLoop.html", "classalgotradelib_1_1runner_1_1PollingLoop" ],
     [ "PollSchedule", "structalgotradelib_1_1runner_1_1PollSchedule.html", "structalgotradelib_1_1runner_1_1PollSchedule" ],
@@ -83,7 +85,7 @@ var namespacealgotradelib_1_1runner =
     [ "WithheldOrder", "structalgotradelib_1_1runner_1_1WithheldOrder.html", "structalgotradelib_1_1runner_1_1WithheldOrder" ],
     [ "WithheldPlan", "structalgotradelib_1_1runner_1_1WithheldPlan.html", "structalgotradelib_1_1runner_1_1WithheldPlan" ],
     [ "DryRunner", "namespacealgotradelib_1_1runner.html#a0a953e1898c7dd6ec8560a110d4db989", null ],
-    [ "Instruction", "namespacealgotradelib_1_1runner.html#aec8f12fedc871e424ae222cb590cc439", null ],
+    [ "Instruction", "namespacealgotradelib_1_1runner.html#a608c28624e36c9edf349ab89fdbd8a5b", null ],
     [ "RouteEvidence", "namespacealgotradelib_1_1runner.html#aa91a1b779bdb2a53ed54486511a2a8ff", null ],
     [ "Evidence", "namespacealgotradelib_1_1runner.html#ad7e4b613b463f3c4c87852c8318a6502", [
       [ "CONFIRMS", "namespacealgotradelib_1_1runner.html#ad7e4b613b463f3c4c87852c8318a6502a2ab02f097a20f06b8f3ff5e1145fe335", null ],

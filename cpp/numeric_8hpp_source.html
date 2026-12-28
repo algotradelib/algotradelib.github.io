@@ -132,54 +132,44 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('numeric_8hpp_s
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib.html">algotradelib</a> {</div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacealgotradelib_1_1analytics.html">analytics</a> {</div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// Kept apart from conversion.hpp so the metrics do not include the trading types.</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">using </span><a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a>;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span></div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">using </span><a class="code hl_function" href="namespacealgotradelib_1_1math.html#ac779beb008cac496403576f7f5caaaf1">math::missing</a>;</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="keyword">using </span><a class="code hl_function" href="namespacealgotradelib_1_1math.html#a19fc7f3d86cafd06105c227a9caed294">math::observed</a>;</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">namespace </span>constant_detail {</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="comment">// Whether a deviation computed about `mean` over `count` observations is small enough to be</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment">// rounding alone. Equal observations that are not exact binary fractions have a computed mean an</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment">// ulp or so away from them (the mean of {0.1, 0.1, 0.1} is not 0.1), so their deviation comes out a</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment">// few ulps of the mean rather than zero. The bound is a generous relative one, `8 * count * epsilon`</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">// of the mean&#39;s magnitude, against a summation error of about `count * epsilon / 2`.</span></div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> within_rounding(<a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> deviation, <a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> mean, std::size_t count) {</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  <span class="keywordflow">return</span> deviation &lt;= std::abs(mean) * static_cast&lt;Scalar&gt;(count) * <a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a>{8} * std::numeric_limits&lt;Scalar&gt;::epsilon();</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>}</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment">// Whether every observed row of `values` holds the same value.</span></div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> all_equal(math::SeriesView values) {</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <span class="keywordtype">bool</span> seen = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> reference{0};</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keywordflow">for</span> (<a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#aa5542aa7a787e04d5bacedf6a6810bb7">math::Index</a> row = 0; row &lt; values.size(); ++row) {</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="namespacealgotradelib_1_1analytics.html#a19fc7f3d86cafd06105c227a9caed294">observed</a>(values[row])) {</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>      <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordflow">if</span> (!seen) {</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>      reference = values[row];</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>      seen = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (values[row] != reference) {</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    }</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  }</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment">// Whether a series whose deviation about `mean` came out rounding-small holds equal observations,</span></div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment">// checked value by value. Each caller keeps its own exact-zero test beside it: this one never</span></div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment">// reads a zero as equality by itself, since a positive dispersion can underflow to a zero deviation.</span></div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> rounded_constant(<a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> deviation, <a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> mean, std::size_t count, math::SeriesView values) {</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  <span class="keywordflow">return</span> within_rounding(deviation, mean, count) &amp;&amp; all_equal(values);</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>}</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>} <span class="comment">// namespace constant_detail</span></div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>} <span class="comment">// namespace analytics</span></div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>} <span class="comment">// namespace algotradelib</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">using </span><a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">math::Scalar</a>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">using </span><a class="code hl_function" href="namespacealgotradelib_1_1math.html#ac779beb008cac496403576f7f5caaaf1">math::missing</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">using </span><a class="code hl_function" href="namespacealgotradelib_1_1math.html#a19fc7f3d86cafd06105c227a9caed294">math::observed</a>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">namespace </span>constant_detail {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> within_rounding(<a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> deviation, <a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> mean, std::size_t count) {</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  <span class="keywordflow">return</span> deviation &lt;= std::abs(mean) * static_cast&lt;Scalar&gt;(count) * <a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a>{8} * std::numeric_limits&lt;Scalar&gt;::epsilon();</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>}</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> all_equal(math::SeriesView values) {</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <span class="keywordtype">bool</span> seen = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> reference{0};</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <span class="keywordflow">for</span> (<a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#aa5542aa7a787e04d5bacedf6a6810bb7">math::Index</a> row = 0; row &lt; values.size(); ++row) {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="namespacealgotradelib_1_1analytics.html#a19fc7f3d86cafd06105c227a9caed294">observed</a>(values[row])) {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>      <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    }</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordflow">if</span> (!seen) {</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>      reference = values[row];</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>      seen = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (values[row] != reference) {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    }</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  }</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>}</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> rounded_constant(<a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> deviation, <a class="code hl_typedef" href="namespacealgotradelib_1_1math.html#a12b8c1ca53ee5215eab439879f5e394e">Scalar</a> mean, std::size_t count, math::SeriesView values) {</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>  <span class="keywordflow">return</span> within_rounding(deviation, mean, count) &amp;&amp; all_equal(values);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>}</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>} <span class="comment">// namespace constant_detail</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>} <span class="comment">// namespace analytics</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>} <span class="comment">// namespace algotradelib</span></div>
 <div class="ttc" id="amatrix_8hpp_html"><div class="ttname"><a href="matrix_8hpp.html">matrix.hpp</a></div><div class="ttdoc">The matrix types of the math module: Matrix, Vector, SeriesView and Index.</div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1analytics_html"><div class="ttname"><a href="namespacealgotradelib_1_1analytics.html">algotradelib::analytics</a></div><div class="ttdoc">Series buffers and frames, the conversions to and from exact decimals, and performance metrics.</div><div class="ttdef"><b>Definition</b> <a href="conversion_8hpp_source.html#l00016">conversion.hpp:16</a></div></div>
 <div class="ttc" id="anamespacealgotradelib_1_1analytics_html_a19fc7f3d86cafd06105c227a9caed294"><div class="ttname"><a href="namespacealgotradelib_1_1analytics.html#a19fc7f3d86cafd06105c227a9caed294">algotradelib::analytics::observed</a></div><div class="ttdeci">bool observed(Scalar value)</div><div class="ttdoc">Tests whether a value is an observation; see math::observed.</div><div class="ttdef"><b>Definition</b> <a href="scalar_8hpp_source.html#l00038">scalar.hpp:38</a></div></div>

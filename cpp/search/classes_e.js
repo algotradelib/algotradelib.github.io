@@ -20,11 +20,12 @@ var searchData=
   ['orderref_3c_20tag_20_3e_17',['OrderRef&lt; Tag &gt;',['../structalgotradelib_1_1OrderRef.html',1,'algotradelib']]],
   ['orderref_3c_20tossinvest_3a_3abroker_20_3e_18',['OrderRef&lt; tossinvest::Broker &gt;',['../structalgotradelib_1_1OrderRef.html',1,'algotradelib']]],
   ['orderrequest_19',['OrderRequest',['../structalgotradelib_1_1OrderRequest.html',1,'algotradelib']]],
-  ['ordershape_20',['OrderShape',['../structalgotradelib_1_1OrderShape.html',1,'algotradelib']]],
-  ['ordersnapshot_21',['OrderSnapshot',['../structalgotradelib_1_1OrderSnapshot.html',1,'algotradelib']]],
-  ['orderstream_22',['OrderStream',['../classalgotradelib_1_1binance_1_1OrderStream.html',1,'algotradelib::binance']]],
-  ['orderstreamsession_23',['OrderStreamSession',['../classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::alpaca::detail::OrderStreamSession'],['../classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::binance::detail::OrderStreamSession'],['../classalgotradelib_1_1network_1_1OrderStreamSession.html',1,'algotradelib::network::OrderStreamSession'],['../classalgotradelib_1_1upbit_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::upbit::detail::OrderStreamSession']]],
-  ['orderupdatewatch_24',['OrderUpdateWatch',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]],
-  ['orderupdatewatch_3c_20algotradelib_3a_3abacktest_3a_3abacktesttag_20_3e_25',['OrderUpdateWatch&lt; algotradelib::backtest::BacktestTag &gt;',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]],
-  ['orderupdatewatch_3c_20brokertag_20_3e_26',['OrderUpdateWatch&lt; BrokerTag &gt;',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]]
+  ['ordersettlement_20',['OrderSettlement',['../structalgotradelib_1_1runner_1_1OrderSettlement.html',1,'algotradelib::runner']]],
+  ['ordershape_21',['OrderShape',['../structalgotradelib_1_1OrderShape.html',1,'algotradelib']]],
+  ['ordersnapshot_22',['OrderSnapshot',['../structalgotradelib_1_1OrderSnapshot.html',1,'algotradelib']]],
+  ['orderstream_23',['OrderStream',['../classalgotradelib_1_1binance_1_1OrderStream.html',1,'algotradelib::binance']]],
+  ['orderstreamsession_24',['OrderStreamSession',['../classalgotradelib_1_1alpaca_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::alpaca::detail::OrderStreamSession'],['../classalgotradelib_1_1binance_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::binance::detail::OrderStreamSession'],['../classalgotradelib_1_1network_1_1OrderStreamSession.html',1,'algotradelib::network::OrderStreamSession'],['../classalgotradelib_1_1upbit_1_1detail_1_1OrderStreamSession.html',1,'algotradelib::upbit::detail::OrderStreamSession']]],
+  ['orderupdatewatch_25',['OrderUpdateWatch',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]],
+  ['orderupdatewatch_3c_20algotradelib_3a_3abacktest_3a_3abacktesttag_20_3e_26',['OrderUpdateWatch&lt; algotradelib::backtest::BacktestTag &gt;',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]],
+  ['orderupdatewatch_3c_20brokertag_20_3e_27',['OrderUpdateWatch&lt; BrokerTag &gt;',['../classalgotradelib_1_1runner_1_1OrderUpdateWatch.html',1,'algotradelib::runner']]]
 ];

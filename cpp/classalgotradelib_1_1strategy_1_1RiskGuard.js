@@ -6,7 +6,7 @@ var classalgotradelib_1_1strategy_1_1RiskGuard =
     [ "blocking_reason", "classalgotradelib_1_1strategy_1_1RiskGuard.html#af3b3fea73f17aeb84fbe6fe7e1bba259", null ],
     [ "blocking_reason_for", "classalgotradelib_1_1strategy_1_1RiskGuard.html#acb4bb5299862da27a00980cd0737ac10", null ],
     [ "check", "classalgotradelib_1_1strategy_1_1RiskGuard.html#ab0d1e430593b372f0f19438d0ba4ec34", null ],
-    [ "evaluate", "classalgotradelib_1_1strategy_1_1RiskGuard.html#af5bf29b25d94666402eedff4da58018e", null ],
+    [ "evaluate", "classalgotradelib_1_1strategy_1_1RiskGuard.html#a2af6538557bbb3b87e99237c8359ee31", null ],
     [ "forget_before", "classalgotradelib_1_1strategy_1_1RiskGuard.html#ae4971aa0249d7551eef183c27ae62563", null ],
     [ "halt", "classalgotradelib_1_1strategy_1_1RiskGuard.html#ad2b43ec20c1750e35279e3badcbd7e6c", null ],
     [ "halt", "classalgotradelib_1_1strategy_1_1RiskGuard.html#a1c084eaac6e73d89906bc5bce2d87409", null ],

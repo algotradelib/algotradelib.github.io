@@ -1,5 +1,8 @@
 var NAVTREEINDEX7 =
 {
+"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a78a02ae18dfbdb807acaa5ec4e98baca":[1,0,0,13,2,0],
+"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a78a02ae18dfbdb807acaa5ec4e98baca":[2,0,0,12,2,0],
+"classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a8ec5b211d6d313fd1ab54fbfb9141b27":[1,0,0,13,2,6],
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a8ec5b211d6d313fd1ab54fbfb9141b27":[2,0,0,12,2,6],
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a96142e244dd2adf2b31d55e9bf6ba5ba":[1,0,0,13,2,4],
 "classalgotradelib_1_1network_1_1BasicRateLimitBucket.html#a96142e244dd2adf2b31d55e9bf6ba5ba":[2,0,0,12,2,4],
@@ -239,15 +242,12 @@ var NAVTREEINDEX7 =
 "classalgotradelib_1_1network_1_1WssSession.html#a84ee652dfa1e1f7bc7935e69d9dc42e0":[2,0,0,12,26,1],
 "classalgotradelib_1_1network_1_1WssSession.html#aa5dabe04c545b125057115a6476f2ff3":[1,0,0,13,26,0],
 "classalgotradelib_1_1network_1_1WssSession.html#aa5dabe04c545b125057115a6476f2ff3":[2,0,0,12,26,0],
-"classalgotradelib_1_1runner_1_1ClockReference.html":[1,0,0,14,4],
-"classalgotradelib_1_1runner_1_1ClockReference.html":[2,0,0,13,4],
-"classalgotradelib_1_1runner_1_1ClockReference.html#a1ab745efa93b3fb33787b132f8971cbf":[1,0,0,14,4,0],
-"classalgotradelib_1_1runner_1_1ClockReference.html#a1ab745efa93b3fb33787b132f8971cbf":[2,0,0,13,4,0],
-"classalgotradelib_1_1runner_1_1ClockReference.html#a63df486eb0a104849692706c6f6f63d9":[1,0,0,14,4,3],
-"classalgotradelib_1_1runner_1_1ClockReference.html#a63df486eb0a104849692706c6f6f63d9":[2,0,0,13,4,3],
-"classalgotradelib_1_1runner_1_1ClockReference.html#a84bff07351512fb756b88491fe6b2eeb":[1,0,0,14,4,1],
-"classalgotradelib_1_1runner_1_1ClockReference.html#a84bff07351512fb756b88491fe6b2eeb":[2,0,0,13,4,1],
-"classalgotradelib_1_1runner_1_1ClockReference.html#af28607da54533eb59a2ee32360f0f7de":[1,0,0,14,4,2],
-"classalgotradelib_1_1runner_1_1ClockReference.html#af28607da54533eb59a2ee32360f0f7de":[2,0,0,13,4,2],
-"classalgotradelib_1_1runner_1_1Context.html":[1,0,0,14,5]
+"classalgotradelib_1_1runner_1_1ClockReference.html":[1,0,0,14,5],
+"classalgotradelib_1_1runner_1_1ClockReference.html":[2,0,0,13,5],
+"classalgotradelib_1_1runner_1_1ClockReference.html#a1ab745efa93b3fb33787b132f8971cbf":[1,0,0,14,5,0],
+"classalgotradelib_1_1runner_1_1ClockReference.html#a1ab745efa93b3fb33787b132f8971cbf":[2,0,0,13,5,0],
+"classalgotradelib_1_1runner_1_1ClockReference.html#a63df486eb0a104849692706c6f6f63d9":[1,0,0,14,5,3],
+"classalgotradelib_1_1runner_1_1ClockReference.html#a63df486eb0a104849692706c6f6f63d9":[2,0,0,13,5,3],
+"classalgotradelib_1_1runner_1_1ClockReference.html#a84bff07351512fb756b88491fe6b2eeb":[1,0,0,14,5,1],
+"classalgotradelib_1_1runner_1_1ClockReference.html#a84bff07351512fb756b88491fe6b2eeb":[2,0,0,13,5,1]
 };

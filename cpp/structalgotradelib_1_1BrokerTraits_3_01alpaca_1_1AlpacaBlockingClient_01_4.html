@@ -243,8 +243,10 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:ac7fe053db946a05413a2b5ca9dc47542"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: the open listing shows open orders only.  <br /></td></tr>
 <tr class="memitem:a75e23803862a37769d61c4e9f9503b45" id="r_a75e23803862a37769d61c4e9f9503b45"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a75e23803862a37769d61c4e9f9503b45">has_trigger_price</a> = false</td></tr>
 <tr class="memdesc:a75e23803862a37769d61c4e9f9503b45"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: this adapter sends no stop orders.  <br /></td></tr>
-<tr class="memitem:aeaa3aa12e7211e1b4cd0ff0e2680b8eb" id="r_aeaa3aa12e7211e1b4cd0ff0e2680b8eb"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#aeaa3aa12e7211e1b4cd0ff0e2680b8eb">has_notional_order</a> = false</td></tr>
-<tr class="memdesc:aeaa3aa12e7211e1b4cd0ff0e2680b8eb"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: orders are sized by quantity only.  <br /></td></tr>
+<tr class="memitem:a59fe64ab0314f067d8076205abef82bd" id="r_a59fe64ab0314f067d8076205abef82bd"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a59fe64ab0314f067d8076205abef82bd">has_amount_order</a> = false</td></tr>
+<tr class="memdesc:a59fe64ab0314f067d8076205abef82bd"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: orders are sized by quantity only.  <br /></td></tr>
+<tr class="memitem:afc95a94dc6717fc74a2125e19ad5e2ad" id="r_afc95a94dc6717fc74a2125e19ad5e2ad"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#afc95a94dc6717fc74a2125e19ad5e2ad">has_fractional_quantity</a> = true</td></tr>
+<tr class="memdesc:afc95a94dc6717fc74a2125e19ad5e2ad"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span>: of a stock Alpaca calls <span class="tt">fractionable</span>, where <span class="tt">AlpacaConfig::fractional_</span> asks for it.  <br /></td></tr>
 <tr class="memitem:a3f4df5592cd32519169d616b694ac0db" id="r_a3f4df5592cd32519169d616b694ac0db"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a3f4df5592cd32519169d616b694ac0db">has_order_by_id</a> = true</td></tr>
 <tr class="memdesc:a3f4df5592cd32519169d616b694ac0db"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">true</span>: <span class="tt">/v2/orders/{id}</span>.  <br /></td></tr>
 <tr class="memitem:abea7e90469d17416d2243ce43de25978" id="r_abea7e90469d17416d2243ce43de25978"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#abea7e90469d17416d2243ce43de25978">has_partial_cancel</a> = false</td></tr>
@@ -509,7 +511,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00394">394</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00399">399</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -550,7 +552,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00364">364</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00369">369</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -597,7 +599,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00385">385</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00390">390</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -644,7 +646,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00436">436</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00441">441</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -680,7 +682,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The number. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00327">327</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00332">332</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -710,7 +712,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns where an order goes: Alpaca routes it, and no venue can be asked for. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">Venue::UNSPECIFIED</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00191">191</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00193">193</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -751,7 +753,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00404">404</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00409">409</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -792,9 +794,9 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00374">374</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00379">379</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00354">quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00359">quote()</a>.</p>
 
 </div>
 </div>
@@ -830,7 +832,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The placed order, or the error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00235">235</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00240">240</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -866,7 +868,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The working orders, or the error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00252">252</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00257">257</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -913,7 +915,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00457">457</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00462">462</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -960,7 +962,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00468">468</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00473">473</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1007,7 +1009,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00415">415</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00420">420</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1048,7 +1050,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00354">354</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00359">359</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1084,7 +1086,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The statistics, or null if the connection has no budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00344">344</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00349">349</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1123,7 +1125,7 @@ Static Public Attributes</h2></td></tr>
 <p>Refuses a replacement; <span class="tt"><a class="el" href="#aac9347b293e7f1697bc7003e8582f656" title="Refuses every replacement: Alpaca&#39;s replacement is a new order that drops the client_order_id,...">to_replacement</a></span> refuses first, so a session never calls it. </p>
 <dl class="section return"><dt>Returns</dt><dd>An <span class="tt">INVALID_ARGUMENT</span> error (<span class="tt">replace_unsupported</span>, not sent). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00423">423</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00428">428</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1153,7 +1155,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the account selector a session binds, which is empty. The argument is not used. </p>
 <dl class="section return"><dt>Returns</dt><dd>An empty selector. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00318">318</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00323">323</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1189,7 +1191,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether <span class="tt"><a class="el" href="#a9e1be062eb220767c12d6bab7f0b6f09" title="The intervals this adapter serves bars at.">served_intervals</a></span> lists it. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00183">183</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00185">185</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1230,7 +1232,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The amendment, or an <span class="tt">INVALID_ARGUMENT</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00285">285</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00290">290</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1270,7 +1272,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The query, or an <span class="tt">INVALID_ARGUMENT</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00302">302</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00307">307</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1304,7 +1306,7 @@ Static Public Attributes</h2></td></tr>
 <p>Refuses every replacement: Alpaca's replacement is a new order that drops the <span class="tt">client_order_id</span>, and a runner never replaces (it cancels and places). </p>
 <dl class="section return"><dt>Returns</dt><dd>An <span class="tt">INVALID_ARGUMENT</span> error (<span class="tt">replace_unsupported</span>, not sent). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00273">273</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00278">278</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1334,7 +1336,7 @@ Static Public Attributes</h2></td></tr>
 <p>Returns the account type, which this adapter does not read (the argument is not used). </p>
 <dl class="section return"><dt>Returns</dt><dd>An empty string. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00335">335</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00340">340</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1370,7 +1372,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An error if refused (nothing is sent), otherwise <span class="tt">std::nullopt</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00200">200</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00202">202</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1411,7 +1413,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An error if refused (nothing is sent), otherwise <span class="tt">std::nullopt</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00210">210</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00212">212</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1439,6 +1441,7 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Refuses an order this adapter does not send as described, before any I/O; the same check the client's <span class="tt"><a class="el" href="#ae2e681e609c0e0e9fcdb5c54d629aefa" title="Places an order.">place_order</a></span> makes first. </p>
+<p>A fraction of a share passes here: whether it is taken is the client's configuration, which <span class="tt"><a class="el" href="#ae2e681e609c0e0e9fcdb5c54d629aefa" title="Places an order.">place_order</a></span> checks.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">order</td><td>The order. </td></tr>
@@ -1447,7 +1450,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An error if refused (nothing is sent), otherwise <span class="tt">std::nullopt</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00226">226</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00231">231</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1488,7 +1491,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The result, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00446">446</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00451">451</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1597,6 +1600,32 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a59fe64ab0314f067d8076205abef82bd" name="a59fe64ab0314f067d8076205abef82bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59fe64ab0314f067d8076205abef82bd">&#9670;&#160;</a></span>has_amount_order</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html">alpaca::AlpacaBlockingClient</a> &gt;::has_amount_order = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt">false</span>: orders are sized by quantity only. </p>
+
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00103">103</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+
+</div>
+</div>
 <a id="afe972bbffd8e55aa461b6fbd1c629151" name="afe972bbffd8e55aa461b6fbd1c629151"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afe972bbffd8e55aa461b6fbd1c629151">&#9670;&#160;</a></span>has_batch_prices</h2>
 
@@ -1619,7 +1648,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: one instrument a request. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00138">138</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00140">140</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1645,7 +1674,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: one instrument a request. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00161">161</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00163">163</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1671,7 +1700,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: no Alpaca figure is cash net of resting buys without credit (<span class="tt">buying_power</span> counts margin), so buys are not checked against cash; a buy above the cash borrows on the account's margin. <span class="tt"><a class="el" href="classalgotradelib_1_1runner_1_1PollingLoop.html" title="Runs a runner for a live session: polls a source on a schedule, gates placements, derives the market ...">runner::PollingLoop</a></span> over it holds every placement unless <span class="tt">RiskLimits::run_budget_</span> is set, which a live runner takes when it keeps its run in the order journal. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00146">146</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00148">148</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1697,7 +1726,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: there is no buying power to express in shares. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00149">149</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00151">151</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1723,7 +1752,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: <span class="tt">/v3/calendar/XNYS</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00164">164</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00166">166</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1749,7 +1778,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: one request covers the whole range. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00167">167</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00169">169</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1775,7 +1804,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: the adapter fills each open day's regular session and, where stated, its extended span, so a live loop takes the market phase from them. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00173">173</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00175">175</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1827,7 +1856,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: commission-free, and the per-share FINRA fee on sells has no <span class="tt"><a class="el" href="structalgotradelib_1_1CommissionRate.html" title="One commission rate, the market and venue it applies to, and the dates it applies on.">CommissionRate</a></span> shape. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00155">155</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00157">157</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1853,7 +1882,33 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: served by Alpaca, not adapted. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00129">129</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00131">131</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+
+</div>
+</div>
+<a id="afc95a94dc6717fc74a2125e19ad5e2ad" name="afc95a94dc6717fc74a2125e19ad5e2ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc95a94dc6717fc74a2125e19ad5e2ad">&#9670;&#160;</a></span>has_fractional_quantity</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html">alpaca::AlpacaBlockingClient</a> &gt;::has_fractional_quantity = true</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt">true</span>: of a stock Alpaca calls <span class="tt">fractionable</span>, where <span class="tt">AlpacaConfig::fractional_</span> asks for it. </p>
+
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00105">105</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1879,7 +1934,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: a full page carries its last row's submission time, sent back as Alpaca's <span class="tt">until</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00115">115</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00117">117</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1905,7 +1960,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: up to <span class="tt"><a class="el" href="#a7e0873031ebfb759da0ecde21280a45e" title="The most rows one history page may ask for.">history_limit</a></span> rows a page. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00118">118</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00120">120</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1931,33 +1986,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: Alpaca filters by <span class="tt">symbols=</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00124">124</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
-
-</div>
-</div>
-<a id="aeaa3aa12e7211e1b4cd0ff0e2680b8eb" name="aeaa3aa12e7211e1b4cd0ff0e2680b8eb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeaa3aa12e7211e1b4cd0ff0e2680b8eb">&#9670;&#160;</a></span>has_notional_order</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1alpaca_1_1AlpacaBlockingClient.html">alpaca::AlpacaBlockingClient</a> &gt;::has_notional_order = false</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><span class="tt">false</span>: orders are sized by quantity only. </p>
-
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00103">103</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00126">126</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -1983,7 +2012,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: <span class="tt">/v2/orders/{id}</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00106">106</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00108">108</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2009,7 +2038,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: Alpaca cancels the whole order. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00109">109</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00111">111</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2035,7 +2064,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: no daily price band is published for US equities. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00132">132</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00134">134</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2061,7 +2090,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">true</span>: <span class="tt">/v2/assets/{symbol}</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00158">158</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00160">160</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2087,7 +2116,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: served by Alpaca, not adapted. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00135">135</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00137">137</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2165,9 +2194,9 @@ Static Public Attributes</h2></td></tr>
 
 <p>The most rows one history page may ask for. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00121">121</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00123">123</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00302">to_history_query()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00307">to_history_query()</a>.</p>
 
 </div>
 </div>
@@ -2193,7 +2222,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: a range is optional. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00112">112</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00114">114</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2219,7 +2248,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">false</span>: an order-history query needs no symbol. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00126">126</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00128">128</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2323,7 +2352,7 @@ Static Public Attributes</h2></td></tr>
 
 <p><span class="tt">HOLDINGS</span>: each position's <span class="tt">qty_available</span>, with the basis <span class="tt">AlpacaBlockingClient::holdings</span> states. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00152">152</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00154">154</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>
@@ -2349,9 +2378,9 @@ Static Public Attributes</h2></td></tr>
 
 <p>The intervals this adapter serves bars at. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00176">176</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2traits_8hpp_source.html#l00178">178</a> of file <a class="el" href="alpaca_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00183">supports_interval()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00185">supports_interval()</a>.</p>
 
 </div>
 </div>

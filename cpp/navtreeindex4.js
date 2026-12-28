@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"classalgotradelib_1_1kis_1_1KisBlockingClient.html#a83c8ef12981a0407d4611379e9b19001":[1,0,0,7,4,8],
 "classalgotradelib_1_1kis_1_1KisBlockingClient.html#a83c8ef12981a0407d4611379e9b19001":[2,0,0,7,4,8],
 "classalgotradelib_1_1kis_1_1KisBlockingClient.html#a8d99f5a30be47d87f86a79812ee9d843":[1,0,0,7,4,9],
 "classalgotradelib_1_1kis_1_1KisBlockingClient.html#a8d99f5a30be47d87f86a79812ee9d843":[2,0,0,7,4,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a66145d989f9e21d02bc23dbaec750089":[1,0,0,8,7,21],
 "classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a66145d989f9e21d02bc23dbaec750089":[2,0,0,8,7,21],
 "classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a67d08df302e3dd65086943295c37abb0":[1,0,0,8,7,1],
-"classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a67d08df302e3dd65086943295c37abb0":[2,0,0,8,7,1],
-"classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a6a75899a61dd33e0d8fe44e512f351f6":[1,0,0,8,7,5]
+"classalgotradelib_1_1kiwoom_1_1KiwoomClient.html#a67d08df302e3dd65086943295c37abb0":[2,0,0,8,7,1]
 };

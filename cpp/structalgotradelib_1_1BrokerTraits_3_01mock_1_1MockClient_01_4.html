@@ -223,8 +223,8 @@ Static Public Attributes</h2></td></tr>
 <tr class="memdesc:ada957d167f670b9963a4a18aeb506439"><td class="mdescLeft">&#160;</td><td class="mdescRight">The listing shows open orders only, as every shipped broker's does.  <br /></td></tr>
 <tr class="memitem:a58ff69da4f406ed4729f8955e404d2ab" id="r_a58ff69da4f406ed4729f8955e404d2ab"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a58ff69da4f406ed4729f8955e404d2ab">has_trigger_price</a> = false</td></tr>
 <tr class="memdesc:a58ff69da4f406ed4729f8955e404d2ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">No stop-limit orders.  <br /></td></tr>
-<tr class="memitem:ac8ff6cf99907f835604da7eebbcbb33e" id="r_ac8ff6cf99907f835604da7eebbcbb33e"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ac8ff6cf99907f835604da7eebbcbb33e">has_notional_order</a> = false</td></tr>
-<tr class="memdesc:ac8ff6cf99907f835604da7eebbcbb33e"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: orders are sized by quantity only.  <br /></td></tr>
+<tr class="memitem:a8f1cf78b900f6274b5820d9aef578c5d" id="r_a8f1cf78b900f6274b5820d9aef578c5d"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a8f1cf78b900f6274b5820d9aef578c5d">has_amount_order</a> = false</td></tr>
+<tr class="memdesc:a8f1cf78b900f6274b5820d9aef578c5d"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">false</span>: orders are sized by quantity only.  <br /></td></tr>
 <tr class="memitem:ad8956e8eab136d98850f2db94d448904" id="r_ad8956e8eab136d98850f2db94d448904"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#ad8956e8eab136d98850f2db94d448904">has_order_by_id</a> = false</td></tr>
 <tr class="memdesc:ad8956e8eab136d98850f2db94d448904"><td class="mdescLeft">&#160;</td><td class="mdescRight">No single-order inquiry.  <br /></td></tr>
 <tr class="memitem:a1bd477204fb993c5e2cb485882d26539" id="r_a1bd477204fb993c5e2cb485882d26539"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a1bd477204fb993c5e2cb485882d26539">has_partial_cancel</a> = false</td></tr>
@@ -1358,6 +1358,32 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a8f1cf78b900f6274b5820d9aef578c5d" name="a8f1cf78b900f6274b5820d9aef578c5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f1cf78b900f6274b5820d9aef578c5d">&#9670;&#160;</a></span>has_amount_order</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1mock_1_1MockClient.html">mock::MockClient</a> &gt;::has_amount_order = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><span class="tt">false</span>: orders are sized by quantity only. </p>
+
+<p class="definition">Definition at line <a class="el" href="mock_2traits_8hpp_source.html#l00068">68</a> of file <a class="el" href="mock_2traits_8hpp_source.html">traits.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a2baef5a68970af62a55ce181565c7b22" name="a2baef5a68970af62a55ce181565c7b22"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2baef5a68970af62a55ce181565c7b22">&#9670;&#160;</a></span>has_batch_prices</h2>
 
@@ -1693,32 +1719,6 @@ Static Public Attributes</h2></td></tr>
 <p>No symbol filter. </p>
 
 <p class="definition">Definition at line <a class="el" href="mock_2traits_8hpp_source.html#l00080">80</a> of file <a class="el" href="mock_2traits_8hpp_source.html">traits.hpp</a>.</p>
-
-</div>
-</div>
-<a id="ac8ff6cf99907f835604da7eebbcbb33e" name="ac8ff6cf99907f835604da7eebbcbb33e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac8ff6cf99907f835604da7eebbcbb33e">&#9670;&#160;</a></span>has_notional_order</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool <a class="el" href="structalgotradelib_1_1BrokerTraits.html">algotradelib::BrokerTraits</a>&lt; <a class="el" href="classalgotradelib_1_1mock_1_1MockClient.html">mock::MockClient</a> &gt;::has_notional_order = false</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><span class="tt">false</span>: orders are sized by quantity only. </p>
-
-<p class="definition">Definition at line <a class="el" href="mock_2traits_8hpp_source.html#l00068">68</a> of file <a class="el" href="mock_2traits_8hpp_source.html">traits.hpp</a>.</p>
 
 </div>
 </div>

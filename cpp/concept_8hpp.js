@@ -20,5 +20,6 @@ var concept_8hpp =
     [ "algotradelib::strategy::dispatch::quote", "namespacealgotradelib_1_1strategy_1_1dispatch.html#a0e3967a002298d5207ee304df5bd0e63", null ],
     [ "algotradelib::strategy::dispatch::start", "namespacealgotradelib_1_1strategy_1_1dispatch.html#a1ad6a77a750832f4416311dc4baeabc8", null ],
     [ "algotradelib::strategy::dispatch::stop", "namespacealgotradelib_1_1strategy_1_1dispatch.html#a1de504dc4ff9a2ce56060a8ce4ac727b", null ],
-    [ "algotradelib::strategy::reads_top_of_book_v", "namespacealgotradelib_1_1strategy.html#a1f014709bdc1ee6f7d47d4402c2b221b", null ]
+    [ "algotradelib::strategy::reads_top_of_book_v", "namespacealgotradelib_1_1strategy.html#a1f014709bdc1ee6f7d47d4402c2b221b", null ],
+    [ "algotradelib::strategy::sends_amounts_v", "namespacealgotradelib_1_1strategy.html#ae205083dc03b59ca6896e2cb63906e0f", null ]
 ];

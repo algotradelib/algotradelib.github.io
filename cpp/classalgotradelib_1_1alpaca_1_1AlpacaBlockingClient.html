@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classalgotrade
 </div><!--header-->
 <div class="contents">
 
-<p>A blocking client for Alpaca's Trading API and Market Data API: exchange-listed US equities, whole shares, limit and market day orders in the regular session.  
+<p>A blocking client for Alpaca's Trading API and Market Data API: exchange-listed US equities, whole shares (fractions with <span class="tt"><a class="el" href="structalgotradelib_1_1alpaca_1_1AlpacaConfig.html#a92ed5b0151f2e4aa067b016dd8c215c5" title="Whether to trade fractions of a share, to nine decimals, in the stocks Alpaca calls fractionable.">AlpacaConfig::fractional_</a></span>), limit and market day orders in the regular session.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="alpaca_2client_8hpp_source.html">algotradelib/src/brokers/alpaca/client.hpp</a>&gt;</code></p>
@@ -144,7 +144,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4e5ad4652d8cf8ee20b944115a5b782f" id="r_a4e5ad4652d8cf8ee20b944115a5b782f"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1HoldingsSnapshot.html">HoldingsSnapshot</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4e5ad4652d8cf8ee20b944115a5b782f">holdings</a> (<a class="el" href="structalgotradelib_1_1alpaca_1_1AlpacaAccount.html">AlpacaAccount</a> account={})</td></tr>
 <tr class="memdesc:a4e5ad4652d8cf8ee20b944115a5b782f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the US equity positions (<span class="tt">/v2/positions</span>), in dollars.  <br /></td></tr>
 <tr class="memitem:a3bd187d7db1bb467ff0e294724aeae20" id="r_a3bd187d7db1bb467ff0e294724aeae20"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1Instrument.html">Instrument</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3bd187d7db1bb467ff0e294724aeae20">instrument</a> (<a class="el" href="structalgotradelib_1_1InstrumentId.html">InstrumentId</a> instrument)</td></tr>
-<tr class="memdesc:a3bd187d7db1bb467ff0e294724aeae20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns one instrument's reference data (<span class="tt">/v2/assets/{symbol}</span>), with lot 1, dollars and <span class="tt"><a class="el" href="namespacealgotradelib_1_1us.html#ace766a700d3eddc00bd051fd92fe9cee" title="Returns the US equity price grid: $0.01 at or above $1, $0.0001 below (Regulation NMS Rule 612).">us::equity_price_rule()</a></span>.  <br /></td></tr>
+<tr class="memdesc:a3bd187d7db1bb467ff0e294724aeae20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns one instrument's reference data (<span class="tt">/v2/assets/{symbol}</span>), with dollars, <span class="tt"><a class="el" href="namespacealgotradelib_1_1us.html#ace766a700d3eddc00bd051fd92fe9cee" title="Returns the US equity price grid: $0.01 at or above $1, $0.0001 below (Regulation NMS Rule 612).">us::equity_price_rule()</a></span> and lot 1, or 0.000000001 where fractions are on and the asset takes them.  <br /></td></tr>
 <tr class="memitem:ac73f89c922bf211c89a5d043de93ae91" id="r_ac73f89c922bf211c89a5d043de93ae91"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1TradingCalendar.html">TradingCalendar</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac73f89c922bf211c89a5d043de93ae91">calendar</a> (<a class="el" href="namespacealgotradelib.html#a9ac772587aa2f4d74513bfcb82bd6fe9">Country</a> country, std::optional&lt; <a class="el" href="structalgotradelib_1_1Date.html">Date</a> &gt; from=std::nullopt)</td></tr>
 <tr class="memdesc:ac73f89c922bf211c89a5d043de93ae91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the New York Stock Exchange's trading calendar with each open day's session hours, as instants (<span class="tt">/v3/calendar/XNYS</span>).  <br /></td></tr>
 <tr class="memitem:ac88404c21648f0ee06e8c2c9f73c8755" id="r_ac88404c21648f0ee06e8c2c9f73c8755"><td class="memItemLeft"><a class="el" href="classalgotradelib_1_1Result.html">Result</a>&lt; <a class="el" href="structalgotradelib_1_1alpaca_1_1AlpacaOrderAck.html">AlpacaOrderAck</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac88404c21648f0ee06e8c2c9f73c8755">place_order</a> (<a class="el" href="structalgotradelib_1_1alpaca_1_1AlpacaAccount.html">AlpacaAccount</a> account, <a class="el" href="structalgotradelib_1_1OrderRequest.html">OrderRequest</a> order)</td></tr>
@@ -168,12 +168,12 @@ Friends</h2></td></tr>
 <tr class="memitem:a93608b14412089e831892dcc95afe63c" id="r_a93608b14412089e831892dcc95afe63c"><td class="memItemLeft">struct&#160;</td><td class="memItemRight"><a class="el" href="#a93608b14412089e831892dcc95afe63c">AlpacaClientTestAccess</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>A blocking client for Alpaca's Trading API and Market Data API: exchange-listed US equities, whole shares, limit and market day orders in the regular session. </p>
+<div class="textblock"><p>A blocking client for Alpaca's Trading API and Market Data API: exchange-listed US equities, whole shares (fractions with <span class="tt"><a class="el" href="structalgotradelib_1_1alpaca_1_1AlpacaConfig.html#a92ed5b0151f2e4aa067b016dd8c215c5" title="Whether to trade fractions of a share, to nine decimals, in the stocks Alpaca calls fractionable.">AlpacaConfig::fractional_</a></span>), limit and market day orders in the regular session. </p>
 <p>Paper trading unless <span class="tt"><a class="el" href="structalgotradelib_1_1alpaca_1_1AlpacaConfig.html#aee9a21547fc661f4db86776b9960fea8" title="Whether to use Alpaca&#39;s paper trading host; true unless stated otherwise.">AlpacaConfig::is_demo_</a></span> is <span class="tt">false</span>; live is the same code path on another host. Each call runs its requests on a private event loop over two <span class="tt"><a class="el" href="classalgotradelib_1_1network_1_1AsyncHttpClient.html" title="An asynchronous HTTP/1.1 client over TLS that keeps one connection to one host, used by the broker cl...">network::AsyncHttpClient</a></span> connections (trading, market data) and returns the result. Not thread-safe: one session uses it.</p>
 <p>When <span class="tt">HttpClientOptions::rate_limit_</span> is empty, each connection is paced at one request a second with a burst of two, one of them reserved for orders (<span class="tt">RateLimitBudget{2, 1, 1}</span>), under Alpaca's 200 a minute even if both hosts share one allowance; a budget you set is used as given, on each connection.</p>
 <p>Every placement is checked by <span class="tt">detail::validate_order</span>, then reads the asset (refusing OTC and anything not active and tradable), for a sell the position (refusing a sell above it), and Alpaca's clock (refusing unless the regular session is on), before the order is sent. A refusal for the clock is <span class="tt">CANCELLED</span> with <span class="tt">reached_broker_</span> false, which a runner keeps and offers again; the others are not sent either. </p>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00586">586</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00595">595</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a2f7ac4d04ddf6d3748d1470d94aa33fb" name="a2f7ac4d04ddf6d3748d1470d94aa33fb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2f7ac4d04ddf6d3748d1470d94aa33fb">&#9670;&#160;</a></span>AlpacaBlockingClient()</h2>
@@ -223,7 +223,7 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00595">595</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00604">604</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -254,9 +254,9 @@ Friends</h2></td></tr>
 <p>Returns the one account the keys drive (<span class="tt">/v2/account</span>). </p>
 <dl class="section return"><dt>Returns</dt><dd>The account, or an error; an account not in USD is a <span class="tt">PROTOCOL</span> error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00641">641</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00650">650</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00394">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::accounts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00399">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::accounts()</a>.</p>
 
 </div>
 </div>
@@ -294,9 +294,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The bars, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00701">701</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00710">710</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00364">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::bars()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00369">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::bars()</a>.</p>
 
 </div>
 </div>
@@ -338,9 +338,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The calendar, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00894">894</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00898">898</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00894">calendar()</a>, and <a class="el" href="alpaca_2traits_8hpp_source.html#l00385">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::calendar()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00898">calendar()</a>, and <a class="el" href="alpaca_2traits_8hpp_source.html#l00390">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::calendar()</a>.</p>
 
 </div>
 </div>
@@ -381,9 +381,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement (the same id), or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01009">1009</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01014">1014</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00436">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::cancel_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00441">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::cancel_order()</a>.</p>
 
 </div>
 </div>
@@ -413,9 +413,9 @@ Friends</h2></td></tr>
 <p>Returns the configuration. </p>
 <dl class="section return"><dt>Returns</dt><dd>The configuration. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00624">624</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00633">633</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00595">AlpacaBlockingClient()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00604">AlpacaBlockingClient()</a>.</p>
 
 </div>
 </div>
@@ -445,7 +445,7 @@ Friends</h2></td></tr>
 <p>The pacing each connection gets when the caller sets none. </p>
 <dl class="section return"><dt>Returns</dt><dd><span class="tt">RateLimitBudget{2, 1, 1}</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00616">616</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00625">625</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>
@@ -482,9 +482,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The holdings, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00791">791</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00800">800</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00404">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::holdings()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00409">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::holdings()</a>.</p>
 
 </div>
 </div>
@@ -511,7 +511,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Returns one instrument's reference data (<span class="tt">/v2/assets/{symbol}</span>), with lot 1, dollars and <span class="tt"><a class="el" href="namespacealgotradelib_1_1us.html#ace766a700d3eddc00bd051fd92fe9cee" title="Returns the US equity price grid: $0.01 at or above $1, $0.0001 below (Regulation NMS Rule 612).">us::equity_price_rule()</a></span>. </p>
+<p>Returns one instrument's reference data (<span class="tt">/v2/assets/{symbol}</span>), with dollars, <span class="tt"><a class="el" href="namespacealgotradelib_1_1us.html#ace766a700d3eddc00bd051fd92fe9cee" title="Returns the US equity price grid: $0.01 at or above $1, $0.0001 below (Regulation NMS Rule 612).">us::equity_price_rule()</a></span> and lot 1, or 0.000000001 where fractions are on and the asset takes them. </p>
 <p>Alpaca names no security type (an ETF and a stock are both <span class="tt">us_equity</span>), so it is <span class="tt">UNKNOWN</span>. An asset that is not an active, tradable equity on a US national exchange (OTC included) is refused.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -521,9 +521,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The instrument, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00857">857</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00861">861</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00857">instrument()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00374">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::instrument()</a>, and <a class="el" href="alpaca_2client_8hpp_source.html#l00661">quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00861">instrument()</a>, <a class="el" href="alpaca_2traits_8hpp_source.html#l00379">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::instrument()</a>, and <a class="el" href="alpaca_2client_8hpp_source.html#l00670">quote()</a>.</p>
 
 </div>
 </div>
@@ -564,9 +564,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The order, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01056">1056</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01061">1061</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00457">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::order_by_id()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00462">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::order_by_id()</a>.</p>
 
 </div>
 </div>
@@ -608,9 +608,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The page, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01085">1085</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01090">1090</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00468">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::order_history()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00473">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::order_history()</a>.</p>
 
 </div>
 </div>
@@ -642,7 +642,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Places an order (<span class="tt">POST /v2/orders</span>). The outcome can be unknown after an error. </p>
-<p>Before anything is sent, it refuses what <span class="tt">detail::validate_order</span> refuses; then it reads the asset (<span class="tt">instrument_not_listed</span> for OTC or an exchange not known to be national, <span class="tt">instrument_not_tradable</span>), for a sell the position (<span class="tt">no_position</span>, <span class="tt">sell_exceeds_position</span> above <span class="tt">qty_available</span> or <span class="tt">qty</span>), and last Alpaca's clock for the New York Stock Exchange: unless its phase is <span class="tt">core</span>, the order is not sent (<span class="tt">market_closed</span>, <span class="tt">CANCELLED</span>, <span class="tt">reached_broker_</span> false), since Alpaca would queue a day order for the next session. A failed read refuses the order with the read's own category, not sent. The clock covers market-wide state (an unscheduled closure), not a single stock's halt, and a fill between a read and the order is not seen.</p>
+<p>Before anything is sent, it refuses what <span class="tt">detail::validate_order</span> refuses; then it reads the asset (<span class="tt">instrument_not_listed</span> for OTC or an exchange not known to be national, <span class="tt">instrument_not_tradable</span>, <span class="tt">fraction_unsupported</span> for a fraction of a whole-share stock), for a sell the position (<span class="tt">no_position</span>, <span class="tt">sell_exceeds_position</span> above <span class="tt">qty_available</span> or <span class="tt">qty</span>), and last Alpaca's clock for the New York Stock Exchange: unless its phase is <span class="tt">core</span>, the order is not sent (<span class="tt">market_closed</span>, <span class="tt">CANCELLED</span>, <span class="tt">reached_broker_</span> false), since Alpaca would queue a day order for the next session. A failed read refuses the order with the read's own category, not sent. The clock covers market-wide state (an unscheduled closure), not a single stock's halt, and a fill between a read and the order is not seen.</p>
 <p>Alpaca's refusals seen on the paper host (422 <span class="tt">42210000</span>, 403 <span class="tt">40310000</span>) are <span class="tt">INVALID_ARGUMENT</span>; any other failure leaves the outcome unknown (<span class="tt">PROTOCOL</span>, or <span class="tt">HTTP</span> for 5xx, or the transport's), to be read back.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -653,9 +653,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The acknowledgement, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00979">979</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00984">984</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00415">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::place_order()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00420">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::place_order()</a>.</p>
 
 </div>
 </div>
@@ -691,9 +691,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The quote, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00661">661</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00670">670</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00661">quote()</a>, and <a class="el" href="alpaca_2traits_8hpp_source.html#l00354">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::quote()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2client_8hpp_source.html#l00670">quote()</a>, and <a class="el" href="alpaca_2traits_8hpp_source.html#l00359">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::quote()</a>.</p>
 
 </div>
 </div>
@@ -723,9 +723,9 @@ Friends</h2></td></tr>
 <p>Returns the trading connection's rate-limit statistics; read them between calls. </p>
 <dl class="section return"><dt>Returns</dt><dd>The statistics, or null if the connection has no budget. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00632">632</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l00641">641</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00344">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::rate_limit_stats()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00349">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::rate_limit_stats()</a>.</p>
 
 </div>
 </div>
@@ -762,9 +762,9 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The orders, or an error. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01029">1029</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01034">1034</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00446">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::working_orders()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="alpaca_2traits_8hpp_source.html#l00451">algotradelib::BrokerTraits&lt; alpaca::AlpacaBlockingClient &gt;::working_orders()</a>.</p>
 
 </div>
 </div>
@@ -789,7 +789,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01124">1124</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="alpaca_2client_8hpp_source.html#l01129">1129</a> of file <a class="el" href="alpaca_2client_8hpp_source.html">client.hpp</a>.</p>
 
 </div>
 </div>

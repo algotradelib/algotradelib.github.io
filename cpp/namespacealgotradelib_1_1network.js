@@ -43,6 +43,7 @@ var namespacealgotradelib_1_1network =
     [ "covers_login", "namespacealgotradelib_1_1network.html#a776f42fbc66cdd9082e241023addef7a", null ],
     [ "file_stores", "namespacealgotradelib_1_1network.html#a22ef072c72391b7f4a88c48ae80bada7", null ],
     [ "login_from_variables", "namespacealgotradelib_1_1network.html#a510bbfebc686152ce70ab1f20ba0229e", null ],
+    [ "login_from_variables", "namespacealgotradelib_1_1network.html#af5d7d4ded3e0b8c707d019575379e8e7", null ],
     [ "login_variable_row", "namespacealgotradelib_1_1network.html#aea1a23505086f859eb78250352c22624", null ],
     [ "login_variables", "namespacealgotradelib_1_1network.html#aae876625f1781b7c22a18e3af8eefb1d", null ],
     [ "make_client", "namespacealgotradelib_1_1network.html#ab500f94a106d4b7ad9b4b58efbd1e315", null ],

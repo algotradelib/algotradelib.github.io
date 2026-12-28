@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('intent_8hpp.ht
 </div><!--header-->
 <div class="contents">
 
-<p>What a strategy asks the runner for: orders (<span class="tt">OrderIntent</span>), target positions (<span class="tt">TargetPosition</span>) and cancellations (<span class="tt">CancelIntent</span>).  
+<p>What a strategy asks the runner for: orders (<span class="tt">OrderIntent</span>), buys by amount (<span class="tt">AmountIntent</span>), target positions (<span class="tt">TargetPosition</span>) and cancellations (<span class="tt">CancelIntent</span>).  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;algotradelib/core&gt;</code><br />
 <code>#include &lt;optional&gt;</code><br />
@@ -149,9 +149,11 @@ Classes</h2></td></tr>
 <tr class="memitem:algotradelib_3A_3Astrategy_3A_3APrice" id="r_algotradelib_3A_3Astrategy_3A_3APrice"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1strategy_1_1Price.html">algotradelib::strategy::Price</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A price known to be on its instrument's tick grid.  <a href="classalgotradelib_1_1strategy_1_1Price.html#details">More...</a><br /></td></tr>
 <tr class="memitem:algotradelib_3A_3Astrategy_3A_3ASizeSpec" id="r_algotradelib_3A_3Astrategy_3A_3ASizeSpec"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1strategy_1_1SizeSpec.html">algotradelib::strategy::SizeSpec</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How much an <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html" title="One order a strategy asks the runner to place.">OrderIntent</a></span> trades: a quantity, a notional amount, or a target weight.  <a href="classalgotradelib_1_1strategy_1_1SizeSpec.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How much an <span class="tt"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html" title="One order a strategy asks the runner to place.">OrderIntent</a></span> trades: a quantity or a target weight.  <a href="classalgotradelib_1_1strategy_1_1SizeSpec.html#details">More...</a><br /></td></tr>
 <tr class="memitem:algotradelib_3A_3Astrategy_3A_3AOrderIntent" id="r_algotradelib_3A_3Astrategy_3A_3AOrderIntent"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classalgotradelib_1_1strategy_1_1OrderIntent.html">algotradelib::strategy::OrderIntent</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One order a strategy asks the runner to place.  <a href="classalgotradelib_1_1strategy_1_1OrderIntent.html#details">More...</a><br /></td></tr>
+<tr class="memitem:algotradelib_3A_3Astrategy_3A_3AAmountIntent" id="r_algotradelib_3A_3Astrategy_3A_3AAmountIntent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1AmountIntent.html">algotradelib::strategy::AmountIntent</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A market buy, good for the day, of as much as an amount of money pays for.  <a href="structalgotradelib_1_1strategy_1_1AmountIntent.html#details">More...</a><br /></td></tr>
 <tr class="memitem:algotradelib_3A_3Astrategy_3A_3ATargetPosition" id="r_algotradelib_3A_3Astrategy_3A_3ATargetPosition"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1TargetPosition.html">algotradelib::strategy::TargetPosition</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The position a strategy wants to hold in one instrument.  <a href="structalgotradelib_1_1strategy_1_1TargetPosition.html#details">More...</a><br /></td></tr>
 <tr class="memitem:algotradelib_3A_3Astrategy_3A_3ACancelIntent_3C_20Broker_20_3E" id="r_algotradelib_3A_3Astrategy_3A_3ACancelIntent_3C_20Broker_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structalgotradelib_1_1strategy_1_1CancelIntent.html">algotradelib::strategy::CancelIntent&lt; Broker &gt;</a></td></tr>
@@ -167,7 +169,6 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
 <tr class="memitem:ad706c8d4f2f53a5249d5968937ddf10b" id="r_ad706c8d4f2f53a5249d5968937ddf10b"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10b">algotradelib::strategy::SizeKind</a> { <a class="el" href="namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10bab973d85513045a36b3a08ca2dc4662d1">algotradelib::strategy::QUANTITY</a>
-, <a class="el" href="namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10ba4edaf7f256f99c852c66a0a9087d370f">algotradelib::strategy::NOTIONAL</a>
 , <a class="el" href="namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10baffe9ade900a768359ccb3217205ec61e">algotradelib::strategy::TARGET_WEIGHT</a>
  }</td></tr>
 <tr class="memdesc:ad706c8d4f2f53a5249d5968937ddf10b"><td class="mdescLeft">&#160;</td><td class="mdescRight">How an order's size is expressed.  <a href="namespacealgotradelib_1_1strategy.html#ad706c8d4f2f53a5249d5968937ddf10b">More...</a><br /></td></tr>
@@ -178,7 +179,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:ac097cc56d34112816ead3a1c0e755977"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tests whether a size states a holding to reach (a target), rather than an amount to trade.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>What a strategy asks the runner for: orders (<span class="tt">OrderIntent</span>), target positions (<span class="tt">TargetPosition</span>) and cancellations (<span class="tt">CancelIntent</span>). </p>
+<div class="textblock"><p>What a strategy asks the runner for: orders (<span class="tt">OrderIntent</span>), buys by amount (<span class="tt">AmountIntent</span>), target positions (<span class="tt">TargetPosition</span>) and cancellations (<span class="tt">CancelIntent</span>). </p>
 <p>These are plain values that name no broker; the runner turns them into broker orders. A limit price is a <span class="tt">Price</span>, which can only be made on the instrument's tick grid, and only a limit or stop-limit order can carry one. </p>
 
 <p class="definition">Definition in file <a class="el" href="intent_8hpp_source.html">intent.hpp</a>.</p>
