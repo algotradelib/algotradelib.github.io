@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-07251d47d3fe49dc91ed288f9c32e4f3.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-5e94f3b019711e5a8c3bd232ce130696.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-333af44b863274fb194144624547009b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-5e94f3b019711e5a8c3bd232ce130696.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-4aea2650bbe596062e906c48c5e362dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b497c77708ce040087f992cf67b31484.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-4aea2650bbe596062e906c48c5e362dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -414,47 +414,52 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><code>pyatl.login()</code> asks for a broker’s login and stores it in the system’s key store; it needs <code>pip install "pyatl[login]"</code>. Nothing typed is shown, and nothing is sent to the broker.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pyatl</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>pyatl.login(<span class="st">"kis"</span>)  <span class="co"># the demo; a broker without one: pyatl.login("upbit", env="real")</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>pyatl.login(<span class="st">"kis"</span>)  <span class="co"># the demo</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>pyatl.login(<span class="st">"upbit"</span>, env<span class="op">=</span><span class="st">"real"</span>)  <span class="co"># a real account</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Without a stored login, <code>trade()</code> reads the broker’s environment variables.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Broker</th>
-<th>Variables</th>
+<th><code>env="demo"</code></th>
+<th><code>env="real"</code></th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>KIS, the demo</td>
+<td>KIS</td>
 <td><code>KIS_DEMO_API_KEY</code>, <code>KIS_DEMO_SECRET_KEY</code>, <code>KIS_DEMO_ACCOUNT_NUMBER</code></td>
+<td><code>KIS_API_KEY</code>, <code>KIS_SECRET_KEY</code>, <code>KIS_ACCOUNT_NUMBER</code></td>
 </tr>
 <tr class="even">
-<td>KIS, the real login that reads market data</td>
-<td><code>KIS_API_KEY</code>, <code>KIS_SECRET_KEY</code></td>
-</tr>
-<tr class="odd">
 <td>Kiwoom</td>
 <td><code>KIWOOM_DEMO_API_KEY</code>, <code>KIWOOM_DEMO_SECRET_KEY</code></td>
+<td><code>KIWOOM_API_KEY</code>, <code>KIWOOM_SECRET_KEY</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Toss Securities</td>
+<td>none</td>
 <td><code>TOSS_API_KEY</code> (the client ID), <code>TOSS_SECRET_KEY</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Alpaca</td>
 <td><code>ALPACA_DEMO_API_KEY</code>, <code>ALPACA_DEMO_SECRET_KEY</code></td>
-</tr>
-<tr class="even">
-<td>Upbit</td>
-<td><code>UPBIT_API_KEY</code> (the access key), <code>UPBIT_SECRET_KEY</code></td>
+<td><code>ALPACA_API_KEY</code>, <code>ALPACA_SECRET_KEY</code></td>
 </tr>
 <tr class="odd">
+<td>Upbit</td>
+<td>none</td>
+<td><code>UPBIT_API_KEY</code> (the access key), <code>UPBIT_SECRET_KEY</code></td>
+</tr>
+<tr class="even">
 <td>Binance</td>
 <td><code>BINANCE_DEMO_API_KEY</code>, <code>BINANCE_DEMO_SECRET_KEY</code></td>
+<td><code>BINANCE_API_KEY</code>, <code>BINANCE_SECRET_KEY</code></td>
 </tr>
 </tbody>
 </table>
@@ -469,7 +474,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> pyatl.trade(Hold(), [<span class="st">"005930"</span>], broker<span class="op">=</span><span class="st">"kis"</span>, interval<span class="op">=</span><span class="st">"1m"</span>, journal<span class="op">=</span><span class="st">"kis-demo.jsonl"</span>, limit_offset<span class="op">=</span><span class="fl">0.01</span>)</span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(result.ending, result.open_orders)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><code>interval</code> is one the broker gives bars for, such as “1m” or “1d”. <code>env</code> is “demo” where the broker has one. A broker without a demo trades real money, and only with <code>env="real"</code> written out. <code>limit_offset</code> sends each target as a limit that far from the last close; without it a target is a market order. <code>fills</code>, <code>orders</code> and <code>positions</code> are None at a broker, and <code>cash</code> too unless the run has <code>cash=</code>; <code>open_orders</code> lists the others’ orders left on the symbols.</p>
+<p><code>interval</code> is one the broker gives bars for, such as “1m” or “1d”. <code>env="demo"</code> trades the broker’s demo account and is the default; Toss Securities and Upbit have none. <code>env="real"</code> trades real money at any of the brokers, and is always written out. <code>limit_offset</code> sends each target as a limit that far from the last close; without it a target is a market order. <code>fills</code>, <code>orders</code> and <code>positions</code> are None at a broker, and <code>cash</code> too unless the run has <code>cash=</code>; <code>open_orders</code> lists the others’ orders left on the symbols.</p>
 </section>
 <section id="what-every-run-does" class="level2">
 <h2 class="anchored" data-anchor-id="what-every-run-does">What every run does</h2>
@@ -491,14 +496,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="kis-kis" class="level3">
 <h3 class="anchored" data-anchor-id="kis-kis">KIS (<code>kis</code>)</h3>
 <ul>
-<li>The demo reads market data with a real login: store both, <code>pyatl.login("kis")</code> and <code>pyatl.login("kis", env="real")</code>, or set both rows of variables.</li>
+<li>The demo reads market data with a real login: store both, <code>pyatl.login("kis")</code> and <code>pyatl.login("kis", env="real")</code>, or set both columns of variables. That real login needs no account number, unless it trades too.</li>
 <li>KIS gives one access token a minute: a start right after another waits that minute once.</li>
 </ul>
 </section>
 <section id="kiwoom-kiwoom" class="level3">
 <h3 class="anchored" data-anchor-id="kiwoom-kiwoom">Kiwoom (<code>kiwoom</code>)</h3>
 <ul>
-<li>Demo only.</li>
 <li>The run assumes what Kiwoom does not document: a holdings read lists every position, and a row’s tradable quantity covers the whole holding.</li>
 <li>Kiwoom states no trading calendar: the run checks every minute that the market trades that day.</li>
 </ul>
@@ -513,7 +517,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="alpaca-alpaca" class="level3">
 <h3 class="anchored" data-anchor-id="alpaca-alpaca">Alpaca (<code>alpaca</code>)</h3>
 <ul>
-<li>Demo (paper trading) only.</li>
+<li>The demo is Alpaca’s paper trading.</li>
 <li>Alpaca states no buying power: <code>cash=</code> is required, what a new run may spend, with its fees from <code>commission</code>, <code>min_commission</code> and <code>sell_tax</code>. A journal that holds a run goes on with that run’s own balance; <code>result.cash</code> is its cash as last booked. An order shown “accepted” may still need booking on the same journal, even when no order is open.</li>
 <li><code>ctx.cash()</code> is None on every bar, since Alpaca states no buying power.</li>
 <li>Every buy needs a limit: give <code>limit_offset</code>, or <code>limit=</code> to <code>buy</code>.</li>
@@ -530,7 +534,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="binance-binance" class="level3">
 <h3 class="anchored" data-anchor-id="binance-binance">Binance (<code>binance</code>)</h3>
 <ul>
-<li>The testnet only (<code>env="demo"</code>); the login is an API key and its Ed25519 private key. <code>pyatl.login()</code> takes the key’s whole base64 body if it fits on one line; otherwise its full PEM text goes through <code>BINANCE_DEMO_SECRET_KEY</code>.</li>
+<li>The demo is Binance’s testnet; the login is an API key and its Ed25519 private key. <code>pyatl.login()</code> takes the key’s whole base64 body if it fits on one line; otherwise its full PEM text goes through <code>BINANCE_SECRET_KEY</code>, or <code>BINANCE_DEMO_SECRET_KEY</code> for the testnet.</li>
+<li>A buy’s fee can be taken from the coin bought, so a position can be a little under its target.</li>
 <li>A limit is good until cancelled, but an order’s number may come back on another day: one resting past 00:00 UTC is no longer the run’s. Ctrl-C then raises, naming it; cancel it by hand.</li>
 </ul>
 </section>
