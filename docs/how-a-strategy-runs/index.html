@@ -1,0 +1,94 @@
+<!doctype html><html lang=en-us><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><title>algotradelib/docs/how-a-strategy-runs/</title><meta name=description content="An event-driven algorithmic trading system based on C++"><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content="all,follow"><meta name=googlebot content="index,follow,snippet,archive"><link rel=stylesheet href=https://algotradelib.github.io/hugo-theme-console/css/terminal-0.7.4.min.css><link rel=stylesheet href=https://algotradelib.github.io/hugo-theme-console/css/animate-4.1.1.min.css><link rel=stylesheet href=https://algotradelib.github.io/hugo-theme-console/css/console.css><link rel=stylesheet href=/css/custom.min.0ecc031054b5fd3431a2078880244d06a2083be395eb248d193f2a40ff6fdba4.css integrity="sha256-DswDEFS1/TQxogeIgCRNBqIIO+OV6ySNGT8qQP9v26Q="><!--[if lt IE 9]><script src=https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js></script><script src=https://oss.maxcdn.com/respond/1.4.2/respond.min.js></script><![endif]--><meta property="og:title" content="How a strategy runs"><meta property="og:description" content="When each method of a strategy runs and when its orders fill, drawn bar by bar."><meta property="og:type" content="article"><meta property="og:url" content="https://algotradelib.github.io/docs/how-a-strategy-runs/"><meta name=twitter:title content="How a strategy runs"><meta name=twitter:description content="When each method of a strategy runs and when its orders fill, drawn bar by bar."></head><body class=terminal><div class=container><div class=terminal-nav><header class=terminal-logo><div class="logo terminal-prompt"><a href=https://algotradelib.github.io/ class="no-style site-name">algotradelib</a>:~#
+<a href=https://algotradelib.github.io/docs>docs</a>/<a href=https://algotradelib.github.io/docs/how-a-strategy-runs>how-a-strategy-runs</a>/</div></header><nav class=terminal-menu><ul vocab="https://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a property="item" typeof="WebPage" href=https://algotradelib.github.io/about/><span property="name">about/</span></a>
+<meta property="position" content="1"></li><li property="itemListElement" typeof="ListItem"><a property="item" typeof="WebPage" href=https://algotradelib.github.io/docs/><span property="name">docs/</span></a>
+<meta property="position" content="2"></li><li property="itemListElement" typeof="ListItem"><a property="item" typeof="WebPage" href=https://github.com/algotradelib><span property="name">github/</span></a>
+<meta property="position" content="3"></li></ul></nav></div></div><div class="container animated zoomIn fast"><h1>How a strategy runs</h1><p>A strategy is a set of methods.
+algotradelib calls each one when something happens; you write only the ones you need.
+The languages share the methods&rsquo; names.</p><p>The same strategy, holding 10 shares, in each language:</p><div class="project-command project-example-command"><span class=project-prompt>algotradelib:~#</span> cat on_bar.*</div><pre class="project-example project-diagram">// C++
+template &lt;class Ctx&gt;
+void on_bar(Ctx&amp; ctx, const strategy::BarEvent&amp; bar) {
+  strategy::TargetPosition target;
+  target.instrument_ = bar.instrument_;
+  target.target_quantity_ = Decimal64::parse(&#34;10&#34;);
+  ctx.submit(target);
+}
+
+// atls
+on_bar {
+  target(10);
+}
+
+# Python
+def on_bar(self, ctx, bar):
+    ctx.target(bar.symbol, 10)</pre><h2 id=the-methods>The methods</h2><table><thead><tr><th>Method</th><th>Runs when</th></tr></thead><tbody><tr><td><code>on_start</code></td><td>once, before everything else</td></tr><tr><td><code>on_bar</code></td><td>a bar has closed</td></tr><tr><td><code>on_bars</code></td><td>a period has closed; it gets the bars of every instrument that has one</td></tr><tr><td><code>on_open</code>, <code>on_close</code></td><td>a session&rsquo;s opening or closing bar has ended, in an atls universe</td></tr><tr><td><code>on_fill</code></td><td>an order filled; in a backtest only</td></tr><tr><td><code>on_order_update</code></td><td>an open order appeared or changed</td></tr><tr><td><code>on_phase</code></td><td>the market moved to another phase, such as open or closed</td></tr><tr><td><code>on_quote</code></td><td>a quote was read</td></tr><tr><td><code>on_depth</code></td><td>an order book arrived</td></tr><tr><td><code>on_data</code></td><td>a record from outside the broker arrived</td></tr><tr><td><code>on_stop</code></td><td>once, at the end</td></tr></tbody></table><p>A strategy has <code>on_bar</code> or <code>on_bars</code>, not both.
+Each language&rsquo;s guide says which methods it has.</p><h2 id=from-start-to-stop>From start to stop</h2><div class="project-command project-example-command"><span class=project-prompt>algotradelib:~#</span> cat strategy.txt</div><pre class="project-example project-diagram">on_start        set up
+   |
+   v
+on_bar          decide  &lt;---+
+   |                        |
+   v                        |  every bar
+order fills     on_fill  ---+
+   |
+   v
+on_stop         clean up; its orders never fill</pre><p>State targets from <code>on_bar</code>, not from <code>on_start</code>: no price is known yet there.</p><h2 id=one-bar-in-a-backtest>One bar in a backtest</h2><p>An order never fills on the bar that decided it.
+It waits for the instrument&rsquo;s next bar.</p><div class="project-command project-example-command"><span class=project-prompt>algotradelib:~#</span> cat backtest.txt</div><pre class="project-example project-diagram">bar t     [O1 H1 L1 C1]   on_bar sees the whole bar and sets a target
+           |
+           v  the order waits
+bar t+1   [O2 H2 L2 C2]   the order fills at O2, then on_bar sees this bar</pre><p>What happens when bar t+1 arrives, in order:</p><pre class="project-example project-diagram">1  orders decided on earlier bars fill
+2  on_fill             after each fill, before the next order fills
+3  positions are valued at the bar&#39;s close
+4  on_phase            if the phase changed
+5  on_bar              its orders wait for bar t+2
+6  on_order_update     if an order started to wait</pre><p><code>on_bars</code> runs once for a period, with the bars of that period; an instrument without one is missing.
+Quotes, books and records call <code>on_quote</code>, <code>on_depth</code> and <code>on_data</code> between bars, when the backtest is given them.</p><h2 id=the-price-of-a-fill>The price of a fill</h2><p>A market order fills on the next bar; the fill rule chooses the price.</p><div class="project-command project-example-command"><span class=project-prompt>algotradelib:~#</span> cat fill.txt</div><pre class="project-example project-diagram">bar t     [O1 H1 L1 C1]   on_bar decides here
+           |
+           v
+bar t+1   [O2 H2 L2 C2]   next-open        O2, the default
+                          decision-close   C1, the close it decided on
+                          next-close       C2, on daily or shorter bars</pre><p><code>decision-close</code> is the textbook convention, and optimistic: the price was already known when the order was decided.
+A limit order good for the day waits from the next bar to the end of that bar&rsquo;s session, and fills if a bar reaches its price; on daily bars it has one bar.</p><h2 id=one-turn-when-live>One turn when live</h2><p>A live program repeats one loop.
+Each read has its own schedule, so a turn makes only the reads that are due.</p><div class="project-command project-example-command"><span class=project-prompt>algotradelib:~#</span> cat live.txt</div><pre class="project-example project-diagram">1  calendar, price limits
+2  open orders               on_order_update
+3  holdings, buying power
+4  outside data              on_data
+5  order books               on_depth
+6  bars                      on_bar, on_bars
+7  quotes                    on_quote
+8  the phase, if it changed  on_phase</pre><p><code>on_fill</code> never runs live: the loop reads holdings and open orders, not single fills.
+Compare the position with the one you wanted in <code>on_bar</code> instead.</p><p><code>on_start</code> runs again each time the program is started.</p><h2 id=the-open-and-the-close>The open and the close</h2><p><code>on_open</code> and <code>on_close</code> are methods of an atls universe, in place of <code>on_bar</code>.
+They follow the market&rsquo;s session, on intraday bars or on daily bars split at the open (cmdatl&rsquo;s <code>bars.open_point</code>).
+cmdatl takes them in a backtest, not in a live run.
+With the default fill price:</p><div class="project-command project-example-command"><span class=project-prompt>algotradelib:~#</span> cat session.txt</div><pre class="project-example project-diagram">minute bars of a Korean stock, with no bar from 15:20 to 15:29
+
+09:00     [O  H  L  C ]   on_open runs when this bar ends, and reads only its open
+           |
+           v
+09:01     [O  H  L  C ]   the order from on_open fills
+ ...
+15:30     [O  H  L  C ]   the closing auction: on_close runs when this bar ends
+           |
+           v
+09:00     [O&#39; H&#39; L&#39; C&#39;]   the order from on_close fills at the next session&#39;s open
+
+
+daily bars, split at the open
+
+open      [O          ]   on_open runs; today&#39;s high, low and close are not known
+           |
+           v
+close     [O  H  L  C ]   the order from on_open fills, then on_close runs
+           |
+           v
+open      [O&#39;         ]   the order from on_close fills at the next session&#39;s open</pre><h2 id=the-blocks-of-an-atls-program>The blocks of an atls program</h2><p>An atls program has blocks around its methods.</p><div class="project-command project-example-command"><span class=project-prompt>algotradelib:~#</span> cat blocks.txt</div><pre class="project-example project-diagram">params         settings with defaults and bounds, fixed during a run
+instruments    named instruments, for a pair or a basket
+universe       the same program for every instrument
+data           values from outside the bars
+series         values computed again on every bar, such as an average
+state          values kept from bar to bar, changed by the methods
+functions      your own functions
+indicator      your own indicator
+options        the rule for missing values, a longer warm-up
+measures       numbers computed after a backtest, such as a Sharpe ratio</pre><p>The home page&rsquo;s example computes <code>roll_zscore(close, lookback)</code>; with its default <code>lookback = 20</code> it needs 20 bars:</p><div class="project-command project-example-command"><span class=project-prompt>algotradelib:~#</span> cat warmup.txt</div><pre class="project-example project-diagram">bar 1-19    series update; on_bar waits
+bar 20      series update, then on_bar runs for the first time
+bar 21      an order from bar 20 fills, series update, then on_bar</pre><h2 id=more>More</h2><ul><li>C++: <a href=https://algotradelib.github.io/algotradelib/writing-a-strategy.html target=_blank rel=noopener>Writing a strategy</a></li><li>atls: <a href=https://github.com/algotradelib/atlc/blob/main/docs/reference/program-structure.md target=_blank rel=noopener>Program structure</a></li><li>Python: <a href=https://algotradelib.github.io/pyatl/get_started.html target=_blank rel=noopener>Get started</a></li><li>Fill rules and session bars in cmdatl: <a href=https://github.com/algotradelib/cmdatl/blob/main/docs/run-spec.md target=_blank rel=noopener>run-spec.md</a></li></ul><div class=footer>Powered by <a href=https://gohugo.io/>Hugo</a> with
+<a href=https://github.com/mrmierzejewski/hugo-theme-console/>Console Theme</a>.</div></div></body></html>
